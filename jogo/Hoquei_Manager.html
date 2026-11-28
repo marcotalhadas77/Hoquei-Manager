@@ -5709,7 +5709,7 @@ function deal(){
     return message('Proposta recusada pelo clube vendedor. O clube não vende a equipas de reputação semelhante.');
   if(buy&&fee>state.finances[owningClub(state.team)].balance)return message('Proposta recusada. Saldo insuficiente.');
   if(buy&&fee<minimumFee(p))return message('Proposta recusada pelo clube vendedor. Aumenta o valor da transferência.');
-  const interested=buy?[]:clubs.filter(c=>c.id!==state.team&&state.finances[owningClub(c.id)].balance>=fee&&squad(c.id).length<12);
+  const interested=buy?[]:clubs.filter(c=>c.id!==state.team&&!parentOf.has(c.id)&&owningClub(c.id)!==owningClub(state.team)&&state.finances[owningClub(c.id)].balance>=fee&&squad(c.id).length<12);
   const buyer=buy?state.team:interested.find(c=>!refusesComparableClub(seller,c.id))?.id;
   if(!buy&&buyer===undefined&&interested.length)
     return message('A venda não avançou. Os clubes interessados têm reputação semelhante à do clube vendedor.');
@@ -7181,7 +7181,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 3.75</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 3.76</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -8319,7 +8319,7 @@ function dayNews(day){
     const ownTarget=Math.random()<.3;
     const pool=(ownTarget?mine:state.players.filter(p=>p.team!==state.team&&p.team>=0&&p.rating>=70)).filter(p=>!p.retired&&isTransferable(p));
     const p=pool.length?newsRandom(pool):null;
-    const suitors=p?clubs.filter(c=>c.id!==p.team&&clubBase(c)>=p.rating-10):[];
+    const suitors=p?clubs.filter(c=>c.id!==p.team&&!parentOf.has(c.id)&&owningClub(c.id)!==owningClub(p.team)&&clubBase(c)>=p.rating-10):[];
     if(p&&suitors.length){
       const s=newsRandom(suitors);
       const text=ownTarget?newsRandom([outlet+' avança: o '+s.name+' está de olho em '+p.name+'. O clube não comenta.',
@@ -11455,6 +11455,15 @@ updateSquadConfidence=(prev=>function(live,result){
       pushNews({kind:'unrest',mine:true,team:state.team,text:p.name+' sente-se enganado: não cumpriste a promessa que lhe fizeste.'+(m.wantsOut?' Já pediu para sair.':'')});}
   }
 })(updateSquadConfidence);
+
+// ===== V3.76 · Equipas B não contratam =====
+// gravações antigas: um rumor/proposta de uma equipa B passa para a equipa principal
+rumourHit=(prev=>function(p,suitor){return prev(p,parentOf.has(suitor)?owningClub(suitor):suitor);})(rumourHit);
+offerNews=(prev=>function(p,suitor){
+  if(parentOf.has(suitor))suitor=owningClub(suitor);
+  if(suitor===owningClub(state.team))return;
+  return prev(p,suitor);
+})(offerNews);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
