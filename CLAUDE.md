@@ -35,7 +35,7 @@ Jogo de gestão de hóquei em patins: um único ficheiro HTML (JavaScript puro, 
 - Plantel em tabela: Jogador, Posição, Nacionalidade com bandeira, Idade, Potencial (estrelas até 5), Jogos, Golos, Contrato.
 - Todos os nomes de jogadores abrem o perfil (`playerLink(p)`), exceto durante o jogo ao vivo.
 - Preparação física substitui a Energia nos ecrãs do plantel; Moral (resultados, minutos, rumores) afeta o rendimento.
-- Prolongamento e penáltis são jogados, nunca gerados ao acaso. A pré-época começa a 02/09; o calendário oficial segue o hoqueipatins.pt 2026/27 (Elite Cup a 29/10, Supertaça no início de novembro, ligas a partir de novembro) — `seasonDate` (patch v368) desloca o antigo «1 de setembro» para 29/10.
+- Prolongamento e penáltis são jogados, nunca gerados ao acaso. A época (pré-época) começa a 01/09; janelas de transferências por datas: 1/8–15/10 e 2/1–15/1, a IA negoceia num dia ao acaso dentro de cada janela (patch v388); o calendário oficial segue o hoqueipatins.pt 2026/27 (Elite Cup a 29/10, Supertaça no início de novembro, ligas a partir de novembro) — `seasonDate` (patch v368) desloca o antigo «1 de setembro» para 29/10.
 - Jogos particulares: o utilizador marca-os no Calendário (até uma semana antes do 1.º jogo oficial, sem equipas da própria liga) e joga-os ao vivo; não contam para estatísticas oficiais. Os das outras equipas são simulados.
 - Numeração 1–99 (o 1 só para GR): escolhe-se até à véspera do 1.º jogo oficial; depois fecha (IA também); quem chega depois recebe/escolhe número livre. Plantel › Numeração e capitães.
 - Equipas B não contratam; prodígios (≤20 anos, potencial alto) comprados pela A vão rodar na B.

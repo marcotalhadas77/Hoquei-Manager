@@ -1753,6 +1753,10 @@ html,body,button,input,select,textarea,h1,h2,h3,h4,h5,h6,p,span,small,b,strong,e
 .tr-free{color:#7be0a0;font-weight:700}
 .tr-table tr.mine td{background:#ffd56e10}
 .tr-more{display:flex;justify-content:center;padding:12px}
+
+/* ===== V3.88 ===== */
+.mk-win{margin:0 0 12px;padding:10px 14px;border-radius:12px;font-weight:700;background:#ffffff08;border-left:4px solid #ff8f8f}
+.mk-win.on{border-left-color:#7be0a0}
 </style>
 </head>
 <body><main>
@@ -2033,7 +2037,7 @@ parentOf.clear();for(const [id,parent] of Object.entries(realDb.parents))parentO
 const membership=(groups,id)=>groups.findIndex(group=>group.includes(id));
 const division=group=>group===0?1:second.includes(group)?2:3;
 const lowerDivisionReduction=c=>c?.country===0?[0,0,8,14][division(c.group)]:0;
-const seasonDate=(year,month,day)=>month===9?Date.UTC(year,9,28+day):month===8&&day===1?Date.UTC(year,8,2):Date.UTC(year,month-1,day);
+const seasonDate=(year,month,day)=>month===9?Date.UTC(year,9,28+day):month===8&&day===1?Date.UTC(year,8,1):Date.UTC(year,month-1,day);
 const calendarFormat=new Intl.DateTimeFormat('pt-PT',{day:'2-digit',month:'2-digit',year:'numeric',timeZone:'UTC'});
 function baseRoundDay(round,year){
   const start=seasonDate(year,9,1),end=seasonDate(year+1,6,1);
@@ -5650,7 +5654,7 @@ function finishRound(){
   state.round++;
   updateBoard();
   syncInternational(state);state.match=null;state.playedMatches=[];tab=tabs[0];
-  if(state.round===1||state.round===8)simulateClubMarket();
+  
   const before=state.coach.offerWindow;
   syncCoachOffers();
   const hasOffers=before!==state.coach.offerWindow&&state.coach.offers.length;
@@ -5745,7 +5749,7 @@ function completeTransfer(p,buyer,fee,years){
   p.team=buyer;
   p.contractEnd=state.year+years-1;
   p.lastMove=state.year;
-  (state.transfers??=[]).push({year:state.year,round:state.round,player:p.id,seller,buyer,fee,years});
+  (state.transfers??=[]).push({year:state.year,round:state.round,day:state.today,player:p.id,seller,buyer,fee,years});
 }
 function simulateClubMarket(){
   const rosters=new Map(clubs.map(c=>[c.id,[]]));
@@ -7267,7 +7271,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 3.87</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 3.88</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -12501,7 +12505,7 @@ function allTransfers(){
   const inLeague=id=>{try{return id!==freeAgent&&membership(state.groups,id)===myLeague;}catch{return false;}};
   const scopeOk=t=>trScope==='all'||(trScope==='pt'&&(inPt(t.seller)||inPt(t.buyer)))||(trScope==='liga'&&(inLeague(t.seller)||inLeague(t.buyer)))||(trScope==='meu'&&(mine(t.seller)||mine(t.buyer)));
   const typeOk=t=>trType==='all'||(trType==='buy'&&t.seller!==freeAgent&&t.fee>0)||(trType==='free'&&(t.seller===freeAgent||!t.fee));
-  const list=all.filter(t=>t.year===trYear&&scopeOk(t)&&typeOk(t)).slice().reverse().sort((a,b)=>b.round-a.round);
+  const list=all.filter(t=>t.year===trYear&&scopeOk(t)&&typeOk(t)).slice().reverse().sort((a,b)=>(b.day??0)-(a.day??0)||b.round-a.round);
   const spent=list.reduce((s,t)=>s+(t.fee||0),0),top=list.reduce((m,t)=>!m||(t.fee||0)>(m.fee||0)?t:m,null);
   const chip=(attr,val,cur,label)=>'<button type="button" data-'+attr+'="'+val+'"'+(cur===val?' class="on" aria-pressed="true"':'')+'>'+label+'</button>';
   const filters='<div class="tr-filters"><div class="fx-switch">'+chip('tr-scope','all',trScope,'Tudo')+chip('tr-scope','pt',trScope,'Portugal')+chip('tr-scope','liga',trScope,'A minha liga')+chip('tr-scope','meu',trScope,'O meu clube')+'</div>'+
@@ -12511,7 +12515,7 @@ function allTransfers(){
     '<div class="fx-tile"><b>'+(top&&top.fee?cash(top.fee):'—')+'</b><small>'+(top&&top.fee?'Maior: '+esc(typeof top.playerName==='string'?top.playerName:state.players[top.player]?.name??''):'Maior transferência')+'</small></div></div>';
   const shown=list.slice(0,trLimit);
   const rows=shown.map(t=>{const m=mine(t.seller)||mine(t.buyer);
-    return '<tr'+(m?' class="mine"':'')+'><td>'+roundDate(t.round+1,t.year)+'</td><td>'+trPlayer(t)+'</td><td>'+trClub(t.seller)+'</td><td class="tr-arrow">→</td><td>'+trClub(t.buyer)+'</td><td class="tr-fee">'+(t.seller===freeAgent||!t.fee?'<span class="tr-free">Livre</span>':cash(t.fee))+'</td><td>'+t.years+(t.years===1?' época':' épocas')+'</td></tr>';}).join('');
+    return '<tr'+(m?' class="mine"':'')+'><td>'+(t.day?shortDate(t.day)+'/'+new Date(t.day).getUTCFullYear():roundDate(t.round+1,t.year))+'</td><td>'+trPlayer(t)+'</td><td>'+trClub(t.seller)+'</td><td class="tr-arrow">→</td><td>'+trClub(t.buyer)+'</td><td class="tr-fee">'+(t.seller===freeAgent||!t.fee?'<span class="tr-free">Livre</span>':cash(t.fee))+'</td><td>'+t.years+(t.years===1?' época':' épocas')+'</td></tr>';}).join('');
   return '<section class="fx-month tr-sec"><header><span>Todas as transferências</span><small>Todos os clubes do jogo · clica num jogador ou num clube para abrir a ficha</small></header>'+filters+tiles+
     (list.length?'<div class="scroll"><table class="fx-table tr-table"><thead><tr><th>Data</th><th>Jogador</th><th>Origem</th><th></th><th>Destino</th><th>Valor</th><th>Contrato</th></tr></thead><tbody>'+rows+'</tbody></table></div>'+
       (list.length>trLimit?'<div class="tr-more"><button type="button" data-tr-more>Mostrar mais ('+(list.length-trLimit)+')</button></div>':''):
@@ -12571,6 +12575,46 @@ gameVenue=(prev=>function(game){
   }
   return prev(game);
 })(gameVenue);
+
+// ===== V3.88 · Janelas de transferências =====
+function marketWindowOn(day){
+  const d=new Date(day),m=d.getUTCMonth(),dd=d.getUTCDate();
+  if(m===7||m===8||(m===9&&dd<=15))return 1;        // 1 de agosto a 15 de outubro
+  if(m===0&&dd>=2&&dd<=15)return 2;                  // 2 a 15 de janeiro
+  return 0;
+}
+function windowOpen(){return state&&Number.isFinite(state.today)?marketWindowOn(state.today)>0:true;}
+function marketWindowText(){
+  if(!state)return '';
+  const d=new Date(state.today),y=d.getUTCFullYear(),w=marketWindowOn(state.today);
+  if(w===1)return 'Mercado aberto · 1.º período até 15/10';
+  if(w===2)return 'Mercado aberto · janela de inverno até 15/01';
+  const m=d.getUTCMonth();
+  return 'Mercado fechado · abre a '+(m>=9||m===0?'02/01':'01/08');
+}
+// os outros clubes negoceiam uma vez em cada janela, num dia ao acaso dentro dela
+function aiMarketDay(day){
+  if(!state?.players)return;
+  const w=marketWindowOn(day);if(!w)return;
+  const y=new Date(day).getUTCFullYear(),key=state.year+'-'+w,plan=state.aiMarket??={};
+  if(plan[key]==='done')return;
+  if(plan[key]==null){
+    const from=w===1?Math.max(day,Date.UTC(y,8,8)):Math.max(day,Date.UTC(y,0,4));
+    const to=w===1?Date.UTC(y,9,10):Date.UTC(y,0,13);
+    plan[key]=from+Math.floor(Math.random()*Math.max(1,Math.round((to-from)/DAY)+1))*DAY;
+  }
+  if(day>=plan[key]){
+    plan[key]='done';
+    try{simulateClubMarket();}catch(e){console.error(e);}
+    pushNews({kind:'transfer',mine:false,team:state.team,text:w===1?'Mercado: os clubes reforçam-se para a nova época. Vê tudo em Mercado › Todas as transferências.':'Janela de inverno: os clubes fazem os últimos ajustes nos plantéis.'});
+  }
+  for(const k of Object.keys(plan))if(!k.startsWith(state.year+'-')&&!k.startsWith((state.year-1)+'-'))delete plan[k];
+}
+moodDay=(prev=>function(day){prev(day);try{aiMarketDay(day);}catch(e){console.error(e);}})(moodDay);
+market=(prev=>function(){
+  const open=windowOpen();
+  return '<p class="mk-win '+(open?'on':'off')+'">'+esc(marketWindowText())+' · Períodos: 1 de agosto a 15 de outubro e 2 a 15 de janeiro</p>'+prev();
+})(market);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
