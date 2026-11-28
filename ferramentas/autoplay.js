@@ -7,7 +7,7 @@ window.autoStep=function(n){
     const vis=[...document.querySelectorAll('button')].filter(x=>x.offsetParent&&!x.disabled);
     const pick=vis.find(x=>/^(chance|so-|et-|direct|shot|pen|live-talk)/.test(x.dataset.act||''))||
       vis.find(x=>x.dataset.act==='live-step')||vis.find(x=>x.dataset.act==='live-action')||
-      vis.find(x=>x.id==='closeSummary')||vis.find(x=>x.id==='advanceDay');
+      vis.find(x=>x.id==='closeSummary')||vis.find(x=>x.id==='pmStart')||vis.find(x=>x.id==='advanceDay');
     if(!pick)return {stuck:vis.map(x=>x.dataset.act||x.id).join(','),errs};
     try{pick.click()}catch(e){errs.push(e.message)}
   }
