@@ -177,14 +177,157 @@ Legenda: ✅ já existe no Hoquei Manager · 🟡 existe em parte · 🆕 não e
 
 ---
 
+## 11. O modelo de transferências do CM4 (em pormenor)
+
+### 11.1 O que o CM4 tem
+**Estado de cada jogador no clube** (o dono decide):
+- Na lista de transferências (por decisão do clube ou a pedido do jogador);
+- Disponível para empréstimo;
+- Não é necessário;
+- Sem estado (não está à venda, mas ouve propostas).
+
+O dono define também um **preço pedido** e uma **instrução para as propostas**:
+- aceitar todas;
+- aceitar as que igualem ou superem o preço;
+- rejeitar as que fiquem abaixo;
+- rejeitar todas.
+
+O jogo guarda ainda, para cada jogador:
+- o valor mínimo pelo qual o clube aceita vender;
+- o máximo que o comprador pode pagar;
+- um **valor «irrecusável»**: acima dele, a venda acontece.
+
+**Proposta entre clubes**: um formulário com muitas peças.
+- Tipo: transferência, empréstimo ou troca de jogadores (com ou sem dinheiro).
+- Valor e **data da mudança**: já, ou no fim da época, ficando o jogador emprestado até lá.
+- Formas de pagamento:
+  - **prestações mensais**;
+  - **valor extra depois de X jogos**, ou por cada jogo;
+  - valor extra por **internacionalizações**, por **golos mínimos** ou se o clube **subir de divisão**;
+  - **percentagem da próxima venda**;
+  - **cláusula de recompra**.
+- Postura da proposta: normal, **«proposta final»** ou **«não negociável»**.
+- Empréstimo: duração, divisão do salário, se pode jogar a Taça, se pode jogar contra o clube de origem, e se o clube de origem o pode **chamar de volta**.
+
+**Contrato com o jogador** (através do empresário):
+- salário, anos de contrato e **prémio de assinatura**;
+- **estatuto no plantel** prometido: Jogador-chave, Titular, Rotação, Suplente, Promessa, Jovem, Não necessário;
+- prémios por jogo, por golo, por assistência e por jogo sem sofrer golos;
+- cláusulas de rescisão: valor mínimo, válida se o clube descer, válida se o clube não subir.
+
+**Negociação em rondas.** O empresário responde, por exemplo:
+- «estão perto, basta melhorar um pouco»;
+- «é preciso uma proposta muito melhor»;
+- «só fala com proposta formal»;
+- «recusou».
+
+O jogador **perde a paciência** se as propostas forem fracas.
+
+**Motivos para o jogador recusar uma mudança:**
+- considera-se peça-chave no clube atual;
+- não quer ir para uma liga mais fraca;
+- quer um clube estável financeiramente;
+- prefere uma certa cidade ou um certo clube (o jogo guarda os «clubes favoritos» de cada jogador);
+- já aceitou outra proposta.
+
+**Interesse e corridas:**
+- Os clubes **observam** jogadores, e aparece a lista de «clubes interessados».
+- Os jornais falam de «corrida» pela contratação quando há vários clubes interessados.
+- Um clube pode trocar de **alvo principal** quando esfria o interesse noutro jogador.
+- O treinador pode lançar um aviso **«tirem as mãos»** sobre um jogador seu.
+
+**Efeitos no balneário:**
+- O jogador fica infeliz se **recusas uma proposta** por ele, se **não o deixas ir para um clube maior** ou se o clube o **avalia acima do real** («sente-se pressionado pelo preço»).
+- Os colegas ficam abalados com a **venda de uma estrela** ou de um jovem.
+- Um titular fica preocupado com a **chegada de um rival** para a sua posição.
+- Se lhe prometeste um estatuto e não cumpres, sente que foi **contratado com promessas falsas**.
+
+**Calendário:**
+- avisos de «uma semana para o fim da janela» e de «último dia da janela»;
+- negócios **adiados para a janela seguinte**;
+- negócios **cancelados** por fecho da janela.
+
+**Livres e compensações:**
+- jogadores em fim de contrato saem livres;
+- jogadores jovens dão **compensação de formação** ao clube que os formou;
+- a direção pode **vetar** a contratação de um livre.
+
+**Finanças:**
+- clube falido fica com **proibição de contratar**;
+- a percentagem de venda futura é paga ao clube antigo;
+- só se pode ter um **número máximo de emprestados**.
+
+### 11.2 O que o Hoquei Manager tem hoje
+- ✅ Janelas por datas (1/8–15/10 e 2/1–15/1).
+- ✅ Compra e venda com valor e anos de contrato, valor mínimo do vendedor e recusa entre clubes de reputação parecida.
+- ✅ Empréstimos de jovens até 23 anos.
+- ✅ Jogadores livres e cláusula de rescisão.
+- ✅ Rumores e propostas para os teus jogadores.
+- ✅ A IA faz o mercado **num só dia** por janela, de uma vez.
+- 🆕 Falta:
+  - estado dos jogadores e preço pedido;
+  - negociação em rondas;
+  - o jogador poder recusar a mudança;
+  - estatuto prometido no contrato;
+  - prémios;
+  - prestações e percentagem de venda futura;
+  - trocas;
+  - corridas entre clubes;
+  - último dia da janela;
+  - pré-contratos e compensação de formação.
+
+### 11.3 Proposta de modelo para o Hoquei Manager (em fases)
+
+**Fase A: Estado e preço dos teus jogadores (pequena, muito útil)**
+- No perfil e no Plantel, cada jogador passa a ter um estado: **Intransferível · Disponível · Na lista · Lista de empréstimo · Dispensável**.
+- Há também um **preço pedido** e uma instrução para as propostas: aceitar acima de X, ou rejeitar tudo.
+- A IA só faz propostas por quem está disponível ou na lista. Por intransferíveis, só faz propostas muito altas.
+- Pôr um titular na lista deixa-o inquieto. Um jogador que **pede para sair** pode pedir para entrar na lista.
+
+**Fase B: Negociação com o clube vendedor e com o empresário**
+1. **Proposta ao clube**: valor, pagamento (de uma vez ou em prestações), percentagem de venda futura, data (já ou no fim da época) e, opcionalmente, um jogador teu em troca.
+2. **Resposta do clube**: aceita, recusa com motivo, ou **contraproposta** com valor. Uma «proposta final» tem uma única hipótese.
+3. **Conversa com o empresário**: salário, anos, prémio de assinatura, **estatuto prometido** (Peça-chave, Titular, Rotação, Suplente, Promessa) e prémio por golo ou por jogo. São no máximo 3 rondas, com respostas como «estão perto» ou «muito longe». A paciência acaba.
+4. **O jogador pode recusar**:
+   - clube mais fraco do que o atual;
+   - divisão inferior;
+   - outro país;
+   - não quer ir para um rival;
+   - outro clube ofereceu mais.
+
+   As preferências ficam guardadas em cada jogador: clube do coração, país e ambição.
+5. **O estatuto prometido vira promessa**, e aparece em Plantel › Promessas. Se não for cumprido, o jogador sente-se enganado.
+
+**Fase C: A IA a mexer-se durante toda a janela**
+- Em vez de um único dia, os clubes da IA fazem **várias propostas ao longo da janela**, com base no que lhes falta em cada posição e no orçamento.
+- **Corridas**: dois ou três clubes atrás do mesmo jogador, com notícias.
+- **Contrapropostas** quando vendes um jogador.
+- **Último dia da janela** com negócios de última hora e avisos: uma semana antes e no próprio dia.
+- Clubes ricos pagam cláusulas de rescisão. Clubes falidos ficam **sem poder contratar**.
+
+**Fase D: Livres, pré-contratos e compensação**
+- A partir de **janeiro**, jogadores no último ano de contrato podem assinar **pré-contrato** com outro clube e mudam no verão.
+- Jovens com menos de 23 anos formados no clube dão **compensação de formação** quando saem livres.
+- A direção pode **vetar** contratações de livres muito caros.
+
+**Fase E: Efeitos no balneário e na imprensa**
+- **Venda de uma estrela**: os colegas e os adeptos ficam abalados (liga ao «ídolo dos adeptos», ideia 7).
+- **Chegada de um rival** para a posição de um titular: o titular fica preocupado.
+- **Recusares uma proposta** por um jogador que quer sair: deixa de confiar em ti.
+- **Aviso «tirem as mãos»** sobre um jogador: menos rumores, mas o jogador pode ficar contente ou zangado.
+
+Tudo pensado para o hóquei: plantéis de 10 a 14 jogadores, valores mais baixos e mercado mais pequeno.
+
+---
+
 ## Ordem recomendada para fazer
 1. **Felicidade com motivos** (n.º 2): muda logo a forma como percebes o plantel.
-2. **Conselho do adjunto** (n.º 3): pequeno e muito útil.
-3. **Confiança da direção e dos adeptos com expectativas, e escada de despedimento** (n.º 1).
-4. **Obras com prazo e ultimato** (n.º 4).
-5. **Empresários e cláusulas** (n.º 6).
-6. **Ídolo dos adeptos e sondagens** (n.º 7).
-7. O resto, aos poucos.
+2. **Transferências, fases A e B** (n.º 11): estado e preço dos jogadores, negociação com o clube e com o empresário, estatuto prometido. Substitui a ideia 6 (empresários e cláusulas).
+3. **Conselho do adjunto** (n.º 3): também ajuda nas negociações.
+4. **Transferências, fase C**: a IA ativa durante toda a janela, corridas e último dia.
+5. **Confiança da direção e dos adeptos com expectativas, e escada de despedimento** (n.º 1).
+6. **Transferências, fases D e E**: pré-contratos, compensação e efeitos no balneário.
+7. **Obras com prazo e ultimato** (n.º 4), **ídolo dos adeptos** (n.º 7) e o resto.
 
 ## Sobre «decompor» o código a fundo
 Para ver as **fórmulas exatas** do CM (por exemplo, quanto desce a confiança por derrota), o REA precisa do Ghidra (cerca de 500 MB) e do Java. No Windows, o próprio REA diz que isso ainda é experimental. Os executáveis destes CDs estão protegidos contra cópia, por isso o código pode nem sequer estar legível.
