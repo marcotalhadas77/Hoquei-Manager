@@ -17,7 +17,7 @@ JS = r"""
 // ===== V3.82 · Mensagens por ler =====
 function ixUnread(n){
   const base=state?.newsReadBase;
-  if(base==null||!n||n.id<=base)return false;
+  if(base==null||!n||!Number.isFinite(n.id)||n.id<=base)return false;
   return !(state.newsRead??[]).includes(n.id);
 }
 function ixMarkRead(id){

@@ -7244,7 +7244,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 3.82</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 3.83</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -12321,7 +12321,7 @@ function promisesPage(){
 // ===== V3.82 · Mensagens por ler =====
 function ixUnread(n){
   const base=state?.newsReadBase;
-  if(base==null||!n||n.id<=base)return false;
+  if(base==null||!n||!Number.isFinite(n.id)||n.id<=base)return false;
   return !(state.newsRead??[]).includes(n.id);
 }
 function ixMarkRead(id){
