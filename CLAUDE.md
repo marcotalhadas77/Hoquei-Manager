@@ -19,6 +19,8 @@ Jogo de gestão de hóquei em patins: um único ficheiro HTML (JavaScript puro, 
 - `base/emblemas/<nome do clube>.png` — emblemas enviados pelo utilizador; o nome do ficheiro tem de ser igual ao nome do clube no jogo (ex.: `Sporting.png`, `HC Braga.png`). O patch v363 converte-os e põe-nos no jogo em cada construção.
 - `base/camisolas/<nome do clube>.webp|png` — camisolas mostradas em Clube › Informação do clube (patch v364); clubes sem imagem mostram uma camisola desenhada com as cores do emblema. As cores do clube (tom das páginas) são tiradas da camisola quando existe (patch v365).
 
+- `base/treinadores.json` — treinadores reais (Placard, OK Liga, Serie A1, N1 Élite; fonte zerozero/hoqueipatins). Os outros clubes têm treinadores fictícios com a reputação do clube (patch v370).
+
 ## Comandos do projeto
 - `/nova-versao` — alterar, construir, testar e entregar uma versão.
 - `/testar-jogo` — carreira nova + simulação no browser + gravação válida.
@@ -37,6 +39,8 @@ Jogo de gestão de hóquei em patins: um único ficheiro HTML (JavaScript puro, 
 - Jogos particulares: o utilizador marca-os no Calendário (até uma semana antes do 1.º jogo oficial, sem equipas da própria liga) e joga-os ao vivo; não contam para estatísticas oficiais. Os das outras equipas são simulados.
 - Numeração 1–99 (o 1 só para GR): escolhe-se até à véspera do 1.º jogo oficial; depois fecha (IA também); quem chega depois recebe/escolhe número livre. Plantel › Numeração e capitães.
 - Equipas B não contratam; prodígios (≤20 anos, potencial alto) comprados pela A vão rodar na B.
+- Treinadores: o utilizador cria o perfil no início (nome, nascimento, nacionalidade); contrato de 1 época; salário pela reputação do clube; reputação começa em 0 e sobe devagar. Treinadores da IA podem ser despedidos se ficarem abaixo do objetivo.
+- Transferências da IA: clubes fracos não compram jogadores muito acima do seu nível.
 - Treino semanal validado até à segunda-feira de cada semana; tarefas do Portal aparecem nas notícias com prazo.
 
 ## Detalhes técnicos

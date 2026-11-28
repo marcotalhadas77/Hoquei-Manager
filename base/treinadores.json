@@ -1,0 +1,546 @@
+{
+ "AD Oeiras": {
+  "first": "Ricardo",
+  "last": "Barreiros",
+  "nationality": "Portugal",
+  "birthYear": 1982,
+  "titles": [],
+  "source": "https://www.ceroacero.es/entrenador/ricardo-barreiros/55442"
+ },
+ "AD Sanjoanense": {
+  "first": "Reinaldo",
+  "last": "Ventura",
+  "nationality": "Portugal",
+  "birthYear": 1978,
+  "titles": [
+   "II Divisão portuguesa (x1)"
+  ],
+  "source": "https://www.ceroacero.es/entrenador/reinaldo-ventura/56307"
+ },
+ "AD Valongo": {
+  "first": "Raúl",
+  "last": "Meca",
+  "nationality": "Portugal",
+  "birthYear": 1988,
+  "titles": [
+   "WSE Trophy (x1)"
+  ],
+  "source": "https://www.ceroacero.es/entrenador/raul-meca/38657"
+ },
+ "Benfica": {
+  "first": "Edu",
+  "last": "Castro",
+  "nationality": "Espanha",
+  "birthYear": 1966,
+  "titles": [
+   "Taça Intercontinental (x2)",
+   "Liga dos Campeões (x1)",
+   "Taça Continental (x1)",
+   "Campeonato espanhol (x6)",
+   "Taça do Rei (x4)",
+   "Supertaça espanhola (x3)",
+   "Liga Catalã (x4)",
+   "Campeonato português (x1)",
+   "Elite Cup (x2)",
+   "Supertaça de Portugal (x1)"
+  ],
+  "source": "https://www.ceroacero.es/entrenador/eduard-castro/29902"
+ },
+ "Candelária": {
+  "first": "Pedro",
+  "last": "Afonso",
+  "nationality": "Portugal",
+  "birthYear": 1982,
+  "titles": [],
+  "source": "https://www.ceroacero.es/entrenador/pedro-afonso/35303"
+ },
+ "FC Porto": {
+  "first": "Paulo",
+  "last": "Freitas",
+  "nationality": "Portugal",
+  "birthYear": 1968,
+  "titles": [
+   "Golden Cat (x2)",
+   "Liga dos Campeões (x3)",
+   "Campeonato da Europa (seleção) (x1)",
+   "Taça WSE (x1)",
+   "Taça Continental (x3)",
+   "Europeu sub-23 (seleção) (x1)",
+   "Campeonato português (x2)",
+   "Elite Cup (x1)"
+  ],
+  "source": "https://www.ceroacero.es/entrenador/paulo-freitas/27363"
+ },
+ "HC Braga": {
+  "first": "Jorge",
+  "last": "Silva",
+  "nationality": "Portugal",
+  "birthYear": 1984,
+  "titles": [],
+  "source": "https://www.ceroacero.es/entrenador/jorge-silva/87635"
+ },
+ "Juventude de Viana": {
+  "first": "André",
+  "last": "Torres",
+  "nationality": "Portugal",
+  "birthYear": 1977,
+  "titles": [
+   "Taça Intercontinental feminina (x1)",
+   "II Divisão portuguesa (x1)"
+  ],
+  "source": "https://www.ceroacero.es/entrenador/andre-torres/35358"
+ },
+ "Juventude Pacense": {
+  "first": "Hugo",
+  "last": "Azevedo",
+  "nationality": "Portugal",
+  "birthYear": 1983,
+  "titles": [
+   "Europeu sub-17 (seleção) (x3)"
+  ],
+  "source": "https://www.ceroacero.es/entrenador/hugo-azevedo/29379"
+ },
+ "OC Barcelos": {
+  "first": "Rui",
+  "last": "Neto",
+  "nationality": "Portugal",
+  "birthYear": 1968,
+  "titles": [
+   "Taça das Nações (seleção) (x1)",
+   "Liga dos Campeões (x1)",
+   "Taça Continental (x1)",
+   "Elite Cup (x1)",
+   "Supertaça de Portugal (x1)"
+  ],
+  "source": "https://www.ceroacero.es/entrenador/rui-neto/30971"
+ },
+ "Riba d´Ave": {
+  "first": "Jorge",
+  "last": "Ferreira",
+  "nationality": "Portugal",
+  "birthYear": 1983,
+  "titles": [],
+  "source": "https://www.ceroacero.es/entrenador/jorge-ferreira/33158"
+ },
+ "SC Tomar": {
+  "first": "Nuno",
+  "last": "Lopes",
+  "nationality": "Portugal",
+  "birthYear": 1971,
+  "titles": [
+   "Campeonato do Mundo (seleção) (x1)",
+   "Taça WSE (x1)",
+   "Taça de Portugal (x1)",
+   "Supertaça de Portugal (x1)"
+  ],
+  "source": "https://www.ceroacero.es/entrenador/nuno-lopes/31356"
+ },
+ "Sporting": {
+  "first": "Edo",
+  "last": "Bosch",
+  "nationality": "Espanha",
+  "birthYear": 1975,
+  "titles": [
+   "Mundial de Clubes (x1)",
+   "Taça Continental (x1)",
+   "Taça de Portugal (x2)",
+   "Supertaça de Portugal (x1)"
+  ],
+  "source": "https://www.ceroacero.es/entrenador/edo-bosch/29390"
+ },
+ "UD Oliveirense": {
+  "first": "Hugo",
+  "last": "Lourenço",
+  "nationality": "Portugal",
+  "birthYear": 1981,
+  "titles": [
+   "II Divisão portuguesa (x1)",
+   "III Divisão portuguesa (x1)",
+   "Campeonato nacional sub-19 (x1)"
+  ],
+  "source": "https://www.ceroacero.es/entrenador/hugo-lourenco/35277"
+ },
+ "CE Lleida": {
+  "first": "Carlos",
+  "last": "Cortijo",
+  "nationality": "Espanha",
+  "birthYear": 1983,
+  "titles": [
+   "Mundial sub-19 (seleção) (x1)",
+   "Europeu sub-17 (seleção) (x2)"
+  ],
+  "source": "https://www.ceroacero.es/entrenador/carlos-cortijo/53411"
+ },
+ "CE Noia": {
+  "first": "Aleix",
+  "last": "Esteller",
+  "nationality": "Espanha",
+  "birthYear": 1987,
+  "titles": [],
+  "source": "https://www.ceroacero.es/entrenador/aleix-esteller/96447"
+ },
+ "CH Caldes": {
+  "first": "Eduard",
+  "last": "Candami",
+  "nationality": "Espanha",
+  "birthYear": 1979,
+  "titles": [],
+  "source": "https://www.ceroacero.es/entrenador/eduard-candami/33778"
+ },
+ "CH Lloret": {
+  "first": "Manel",
+  "last": "Díez",
+  "nationality": "Espanha",
+  "birthYear": 1980,
+  "titles": [],
+  "source": "https://www.ceroacero.es/entrenador/manel-diez/94086"
+ },
+ "CP Calafell": {
+  "first": "Guillem",
+  "last": "Cabestany",
+  "nationality": "Espanha",
+  "birthYear": 1976,
+  "titles": [
+   "Campeonato do Mundo (seleção) (x1)",
+   "Campeonato da Europa (seleção) (x2)",
+   "Taça WSE (x1)",
+   "Taça de Itália (x1)",
+   "Supertaça italiana (x1)",
+   "Taça do Rei (x2)",
+   "Liga Catalã (x1)",
+   "Campeonato português (x2)",
+   "Taça de Portugal (x3)",
+   "Supertaça de Portugal (x4)"
+  ],
+  "source": "https://www.ceroacero.es/entrenador/guillem-cabestany/27366"
+ },
+ "CP Vilafranca": {
+  "first": "Jordi",
+  "last": "Expósito",
+  "nationality": "Espanha",
+  "birthYear": 1977,
+  "titles": [],
+  "source": "https://www.ceroacero.es/entrenador/jordi-exposito/41585"
+ },
+ "CP Voltregà": {
+  "first": "Jefa",
+  "last": "Rovira",
+  "nationality": "Espanha",
+  "birthYear": null,
+  "titles": [],
+  "source": "https://www.ceroacero.es/entrenador/josep-rovira/76907"
+ },
+ "FC Barcelona": {
+  "first": "Ricardo",
+  "last": "Ares",
+  "nationality": "Espanha",
+  "birthYear": 1975,
+  "titles": [
+   "Taça Intercontinental (x1)",
+   "Mundial feminino (seleção) (x2)",
+   "Liga dos Campeões (x1)",
+   "Taça Continental (x1)",
+   "Europeu feminino (seleção) (x1)",
+   "Supertaça espanhola (x2)",
+   "Campeonato português (x3)",
+   "Taça de Portugal (x2)",
+   "Elite Cup (x1)"
+  ],
+  "source": "https://www.ceroacero.es/entrenador/ricardo-ares/34010"
+ },
+ "HC Liceo": {
+  "first": "Juan",
+  "last": "Copa",
+  "nationality": "Espanha",
+  "birthYear": 1970,
+  "titles": [
+   "Campeonato espanhol (x1)",
+   "Supertaça espanhola (x2)",
+   "Taça do Rei (x2)"
+  ],
+  "source": "https://www.ceroacero.es/entrenador/juan-copa/31061"
+ },
+ "Igualada HC": {
+  "first": "Marc",
+  "last": "Muntané",
+  "nationality": "Espanha",
+  "birthYear": 1989,
+  "titles": [
+   "Taça WSE (x2)",
+   "Campeonato espanhol (x1)"
+  ],
+  "source": "https://www.ceroacero.es/entrenador/marc-muntane/72085"
+ },
+ "PAS Alcoi": {
+  "first": "Lorenzo",
+  "last": "Pastor",
+  "nationality": "Espanha",
+  "birthYear": null,
+  "titles": [
+   "WSE Trophy (x1)"
+  ],
+  "source": "https://www.ceroacero.es/entrenador/lorenzo-pastor/53929"
+ },
+ "Reus Deportiu": {
+  "first": "Jordi",
+  "last": "Garcia",
+  "nationality": "Espanha",
+  "birthYear": 1973,
+  "titles": [
+   "Supertaça espanhola (x1)",
+   "Taça do Rei (x1)"
+  ],
+  "source": "https://www.ceroacero.es/entrenador/jordi-garcia/29966"
+ },
+ "Rivas Las Lagunas": {
+  "first": "Jorge",
+  "last": "Nájera",
+  "nationality": "Espanha",
+  "birthYear": null,
+  "titles": [],
+  "source": "https://www.ceroacero.es/entrenador/jorge-najera/94909"
+ },
+ "SHUM Maçanet": {
+  "first": "Joan",
+  "last": "García",
+  "nationality": "Espanha",
+  "birthYear": null,
+  "titles": [],
+  "source": "https://www.ceroacero.es/entrenador/joan-garcia/90056"
+ },
+ "AFP Giovinazzo": null,
+ "Amatori Lodi": {
+  "first": "Pierluigi",
+  "last": "Bresciani",
+  "nationality": "Itália",
+  "birthYear": 1972,
+  "titles": [
+   "Campeonato italiano (x3)",
+   "Taça de Itália (x2)",
+   "Supertaça italiana (x1)"
+  ],
+  "source": "https://www.ceroacero.es/entrenador/pierluigi-bresciani/29807"
+ },
+ "Azzurra Novara": {
+  "first": "Massimo",
+  "last": "Tataranni",
+  "nationality": "Itália",
+  "birthYear": 1978,
+  "titles": [],
+  "source": "https://www.ceroacero.es/entrenador/massimo-tataranni/87610"
+ },
+ "CGC Viareggio": {
+  "first": "Mirco",
+  "last": "De Gerone",
+  "nationality": "Itália",
+  "birthYear": null,
+  "titles": [],
+  "source": "https://www.ceroacero.es/entrenador/mirco-de-gerone/40956"
+ },
+ "Follonica Hockey": {
+  "first": "Enrico",
+  "last": "Mariotti",
+  "nationality": "Itália",
+  "birthYear": 1969,
+  "titles": [
+   "Liga dos Campeões (x1)",
+   "Taça de Itália (x1)",
+   "Liga Catalã (x1)"
+  ],
+  "source": "https://www.ceroacero.es/entrenador/enrico-mariotti/31060"
+ },
+ "HC Castiglione": {
+  "first": "Michele",
+  "last": "Achilli",
+  "nationality": "Itália",
+  "birthYear": 1976,
+  "titles": [],
+  "source": "https://www.ceroacero.es/entrenador/michele-achilli/62407"
+ },
+ "HC Forte dei Marmi": {
+  "first": "Roberto",
+  "last": "Crudeli",
+  "nationality": "Itália",
+  "birthYear": 1963,
+  "titles": [],
+  "source": "https://www.ceroacero.es/entrenador/roberto-crudeli/30899"
+ },
+ "HC Valdagno": {
+  "first": "Frederico",
+  "last": "Mascarenhas",
+  "nationality": "Portugal",
+  "birthYear": 1989,
+  "titles": [],
+  "source": "https://www.ceroacero.es/entrenador/frederico-mascarenhas/50701"
+ },
+ "Hockey Bassano": {
+  "first": "Alessandro",
+  "last": "Bertolucci",
+  "nationality": "Itália",
+  "birthYear": 1969,
+  "titles": [
+   "Taça Intercontinental (x1)",
+   "Liga dos Campeões (x1)",
+   "Campeonato italiano (x3)",
+   "Taça de Itália (x2)",
+   "Supertaça italiana (x1)"
+  ],
+  "source": "https://www.ceroacero.es/entrenador/alessandro-bertolucci/30876"
+ },
+ "Hockey Sarzana": {
+  "first": "Sergio",
+  "last": "Festa",
+  "nationality": "Itália",
+  "birthYear": 1985,
+  "titles": [],
+  "source": "https://www.ceroacero.es/entrenador/sergio-festa/80731"
+ },
+ "Hockey Trissino": {
+  "first": "João",
+  "last": "Pinto",
+  "nationality": "Angola",
+  "birthYear": 1987,
+  "titles": [
+   "Campeonato italiano (x2)",
+   "Taça de Itália (x1)",
+   "Supertaça italiana (x1)"
+  ],
+  "source": "https://www.ceroacero.es/entrenador/joao-pinto/85939"
+ },
+ "HRC Monza": {
+  "first": "Iván",
+  "last": "Jaquierz",
+  "nationality": "Argentina",
+  "birthYear": 1986,
+  "titles": [
+   "Liga dos Campeões feminina (x1)"
+  ],
+  "source": "https://www.ceroacero.es/entrenador/ivan-jaquierz/51711"
+ },
+ "Pumas Viareggio": {
+  "first": "Mirko",
+  "last": "Bertolucci",
+  "nationality": "Itália",
+  "birthYear": 1972,
+  "titles": [
+   "Taça de Itália (x1)"
+  ],
+  "source": "https://www.ceroacero.es/entrenador/mirko-bertolucci/31621"
+ },
+ "Roller Matera": {
+  "first": "Valerio",
+  "last": "Antezza",
+  "nationality": "Itália",
+  "birthYear": 1979,
+  "titles": [
+   "Supertaça italiana feminina (x3)",
+   "Taça de Itália feminina (x2)",
+   "Campeonato italiano feminino (x3)"
+  ],
+  "source": "https://www.ceroacero.es/entrenador/valerio-antezza/58569"
+ },
+ "CP Roubaix": {
+  "first": "Thomas",
+  "last": "Potteau",
+  "nationality": "França",
+  "birthYear": null,
+  "titles": [],
+  "source": "https://www.ceroacero.es/entrenador/thomas-potteau/90254"
+ },
+ "CS Noisy Le Grand": {
+  "first": "Luís",
+  "last": "Mateus",
+  "nationality": "Portugal",
+  "birthYear": 1988,
+  "titles": [],
+  "source": "https://www.ceroacero.es/entrenador/luis-mateus/41766"
+ },
+ "Dinan Quévert HC": {
+  "first": "Cirilo",
+  "last": "García",
+  "nationality": "França",
+  "birthYear": 1980,
+  "titles": [
+   "Taça de França (x1)"
+  ],
+  "source": "https://www.ceroacero.es/entrenador/cirilo-garcia/80728"
+ },
+ "La Vendéenne": {
+  "first": "Nuno",
+  "last": "Domingues",
+  "nationality": "Portugal",
+  "birthYear": 1972,
+  "titles": [
+   "Taça de França (x1)"
+  ],
+  "source": "https://www.ceroacero.es/entrenador/nuno-domingues/28744"
+ },
+ "Nantes ARH": {
+  "first": "Morgann",
+  "last": "Mace",
+  "nationality": "França",
+  "birthYear": 1995,
+  "titles": [],
+  "source": "https://www.ceroacero.es/entrenador/morgann-mace/99030"
+ },
+ "PA Créhen": {
+  "first": "Frédéric",
+  "last": "Bouyer",
+  "nationality": "França",
+  "birthYear": 1972,
+  "titles": [],
+  "source": "https://www.ceroacero.es/entrenador/frederic-bouyer/82997"
+ },
+ "Poiré Roller": {
+  "first": "Duarte",
+  "last": "Delgado",
+  "nationality": "Portugal",
+  "birthYear": 1984,
+  "titles": [],
+  "source": "https://www.ceroacero.es/entrenador/duarte-delgado/80730"
+ },
+ "SA Mérignac": {
+  "first": "Manuel",
+  "last": "Togores",
+  "nationality": "Espanha",
+  "birthYear": 1980,
+  "titles": [],
+  "source": "https://www.ceroacero.es/entrenador/manuel-togores/101075"
+ },
+ "SCRA Saint-Omer": {
+  "first": "Fabien",
+  "last": "Savreux",
+  "nationality": "França",
+  "birthYear": 1973,
+  "titles": [
+   "Campeonato francês (x5)",
+   "Taça de França (x1)",
+   "Supertaça francesa (x6)"
+  ],
+  "source": "https://www.ceroacero.es/entrenador/fabien-savreux/30907"
+ },
+ "SPRS Ploufragan": {
+  "first": "Vincent",
+  "last": "Couvé",
+  "nationality": "França",
+  "birthYear": 1971,
+  "titles": [],
+  "source": "https://www.ceroacero.es/entrenador/vincent-couve/84831"
+ },
+ "US Coutras": {
+  "first": "Marc",
+  "last": "Salicrú",
+  "nationality": "Espanha",
+  "birthYear": 1980,
+  "titles": [],
+  "source": "https://www.ceroacero.es/entrenador/marc-salicru/35201"
+ },
+ "US Villejuif": {
+  "first": "Irvine",
+  "last": "Ouadiabantou",
+  "nationality": "França",
+  "birthYear": null,
+  "titles": [],
+  "source": "https://www.ceroacero.es/entrenador/irvine-ouadiabantou/90255"
+ }
+}
