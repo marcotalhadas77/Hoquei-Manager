@@ -25,6 +25,7 @@ Jogo de gestão de hóquei em patins: um único ficheiro HTML (JavaScript puro, 
 - `/importar-base` — importar base nova ou o Excel das nacionalidades.
 
 ## Regras do jogo (decididas pelo utilizador)
+- Uma só letra em todo o jogo (Archivo).
 - Visual uniforme: fundo escuro, títulos em maiúsculas com ponto dourado (`fx-month`, `fx-hero`, `fx-tile`), dourado `#ffd56e`.
 - A base v9 do utilizador é a referência: nomes curtos dos clubes, pavilhões, orçamentos (capital inicial), salários mensais.
 - Só jogadores da base; 5 jovens da formação por clube e por época (a partir da 2.ª).
@@ -32,7 +33,7 @@ Jogo de gestão de hóquei em patins: um único ficheiro HTML (JavaScript puro, 
 - Plantel em tabela: Jogador, Posição, Nacionalidade com bandeira, Idade, Potencial (estrelas até 5), Jogos, Golos, Contrato.
 - Todos os nomes de jogadores abrem o perfil (`playerLink(p)`), exceto durante o jogo ao vivo.
 - Preparação física substitui a Energia nos ecrãs do plantel; Moral (resultados, minutos, rumores) afeta o rendimento.
-- Prolongamento e penáltis são jogados, nunca gerados ao acaso. O jogo começa a 01/08.
+- Prolongamento e penáltis são jogados, nunca gerados ao acaso. A pré-época começa a 02/09; o calendário oficial segue o hoqueipatins.pt 2026/27 (Elite Cup a 29/10, Supertaça no início de novembro, ligas a partir de novembro) — `seasonDate` (patch v368) desloca o antigo «1 de setembro» para 29/10.
 - Jogos particulares: o utilizador marca-os no Calendário (até uma semana antes do 1.º jogo oficial, sem equipas da própria liga) e joga-os ao vivo; não contam para estatísticas oficiais. Os das outras equipas são simulados.
 - Treino semanal validado até à segunda-feira de cada semana; tarefas do Portal aparecem nas notícias com prazo.
 
