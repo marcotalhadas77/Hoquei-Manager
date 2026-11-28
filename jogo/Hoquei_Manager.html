@@ -7271,7 +7271,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 3.88</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 3.89</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -12615,6 +12615,34 @@ market=(prev=>function(){
   const open=windowOpen();
   return '<p class="mk-win '+(open?'on':'off')+'">'+esc(marketWindowText())+' · Períodos: 1 de agosto a 15 de outubro e 2 a 15 de janeiro</p>'+prev();
 })(market);
+
+// ===== V3.89 · Pré-época sem perguntas sobre resultados =====
+const IX_PRE_RE=/resultad|derrot|vitóri|ganh|perd|empat|\bjogo|\bjogos|jogou|jogar|joguei|jogo-|minuto|banco|titular|tabela|classifica|lugar na|série|último|últimos|até agora|impacient|critic|assobi|protest|exig|objetivo da época|na época|esta época|convocad|substitu|golo|marc[ao]|pontos|liderança da liga|rival|taça|final|não joga|árbitro|escolhas táticas/i;
+function ixSeasonStarted(){
+  try{return teamCalendar().some(g=>isPlayed(g)&&!g.friendly);}catch{return true;}
+}
+const IX_PRE_CATS=/^(direcao_avaliacao|adeptos_|jogador_|balneario)/;
+ixPick=(prev=>function(cat,filter){
+  if(!filter&&state&&IX_PRE_CATS.test(cat)&&!ixSeasonStarted())filter=cat==='adeptos_protesto'?()=>false:row=>!IX_PRE_RE.test(row[0]);
+  return prev(cat,filter);
+})(ixPick);
+ixPlayerTopic=(prev=>function(p){
+  const t=prev(p);
+  if(!ixSeasonStarted()&&['minutos','sair'].includes(t)&&!mood(p).wantsOut)return newsRandom(['pessoal','treino','posicao','aumento']);
+  return t;
+})(ixPlayerTopic);
+// gravações já com um pedido destes na pré-época: retirar
+function ixPreseasonCleanup(){
+  if(!state?.ix?.pending?.length||ixSeasonStarted())return;
+  const s=state.ix,bad=s.pending.filter(x=>x.step===0&&x.items?.[0]&&IX_PRE_CATS.test(x.items[0].cat)&&(x.items[0].cat==='adeptos_protesto'||IX_PRE_RE.test(IX_BANK[x.items[0].cat]?.[x.items[0].i]?.[0]??'')));
+  if(!bad.length)return;
+  const ids=new Set(bad.map(x=>x.id));
+  s.pending=s.pending.filter(x=>!ids.has(x.id));
+  state.dailyNews=(state.dailyNews??[]).filter(n=>!ids.has(n.ix));
+  if(ids.has(ixOpen))ixOpen=null;
+  s.lastEvent=null;
+}
+renderView=(prev=>function(){try{ixPreseasonCleanup();}catch(e){console.error(e);}prev();})(renderView);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
