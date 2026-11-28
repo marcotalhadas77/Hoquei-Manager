@@ -19,16 +19,20 @@ for f in sorted(folder.glob("*.*")) if folder.exists() else []:
     if f.suffix.lower() not in (".png", ".webp", ".jpg", ".jpeg"):
         continue
     im = Image.open(f).convert("RGBA"); im.thumbnail((120, 120))
-    w, h = im.size; buckets = collections.defaultdict(lambda: [0, 0, 0, 0]); white = 0; colored = 0
+    w, h = im.size; buckets = collections.defaultdict(lambda: [0, 0, 0, 0]); white = 0; colored = 0; dark = 0
     for y in range(int(h * .22), h):           # ignora o cabide
         for x in range(w):
             r, g, b, a = im.getpixel((x, y))
             if a < 200: continue
             _, l, s = colorsys.rgb_to_hls(r / 255, g / 255, b / 255)
             if l > .9: white += 1; continue
+            if l < .2 and s < .5: dark += 1; continue
             if l < .08 or s < .35: continue
             colored += 1
             k = (r // 24, g // 24, b // 24); bk = buckets[k]; bk[0] += r; bk[1] += g; bk[2] += b; bk[3] += 1
+    if dark > colored * 1.2:                    # camisola preta (ex.: Sanjoanense)
+        colors[f.stem] = {"rgb": [46, 46, 50], "white": white > dark * .3}
+        continue
     if not buckets: continue
     top = max(buckets.values(), key=lambda v: v[3])
     colors[f.stem] = {"rgb": [round(top[0] / top[3]), round(top[1] / top[3]), round(top[2] / top[3])], "white": white > colored * .4}
