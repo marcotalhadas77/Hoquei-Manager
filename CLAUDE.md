@@ -17,7 +17,7 @@ Jogo de gestão de hóquei em patins: um único ficheiro HTML (JavaScript puro, 
 - `versoes/` — cópia de cada versão (fora do Git). `VERSAO` — número da última versão entregue.
 - `exe/HoqueiManager.cs` — invólucro WinForms do exe (o HTML vai como recurso `jogo.html`).
 - `base/emblemas/<nome do clube>.png` — emblemas enviados pelo utilizador; o nome do ficheiro tem de ser igual ao nome do clube no jogo (ex.: `Sporting.png`, `HC Braga.png`). O patch v363 converte-os e põe-nos no jogo em cada construção.
-- `base/camisolas/<nome do clube>.webp|png` — camisolas mostradas em Clube › Informação do clube (patch v364); clubes sem imagem mostram uma camisola desenhada com as cores do emblema.
+- `base/camisolas/<nome do clube>.webp|png` — camisolas mostradas em Clube › Informação do clube (patch v364); clubes sem imagem mostram uma camisola desenhada com as cores do emblema. As cores do clube (tom das páginas) são tiradas da camisola quando existe (patch v365).
 
 ## Comandos do projeto
 - `/nova-versao` — alterar, construir, testar e entregar uma versão.
