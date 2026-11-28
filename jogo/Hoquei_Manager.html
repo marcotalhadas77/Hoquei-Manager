@@ -1730,6 +1730,13 @@ html,body,button,input,select,textarea,h1,h2,h3,h4,h5,h6,p,span,small,b,strong,e
 .news-item.unread>div>small::after{content:' · POR LER';color:#ffd56e;font-weight:800}
 .news-item:not(.unread){opacity:.92}
 .news-readall{margin-left:auto;font-size:.78rem;padding:6px 12px;border-radius:999px;border:1px solid #ffd56e66;background:#ffd56e14;color:#ffd56e;font-weight:700}
+
+/* ===== V3.84 ===== */
+.daily-feed.hide-read .news-day:not(.news-tasks) .news-item:not(.unread):not(.has-act){display:none}
+.daily-feed.hide-read .news-day.ix-empty{display:none}
+.news-item.ix-leaving{opacity:0;transform:translateY(-8px);transition:opacity .22s,transform .22s}
+.news-showread{margin-left:8px;border-color:#ffffff33!important;background:#ffffff0d!important;color:var(--text,#fff)!important}
+.daily-feed .bar{flex-wrap:wrap;gap:8px}
 </style>
 </head>
 <body><main>
@@ -7244,7 +7251,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 3.83</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 3.84</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -12359,10 +12366,10 @@ window.addEventListener('click',e=>{
   const goNext=()=>{
     const els=ixUnreadEls();if(!els.length)return;
     const after=els.find(x=>all.indexOf(Number(x.dataset.nid))>pos);
-    ixScrollTo(after??els[0]);
+    ixKeepVisible(after??els[0]);
   };
   if(onButton)setTimeout(goNext,350);           // o botão faz a sua ação e depois passa à seguinte
-  else{try{commit();}catch{}setTimeout(goNext,60);}
+  else{item.classList.add('ix-leaving');setTimeout(()=>{try{commit();}catch{}goNext();},240);}
 },true);
 // primeira vez: as mensagens que já existiam contam como lidas
 renderView=(prev=>function(){
@@ -12377,6 +12384,46 @@ renderView=(prev=>function(){
     }
   }catch(e){console.error(e);}
 })(renderView);
+
+// ===== V3.84 · mensagens lidas saem do Portal =====
+let ixShowRead=false;
+function ixKeepVisible(el){
+  if(!el)return;
+  const r=el.getBoundingClientRect();
+  if(r.top<90||r.bottom>innerHeight-20)ixScrollTo(el);
+}
+renderView=(prev=>function(){
+  prev();
+  try{
+    if(!state||state.match||tab!==tabs[0]||playerPageId!=null)return;
+    const feed=document.querySelector('.daily-feed');if(!feed)return;
+    feed.classList.toggle('hide-read',!ixShowRead);
+    let read=0,visible=0;
+    for(const day of feed.querySelectorAll('.news-day:not(.news-tasks)')){
+      let dayVisible=0;
+      for(const it of day.querySelectorAll('.news-item')){
+        const act=Boolean(it.querySelector('.news-actions button'));
+        it.classList.toggle('has-act',act);
+        if(it.classList.contains('unread')||act)dayVisible++;else read++;
+      }
+      day.classList.toggle('ix-empty',!dayVisible);
+      visible+=dayVisible;
+    }
+    const bar=feed.querySelector('.bar');
+    if(bar&&read&&!bar.querySelector('[data-news-showread]')){
+      const b=document.createElement('button');b.type='button';b.className='news-readall news-showread';b.dataset.newsShowread='1';
+      b.textContent=ixShowRead?'Esconder as lidas':'Mostrar as lidas ('+read+')';bar.append(b);
+    }
+    if(!ixShowRead&&!visible&&!feed.querySelector('.ix-allread')){
+      const p=document.createElement('p');p.className='tb-empty ix-allread';p.textContent='Não há mensagens por ler. Carrega em «Avançar dia» para seguires o dia a dia do clube.';feed.append(p);
+    }
+  }catch(e){console.error(e);}
+})(renderView);
+window.addEventListener('click',e=>{
+  if(!state||!e.target.closest?.('[data-news-showread]'))return;
+  e.preventDefault();e.stopImmediatePropagation();
+  ixShowRead=!ixShowRead;render();
+},true);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
