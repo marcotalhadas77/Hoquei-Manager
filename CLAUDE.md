@@ -1,0 +1,38 @@
+# Hoquei Manager 2026/27 — By Marco Talhadas
+
+Jogo de gestão de hóquei em patins: um único ficheiro HTML (JavaScript puro, sem frameworks), empacotado num exe Windows.
+
+## Utilizador
+- Português de Portugal, não técnico. Responder sempre em PT-PT, sem jargão; explicar o que mudou no jogo, não no código.
+- Pede mudanças por mensagens curtas e screenshots. Quando algo "está feio", quer uniformidade com o resto do jogo.
+
+## Estrutura
+- `origem/Hoquei_Manager_2026-27_V3.54.html` — ponto de partida da construção (não editar).
+- `ferramentas/patches/patch_v3NN.py` — cada versão é um patch aplicado por ordem numérica.
+- `ferramentas/construir.py` — constrói tudo (base → patches → versão → verificação → exe → Ambiente de Trabalho).
+- `ferramentas/build_db.py` — converte `base/hoquei_2026-27_v9.json` (base do utilizador) para o formato do jogo.
+- `ferramentas/verificar.py` — verificação de sintaxe (também corre sozinho como hook depois de cada edição).
+- `ferramentas/autoplay.js` — simulação automática para testes no browser.
+- `jogo/Hoquei_Manager.html` + `jogo/Hoquei Manager.exe` — versão atual (gerados; não editar à mão).
+- `versoes/` — cópia de cada versão (fora do Git). `VERSAO` — número da última versão entregue.
+- `exe/HoqueiManager.cs` — invólucro WinForms do exe (o HTML vai como recurso `jogo.html`).
+
+## Comandos do projeto
+- `/nova-versao` — alterar, construir, testar e entregar uma versão.
+- `/testar-jogo` — carreira nova + simulação no browser + gravação válida.
+- `/importar-base` — importar base nova ou o Excel das nacionalidades.
+
+## Regras do jogo (decididas pelo utilizador)
+- Visual uniforme: fundo escuro, títulos em maiúsculas com ponto dourado (`fx-month`, `fx-hero`, `fx-tile`), dourado `#ffd56e`.
+- A base v9 do utilizador é a referência: nomes curtos dos clubes, pavilhões, orçamentos (capital inicial), salários mensais.
+- Só jogadores da base; 5 jovens da formação por clube e por época (a partir da 2.ª).
+- Nível reescalado (19,8 → 17/20); atributos bem distribuídos, só os pontos fortes altos, quase nunca 19–20.
+- Plantel em tabela: Jogador, Posição, Nacionalidade com bandeira, Idade, Potencial (estrelas até 5), Jogos, Golos, Contrato.
+- Todos os nomes de jogadores abrem o perfil (`playerLink(p)`), exceto durante o jogo ao vivo.
+- Preparação física substitui a Energia nos ecrãs do plantel; Moral (resultados, minutos, rumores) afeta o rendimento.
+- Prolongamento e penáltis são jogados, nunca gerados ao acaso. O jogo começa a 01/08.
+
+## Detalhes técnicos
+- Gravações em IndexedDB; `validate()` é estrito (tipos, minutos 0..50) mas aceita propriedades extra.
+- `render()` → `renderView()` reconstrói `#app`; cliques por `data-act`. Perfil do jogador: `playerPageId`, `data-player`.
+- Uma carreira nova é sempre necessária para ver mudanças na base de dados.

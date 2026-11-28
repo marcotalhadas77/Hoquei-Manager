@@ -1,0 +1,22 @@
+// Cola no javascript_tool do browser, já com uma carreira aberta.
+// autoStep(n): carrega nos botões do jogo n vezes (jogos ao vivo, prolongamentos, penáltis, avançar dia).
+// teste(n): corre n passos e devolve erros, data, época e se a gravação é válida.
+window.autoStep=function(n){
+  const errs=[];
+  for(let i=0;i<n;i++){
+    const vis=[...document.querySelectorAll('button')].filter(x=>x.offsetParent&&!x.disabled);
+    const pick=vis.find(x=>/^(chance|so-|et-|direct|shot|pen|live-talk)/.test(x.dataset.act||''))||
+      vis.find(x=>x.dataset.act==='live-step')||vis.find(x=>x.dataset.act==='live-action')||
+      vis.find(x=>x.id==='closeSummary')||vis.find(x=>x.id==='advanceDay');
+    if(!pick)return {stuck:vis.map(x=>x.dataset.act||x.id).join(','),errs};
+    try{pick.click()}catch(e){errs.push(e.message)}
+  }
+  return {errs};
+};
+window.teste=function(n){
+  const r=autoStep(n);
+  let gravacao;
+  try{validate(JSON.parse(JSON.stringify(state)));gravacao='válida'}catch(e){gravacao='ERRO: '+e.message}
+  return {...r,gravacao,dia:new Date(state.today).toISOString().slice(0,10),epoca:state.year,jornada:state.round,jogadores:state.players.length};
+};
+'autoplay pronto';

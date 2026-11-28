@@ -1,0 +1,5 @@
+# versões antigas e exe (ficheiros grandes, reconstruíveis com ferramentas/construir.py)
+versoes/
+*.exe
+__pycache__/
+.impeccable/

@@ -1,0 +1,463 @@
+<title>Revisão Hoquei Manager 2026</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Kalam:wght@400;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: coluna de leitura (relatório) que abre para largura total nas três maquetes de proposta */
+:root{
+  --bg:#f3f5f8; --surface:#ffffff; --fg:#152030; --muted:#56657a; --line:#d8dee7;
+  --accent:#1f5fbf; --accent-soft:#e3ecfa;
+  --crit:#b3261e; --crit-soft:#fbe7e5; --warn:#8a5a00; --warn-soft:#fbf0d9; --ok:#1d6b3f; --ok-soft:#e2f3e8; --info:#3b4a5e; --info-soft:#e8edf3;
+  --f-display:"Archivo",system-ui,sans-serif; --f-body:"Inter",system-ui,sans-serif; --f-mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1620; --surface:#17212e; --fg:#e7edf5; --muted:#9aabbf; --line:#2b3a4c;
+  --accent:#8db8ff; --accent-soft:#1d2d45;
+  --crit:#ff9b92; --crit-soft:#3a1d1c; --warn:#f2c46b; --warn-soft:#352a12; --ok:#82d6a2; --ok-soft:#163223; --info:#b9c7d8; --info-soft:#1f2b3a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1620; --surface:#17212e; --fg:#e7edf5; --muted:#9aabbf; --line:#2b3a4c;
+  --accent:#8db8ff; --accent-soft:#1d2d45;
+  --crit:#ff9b92; --crit-soft:#3a1d1c; --warn:#f2c46b; --warn-soft:#352a12; --ok:#82d6a2; --ok-soft:#163223; --info:#b9c7d8; --info-soft:#1f2b3a; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:15px/1.55 var(--f-body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 72px}
+.wrap{max-width:1120px;margin:0 auto;display:grid;gap:56px}
+.read{max-width:760px}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(30px,4.6vw,46px);line-height:1.08;font-weight:800}
+h2{font-size:clamp(22px,2.6vw,28px);font-weight:700;margin-bottom:6px}
+h3{font-size:18px;font-weight:700}
+p{margin:0}
+.eyebrow{font:600 12px/1 var(--f-display);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.lede{font-size:17px;color:var(--muted);margin-top:14px;max-width:62ch}
+code{font-family:var(--f-mono);font-size:.88em;background:var(--info-soft);padding:1px 5px;border-radius:4px}
+section{display:grid;gap:18px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.facts div{background:var(--surface);padding:14px 16px;display:grid;gap:2px}
+.facts b{font:700 22px/1.1 var(--f-display);font-variant-numeric:tabular-nums}
+.facts span{color:var(--muted);font-size:13px}
+.struct{display:grid;gap:0;border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden}
+.struct div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:11px 16px;border-top:1px solid var(--line)}
+.struct div:first-child{border-top:0}
+.struct dt{font:500 13px var(--f-mono);color:var(--muted)}
+.struct dd{margin:0}
+
+.findings{display:grid;gap:10px}
+.f{display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px;padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+.f h3{font-size:16px;margin-bottom:4px}
+.f p{color:var(--muted)}
+.f p+p{margin-top:6px}
+.f .fix{color:var(--fg)}
+.pill{align-self:start;justify-self:start;font:700 11px/1 var(--f-display);letter-spacing:.06em;text-transform:uppercase;padding:6px 8px;border-radius:999px}
+.pill.crit{background:var(--crit-soft);color:var(--crit)}
+.pill.warn{background:var(--warn-soft);color:var(--warn)}
+.pill.ok{background:var(--ok-soft);color:var(--ok)}
+.pill.info{background:var(--info-soft);color:var(--info)}
+.groupttl{font:600 13px var(--f-display);color:var(--muted);margin-top:10px}
+
+/* Propostas */
+.prop{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:start;padding-top:28px;border-top:1px solid var(--line)}
+.prop .meta{display:grid;gap:14px}
+.prop .meta ul{margin:0;padding-left:18px;display:grid;gap:6px}
+.prop .meta li{padding-left:2px}
+.letter{font:800 13px var(--f-display);color:var(--accent);letter-spacing:.08em}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 9px;color:var(--muted);background:var(--surface)}
+.sw{display:flex;gap:6px;flex-wrap:wrap}
+.sw i{width:30px;height:30px;border-radius:6px;border:1px solid #0002;display:block}
+.small{font-size:13px;color:var(--muted)}
+@media(max-width:860px){.prop{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.f{grid-template-columns:minmax(0,1fr);gap:8px}.struct div{grid-template-columns:minmax(0,1fr);gap:2px}}
+
+.mock{border-radius:12px;overflow:hidden;box-shadow:0 1px 2px #0002,0 10px 30px -12px #0004;max-width:100%}
+
+/* ---------- A · Noite de Pavilhão ---------- */
+.ma{--n:#0c1220;--n2:#141d30;--rink:#1f63c9;--amber:#ffb21e;--home:#c8102e;--away:#f2f4f7;--txt:#eef2f8;--dim:#93a1b8;background:var(--n);color:var(--txt);font-family:"Barlow",sans-serif;padding:16px;display:grid;gap:12px}
+.ma .bug{display:grid;grid-template-columns:auto 1fr auto 1fr auto;align-items:stretch;background:var(--n2);border-radius:6px;overflow:hidden;font-family:"Barlow Condensed",sans-serif;text-transform:uppercase}
+.ma .bug .comp{background:var(--amber);color:#1a1200;font-weight:800;padding:8px 10px;font-size:13px;letter-spacing:.06em;display:flex;align-items:center}
+.ma .bug .team{display:flex;align-items:center;gap:8px;padding:6px 12px;font-weight:700;font-size:20px;letter-spacing:.02em;min-width:0}
+.ma .bug .team i{width:6px;align-self:stretch;border-radius:2px}
+.ma .bug .sc{font-weight:800;font-size:30px;padding:0 14px;display:flex;align-items:center;background:#0a0f1a;font-variant-numeric:tabular-nums}
+.ma .bug .clock{font-weight:700;font-size:20px;padding:0 12px;display:flex;align-items:center;color:var(--amber);font-variant-numeric:tabular-nums}
+.ma .stage{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:12px}
+.ma .rink{position:relative;aspect-ratio:2/1;background:var(--rink);border-radius:20px;border:3px solid #dfe8f5;overflow:hidden}
+.ma .rink:before{content:"";position:absolute;inset:0 auto 0 50%;border-left:2px solid #ffffffb0}
+.ma .rink:after{content:"";position:absolute;left:50%;top:50%;width:22%;aspect-ratio:1;border:2px solid #ffffffb0;border-radius:50%;transform:translate(-50%,-50%)}
+.ma .area{position:absolute;top:28%;bottom:28%;width:14%;border:2px solid #ffffffb0}
+.ma .area.l{left:5%}.ma .area.r{right:5%}
+.ma .dot{position:absolute;width:11px;height:11px;border-radius:50%;border:2px solid #0c1220}
+.ma .dot.h{background:var(--home)}.ma .dot.a{background:var(--away)}
+.ma .ball{position:absolute;width:7px;height:7px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 3px #ffb21e55}
+.ma .side{display:grid;gap:8px;align-content:start}
+.ma .stat{display:grid;gap:4px;font-size:12px;color:var(--dim)}
+.ma .stat .bar{display:flex;height:8px;border-radius:4px;overflow:hidden;background:#24304a}
+.ma .stat .bar b{background:var(--home)}
+.ma .stat .row{display:flex;justify-content:space-between;font-family:"Barlow Condensed";font-size:15px;color:var(--txt);font-weight:600;text-transform:uppercase}
+.ma .ticker{display:flex;align-items:center;gap:10px;background:#fff;color:#0c1220;border-radius:6px;overflow:hidden;font-family:"Barlow Condensed";text-transform:uppercase}
+.ma .ticker b{background:var(--amber);padding:8px 12px;font-weight:800;letter-spacing:.06em}
+.ma .ticker span{font-weight:600;font-size:17px;padding-right:12px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ma .acts{display:flex;gap:8px;flex-wrap:wrap}
+.ma .acts span{font-family:"Barlow Condensed";font-weight:700;text-transform:uppercase;letter-spacing:.04em;padding:8px 14px;border-radius:4px;border:1px solid #3a4a68;font-size:15px}
+.ma .acts span.p{background:var(--amber);color:#1a1200;border-color:var(--amber)}
+@media(max-width:560px){.ma .stage{grid-template-columns:minmax(0,1fr)}.ma .bug .team{font-size:16px;padding:6px 8px}.ma .bug .sc{font-size:24px;padding:0 8px}.ma .bug .comp{display:none}.ma .bug{grid-template-columns:1fr auto 1fr auto}}
+
+/* ---------- B · Quadro Tático ---------- */
+.mb{--paper:#f7f9fb;--grid:#dfe6ee;--ink:#1b2838;--blue:#1d4ed8;--red:#d22a2a;--mute:#5d6b7d;background:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:22px 22px;color:var(--ink);font-family:"IBM Plex Sans",sans-serif;padding:16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:14px}
+.mb .card{background:#fff;border:1.5px solid var(--ink);border-radius:4px;padding:12px;min-width:0}
+.mb h4{margin:0 0 8px;font:600 12px "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.mb .board{position:relative;aspect-ratio:1/1.35;border:2px solid var(--ink);border-radius:14px;max-width:100%}
+.mb .board:before{content:"";position:absolute;left:0;right:0;top:50%;border-top:2px solid var(--ink)}
+.mb .board .gk{position:absolute;bottom:5%;left:50%;transform:translateX(-50%);width:26%;height:12%;border:2px solid var(--ink);border-bottom:0}
+.mb .p{position:absolute;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:600 12px "IBM Plex Mono";color:#fff;transform:translate(-50%,-50%)}
+.mb .p.us{background:var(--blue)}.mb .p.them{background:none;color:var(--red);border:2px solid var(--red);font-weight:700}
+.mb .note{position:absolute;font:700 16px "Kalam",cursive;color:var(--red);line-height:1.1;transform:rotate(-4deg)}
+.mb svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.mb table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+.mb th{font:500 11px "IBM Plex Mono";text-transform:uppercase;letter-spacing:.06em;color:var(--mute);text-align:left;padding:4px 6px;border-bottom:1.5px solid var(--ink)}
+.mb td{padding:6px;border-bottom:1px solid var(--grid)}
+.mb td.n{font-family:"IBM Plex Mono";text-align:right}
+.mb .en{display:inline-block;width:46px;height:6px;background:var(--grid);border-radius:3px;vertical-align:middle;overflow:hidden}
+.mb .en b{display:block;height:100%;background:var(--blue)}
+.mb .en.low b{background:var(--red)}
+.mb .tag{font:600 10px "IBM Plex Mono";padding:2px 5px;border:1px solid var(--ink);border-radius:3px}
+.mb .scrib{font:700 15px "Kalam",cursive;color:var(--blue);margin-top:8px}
+@media(max-width:560px){.mb{grid-template-columns:minmax(0,1fr)}.mb .board{max-width:260px;margin:auto}}
+
+/* ---------- C · Clube em Casa ---------- */
+.mc{--club:#c8102e;--club-ink:#fff;--c-bg:#f5f6f8;--c-sur:#fff;--c-ink:#18202b;--c-mute:#667386;--c-line:#e2e6ec;background:var(--c-bg);color:var(--c-ink);font-family:"Archivo",sans-serif;display:grid;grid-template-columns:150px minmax(0,1fr);min-height:330px}
+.mc[data-club="azul"]{--club:#0b4ea2}
+.mc[data-club="verde"]{--club:#00804a}
+.mc aside{background:#141a23;color:#c9d2de;padding:14px 10px;display:grid;align-content:start;gap:12px;font-size:13px}
+.mc .crest{display:flex;align-items:center;gap:8px;font-weight:800;color:#fff;font-size:13px}
+.mc .crest i{width:22px;height:26px;border-radius:4px 4px 11px 11px;background:var(--club);display:block;flex:none}
+.mc nav{display:grid;gap:2px}
+.mc nav small{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:#7d8899;margin:6px 6px 2px}
+.mc nav span{padding:6px 8px;border-radius:6px}
+.mc nav span.on{background:#ffffff14;color:#fff;box-shadow:inset 3px 0 0 var(--club)}
+.mc main{padding:14px;display:grid;gap:12px;align-content:start;min-width:0}
+.mc .top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.mc .top h5{margin:0;font-size:18px;font-weight:800}
+.mc .top span{font-size:12px;color:var(--c-mute);font-variant-numeric:tabular-nums}
+.mc .grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:10px}
+.mc .card{background:var(--c-sur);border:1px solid var(--c-line);border-radius:10px;padding:12px;min-width:0}
+.mc .next{background:color-mix(in srgb,var(--club) 7%,#fff);border-color:color-mix(in srgb,var(--club) 30%,#fff)}
+.mc .next .vs{font-size:22px;font-weight:800;margin:4px 0 2px;letter-spacing:-.01em}
+.mc .lbl{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--c-mute);font-weight:600}
+.mc .btn{display:inline-block;margin-top:10px;background:var(--club);color:var(--club-ink);font-weight:700;font-size:13px;padding:8px 14px;border-radius:7px}
+.mc .btn.s{background:none;color:var(--c-ink);border:1px solid var(--c-line);margin-left:6px}
+.mc .form{display:flex;gap:4px;margin-top:6px}
+.mc .form b{width:22px;height:22px;border-radius:5px;display:grid;place-items:center;font-size:11px;color:#fff}
+.mc .form .v{background:#1d7a46}.mc .form .e{background:#8a94a3}.mc .form .d{background:#b3261e}
+.mc .kv{display:flex;justify-content:space-between;font-size:13px;padding:5px 0;border-top:1px solid var(--c-line);font-variant-numeric:tabular-nums}
+.mc .kv:first-of-type{border-top:0}
+.mc .todo{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;padding:7px 0;border-top:1px solid var(--c-line)}
+.mc .todo em{font-style:normal;font-size:11px;font-weight:700;padding:2px 7px;border-radius:99px;background:#fbf0d9;color:#8a5a00}
+.tint{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.tint button{font:600 13px var(--f-body);padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);cursor:pointer;display:flex;gap:6px;align-items:center}
+.tint button i{width:12px;height:12px;border-radius:50%;display:block}
+.tint button[aria-pressed="true"]{border-color:var(--fg);box-shadow:inset 0 0 0 1px var(--fg)}
+.tint button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media(max-width:600px){.mc{grid-template-columns:minmax(0,1fr)}.mc aside{grid-auto-flow:column;overflow-x:auto;align-items:center}.mc nav{grid-auto-flow:column}.mc nav small{display:none}.mc .grid{grid-template-columns:minmax(0,1fr)}}
+
+table.cmp{width:100%;border-collapse:collapse;font-size:14px;background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.cmp th,.cmp td{padding:10px 12px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+.cmp thead th{border-top:0;font:600 12px var(--f-display);text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.cmpwrap{overflow-x:auto}
+.rec{background:var(--accent-soft);border-radius:10px;padding:16px 18px;display:grid;gap:6px}
+</style>
+
+<div class="wrap">
+
+<header class="read" style="display:grid;gap:10px">
+  <span class="eyebrow">Revisão técnica e de design · versão 3.0</span>
+  <h1>Hoquei Manager 2026/27</h1>
+  <p class="lede">Análise do ficheiro <code>Hoquei_Manager_2026-27_V3.0.html</code>: como está organizado, o que pode correr mal e três caminhos possíveis para o novo visual do jogo.</p>
+</header>
+
+<section>
+  <h2>Estrutura do ficheiro</h2>
+  <div class="facts">
+    <div><b>2,3 MB</b><span>num único ficheiro HTML</span></div>
+    <div><b>5 261</b><span>linhas (algumas com 120 mil caracteres)</span></div>
+    <div><b>~390</b><span>funções em JavaScript puro, sem bibliotecas</span></div>
+    <div><b>163</b><span>imagens embutidas em base64</span></div>
+    <div><b>1,3 MB</b><span>tamanho de uma gravação na 1.ª jornada</span></div>
+  </div>
+  <dl class="struct">
+    <div><dt>linhas 6–114</dt><dd>CSS. Tema escuro azul-acinzentado, fundo fotográfico em base64 (≈110 KB) e estilos do ecrã de jogo, da baliza e da pista.</dd></div>
+    <div><dt>linha 117</dt><dd>Cabeçalho com o logótipo em base64 (≈110 KB), botões de carreira e importar/exportar.</dd></div>
+    <div><dt>linhas 122–140</dt><dd>Dados: ranking mundial, 15 países, plantéis reais, seleções, clubes internacionais e japoneses, ligas e taças.</dd></div>
+    <div><dt>linhas 141–1900</dt><dd>Motor do jogo: calendários, taças, contratos, patrocínios, finanças, treino e evolução dos jogadores.</dd></div>
+    <div><dt>linhas 1909–2280</dt><dd><code>validate()</code>: valida e migra as carreiras gravadas ou importadas.</dd></div>
+    <div><dt>linhas 2282–2400</dt><dd>Gravação: <code>localStorage</code> como principal, <code>IndexedDB</code> para alternativa e cópias de fim de época.</dd></div>
+    <div><dt>linhas 2900–4970</dt><dd>Simulação ao vivo, relatos lance a lance e o HTML de cada separador, construído com texto concatenado.</dd></div>
+    <div><dt>linhas 4975–5261</dt><dd><code>render()</code> redesenha a app inteira via <code>innerHTML</code>. Há um único ouvinte de clique e outro de alteração para todos os botões.</dd></div>
+  </dl>
+</section>
+
+<section class="read">
+  <h2>Segurança</h2>
+  <p class="small">O risco global é baixo: o jogo corre offline, não tem servidor nem contas e não envia dados. A única porta de entrada para conteúdo de terceiros é a importação de carreiras (.json).</p>
+  <div class="findings">
+    <div class="f"><span class="pill ok">Bom</span><div>
+      <h3>A importação de carreiras está bem protegida</h3>
+      <p><code>validate()</code> verifica tipos, limites e referências de quase todos os campos. Testei uma carreira com nomes de jogadores do tipo <code>&lt;img onerror=…&gt;</code> e percorri todos os separadores. O código não correu em nenhum, porque os 170 usos de <code>esc()</code> tratam os nomes como texto.</p>
+    </div></div>
+    <div class="f"><span class="pill warn">Médio</span><div>
+      <h3>Logótipos de patrocinadores carregados de sites externos</h3>
+      <p>O catálogo de patrocínios vai buscar imagens a brandirectory.com, wikimedia.org e outros sites. Ao abri-lo, esses servidores ficam a saber o IP de quem joga. Sem internet os logótipos desaparecem, e se um site mudar a imagem o jogo mostra a nova. O <code>referrerpolicy="no-referrer"</code> já está bem aplicado.</p>
+      <p class="fix">Correção: guardar os logótipos dentro do jogo, como já se faz com os emblemas.</p>
+    </div></div>
+    <div class="f"><span class="pill warn">Médio</span><div>
+      <h3>A proteção depende de nunca falhar um <code>esc()</code></h3>
+      <p>Todo o ecrã é montado com texto concatenado em <code>innerHTML</code>. Hoje está correto, mas basta uma linha nova sem <code>esc()</code> para que uma carreira partilhada consiga executar código no navegador de quem a importa.</p>
+      <p class="fix">Correção: acrescentar uma Content-Security-Policy em <code>&lt;meta&gt;</code> (<code>connect-src 'none'</code>, imagens só <code>data:</code>) para limitar estragos. A prazo, usar <code>textContent</code> ou um pequeno helper de templates que escape tudo por defeito.</p>
+    </div></div>
+    <div class="f"><span class="pill info">Baixo</span><div>
+      <h3>Pormenores que bloqueiam uma CSP rígida</h3>
+      <p>Há um <code>onerror="…"</code> inline na imagem dos patrocinadores, e o <code>value</code> de <code>option()</code> não passa por <code>esc()</code>. Hoje só recebe valores internos.</p>
+    </div></div>
+    <div class="f"><span class="pill info">Baixo</span><div>
+      <h3>Gravações ligadas ao local do ficheiro</h3>
+      <p>Aberto a partir de <code>file://</code>, o navegador decide onde ficam as gravações. Em alguns, mudar o ficheiro de nome ou de pasta faz as carreiras "desaparecer". Noutros, outros ficheiros HTML locais partilham o mesmo espaço de gravação.</p>
+      <p class="fix">Correção: avisar no ecrã inicial para exportar a carreira regularmente, ou publicar o jogo num endereço fixo.</p>
+    </div></div>
+  </div>
+</section>
+
+<section class="read">
+  <h2>Problemas e riscos no código</h2>
+  <div class="findings">
+    <div class="f"><span class="pill crit">Alto</span><div>
+      <h3>Uma carreira pode ser apagada sem aviso</h3>
+      <p>Ao abrir o jogo, se a gravação não passar no <code>validate()</code> (por exemplo, depois de uma atualização com regras novas), o erro é ignorado por um <code>catch{}</code> vazio. O jogo abre sem carreira e o próximo clique grava por cima da antiga.</p>
+      <p class="fix">Correção: em caso de erro, guardar o texto original numa chave à parte e mostrar uma mensagem com a opção de o exportar.</p>
+    </div></div>
+    <div class="f"><span class="pill crit">Alto</span><div>
+      <h3>A gravação é grande e corre a cada clique</h3>
+      <p>Uma carreira acabada de criar ocupa 1,3 MB e cresce com cada jogo e relato. <code>commit()</code> converte e grava tudo no <code>localStorage</code> a cada ação. O limite do <code>localStorage</code> anda pelos 5 MB, por isso ao fim de algumas épocas o jogo passa à alternativa. Antes disso já se notam pequenos engasgos.</p>
+      <p class="fix">Correção: usar o IndexedDB como gravação principal, gravar no máximo uma vez por segundo e guardar os relatos antigos em resumo.</p>
+    </div></div>
+    <div class="f"><span class="pill warn">Médio</span><div>
+      <h3>Mensagens de gravação contraditórias</h3>
+      <p>Quando o <code>localStorage</code> enche, aparece "Gravação automática indisponível", mas logo a seguir o jogo pode gravar com sucesso no IndexedDB. Se o IndexedDB também falhar, o erro é ignorado e o jogador não é avisado.</p>
+    </div></div>
+    <div class="f"><span class="pill warn">Médio</span><div>
+      <h3>Redesenhar tudo a cada ação</h3>
+      <p><code>render()</code> substitui a app inteira em cada clique. O foco do teclado e a posição de scroll perdem-se, e as tabelas grandes (plantel, mercado, classificações) são recriadas do zero.</p>
+    </div></div>
+    <div class="f"><span class="pill warn">Médio</span><div>
+      <h3>"Importar carreira" não funciona com o teclado</h3>
+      <p>O campo de ficheiro tem <code>display:none</code>, por isso a tecla Tab nunca lá chega. Deve ser escondido visualmente (classe <code>visually-hidden</code>) em vez de removido.</p>
+    </div></div>
+    <div class="f"><span class="pill info">Baixo</span><div>
+      <h3>Difícil de manter</h3>
+      <p>Dados, imagens, estilos e lógica estão misturados em linhas gigantes. Um erro numa linha de 120 mil caracteres é quase impossível de encontrar. <code>validate()</code> também altera a gravação enquanto a valida. Sugestão: separar em ficheiros (<code>data/</code>, <code>engine/</code>, <code>ui/</code>, <code>styles.css</code>) e juntar num só HTML com um passo de build. O jogo continua a ser um único ficheiro para partilhar.</p>
+    </div></div>
+    <div class="f"><span class="pill info">Baixo</span><div>
+      <h3>Resultados não reproduzíveis</h3>
+      <p>O calendário usa uma semente, mas os jogos usam <code>Math.random()</code> em 25 sítios. Não é um erro, mas dificulta reproduzir um bug que um jogador relate.</p>
+    </div></div>
+  </div>
+</section>
+
+<section class="read">
+  <h2>O que o design atual faz mal</h2>
+  <div class="findings">
+    <div class="f"><span class="pill warn">Layout</span><div><p>O cabeçalho com o logótipo ocupa cerca de um terço do ecrã em todas as vistas, incluindo durante o jogo.</p></div></div>
+    <div class="f"><span class="pill warn">Navegação</span><div><p>Há 13 separadores lado a lado, todos com o mesmo peso. "Gabinete", "Ranking Clubes" e "América-CPRS" parecem igualmente importantes.</p></div></div>
+    <div class="f"><span class="pill warn">Cor</span><div><p>Tudo é azul-acinzentado com cartões iguais. O jogador nunca sente que está a gerir <em>o seu</em> clube.</p></div></div>
+    <div class="f"><span class="pill info">Jogo</span><div><p>O ecrã ao vivo tem boas ideias (domínio na pista, última ação), mas o resultado parte-se em duas linhas e as ações principais são pequenas.</p></div></div>
+  </div>
+</section>
+
+<section style="gap:8px">
+  <span class="eyebrow">Três propostas</span>
+  <h2>Novas direções de design e frontend</h2>
+  <p class="small" style="max-width:66ch">As três mantêm tudo o que o jogo já faz, incluindo regras, dados e textos. Mudam o visual e a organização dos ecrãs. As maquetes mostram o ecrã mais característico de cada direção.</p>
+</section>
+
+<!-- A -->
+<section class="prop">
+  <div class="mock ma" role="img" aria-label="Maquete da proposta A: ecrã de jogo ao estilo de transmissão televisiva">
+    <div class="bug">
+      <span class="comp">Elite Cup</span>
+      <span class="team"><i style="background:var(--home)"></i>OC Barcelos</span>
+      <span class="sc">2–1</span>
+      <span class="team" style="justify-content:flex-end">Benfica<i style="background:var(--away)"></i></span>
+      <span class="clock">38:12</span>
+    </div>
+    <div class="stage">
+      <div class="rink">
+        <span class="area l"></span><span class="area r"></span>
+        <span class="dot h" style="left:12%;top:47%"></span><span class="dot h" style="left:30%;top:30%"></span><span class="dot h" style="left:34%;top:66%"></span><span class="dot h" style="left:52%;top:40%"></span><span class="dot h" style="left:63%;top:58%"></span>
+        <span class="dot a" style="left:86%;top:47%"></span><span class="dot a" style="left:72%;top:32%"></span><span class="dot a" style="left:70%;top:68%"></span><span class="dot a" style="left:58%;top:24%"></span><span class="dot a" style="left:44%;top:72%"></span>
+        <span class="ball" style="left:66%;top:56%"></span>
+      </div>
+      <div class="side">
+        <div class="stat"><div class="row"><span>58%</span><span>Domínio</span><span>42%</span></div><div class="bar"><b style="width:58%"></b></div></div>
+        <div class="stat"><div class="row"><span>14</span><span>Remates</span><span>9</span></div><div class="bar"><b style="width:61%"></b></div></div>
+        <div class="stat"><div class="row"><span>7</span><span>Faltas</span><span>9</span></div><div class="bar"><b style="width:44%"></b></div></div>
+        <div class="acts"><span class="p">Próxima ação</span><span>Tática</span><span>Substituir</span></div>
+      </div>
+    </div>
+    <div class="ticker"><b>Golo</b><span>37′ · Nil Roca remata ao ângulo · 2–1</span></div>
+  </div>
+  <div class="meta">
+    <span class="letter">A</span>
+    <h3>Noite de Pavilhão</h3>
+    <p>O jogo como uma transmissão televisiva. Grafismo de resultado no topo, pista azul como as dos pavilhões, letras condensadas e uma barra de última hora para golos e cartões.</p>
+    <ul>
+      <li>Resultado numa barra fixa no topo durante todo o jogo. Deixa de partir em duas linhas.</li>
+      <li>Jogadores em pontos sobre a pista. Domínio e remates em barras comparativas.</li>
+      <li>Golos e cartões a deslizar na barra inferior, com animação curta (respeita "reduzir movimento").</li>
+      <li>"Próxima ação" como botão grande e amarelo, a única cor forte do ecrã.</li>
+    </ul>
+    <div class="sw" aria-label="Paleta"><i style="background:#0c1220"></i><i style="background:#1f63c9"></i><i style="background:#ffb21e"></i><i style="background:#c8102e"></i><i style="background:#f2f4f7"></i></div>
+    <div class="tags"><span>Barlow Condensed</span><span>Foco: ecrã de jogo</span><span>Esforço: médio</span></div>
+    <p class="small">Melhor para quem passa a maior parte do tempo a jogar as partidas. Os ecrãs de gestão ficam como estão, só com as letras e cores novas.</p>
+  </div>
+</section>
+
+<!-- B -->
+<section class="prop">
+  <div class="mock mb" role="img" aria-label="Maquete da proposta B: quadro tático claro com plantel e pista desenhada">
+    <div class="card">
+      <h4>Cinco inicial · 1-2-1</h4>
+      <div class="board">
+        <span class="gk"></span>
+        <svg viewBox="0 0 100 135" preserveAspectRatio="none" aria-hidden="true"><path d="M30 80 Q 22 55 40 38" fill="none" stroke="#d22a2a" stroke-width="1.4" stroke-dasharray="3 2"/><path d="M40 38 l-1 5 M40 38 l-5 1" stroke="#d22a2a" stroke-width="1.4" fill="none"/></svg>
+        <span class="p us" style="left:50%;top:88%">1</span>
+        <span class="p us" style="left:30%;top:66%">4</span>
+        <span class="p us" style="left:70%;top:66%">6</span>
+        <span class="p us" style="left:50%;top:44%">8</span>
+        <span class="p us" style="left:50%;top:22%">10</span>
+        <span class="p them" style="left:36%;top:30%">×</span>
+        <span class="p them" style="left:66%;top:36%">×</span>
+        <span class="note" style="left:11%;top:42%">subir pela<br>esquerda!</span>
+      </div>
+    </div>
+    <div class="card">
+      <h4>Plantel · Benfica</h4>
+      <table>
+        <thead><tr><th>Jogador</th><th>Pos.</th><th style="text-align:right">Nível</th><th>Energia</th></tr></thead>
+        <tbody>
+          <tr><td>C. Acevedo</td><td><span class="tag">GR</span></td><td class="n">84</td><td><span class="en"><b style="width:100%"></b></span></td></tr>
+          <tr><td>Zé Miranda</td><td><span class="tag">DM</span></td><td class="n">81</td><td><span class="en"><b style="width:92%"></b></span></td></tr>
+          <tr><td>Vítor Oliveira</td><td><span class="tag">DM</span></td><td class="n">79</td><td><span class="en low"><b style="width:38%"></b></span></td></tr>
+          <tr><td>Nil Roca</td><td><span class="tag">DM</span></td><td class="n">86</td><td><span class="en"><b style="width:88%"></b></span></td></tr>
+          <tr><td>João Rodrigues</td><td><span class="tag">AV</span></td><td class="n">88</td><td><span class="en"><b style="width:95%"></b></span></td></tr>
+        </tbody>
+      </table>
+      <p class="scrib">→ poupar o Vítor na Taça</p>
+    </div>
+  </div>
+  <div class="meta">
+    <span class="letter">B</span>
+    <h3>Quadro Tático</h3>
+    <p>O jogo como o caderno e o quadro branco do treinador. Fundo claro quadriculado, tinta azul e vermelha de marcador e uma letra manuscrita só nas notas e setas.</p>
+    <ul>
+      <li>Primeiro tema claro do jogo, mais fácil de ler em tabelas longas (plantel, mercado, classificações).</li>
+      <li>A formação deixa de ser uma lista de menus e passa a pista desenhada com os 5 jogadores, que se arrastam para trocar.</li>
+      <li>Números em letra monoespaçada e alinhados. A energia aparece em barras que ficam vermelhas abaixo de 50%.</li>
+      <li>O jogador pode escrever notas curtas no plantel, que ficam guardadas na carreira.</li>
+    </ul>
+    <div class="sw" aria-label="Paleta"><i style="background:#f7f9fb"></i><i style="background:#1b2838"></i><i style="background:#1d4ed8"></i><i style="background:#d22a2a"></i><i style="background:#dfe6ee"></i></div>
+    <div class="tags"><span>IBM Plex Sans + Mono</span><span>Kalam nas notas</span><span>Foco: tática e plantel</span><span>Esforço: médio-alto</span></div>
+    <p class="small">Melhor para quem gosta da parte de treinador e passa tempo nas escolhas táticas. O arrastar exige rever o código da convocatória.</p>
+  </div>
+</section>
+
+<!-- C -->
+<section class="prop">
+  <div style="display:grid;gap:10px;min-width:0">
+    <div class="mock mc" id="mockC" data-club="vermelho" role="img" aria-label="Maquete da proposta C: aplicação de gestão com menu lateral e cor do clube escolhido">
+      <aside>
+        <div class="crest"><i></i><span>Benfica</span></div>
+        <nav>
+          <small>Equipa</small><span class="on">Gabinete</span><span>Plantel</span><span>Tática</span>
+          <small>Competições</small><span>Ligas</span><span>Taças</span><span>Europa</span>
+          <small>Clube</small><span>Finanças</span><span>Mercado</span>
+        </nav>
+      </aside>
+      <main>
+        <div class="top"><h5>Gabinete</h5><span>2026/27 · Jornada 1 · 162 000 €</span></div>
+        <div class="grid">
+          <div class="card next">
+            <span class="lbl">Próximo jogo · 01/09 · Elite Cup</span>
+            <div class="vs">OC Barcelos × Benfica</div>
+            <span class="lbl" style="text-transform:none;letter-spacing:0">Pavilhão de Santo Tirso · campo neutro</span>
+            <div class="form"><b class="v">V</b><b class="v">V</b><b class="e">E</b><b class="d">D</b><b class="v">V</b></div>
+            <span class="btn">Jogar ronda</span><span class="btn s">Escolher o cinco</span>
+          </div>
+          <div class="card">
+            <span class="lbl">Assuntos pendentes</span>
+            <div class="todo"><span>Escolher patrocinadores</span><em>Hoje</em></div>
+            <div class="todo"><span>Renovar Zé Miranda</span><em>3 dias</em></div>
+            <div class="todo"><span>2 propostas de treinador</span><em>Nova</em></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="kv"><span>Posição no Campeonato Placard</span><b>—</b></div>
+          <div class="kv"><span>Orçamento disponível</span><b>162 000 €</b></div>
+          <div class="kv"><span>Energia média do plantel</span><b>94%</b></div>
+        </div>
+      </main>
+    </div>
+    <div class="tint" role="group" aria-label="Experimentar a cor do clube">
+      <span class="small">Experimenta:</span>
+      <button type="button" id="tintRed" aria-pressed="true" data-tint="vermelho"><i style="background:#c8102e"></i>Vermelho</button>
+      <button type="button" id="tintBlue" aria-pressed="false" data-tint="azul"><i style="background:#0b4ea2"></i>Azul</button>
+      <button type="button" id="tintGreen" aria-pressed="false" data-tint="verde"><i style="background:#00804a"></i>Verde</button>
+    </div>
+  </div>
+  <div class="meta">
+    <span class="letter">C</span>
+    <h3>Clube em Casa</h3>
+    <p>Uma app de gestão arrumada que se pinta com a cor do clube escolhido. Muda sobretudo a organização: menu lateral por grupos, cabeçalho compacto e um Gabinete que mostra logo o que é preciso fazer.</p>
+    <ul>
+      <li>Os 13 separadores passam a um menu lateral em 4 grupos: Equipa, Competições, Clube e Carreira. No telemóvel, uma barra que desliza.</li>
+      <li>O logótipo grande só aparece no ecrã inicial. Nos restantes fica um cabeçalho de uma linha.</li>
+      <li>A cor principal vem do clube gerido (vermelho, azul, verde, amarelo…). Os emblemas e marcas reais não são usados como decoração.</li>
+      <li>Gabinete como painel: próximo jogo, forma recente (V/E/D), pendentes com prazo e números-chave.</li>
+      <li>É a altura certa para passar de <code>innerHTML</code> total para atualizar só a secção que muda.</li>
+    </ul>
+    <div class="sw" aria-label="Paleta"><i style="background:#f5f6f8"></i><i style="background:#141a23"></i><i style="background:#18202b"></i><i style="background:#c8102e"></i><i style="background:#0b4ea2"></i><i style="background:#00804a"></i></div>
+    <div class="tags"><span>Archivo</span><span>Foco: navegação e gestão</span><span>Esforço: médio</span></div>
+    <p class="small">Melhor para quem joga muitas épocas e passa a maior parte do tempo nos menus de gestão. Resolve os problemas de navegação e de cabeçalho.</p>
+  </div>
+</section>
+
+<section class="read">
+  <h2>Comparação</h2>
+  <div class="cmpwrap">
+    <table class="cmp">
+      <thead><tr><th></th><th>A · Pavilhão</th><th>B · Quadro Tático</th><th>C · Clube em Casa</th></tr></thead>
+      <tbody>
+        <tr><th>Ecrã que mais muda</th><td>Jogo ao vivo</td><td>Plantel e tática</td><td>Navegação e Gabinete</td></tr>
+        <tr><th>Tema</th><td>Escuro</td><td>Claro</td><td>Claro, com menu escuro</td></tr>
+        <tr><th>Resolve o cabeçalho grande</th><td>Só no jogo</td><td>Sim</td><td>Sim, em todo o jogo</td></tr>
+        <tr><th>Resolve os 13 separadores</th><td>Não</td><td>Em parte</td><td>Sim</td></tr>
+        <tr><th>Esforço</th><td>Médio</td><td>Médio-alto</td><td>Médio</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="rec">
+    <strong>Recomendação</strong>
+    <p>Começar pela <b>C</b>, porque resolve os problemas que se sentem em todos os ecrãs, e aplicar a barra de resultado da <b>A</b> ao ecrã de jogo. Antes de mexer no visual, corrigir os dois problemas de gravação marcados como "Alto".</p>
+  </div>
+</section>
+
+</div>
+
+<script>
+(function(){
+  const mock=document.getElementById('mockC');
+  const btns=document.querySelectorAll('.tint button');
+  btns.forEach(b=>b.addEventListener('click',()=>{
+    mock.dataset.club=b.dataset.tint;
+    btns.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+  }));
+})();
+</script>
