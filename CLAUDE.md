@@ -16,6 +16,7 @@ Jogo de gestão de hóquei em patins: um único ficheiro HTML (JavaScript puro, 
 - `jogo/Hoquei_Manager.html` + `jogo/Hoquei Manager.exe` — versão atual (gerados; não editar à mão).
 - `versoes/` — cópia de cada versão (fora do Git). `VERSAO` — número da última versão entregue.
 - `exe/HoqueiManager.cs` — invólucro WinForms do exe (o HTML vai como recurso `jogo.html`).
+- `base/emblemas/<nome do clube>.png` — emblemas enviados pelo utilizador; o nome do ficheiro tem de ser igual ao nome do clube no jogo (ex.: `Sporting.png`, `HC Braga.png`). O patch v363 converte-os e põe-nos no jogo em cada construção.
 
 ## Comandos do projeto
 - `/nova-versao` — alterar, construir, testar e entregar uma versão.
@@ -31,6 +32,8 @@ Jogo de gestão de hóquei em patins: um único ficheiro HTML (JavaScript puro, 
 - Todos os nomes de jogadores abrem o perfil (`playerLink(p)`), exceto durante o jogo ao vivo.
 - Preparação física substitui a Energia nos ecrãs do plantel; Moral (resultados, minutos, rumores) afeta o rendimento.
 - Prolongamento e penáltis são jogados, nunca gerados ao acaso. O jogo começa a 01/08.
+- Jogos particulares: o utilizador marca-os no Calendário (até uma semana antes do 1.º jogo oficial, sem equipas da própria liga) e joga-os ao vivo; não contam para estatísticas oficiais. Os das outras equipas são simulados.
+- Treino semanal validado até à segunda-feira de cada semana; tarefas do Portal aparecem nas notícias com prazo.
 
 ## Detalhes técnicos
 - Gravações em IndexedDB; `validate()` é estrito (tipos, minutos 0..50) mas aceita propriedades extra.
