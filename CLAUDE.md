@@ -41,6 +41,7 @@ Jogo de gestão de hóquei em patins: um único ficheiro HTML (JavaScript puro, 
 - Equipas B não contratam; prodígios (≤20 anos, potencial alto) comprados pela A vão rodar na B.
 - Treinadores: o utilizador cria o perfil no início (nome, nascimento, nacionalidade); contrato de 1 época; salário pela reputação do clube; reputação começa em 0 e sobe devagar. Treinadores da IA podem ser despedidos se ficarem abaixo do objetivo.
 - Transferências da IA: clubes fracos não compram jogadores muito acima do seu nível.
+- Conversas com jogadores: perguntas e respostas com efeito escondido; promessas lembradas (cumprir/quebrar); pausa de 4 semanas entre pedidos. Palestras ao intervalo também com efeito escondido.
 - Treino semanal validado até à segunda-feira de cada semana; tarefas do Portal aparecem nas notícias com prazo.
 
 ## Detalhes técnicos
