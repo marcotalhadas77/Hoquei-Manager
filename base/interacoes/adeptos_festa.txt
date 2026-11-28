@@ -11,13 +11,13 @@ Os adeptos fizeram uma faixa a dizer que acreditam no título. | Agradeço. Vamo
 Os sócios propõem dar o teu nome a um troféu do clube. | Fico honrado, mas é cedo. | Aceito, e vou ganhar muitos. | Não. O nome deve ser de uma figura histórica. | Aceito, se o troféu for de chocolate.
 Os adeptos pedem a tua presença na festa da filial. | Vou com todo o gosto. | Vou e levo jogadores. | Só se não coincidir com treinos. | Vou, se houver sardinhas.
 Os adeptos criaram um cântico novo para a equipa. | Os jogadores adoraram. | Vamos cantá-lo juntos depois da próxima vitória. | Gosto, mas que não deixem de ser exigentes. | Ainda não aprendi a letra.
-Uma escola local quer visitar o pavilhão com os alunos. | Recebemos com todo o gosto. | Vamos fazer uma manhã especial. | Só num dia sem treino. | Os alunos podem fazer os testes cá.
+Os miúdos da formação querem fazer a entrada em pista de mão dada com a equipa. | Claro, é um momento especial para eles. | Fazemos isso em todos os jogos em casa. | Só nos jogos menos importantes. | Desde que não patinem mais depressa do que nós.
 Os adeptos oferecem um bolo à equipa pelo aniversário do clube. | Agradecemos muito. | Partilhamos com eles depois da vitória. | Depois do jogo, que hoje há dieta. | Comemos já.
 Os adeptos dizem que és o melhor treinador da história do clube. | Agradeço, mas há muitos grandes nomes. | Vou fazer por merecer. | É cedo para essas comparações. | A minha mãe concorda.
 Os adeptos querem acompanhar a equipa numa deslocação longa. | É fantástico. Vamos agradecer-lhes. | Vamos ganhar por eles. | Que viajem com segurança. | Há lugar no autocarro?
-Os adeptos fizeram uma recolha de brinquedos com o nome do clube. | Um gesto bonito. A equipa apoia. | Vamos entregar juntos. | Bonito, mas sem misturar com o jogo. | Contribuo com o meu peluche.
+Os adeptos fizeram uma faixa gigante com o número do {jog}. | Ele merece. Trabalha muito. | Vamos dar-lhes golos para celebrar. | Peço que apoiem todos por igual. | Agora vai querer o nome em néon.
 Os adeptos querem levar a taça numa volta pela cidade. | Ótima ideia. É deles também. | Vamos fazer uma festa enorme. | Com organização e segurança. | Desde que a devolvam.
-A claque pede que a equipa use uma braçadeira solidária. | Apoio a causa. | Usamos com orgulho. | Tem de ser autorizado pela federação. | Usamos uma em cada braço.
+A claque pede que a equipa vá cumprimentá-los ao topo da bancada antes do jogo. | Vamos, é um gesto bonito. | Vamos todos, com o capitão à frente. | Antes do jogo é concentração. Depois sim. | Vamos, mas a patinar devagar.
 Os adeptos pedem mais conteúdos nas redes do clube. | Vamos falar com o departamento de comunicação. | Vamos mostrar os bastidores. | Os bastidores são privados. | Faço vídeos a cantar.
 Os adeptos gritaram o teu nome no fim do jogo. | Agradeço. Este grupo merece mais do que eu. | Isto é só o começo. | O mérito é dos jogadores. | Pensei que era o nome do árbitro.
 Os sócios propõem uma bancada só para jovens adeptos. | Excelente ideia. | Vamos criar a bancada do futuro. | Primeiro a segurança. | E outra para avós.
@@ -27,5 +27,5 @@ Os adeptos querem que a equipa faça uma volta de honra no pavilhão. | Merecem.
 Os adeptos criaram uma página com estatísticas dos jogadores. | Fantástico trabalho. | Vou usar alguns dados nas análises. | Estatísticas não são tudo. | Peço-lhes os meus golos de juventude.
 Os adeptos pedem um jogo com a equipa de veteranos do clube. | Ótima ideia para o fim da época. | Organizamos uma festa. | Não com o calendário apertado. | Eu jogo na equipa de veteranos.
 Os adeptos fizeram uma vigília de apoio antes do jogo decisivo. | Ficamos emocionados. | Vamos ganhar por eles. | Agradecemos, mas pedimos que descansem. | Levaram mantas?
-Os adeptos querem a camisola do {jog} autografada para um leilão solidário. | Claro, com todo o gosto. | Damos uma do plantel inteiro. | Uma camisola, sim. Mais não. | Damos a minha, que cheira menos.
+Os adeptos querem um stick autografado do {jog} para o sorteio dos sócios. | Claro, com todo o gosto. | Damos um stick com o plantel inteiro a assinar. | Um stick, sim. Mais não. | Damos um, mas tem de ser o partido.
 Os adeptos querem saber o segredo da série de vitórias. | Trabalho e união. | O segredo é este grupo fantástico. | Não há segredos, há exigência. | Sopa de pedra.

@@ -4,17 +4,17 @@ Os adeptos pedem uma sessão de perguntas e respostas contigo. | Aceito com gost
 Uma criança escreveu-te uma carta a pedir para conhecer o {jog}. | Organizamos o encontro. | Convidamo-la para o próximo jogo. | Encaixamos num dia sem treino. | Respondo eu, em nome do {jog}.
 Os adeptos querem saber o que pensas do rival. | Respeito, sempre. | Vamos ficar à frente deles. | O rival não me interessa. | Penso que se vestem mal.
 O fórum dos adeptos votou-te treinador do mês. | Agradeço. É de todos. | Vamos ganhar muitos mais. | Prémios individuais não me interessam. | Ponho na estante, ao lado da fruteira.
-Os adeptos querem que a equipa visite um hospital pediátrico. | Vamos com todo o gosto. | Vamos levar camisolas e alegria. | Organizamos numa folga. | Levamos o mascote também.
+Os adeptos querem ver o aquecimento da equipa mais perto da pista. | Podemos abrir o pavilhão mais cedo. | Vamos fazer um aquecimento especial para eles. | O aquecimento é para preparar o jogo. | Só se não me pedirem para patinar.
 Os adeptos pedem que expliques porque o {jog} saiu do cinco inicial. | Foi uma questão tática. | Ele vai voltar em breve. | As escolhas não se discutem em público. | Saiu porque perdeu a moeda ao ar.
 Os sócios querem um museu do clube no pavilhão. | Ideia excelente. | E vou ajudar a enchê-lo de troféus. | Isso é com a direção. | Doo a minha primeira caneca.
-Os adeptos querem uma bancada coberta. | Concordo. Vou falar com a direção. | Vou lutar por isso. | Prioridade é a equipa. | Tragam guarda-chuva entretanto.
+Os adeptos pedem um ecrã no pavilhão para verem as repetições dos golos. | Concordo. Vou falar com a direção. | Vou lutar por isso. | Prioridade é a equipa. | Vão ver os meus gritos em câmara lenta.
 Um adepto pede para tirar uma selfie no balneário. | Fora do balneário, com todo o gosto. | Fazemos depois do treino. | O balneário é sagrado. | Só se tirar comigo de costas.
 Os adeptos pedem mais jogos transmitidos na televisão. | Concordo. É bom para o clube. | Vamos dar-lhes jogos para ver. | Não depende de mim. | Pago eu a antena.
 Os adeptos querem o equipamento alternativo à venda mais cedo. | Vou passar a mensagem. | Vou pedir que saia já. | Assunto da loja do clube. | Compro o primeiro.
-Os adeptos propõem uma caminhada solidária com a equipa. | Participamos. | Organizamos juntos. | Só num dia de folga. | Vou de patins.
+Os adeptos propõem um treino aberto com sessão de autógrafos no fim. | Participamos com gosto. | Organizamos já para este mês. | Só num dia sem jogos perto. | Eu assino os patins de quem quiser.
 Os adeptos de outra cidade pedem que a equipa os visite. | Seria bonito. | Fazemos uma tarde lá na pré-época. | O calendário não permite. | Mandamos postais.
 Os adeptos querem saber os teus objetivos para a época. | Crescer e competir. | Lutar pelo título. | Os objetivos são internos. | Comer menos doces.
-Uma associação local pede apoio do clube numa causa social. | Vamos ajudar. | Damos visibilidade à causa no próximo jogo. | Damos apoio, sem perturbar a preparação. | Ofereço o meu tempo livre, que é pouco.
+Os adeptos querem saber porque o guarda-redes titular mudou. | Foi uma decisão pensada para a equipa. | Os dois vão ser importantes esta época. | As escolhas do treinador não se explicam em público. | Porque o outro tinha as joelheiras mais bonitas.
 Os adeptos pedem uma música nova para a entrada da equipa. | Os jogadores podem sugerir. | Fazemos um concurso entre os sócios. | A música não é prioridade. | Proponho fado.
 Os adeptos querem treinos abertos às sextas-feiras. | Podemos fazer alguns. | Vamos fazer todas as semanas. | Os treinos de sexta são de preparação. | Às sextas há peixe na cantina.
 Os adeptos perguntam se vais ficar no clube para o ano. | Estou focado nesta época. | Vou ficar muitos anos. | Depende de muitos fatores. | Depende do preço das casas.
@@ -23,7 +23,7 @@ Os adeptos querem saber se há reforços para breve. | Estamos atentos. | Vão c
 Os adeptos fizeram uma sondagem e preferem outro sistema tático. | Ouço com atenção. | Vou experimentar algumas ideias. | A tática é da equipa técnica. | Vou fazer uma sondagem sobre o jantar.
 Os adeptos pedem que o clube tenha uma equipa feminina. | Apoio a ideia. | Vou defender isso junto da direção. | É uma decisão da direção. | Treino eu as duas.
 Os adeptos querem levar bombos para o pavilhão do {adv}. | Que venham e apoiem. | Vamos dar-lhes motivos para tocar. | Com respeito pelas regras. | Que toquem afinado.
-Os adeptos pedem que os jogadores visitem as escolas do concelho. | Excelente ideia. | Vamos organizar um roteiro. | Só em dias sem treino. | Os jogadores também precisam de estudar.
+Os adeptos pedem que a equipa jogue com mais livres diretos treinados. | Estamos a trabalhar nisso todas as semanas. | Vão ver mais golos de livre direto. | Os livres treinam-se o que for preciso. | Vou pôr o roupeiro a marcar.
 Os adeptos querem um jogo de homenagem a um antigo ídolo. | Muito justo. | Fazemos uma grande festa. | Tem de ser no fim da época. | E se o ídolo ainda jogar?
 Os adeptos pedem mais informação sobre as lesões. | Vamos comunicar melhor. | Faremos boletins regulares. | Informação médica é privada. | Está tudo bem, com gelo.
 Os adeptos dizem que o mascote do clube está velho. | Concordo, merece uma renovação. | Vamos ter um mascote novo esta época. | Não é prioridade. | Eu também estou velho.

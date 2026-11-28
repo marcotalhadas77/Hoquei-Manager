@@ -79,7 +79,7 @@ e | 3 | Não aceito empates contra equipas destas.
 e | 3 | Falhámos demasiado. Amanhã treino de finalização.
 e | 3 | Tiveram o jogo nas mãos e deixaram fugir.
 e | 3 | Empate com sabor a derrota. E a culpa é nossa.
-e | 4 | Nem chuva nem sol. Um empate como o tempo de abril.
+e | 4 | Nem vitória nem derrota. Um empate como o café sem açúcar.
 e | 4 | Ponto ganho, jantar garantido.
 e | 4 | Ninguém ganhou, ninguém perdeu, toda a gente cansada.
 e | 4 | Ao menos ninguém se lesionou.
