@@ -320,10 +320,10 @@ Tudo pensado para o hóquei: plantéis de 10 a 14 jogadores, valores mais baixos
 
 ### 11.4 Mais pistas sobre como o CM4 decide (segunda leitura)
 - **Porque um clube põe um jogador à venda:** está a mais no plantel, o clube precisa de dinheiro, está no último ano de contrato, ou foi o próprio jogador que pediu («posto na lista a pedido»). ✅ Feito na versão 3.91: Mercado › «Na lista (outros clubes)».
-- **O jogador pode pedir para ser posto na lista**, e há a notícia «recusou pô-lo na lista». 🟡 Já existe o botão «Pôr na lista» quando um jogador quer sair; falta o efeito de recusar.
-- **Dois orçamentos separados**, um para transferências (da época e o que resta) e outro para salários, mais uma **«% das vendas que a direção deixa reinvestir»**. Pode pedir-se à direção mais verba para salários. 🆕
-- **Motivos de recusa do jogador:** «clube financeiramente instável», «salário-base ridículo», «considera-se peça-chave no clube atual». 🟡 Parte já existe; falta «clube instável» (por exemplo, com saldo negativo).
-- **Relatórios de olheiros com «recomendação»** e frases sobre o potencial («potencial enorme», «pouco potencial»). Ter um olheiro bom ajuda a avaliar jovens. 🆕
+- **O jogador pode pedir para ser posto na lista**, e há a notícia «recusou pô-lo na lista». ✅ Feito na versão 3.92.
+- **Dois orçamentos separados**, um para transferências (da época e o que resta) e outro para salários, mais uma **«% das vendas que a direção deixa reinvestir»**. Pode pedir-se à direção mais verba para salários. ✅ Feito na versão 3.92.
+- **Motivos de recusa do jogador:** «clube financeiramente instável», «salário-base ridículo», «considera-se peça-chave no clube atual». ✅ Feito na versão 3.92 (saldo abaixo de dois meses de salários).
+- **Relatórios de olheiros com «recomendação»** e frases sobre o potencial («potencial enorme», «pouco potencial»). Ter um olheiro bom ajuda a avaliar jovens. ✅ Feito na versão 3.92.
 - **Disponibilidade do jogador** (datas em que não está disponível) e queixas do tipo «demasiados rivais na posição». 🟡 O rival na posição já existe.
 
 ---
