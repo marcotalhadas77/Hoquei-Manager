@@ -7267,7 +7267,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 3.86</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 3.87</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -10989,14 +10989,14 @@ function fanExpectation(){
   if(!next)return '';
   const home=next.home===state.team,opp=home?next.away:next.home;
   let form=0;try{const pl=teamCalendar().filter(g=>isPlayed(g)&&!g.friendly).slice(-5);form=pl.reduce((s,g)=>{const gf=g.home===state.team?g.a:g.b,ga=g.home===state.team?g.b:g.a;return s+(gf>ga?.15:gf<ga?-.15:0);},0);}catch{}
-  const diff=clubStarValue(state.team)-clubStarValue(opp)+(home?.4:-.3)+form;
+  const diff=clubStarValue(state.team)-clubStarValue(opp)+(next.neutral?0:home?.4:-.3)+form;
   const [label,cls,txt]=diff>=1.5?['Vitória obrigatória','g','Os adeptos não aceitam outro resultado que não a vitória.']:diff>=.5?['Favoritos','g','Os adeptos esperam uma vitória, mas pedem atenção.']:
     diff>-.5?['Jogo equilibrado','y','Os adeptos esperam um jogo dividido e muito disputado.']:diff>-1.5?['Jogo difícil','r','Os adeptos sabem que um empate já seria um bom resultado.']:['Missão quase impossível','r','Os adeptos pedem garra frente a um adversário bem mais forte.'];
-  let att='';if(home){try{const e=gameEconomics(next);att='<div class="fx-tile"><b>'+e.attendance.toLocaleString('pt-PT')+'</b><small>Espectadores previstos</small></div>';}catch{}}
+  let att='';if(home||next.neutral){try{const e=gameEconomics(next);att='<div class="fx-tile"><b>'+e.attendance.toLocaleString('pt-PT')+'</b><small>Espectadores previstos</small></div>';}catch{}}
   const left=Math.max(0,Math.round((fixtureDay(next)-state.today)/DAY));
   return '<section class="fx-month fan-exp"><header><span>Expectativa para o próximo jogo</span><small>'+esc(next.label)+' · '+shortDate(fixtureDay(next))+' · '+(left===0?'hoje':left===1?'amanhã':'daqui a '+left+' dias')+'</small></header>'+
     '<div class="fe-body"><div class="fe-vs">'+crestBadge(next.home,56)+'<div><b>'+esc(club(next.home))+'</b><span>'+starRow(clubStarValue(next.home))+'</span></div><em>×</em><div><b>'+esc(club(next.away))+'</b><span>'+starRow(clubStarValue(next.away))+'</span></div>'+crestBadge(next.away,56)+'</div>'+
-    '<div class="fe-mood"><span class="fe-label '+cls+'">'+label+'</span><p>'+txt+'</p></div><div class="fx-tiles">'+att+'<div class="fx-tile"><b>'+(home?'Casa':next.neutral?'Neutro':'Fora')+'</b><small>Local</small></div></div></div></section>';
+    '<div class="fe-mood"><span class="fe-label '+cls+'">'+label+'</span><p>'+txt+'</p></div><div class="fx-tiles">'+att+'<div class="fx-tile"><b>'+(next.neutral?'Neutro':home?'Casa':'Fora')+'</b><small>Local</small></div></div></div></section>';
 }
 clubVisionPage=(prev=>function(){
   const html=prev();
@@ -12530,6 +12530,47 @@ document.addEventListener('change',e=>{
   const el=e.target;if(!state||!el?.matches?.('[data-tr-year]'))return;
   trYear=Number(el.value);trLimit=150;render();
 },true);
+
+// ===== V3.87 · Recintos neutros ao acaso =====
+function nvRegion(label){
+  const es=countries.indexOf('Espanha'),fr=countries.indexOf('França');
+  try{if(label===openingCupRules[2].label)return {country:es};}catch{}
+  try{if(openingCupRules.some(r=>r.label===label))return {country:0};}catch{}
+  try{if(label===portugueseCup.label)return {country:0};}catch{}
+  try{if(label===spanishCup.label)return {country:es};}catch{}
+  try{if(label===frenchCup.label)return {country:fr};}catch{}
+  try{if(typeof countryCups==='function')for(const i of [0,es,fr])if(countryCups(i).some(x=>x.rule.label===label))return {country:i};}catch{}
+  if(cups.includes(label)||/WSE|Europe|Champions/i.test(label))return {europe:true};
+  return null;
+}
+function nvPick(label){
+  const reg=nvRegion(label);if(!reg||!state)return null;
+  const map=state.neutralVenues??={},key=label+'|'+state.year;
+  if(map[key]!=null&&clubArenas.has(map[key]))return map[key];
+  const pool=clubs.filter(c=>!parentOf.has(c.id)&&clubArenas.get(c.id)?.name&&travelLocations.has(c.id)&&
+    (reg.europe?clubContinent(c.country)==='Europa':c.country===reg.country));
+  if(!pool.length)return null;
+  // pavilhões maiores têm mais hipóteses
+  const w=c=>Math.max(300,clubArenas.get(c.id).capacity??500);
+  let r=Math.random()*pool.reduce((s,c)=>s+w(c),0),pick=pool[0];
+  for(const c of pool){r-=w(c);if(r<=0){pick=c;break;}}
+  map[key]=pick.id;
+  const keys=Object.keys(map);if(keys.length>40)for(const k of keys.slice(0,keys.length-40))delete map[k];
+  return pick.id;
+}
+function nvVenue(id){const arena=clubArenas.get(id),loc=travelLocations.get(id);return {...loc,name:arena?.name??null,capacity:arena?.capacity??null,hostClub:id};}
+openingVenue=(prev=>function(cup){
+  if(cup?.host!=null)return prev(cup);
+  const id=nvPick(cup.label);
+  return id!=null?nvVenue(id):prev(cup);
+})(openingVenue);
+gameVenue=(prev=>function(game){
+  if(game?.neutral&&game.openingDay===undefined&&!game.friendly){
+    const id=nvPick(game.label);
+    if(id!=null)return nvVenue(id);
+  }
+  return prev(game);
+})(gameVenue);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
