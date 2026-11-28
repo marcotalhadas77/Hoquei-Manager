@@ -1,0 +1,31 @@
+# O jogador {jog} pensa em sair · 1 compreender · 2 prometer/segurar · 3 firme · 4 adiar/humor
+Mister, recebi uma proposta e quero ouvi-la. | Ouve. Depois falamos com calma. | És fundamental. Vou convencer-te a ficar. | Ninguém sai a meio da época. | Ouve, mas não assines nada sem óculos.
+Mister, quero jogar num clube maior. | Compreendo a ambição. | Este clube vai ser maior contigo. | Primeiro ganha alguma coisa aqui. | Maior em metros quadrados?
+Mister, a minha família quer voltar para o nosso país. | Compreendo. Vamos ver o melhor para todos. | Vamos ajudar a tua família a adaptar-se. | O contrato tem de ser cumprido. | Traz a família para o pavilhão.
+Mister, sinto que o meu ciclo aqui acabou. | Respeito, mas acho que ainda tens muito para dar. | O teu ciclo está só a começar. | Ciclos acabam quando o contrato acaba. | O ciclo da lua também acaba.
+Mister, se não sair agora, perco a oportunidade da minha vida. | Vamos falar com a direção. | Vou conseguir-te uma oportunidade aqui. | Oportunidades aparecem a quem rende. | Oportunidades são como autocarros, vem sempre outro.
+Mister, não me sinto valorizado aqui. Quero sair. | Lamento ouvir isso. Vamos falar. | És muito valorizado. Vou provar-te. | Valorização mostra-se em pista. | Valorizado como uma casa na praia.
+Mister, o meu antigo clube quer-me de volta. | É compreensível. Pensa com calma. | Aqui és mais importante. Fica. | Não sais para trás. | Voltar ao passado só com máquina do tempo.
+Mister, quero sair em janeiro. | Vamos ver o que é melhor para ti e para o clube. | Vou mostrar-te que vale a pena ficar. | Em janeiro não há saídas. | Janeiro é frio para mudanças.
+Mister, tenho um pré-acordo com outro clube. | Agradeço a honestidade. | Vou tentar que mudes de ideias. | Sem autorização do clube, não vais a lado nenhum. | Pré-acordo para jantar?
+Mister, não me dou bem com os colegas. Quero sair. | Vamos resolver isso primeiro. | Vou ajudar-te a integrar-te. | Quem não se integra, tem de se esforçar mais. | Experimenta trazer bolos.
+Mister, não suporto mais a pressão dos adeptos. | Compreendo. Vamos proteger-te. | Vou defender-te publicamente. | Pressão faz parte do hóquei profissional. | Usa tampões.
+Mister, quero sair para ganhar títulos. | Também os queremos ganhar aqui. | Vamos ganhar títulos juntos. | Então ajuda-nos a ganhar aqui. | Títulos de propriedade?
+Mister, o meu empresário diz que tenho mercado lá fora. | É bom sinal. Vamos ver. | O teu mercado é aqui. | Diz-lhe que fale com a direção. | O empresário vende fruta também?
+Mister, se não me deixar sair, não volto a dar tudo. | Isso não é justo para os colegas. Vamos falar. | Vou mudar a tua situação aqui. | Então ficas a treinar à parte. | Dar tudo é para os Reis Magos.
+Mister, quero experimentar outra liga. | Faz parte da carreira. Vou ver. | Esta liga ainda tem muito para te dar. | Primeiro termina o contrato. | A liga dos campeões de sueca?
+Mister, a minha namorada vive noutra cidade. Quero ir para lá. | Compreendo. Vamos falar com a direção. | Vamos encontrar uma solução para ficares. | Vida pessoal não desfaz contratos. | Convida-a para cá.
+Mister, sinto que estou a perder tempo aqui. | Lamento. Vamos mudar isso. | Vais ter um papel maior. | Perdes tempo se não trabalhas. | Perder tempo é ver novelas.
+Mister, a direção quer vender-me. É verdade? | Não tenho essa informação. Vou perguntar. | Ninguém te vende enquanto eu cá estiver. | Se aparecer uma boa proposta, pode acontecer. | Vender-te a peso?
+Mister, quero sair mas não quero ficar mal com o clube. | Agradeço a forma como estás a tratar isto. | Fica. Não precisas de sair. | Então espera pelo fim do contrato. | Sai pela porta, não pela janela.
+Mister, tenho medo de não ter futuro aqui. | Tens futuro. Vamos trabalhar nisso. | Garanto-te um futuro aqui. | O futuro constrói-se hoje, nos treinos. | Ninguém sabe o futuro, nem as cartomantes.
+Mister, um clube rival quer-me. Posso falar com eles? | Fala, mas com transparência. | Não. Vou fazer de tudo para que fiques. | Com rivais, nem pensar. | Fala, mas não lhes dês as nossas táticas.
+Mister, quero sair para estar mais perto da seleção. | Percebo. Vamos ver. | Aqui também te vão ver. | A seleção vê quem joga bem, esteja onde estiver. | A seleção está longe de tudo.
+Mister, vou acabar a carreira e quero sair com dignidade. | Vamos preparar isso juntos. | Vais ter a despedida que mereces. | Até ao fim, dás tudo pelo clube. | Com dignidade e com festa.
+Mister, prefiro sair por empréstimo para jogar. | É uma opção a estudar. | Vais jogar mais aqui. | Ficas e lutas pelo lugar. | Empréstimo como uma bicicleta?
+Mister, quero rescindir o contrato. | É uma decisão séria. Pensa bem. | Não deixo. Vou mostrar-te porque ficar. | Rescindir tem custos. Fala com a direção. | Rescindir com a ginástica também?
+Mister, sinto que me empurraram para fora. | Ninguém te empurra. Vamos falar. | Vou mostrar-te que és querido aqui. | Talvez tenhas sido tu a afastar-te. | Empurraram-te? Chamo o árbitro.
+Mister, tenho uma proposta do estrangeiro com casa e carro. | É uma boa proposta. Pensa com calma. | Vou tentar que o clube melhore a tua situação. | Isso não muda o teu contrato. | Casa e carro, e cão?
+Mister, os meus filhos não se adaptam à escola daqui. | Vamos ajudar a resolver isso. | O clube vai apoiar a tua família. | Isso não é razão para sair a meio. | Os meus também não se adaptam a nada.
+Mister, acho que não sou importante para o seu modelo de jogo. | És, mas talvez não o tenhas sentido. | Vou mudar o modelo para te integrar. | Se não te adaptas, não és importante. | O modelo de jogo é um desenho, não te preocupes.
+Mister, a minha última época foi a melhor. Quero aproveitar o momento para sair. | Faz sentido pensar nisso. | Aproveita o momento aqui, connosco. | Aproveitar o momento é ganhar títulos aqui. | Aproveita e tira umas férias.

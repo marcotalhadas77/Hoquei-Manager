@@ -1,0 +1,21 @@
+# O jogador {jog} fala da liderança · 1 compreender · 2 ceder/prometer · 3 firme · 4 adiar/humor
+Mister, gostava de ser capitão da equipa. | Agradeço a ambição. Vou pensar. | Mereces. Vais ser capitão. | O capitão já está escolhido. | Capitão do barco ou do avião?
+Mister, porque é que eu não sou capitão? | Escolhi pela experiência no clube. | Vou rever a minha escolha. | Porque ainda não mostraste liderança. | Porque não tens bigode.
+Mister, o capitão não fala com os mais novos. | Vou falar com ele. | Dou-te o papel de ligação aos jovens. | Isso não é contigo. | Os mais novos também não falam com ele.
+Mister, quero ajudar mais no balneário. | Ótimo. Vais ter mais responsabilidades. | Passas a ser vice-capitão. | Ajuda primeiro dentro da pista. | Ajuda a arrumar as toalhas.
+Mister, perdi a braçadeira e não sei porquê. | Foi uma decisão tática do grupo. | Vou pensar em devolvê-la. | Perdeste-a pela tua atitude. | Procura no balneário.
+Mister, posso falar ao grupo antes do jogo? | Claro. Diz-me o que pensas dizer. | Tens a palavra. | Quem fala antes do jogo sou eu. | Só se fores breve.
+Mister, quero ser a voz dos jogadores junto da direção. | Faz sentido. | Fica com esse papel. | Isso é para o capitão. | A direção tem bons ouvidos.
+Mister, acho que posso ser um líder nesta equipa. | Também acho. Mostra-o. | Vou dar-te esse espaço. | Líderes não se anunciam, aparecem. | Líder do grupo de WhatsApp já és.
+Mister, o grupo acha que eu devia ser capitão. | Vou ouvir o grupo. | Se o grupo quer, aceito. | O grupo não escolhe o capitão. | O grupo também acha que devíamos ter folga.
+Mister, ser capitão está a pesar-me. | Compreendo. Vamos dividir responsabilidades. | Tiro-te o peso, se quiseres. | É uma honra, não um peso. | Pesa a braçadeira? É de algodão.
+Mister, o vice-capitão não me apoia. | Vou falar com os dois. | Mudo o vice-capitão. | Tens de saber liderar também quem não concorda. | Ponho-os a jogar à sueca juntos.
+Mister, posso escolher o vice-capitão? | Podemos decidir juntos. | Escolhe tu. | Isso decido eu. | Podes, se for eu.
+Mister, quero liderar os treinos de aquecimento. | Boa ideia. | Ficam contigo a partir de amanhã. | O aquecimento é da equipa técnica. | Põe música animada.
+Mister, os colegas não me respeitam como capitão. | Vou reforçar a tua autoridade. | Falo com o grupo já hoje. | Respeito conquista-se com exemplo. | Experimenta oferecer bolos.
+Mister, quero ser o porta-voz nas entrevistas. | Podemos combinar alguns momentos. | Combinado. | As entrevistas são decididas pelo clube. | Treina ao espelho primeiro.
+Mister, os jovens precisam de alguém que os guie. Posso ser eu? | Seria ótimo. | É teu esse papel. | Primeiro guia-te a ti. | Leva-os ao cinema.
+Mister, quero ser capitão na próxima época. | Vamos ver como corre esta. | Combinado, na próxima és tu. | Isso decide-se no próximo verão. | Faz por merecer até lá.
+Mister, o capitão está sempre a gritar com os colegas. | Falo com ele. | Vou pedir-lhe outra postura. | É o estilo dele e funciona. | Talvez esteja rouco em breve.
+Mister, sinto que o grupo precisa de outra liderança. | Vou ouvir mais pessoas. | Vou mudar a liderança. | A liderança está bem. | O grupo precisa de um DJ.
+Mister, gostava de ser capitão no jogo contra o meu antigo clube. | Seria simbólico. Vou pensar. | Vais ser capitão nesse jogo. | A braçadeira não é para homenagens. | Para depois tirares a camisola e mostrares outra?

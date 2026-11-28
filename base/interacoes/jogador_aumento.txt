@@ -1,0 +1,31 @@
+# O jogador {jog} quer melhor contrato · 1 compreender · 2 ceder/prometer · 3 recusar · 4 adiar/humor
+Mister, acho que mereço um aumento. Pode falar com a direção? | Vou levar o teu pedido à direção. | Mereces. Vou bater-me por ti. | Os aumentos merecem-se com títulos. | Também eu, e ninguém me ouve.
+Mister, ganho menos do que colegas que jogam menos do que eu. | Percebo o desconforto. Vou ver isso. | Vou pedir que corrijam isso. | Os salários não se comparam. | Bem-vindo ao mundo do trabalho.
+Mister, tenho uma proposta melhor de outro clube. Pode igualar? | Vou falar com a direção. | Vamos igualar, eu trato disso. | Se queres ir pelo dinheiro, vai. | Igualamos em amizade.
+Mister, quero renovar já e com outras condições. | Falamos no fim da época com calma. | Vou pedir a renovação já. | Agora não é altura. | Renovamos o guarda-roupa primeiro.
+Mister, o meu contrato acaba no fim da época. Contam comigo? | Contamos. Vamos falar no momento certo. | Contamos, e vais ter um contrato melhor. | Depende do que fizeres até lá. | Depende do horóscopo.
+Mister, tenho despesas com a família. Preciso de ganhar mais. | Vou ver o que se pode fazer. | Vou falar já com o presidente. | O clube não pode resolver problemas pessoais com salários. | Também tenho, e como arroz.
+Mister, os prémios de jogo são muito baixos. | Vou falar com a direção sobre isso. | Vou pedir prémios maiores para todos. | Os prémios são os do regulamento. | Baixos, mas certinhos.
+Mister, quero um contrato de três épocas. | É uma conversa para a direção, mas apoio. | Vou pedir três épocas para ti. | Contratos longos são para quem prova. | Três épocas ou três gelados?
+Mister, sou o melhor marcador e um dos que menos ganha. | É verdade. Vou falar disso. | Vais ser recompensado. | Os golos são obrigação de avançado. | Marcas golos de graça, que sorte a nossa.
+Mister, o meu empresário quer reunir com a direção. | Organizo a reunião. | Vou estar presente e apoiar-te. | O empresário pode esperar pelo fim da época. | O empresário que traga bolos.
+Mister, quero uma cláusula de saída no contrato. | Vamos discutir isso com calma. | Vou pedir essa cláusula. | Isso não é bom para o clube. | Cláusula de saída para ir ao café?
+Mister, outros clubes pagam o dobro. | O dinheiro não é tudo. Mas vou ver. | Vou tentar que te paguem mais. | Então vai para lá. | O dobro de quê?
+Mister, aceito ganhar menos se for titular. | Agradeço. Mas a titularidade é mérito. | Combinado. Vais ser titular. | Ser titular não se negoceia. | Aceitas pagar o jantar também?
+Mister, preciso de um carro do clube. | Vou ver se é possível. | Vou pedir à direção. | Isso não está no contrato. | Tenho uma bicicleta para emprestar.
+Mister, quero que paguem a casa. | Levo o pedido à direção. | Vou conseguir isso para ti. | Não há orçamento para isso. | Podes dormir no pavilhão.
+Mister, renovei há pouco e já me sinto mal pago. | Compreendo, mas é cedo para rever. | Vou ver se se pode ajustar. | Assinaste. Agora cumpre. | Devias ter lido as letras pequenas.
+Mister, o clube deve-me dois meses de prémios. | Vou exigir que te paguem. | Pago eu, se for preciso, até a direção resolver. | Isso não é comigo, é com a direção. | Também me devem a mim um café.
+Mister, se não me aumentarem, não renovo. | Compreendo. Vou falar. | Vou conseguir o aumento. | Então não renoves. | Ameaças não pagam contas.
+Mister, quero um bónus por golos. | É uma ideia razoável. | Vou propor bónus por golos. | Os golos já estão no salário. | Um bónus de chocolates por golo.
+Mister, os jovens da formação ganham quase o mesmo que eu. | É a política do clube. Vou ver. | Vou corrigir isso. | Talvez eles estejam a merecer. | Eles também comem.
+Mister, queria um prémio especial se formos campeões. | Faz sentido. | Prometo. Se formos campeões, tens. | Campeão já é prémio. | Um prémio especial: uma medalha.
+Mister, o meu salário está abaixo do mercado. | Vou estudar o mercado. | Vou subir-te ao nível do mercado. | O mercado não paga as nossas contas. | O mercado de peixe também está caro.
+Mister, quero um contrato com aumentos anuais. | Proponho isso à direção. | Combinado, vou exigir. | Aumentos dependem do rendimento. | Aumentos e férias anuais também?
+Mister, o meu contrato não tem seguro de saúde. | Vou verificar isso. | Vou pedir já. | É o que está assinado. | Tens o seguro do roupeiro.
+Mister, um clube estrangeiro paga muito mais. Pensa que devo ir? | É uma decisão tua. Ajudo-te a pensar. | Fica. Vamos melhorar o contrato. | Se é só pelo dinheiro, vai. | Pensa no frio que lá faz.
+Mister, quero ser o mais bem pago do plantel. | Isso é para a direção, mas vou falar. | Mereces, vou lutar por isso. | Mais bem pago é quem ganha títulos. | E eu quero ser astronauta.
+Mister, não quero falar de dinheiro, mas preciso de estabilidade. | Percebo. Vou ver uma renovação longa. | Vais ter estabilidade. | Estabilidade ganha-se com rendimento. | Estabilidade dá uma boa mesa.
+Mister, o clube prometeu-me um aumento e não cumpriu. | Vou lembrar a direção. | Vou garantir que cumprem. | Promessas da direção não são minhas. | Promessas leva-as o vento.
+Mister, a minha mulher acha que devia ganhar mais. | Compreendo. Vou ver. | Diz-lhe que vais ganhar mais. | A tua mulher não negoceia contratos. | Convida-a para treinadora.
+Mister, aceito renovar já se o clube aumentar o salário. | Vou levar a proposta. | Combinado. Vou garantir o aumento. | Renovamos nas condições atuais ou não renovamos. | Aceitas um aperto de mão?

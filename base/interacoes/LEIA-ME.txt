@@ -1,0 +1,14 @@
+Banco de perguntas e respostas do Hoquei Manager (patch v377).
+
+Cada linha: pergunta | resposta 1 | resposta 2 | resposta 3 | resposta 4
+A ordem das respostas indica o tom (o efeito fica escondido até escolher):
+  1 = calmo / diplomático / compreensivo
+  2 = confiante / ambicioso / prometer
+  3 = duro / frontal / castigar
+  4 = evasivo / humor / deixar passar
+
+Palavras trocadas pelo jogo:
+  {adv} adversário · {clube} o teu clube · {jog} um jogador · {jog2} outro jogador
+
+Palestras (palestra_*.txt): tom | frase
+Linhas começadas por # são ignoradas. Não pode haver perguntas repetidas.

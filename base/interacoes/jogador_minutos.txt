@@ -1,0 +1,36 @@
+# O jogador {jog} quer mais minutos · 1 compreender · 2 prometer · 3 recusar/firme · 4 adiar/humor
+Mister, sinto que mereço mais minutos. O que tenho de fazer? | Continua assim nos treinos. Estás perto. | Vais ter mais minutos já no próximo jogo. | Neste momento há colegas melhores do que tu. | Primeiro chega a horas ao treino.
+Mister, entrei só dois minutos no último jogo. Isso não ajuda ninguém. | Percebo. Foi uma questão do jogo. | Tens razão. Vais jogar mais. | Dois minutos são para aproveitar, não para reclamar. | Dois minutos dão para muita coisa, até para um golo.
+Mister, estou a treinar bem e não jogo. Porquê? | Estás a treinar bem e eu reparo. A oportunidade vem. | Vais ser titular no próximo jogo. | Treinar bem é obrigação. Jogar é mérito. | Porque estás a treinar bem demais para o banco.
+Mister, os meus pais vêm ao próximo jogo. Posso jogar? | Vou ver como corre o jogo. | Vais jogar, prometo. | A convocatória não depende da bancada. | Os teus pais podem jogar também?
+Mister, desde que cheguei quase não jogo. Foi um erro ter vindo? | Não foi. Estás a adaptar-te. | Não. Vais ter o teu espaço já. | Isso depende de ti. | Depende do clima de cá.
+Mister, preciso de jogar para não perder a seleção. | Sei disso e vou ter em conta. | Vais ter minutos para o selecionador te ver. | A seleção é consequência do que fazes aqui. | Liga-me o selecionador e eu falo com ele.
+Mister, estou cansado de ficar no banco a ver. | Percebo a frustração. Mantém a cabeça no lugar. | Vou dar-te mais tempo de jogo. | No banco também se ajuda a equipa. | O banco não é assim tão mau, tem almofada.
+Mister, sinto que perdi a sua confiança. | Não perdeste. Conto contigo. | Vou mostrar-te que confio em ti no próximo jogo. | Confiança ganha-se em pista, todos os dias. | Ainda tenho confiança, mas está no cofre.
+Mister, porque é que o {jog2} joga e eu não? | Ele está num momento melhor. | No próximo jogo jogas tu. | Porque ele trabalha mais. | Porque ganhou a moeda ao ar.
+Mister, posso jogar pelo menos dez minutos por jogo? | Vamos ver jogo a jogo. | Sim, dez minutos garantidos. | Não posso garantir minutos a ninguém. | Dez minutos e uma sanduíche.
+Mister, joguei bem nos minutos que tive. Não chega? | Jogaste bem e anotei. | Chega. Vais ter mais. | Ainda não chega. Quero mais. | Chega para um elogio, já está dado.
+Mister, quero jogar mais na segunda parte. | Faz sentido. Vamos ver. | Vais entrar mais cedo. | Entras quando eu precisar. | A segunda parte é a mais bonita.
+Mister, estou a ficar sem ritmo de jogo. | Vamos arranjar-te minutos nos particulares. | Vais jogar no próximo jogo para ganhar ritmo. | Ritmo ganha-se a treinar forte. | Ritmo tem a música, não te preocupes.
+Mister, recusei outro clube para ficar aqui e não jogo. | Agradeço a tua escolha. Vou ter isso em conta. | Vais ter recompensa já. | Escolheste ficar. Agora conquista o lugar. | Ainda podes ligar-lhes.
+Mister, o meu empresário diz que preciso de jogar mais. | O teu empresário não treina a equipa, mas compreendo. | Diz-lhe que vais jogar. | Diz ao teu empresário que fale comigo. | O teu empresário também quer jogar?
+Mister, nos treinos faço golos todos os dias. | Vi isso. Estás no bom caminho. | Vais ter oportunidade de os fazer em jogo. | Treino não é jogo. | Treino só contra o roupeiro não conta.
+Mister, prefiro jogar menos tempo mas ser titular. | Percebo, mas a gestão é coletiva. | Vais começar o próximo jogo. | Não escolhes como jogas. | Titular de dois minutos, pode ser?
+Mister, posso jogar contra o meu antigo clube? | Vou pensar nisso. | Claro, vais ser titular. | A convocatória não é sentimental. | Só se marcares golo e não festejares.
+Mister, há três jogos que não entro. | Sei disso. Tem a ver com a tática. | No próximo entras. | Há três jogos que não convences nos treinos. | Há três jogos que és o melhor no banco.
+Mister, acho que joguei bem e fui substituído cedo. | Foi uma gestão de esforço. | Para a próxima ficas mais tempo. | Saíste porque baixaste o ritmo. | Saíste porque a tua mãe ligou.
+Mister, não consigo mostrar nada em cinco minutos. | Percebo. Vou tentar dar-te mais. | Vais ter um jogo inteiro. | Cinco minutos chegam para quem quer. | Em cinco minutos faço um café e vejo as notícias.
+Mister, quero ser opção nos jogos grandes. | Vais ser, quando estiveres pronto. | Vais jogar no próximo jogo grande. | Os jogos grandes são para os mais preparados. | Jogo grande é o de sueca na sexta.
+Mister, sinto que a equipa técnica não me vê. | Estamos atentos a todos. | Vou olhar para ti de perto. | Vês-te tu? É essa a pergunta. | Vou pôr os óculos.
+Mister, a minha família quer saber porque não jogo. | Explica-lhes que estás a crescer. | Diz-lhes que vais jogar no próximo. | Não dou explicações a famílias. | Diz-lhes que estás a guardar energia.
+Mister, posso jogar na equipa B para ter minutos? | Pode ser uma boa ideia. | Vais jogar na A, prometo. | Ficas na A e lutas pelo lugar. | Na B o almoço é igual.
+Mister, estou mais rápido do que nunca. Ponha-me a jogar. | Os testes mostram isso. Vou ter em conta. | Vais jogar e mostrar essa velocidade. | Velocidade sem cabeça não chega. | Rápido como o meu wi-fi?
+Mister, se não jogar vou perder o lugar na seleção. | Compreendo a tua preocupação. | Não vais perder. Vais jogar. | O clube não pode decidir pela seleção. | Liga ao selecionador e diz que estás ocupado.
+Mister, eu era titular na época passada. O que mudou? | A concorrência aumentou. | Vais voltar a ser titular. | Mudou a tua atitude. | Mudou o calendário.
+Mister, as estatísticas dizem que sou dos melhores por minuto jogado. | Vi os números. Bom trabalho. | Então vais ter mais minutos. | Estatística não é jogo. | Então joga menos minutos, para manteres a média.
+Mister, sinto que estou a ser castigado. | Não estás. É uma questão tática. | Vou mostrar-te que não estás. | Se te sentes castigado, pergunta-te porquê. | Castigo é o jantar de grupo.
+Mister, quero jogar mais em casa, perto dos adeptos. | Os adeptos gostam de ti. Vou pensar. | Vais jogar no próximo jogo em casa. | Jogas onde eu precisar. | Os adeptos também querem jogar.
+Mister, só jogo quando estamos a perder. Porquê? | És a nossa arma para mudar jogos. | Vais jogar também quando estamos a ganhar. | Porque é aí que és útil. | Porque dás azar quando estamos a ganhar.
+Mister, posso fazer um teste para provar que mereço jogar? | Os treinos são o teste. | Sim. Se passares, jogas. | Não há testes. Há trabalho diário. | Teste de matemática?
+Mister, não joguei nada na taça. Era a minha oportunidade. | Era, e vai haver outras. | Na próxima eliminatória jogas. | A taça é para ganhar, não para dar minutos. | A taça estava muito pesada.
+Mister, os adeptos perguntam por mim. | É sinal de que gostam de ti. | Vou dar-lhes o que querem. | Os adeptos não fazem convocatórias. | Diz-lhes que estou a guardar-te para o final.

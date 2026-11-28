@@ -1,0 +1,26 @@
+# O jovem {jog} fala com o treinador · 1 compreender · 2 prometer · 3 firme · 4 adiar/humor
+Mister, sou jovem mas acho que estou pronto para jogar na equipa principal. | Estás perto. Continua. | Vais estrear-te em breve. | Ainda não estás pronto. | Primeiro aprende a apertar os patins.
+Mister, os meus colegas da formação já jogam noutros clubes. E eu? | Cada um tem o seu tempo. | O teu tempo é agora. Vais jogar. | Se queres ir, posso emprestar-te. | Eles também têm saudades tuas.
+Mister, quero estudar e jogar. É possível? | É, e acho ótimo. | Vou organizar-te o horário. | O hóquei tem de ser prioridade. | É, se dormires menos.
+Mister, posso treinar sempre com a equipa A? | Vais treinar mais vezes connosco. | Sim, a partir de hoje. | Primeiro mostra na formação. | Podes, mas carregas as bolas.
+Mister, os veteranos gozam comigo. | Vou falar com eles. | Vou proteger-te. | Faz parte do crescimento. | Goza com eles também.
+Mister, tenho medo de falhar quando entrar. | É normal. Todos tivemos. | Vou entrar contigo nos jogos fáceis primeiro. | O medo tira-se a jogar. | Eu também tinha, e ainda tenho.
+Mister, quero ser como o {jog2}. Como faço? | Trabalha todos os dias como ele. | Vais treinar ao lado dele. | Sê tu próprio. | Começa pelo penteado.
+Mister, os meus pais querem que eu vá para outro clube. | Vamos falar com eles. | Vou mostrar-lhes que o teu futuro é aqui. | A decisão é tua e do clube. | Convida-os para jantar.
+Mister, posso ir à seleção jovem em vez do jogo? | A seleção é importante. Vai. | Claro, é uma honra. | Primeiro o clube. | Vai e traz uma medalha.
+Mister, quero um contrato profissional. | Vamos falar com a direção. | Vou pedir já o teu primeiro contrato. | Ainda é cedo. | Primeiro assina autógrafos.
+Mister, acho que treino bem e ninguém vê. | Eu vejo. Continua. | Vais ter uma oportunidade este mês. | Treina ainda melhor. | Treina com uma camisola fluorescente.
+Mister, quero ir por empréstimo para jogar. | É uma boa opção para crescer. | Fica, vais ter minutos aqui. | Ficas e lutas pelo lugar. | Empréstimo é como as bibliotecas.
+Mister, não sei se consigo aguentar o ritmo da equipa principal. | Vais aguentar. Damos-te tempo. | Vou proteger-te nas cargas. | Tens de aguentar. É a profissão. | Ninguém aguenta o meu ritmo.
+Mister, os meus amigos saem à noite e eu não. É justo? | Estás a fazer o sacrifício certo. | Vais ser recompensado. | É o preço de ser profissional. | Os teus amigos não jogam hóquei.
+Mister, quero aprender com os veteranos. | Ótimo. Vou juntar-te a eles. | Vais ter um padrinho no grupo. | Aprende calado e com atenção. | Aprende a ganhar às cartas.
+Mister, um clube grande quer-me na formação. | É um sinal de talento. Vamos falar. | Aqui vais ter mais oportunidades. | Tens contrato com a formação daqui. | Diz-lhes que já tens clube.
+Mister, quero estrear-me num jogo em casa. | Seria especial. Vou pensar. | Vais estrear-te no próximo jogo em casa. | Estreias-te quando eu decidir. | Leva a família.
+Mister, o meu treinador da formação diz que estou pronto. | Ele conhece-te bem. Vou ver. | Se ele diz, eu confio. | Quem decide sou eu. | Ele diz isso de todos.
+Mister, estou nervoso por treinar com os mais velhos. | É normal. Vais habituar-te. | Ponho-te com os mais calmos. | Nervos tiram-se a trabalhar. | Eles também estão nervosos contigo.
+Mister, quero fazer ginásio como os mais velhos. | Só com acompanhamento. | Faço-te um plano adequado. | Ainda estás a crescer. Calma. | Começa pelas flexões.
+Mister, posso ir com a equipa nas viagens? | Vais às próximas. | Sim, a partir de agora. | Só se fores convocado. | Se couberes no autocarro.
+Mister, sinto que estou a ser esquecido. | Não estás. Acompanho-te. | Vou dar-te minutos já. | Ninguém se esquece de quem trabalha. | Esquecido como um guarda-chuva?
+Mister, o que tenho de melhorar para jogar? | A tomada de decisão. | Pouco. Vais jogar em breve. | Muita coisa. Começa pela atitude. | A pontaria e o horário.
+Mister, posso jogar na equipa B e treinar na A? | É uma boa solução. | Combinado. | Fica onde estás. | Podes, se não te perderes.
+Mister, quero ser titular antes dos 20 anos. | É um bom objetivo. | Vou ajudar-te a chegar lá. | Não ponhas prazos. Trabalha. | E eu quero ter cabelo aos 50.

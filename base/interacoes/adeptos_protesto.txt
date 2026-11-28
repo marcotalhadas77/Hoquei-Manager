@@ -1,0 +1,36 @@
+# Adeptos descontentes · 1 humilde/agradecer · 2 prometer · 3 confrontar · 4 ignorar/humor
+A claque esperou a equipa à saída do pavilhão e exige explicações. O que fazes? | Vou falar com eles e peço desculpa. | Prometo-lhes uma reação já no próximo jogo. | Digo-lhes que as críticas se fazem com respeito. | Saio pela porta das traseiras.
+Os adeptos penduraram uma faixa a pedir a tua saída. | Compreendo o descontentamento. Vamos trabalhar. | Vou fazê-los mudar a faixa com vitórias. | Faixas não me tiram daqui. | Pelo menos escreveram o meu nome bem.
+Um grupo de sócios pede uma reunião contigo. | Aceito e ouço o que têm a dizer. | Aceito e apresento o plano para a época. | Os sócios devem falar com a direção. | Aceito, mas trago os bolos.
+Os adeptos assobiaram o {jog} durante o jogo. | Peço apoio ao jogador. Está a dar tudo. | Prometo que ele vai responder em pista. | Quem assobia um jogador nosso não ajuda o clube. | Talvez estivessem a assobiar uma música.
+A claque anunciou que não apoia a equipa no próximo jogo. | Respeito, mas peço que voltem. | Vou dar-lhes razões para voltarem a cantar. | Quem não apoia nos maus momentos não é adepto. | Vai ser um jogo mais silencioso, como no ténis.
+Os adeptos criticam as tuas escolhas nas redes sociais. | Leio as críticas com humildade. | Vou mostrar que as escolhas estão certas. | Nas redes todos são treinadores. | Não sei a palavra-passe da minha conta.
+Um adepto insultou-te no fim do jogo. | Não respondo. Compreendo a frustração. | Vou dar-lhe uma alegria no próximo jogo. | Peço à segurança que o identifique. | Mando-lhe um beijinho.
+Os adeptos pedem a contratação de um reforço. | Compreendo. Estamos atentos ao mercado. | Vou pedir à direção esse reforço. | O plantel é decidido por quem trabalha cá dentro. | Um reforço de bifanas no bar?
+A claque tentou entrar no treino para falar com os jogadores. | Aceito uma conversa organizada. | Deixo o capitão falar com eles. | Os treinos são à porta fechada. | Convido-os a fazer o aquecimento.
+Os sócios exigem que os jovens joguem mais. | Vamos lançar os que estão preparados. | Os jovens vão ter mais minutos. | Os sócios não fazem a convocatória. | Os jovens também estão a ouvir.
+O grupo organizado de adeptos critica a falta de garra. | Têm razão em parte. Vamos melhorar. | Prometo garra em todos os jogos. | Garra não falta. Falta sorte. | Garra tem o gato do pavilhão.
+Os adeptos acham que és demasiado defensivo. | Ouço e vou equilibrar. | Vou atacar mais no próximo jogo. | Defender bem também é jogar bem. | Defensivo só no trânsito.
+Adeptos telefonam para a rádio local a pedir a tua demissão. | Respeito todas as opiniões. | Vou ganhar o direito de continuar. | A rádio não me contrata nem me despede. | Liguei também, mas para pedir uma música.
+A claque lançou objetos para a pista. | Peço calma a todos. | Peço que o apoio seja apenas vocal. | Condeno. Isso prejudica o clube. | Pelo menos não eram bolas.
+Os sócios queixam-se do preço dos bilhetes. | Vou falar com a direção sobre isso. | Vou pedir preços especiais para os sócios. | Isso é assunto da direção. | Também acho caro, e eu entro de borla.
+Os adeptos pedem mais entrega aos jogadores. | Vou passar a mensagem ao grupo. | Garanto mais entrega. | Os jogadores entregam-se sempre. | Entrega como as pizas?
+Os adeptos criticam a saída do {jog}. | Compreendo o carinho pelo jogador. | Vamos encontrar um substituto à altura. | Foi uma decisão técnica. | Ele também tem saudades.
+Os adeptos dizem que o clube perdeu a alma. | Vamos recuperar a ligação. | A alma volta com vitórias. | A alma está cá dentro, eles não a veem. | Está no armário, com os troféus.
+Um grupo de adeptos fez um cântico contra a direção. | Peço união a todos. | Prometo dar razões para cantarem a favor. | Isso não ajuda ninguém. | O ritmo até era bom.
+Os adeptos querem saber porque se perde tanto fora. | Estamos a trabalhar nisso. | No próximo jogo fora vamos ganhar. | Fora jogamos contra tudo e todos. | Fora o ar é diferente.
+Uma petição de sócios pede um treinador novo. | Respeito, e vou trabalhar para mudar opiniões. | Vou ganhar a confiança deles. | Petições não mudam treinadores. | Assino a petição para um treinador adjunto.
+Os adeptos dizem que a equipa não joga bonito. | Ouço e vamos melhorar o espetáculo. | Vamos dar espetáculo a partir de agora. | Bonito é ganhar. | Bonito é o pôr do sol.
+Os adeptos pedem que o {jog} seja titular. | Ele está a trabalhar para isso. | Vai ser titular no próximo jogo. | O cinco inicial é escolhido por mim. | O {jog} também pede isso.
+A claque não aceita a derrota com o rival. | Compreendo. Foi doloroso para todos. | Vamos vingar na segunda volta. | Perde-se e ganha-se. Faz parte. | Também não aceito, mas aconteceu.
+Os adeptos acusam os jogadores de falta de compromisso. | Vou transmitir a preocupação. | Vão ver um grupo comprometido. | Os meus jogadores são comprometidos. | Compromisso só no anel de noivado.
+Os adeptos queixam-se de que a equipa não os cumprimenta no fim. | Têm razão. Vamos mudar isso. | A partir de agora vamos sempre agradecer. | Depois de uma derrota não há clima. | Vamos acenar como na realeza.
+Um líder da claque pede uma conversa privada. | Aceito, com respeito. | Aceito e mostro o nosso projeto. | Falo com todos ou com ninguém. | Aceito, num café neutro.
+Os adeptos deixaram de vir ao pavilhão. | Vamos fazer tudo para os trazer de volta. | Vamos encher o pavilhão com bons resultados. | Quem gosta do clube, vem sempre. | Há mais lugares para sentar.
+Os sócios criticam a política de contratações. | Ouço as críticas e analiso. | As próximas contratações vão convencer. | As contratações são feitas com critério. | Também criticaria, se não soubesse os preços.
+Os adeptos dizem que és arrogante nas conferências. | Talvez tenham razão. Vou rever o tom. | Confiança não é arrogância, e vou prová-lo. | Não mudo a minha forma de ser. | Arrogante, eu? Só no espelho.
+Um grupo de adeptos ofereceu-se para pagar um reforço. | Agradeço muito o gesto. | Que bonito. Vamos honrar esse apoio. | Não é papel dos adeptos. | Aceito, se pagarem também o café.
+A claque protestou contra o horário dos jogos. | Concordo que é difícil para eles. | Vou falar com a federação. | O horário não é decidido pelo clube. | Também prefiro jogar à tarde.
+Os adeptos dizem que o {clube} já não mete medo a ninguém. | Vamos recuperar esse respeito. | Vão voltar a ter medo de nós. | Medo não ganha jogos. | Mete medo ao meu dentista.
+Os adeptos pedem que expliques a tática nas redes do clube. | Posso fazer um vídeo simples. | Faço uma sessão especial para os sócios. | A tática é para os jogadores. | Explico com um desenho infantil.
+Os sócios querem que a equipa use o equipamento antigo. | É uma ideia bonita. Vou levar à direção. | Vamos usá-lo num jogo especial. | O equipamento não ganha jogos. | Só se couber em todos.

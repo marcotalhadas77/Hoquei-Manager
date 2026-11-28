@@ -1,0 +1,21 @@
+# O jogador {jog} fala da posição e do papel tático · 1 compreender · 2 ceder · 3 firme · 4 adiar/humor
+Mister, sinto que estou a jogar fora da minha posição. | Explico-te a ideia. Ajuda a equipa. | Vou voltar a pôr-te na tua posição. | Jogas onde a equipa precisar. | Fora de posição está o meu carro.
+Mister, quero ter mais liberdade para atacar. | Vamos ver quando faz sentido. | Tens mais liberdade a partir de agora. | O sistema não permite. | Liberdade é ir à praia.
+Mister, não percebo o meu papel no sistema. | Explico-te já com o quadro. | Vou simplificar o teu papel. | Presta mais atenção nas reuniões. | Eu também às vezes não percebo.
+Mister, prefiro jogar na esquerda. | Vou experimentar. | Passas para a esquerda. | Jogas onde é melhor para a equipa. | A esquerda tem melhor vista.
+Mister, quero defender menos e marcar mais. | Ajusto um pouco a tua função. | Ficas mais à frente. | Defender é obrigação de todos. | Marcar mais é com a pontaria.
+Mister, sou melhor como médio do que como avançado. | Vamos testar no treino. | Passas para médio. | Discordo. És avançado. | És melhor a comer bolachas.
+Mister, quero marcar o melhor jogador adversário. | Boa atitude. Vou considerar. | Vais marcar o melhor do {adv}. | Essa função tem outro dono. | Marca-o com um marcador.
+Mister, quero jogar a pivô. | Vamos experimentar. | Começas já no próximo treino. | Não tens perfil para pivô. | Pivô de cozinha?
+Mister, quero rodar menos e jogar mais tempo seguido. | Percebo. Vou ver. | Vais ficar mais tempo em pista. | A rotação é para todos. | Rodar é bom, como os pneus.
+Mister, o sistema não favorece o meu jogo. | Vou adaptar algumas coisas. | Mudo o sistema para te aproveitar. | Adapta-te ao sistema. | Também não favorece o meu.
+Mister, quero ser o responsável pelos livres diretos. | Vamos ver as estatísticas. | És o primeiro a marcar. | Quem marca está decidido. | Treina primeiro contra o cão.
+Mister, preferia jogar na primeira linha de pressão. | Pode fazer sentido. | Passas para a pressão alta. | Ficas onde estás. | Pressão só na panela.
+Mister, quero jogar mais junto ao {jog2}. | Vamos testar juntos. | Ponho-vos na mesma linha. | As linhas não são por amizade. | Querem casar também?
+Mister, não me sinto confortável a jogar a três defesas. | Vou ajustar. | Mudo para dois defesas. | Tens de te sentir confortável. | Confortável é o sofá.
+Mister, quero mais responsabilidade nas transições. | Mostra-me nos treinos. | Tens essa responsabilidade. | Primeiro cumpre o que tens. | Transições são as das rotundas.
+Mister, sou mais útil no início dos jogos. | Interessante. Vou ver os dados. | Vais começar os jogos. | Útil é quem está sempre bem. | No início do jogo estou com mais fome.
+Mister, quero jogar mais recuado para ver o jogo. | Pode ser bom. | Ficas mais recuado. | Preciso de ti à frente. | Vês melhor da bancada.
+Mister, acho que devíamos jogar com outro sistema. | Explica-me a tua ideia. | Vamos experimentar a tua ideia. | O sistema é meu. | Com um sistema solar?
+Mister, quero ser o jogador que entra para mudar o jogo. | É um papel importante. | Ficas com esse papel. | Quero-te desde o início. | Entra e muda o placard.
+Mister, não gosto de marcar à zona. | Explico-te as vantagens. | Vais marcar individualmente. | Marcas como a equipa marca. | Ninguém gosta, mas faz-se.

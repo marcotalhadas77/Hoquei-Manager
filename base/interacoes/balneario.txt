@@ -1,0 +1,154 @@
+# Acontecimentos no balneário ({jog} e {jog2} são jogadores do plantel)
+# 1 conversar/mediar · 2 apoiar/dar razão · 3 castigar/multar · 4 deixar passar/humor
+{jog} e {jog2} discutiram no treino por causa de uma falta. O que fazes? | Chamo os dois e resolvemos a conversar. | Dou razão ao {jog}. A falta foi exagerada. | Multo os dois. No treino não há guerras. | Deixo passar. É sinal de que querem ganhar.
+{jog} chegou 20 minutos atrasado ao treino. | Pergunto-lhe o que aconteceu. | Aceito a desculpa dele. Não volta a acontecer. | Multa, como está no regulamento. | Deixo passar, mas paga os croissants.
+{jog} publicou nas redes sociais uma crítica ao treino. | Falo com ele em privado. | Explico-lhe que o grupo precisa dele unido. | Multa e retiro-o do próximo jogo. | Ignoro. As redes sociais não decidem nada.
+O grupo dos veteranos queixa-se de que {jog2} não respeita as regras do balneário. | Reúno-me com os veteranos e com o {jog2}. | Dou razão aos veteranos. As regras são para todos. | Castigo o {jog2} para dar o exemplo. | Digo-lhes que resolvam entre eles.
+{jog} recusou fazer o exercício de recuperação. | Pergunto-lhe porquê. | Deixo-o fazer outro trabalho. | Mando-o para casa. | Faço eu o exercício, para dar o exemplo.
+{jog} e {jog2} foram vistos numa discoteca na véspera do jogo. | Converso com eles sobre profissionalismo. | Confio que estavam só a jantar. | Multa pesada aos dois. | Pergunto se a música era boa.
+{jog} anda a gozar com o sotaque de {jog2}. | Explico ao {jog} que o balneário é de todos. | Peço ao {jog2} que não leve a mal. | Multo o {jog}. Respeito acima de tudo. | Deixo passar. São brincadeiras de balneário.
+O capitão pede-te que dês uma folga extra à equipa. | Ouço as razões e decido com calma. | Aceito. O grupo merece. | Recuso. Folga ganha-se com vitórias. | Dou folga, mas só a mim.
+{jog} queixa-se de que {jog2} nunca lhe passa a bola. | Falo com os dois juntos. | Dou razão ao {jog}. O {jog2} tem de jogar mais coletivo. | Digo ao {jog} que se queixe menos e trabalhe mais. | Proponho um jogo de passes a pares.
+Desapareceram as chuteiras novas de {jog} do balneário. | Converso com o grupo para perceber o que se passou. | Compro umas novas ao {jog}. | Ninguém sai do balneário até aparecerem. | Devem ter ido passear sozinhas.
+{jog} pede para treinar à parte depois de uma derrota pesada. | Pergunto-lhe se precisa de ajuda. | Deixo-o treinar sozinho um dia. | Recuso. Perde-se em grupo e treina-se em grupo. | Digo que sim, mas leva o cone.
+Os mais novos sentem-se postos de parte pelos veteranos. | Organizo um jantar de grupo. | Dou mais responsabilidades aos jovens. | Digo aos veteranos que isso tem de acabar já. | Digo aos jovens que é assim em todo o lado.
+{jog} partiu o stick contra a parede depois de ser substituído. | Converso com ele quando estiver calmo. | Compreendo a frustração. Não volta a acontecer. | Paga o stick e a parede. | Pergunto se o stick tinha seguro.
+{jog} e {jog2} querem os dois marcar os livres diretos. | Defino uma ordem e explico aos dois. | Dou prioridade ao {jog}. | Nenhum marca no próximo jogo. | Decidimos à moeda ao ar.
+O roupeiro diz que {jog} trata mal os funcionários do clube. | Falo com o {jog} sobre respeito. | Ouço o {jog} primeiro. Pode ter sido mal-entendido. | Multa e pedido de desculpas público. | Peço ao roupeiro que lhe esconda as meias.
+{jog} tem chegado ao treino sem dormir por causa do bebé recém-nascido. | Ajusto-lhe a carga de treino. | Dou-lhe uns dias de folga. | Explico que tem de conciliar. É profissional. | Ofereço-lhe um café duplo e um peluche.
+{jog} recusou dar uma entrevista ao canal do clube. | Pergunto-lhe porquê. | Respeito a decisão dele. | Obrigo-o a dar a entrevista. | Dou eu a entrevista no lugar dele.
+Há um grupo de WhatsApp sem o treinador onde se criticam as tuas decisões. | Converso com o capitão sobre o assunto. | Finjo que não sei e reforço a confiança. | Exijo que o grupo acabe. | Peço para entrar no grupo.
+{jog} faz piadas sobre a forma física de {jog2}. | Falo com os dois. | Defendo o {jog2}. | Multo o {jog}. | Ponho os dois a fazer abdominais juntos.
+{jog} acha que o treino tático é demasiado longo. | Ouço a opinião e explico o objetivo. | Encurto o treino tático. | O treino dura o que eu decidir. | Digo que pode trazer uma almofada.
+{jog} pede para usar o número de {jog2}, que acabou de sair. | Explico as regras da numeração. | Aceito o pedido. | Recuso. Não é altura para isso. | Digo que vai ter de comprar o número em leilão.
+Os jogadores querem música no balneário antes dos jogos. | Aceito, com regras. | Aceito, eles escolhem a música. | Recuso. Antes do jogo é silêncio. | Aceito, mas escolho eu: fado.
+{jog} desmaiou ligeiramente no treino de pré-temporada. | Encaminho-o para o departamento médico e falo com ele. | Dou-lhe uma semana de descanso. | Exijo que cumpra o plano alimentar. | Arranjo-lhe uma sanduíche.
+{jog} empurrou {jog2} depois de um lance no treino. | Separo-os e converso com os dois. | Ouço o {jog}, porque foi provocado. | Castigo o {jog} com um jogo de bancada. | Ponho os dois a jogar na mesma equipa.
+O capitão diz que o grupo está cansado das tuas críticas públicas. | Agradeço a franqueza e mudo o tom. | Prometo mais elogios em público. | Critico quem merece, onde quiser. | Digo que também estou cansado de mim.
+{jog} quer trazer o personal trainer para o pavilhão. | Converso com o preparador físico. | Aceito. Se ajuda, ótimo. | Recuso. Aqui manda a equipa técnica. | Aceito se ele também treinar o treinador.
+{jog} recusou cumprimentar {jog2} no início do treino. | Converso com os dois. | Pergunto ao {jog} o que se passa. | Multo o {jog} por falta de respeito. | Ponho-os a dar abraços durante cinco minutos.
+Um jogador jovem foi apanhado a fumar no parque do pavilhão. | Converso sobre saúde e carreira. | Dou-lhe uma segunda oportunidade. | Suspendo-o uma semana. | Pergunto se tem lume.
+{jog} diz que o balneário está dividido entre portugueses e estrangeiros. | Organizo atividades de integração. | Agradeço o alerta e falo com todos. | Quem dividir o grupo sai do grupo. | Proponho aulas de línguas para todos.
+{jog} esqueceu-se do equipamento no dia do jogo. | Peço ao roupeiro para resolver. | Desculpo. Acontece. | Fica no banco. | Joga com o meu fato de treino.
+{jog} anda a dar entrevistas a falar do futuro noutro clube. | Converso com ele sobre o compromisso. | Digo-lhe que é peça importante. | Afasto-o do plantel até mudar de discurso. | Pergunto qual é o clube e se pagam melhor.
+{jog} e {jog2} apostaram quem marca mais golos no próximo jogo. | Explico que o coletivo vem primeiro. | Acho piada e deixo. | Proíbo apostas no balneário. | Aposto também.
+Os jogadores pedem para mudar a hora do treino para mais tarde. | Ouço e procuro um meio-termo. | Aceito. Querem treinar mais descansados. | Recuso. O treino é às nove. | Mudo para as cinco da manhã.
+{jog} foi visto a comer fast-food duas horas antes do jogo. | Converso sobre nutrição. | Deixo passar desta vez. | Fica fora da convocatória. | Pergunto se trouxe para todos.
+{jog} pede para sair mais cedo do estágio para ir a um casamento. | Analiso com calma. | Aceito. É um momento de família. | Recuso. O estágio é obrigatório. | Aceito se me trouxer bolo.
+{jog} está a ser alvo de piadas por falhar penáltis. | Peço ao grupo para parar. | Dou-lhe confiança e mantenho-o como marcador. | Castigo quem goza. | Digo-lhe que eu também falhava.
+{jog2} pede para não ficar no mesmo quarto de {jog} nos estágios. | Pergunto aos dois o que se passa. | Mudo os quartos. | Ficam juntos. Têm de se entender. | Ponho-os num quarto com o roupeiro.
+{jog} reclama que o banco de suplentes nunca o vê. | Explico os critérios. | Prometo-lhe mais atenção. | Digo-lhe que tem de fazer mais barulho nos treinos. | Mudo a cadeira dele para a frente.
+O capitão queixa-se de que alguns jogadores não respeitam o horário. | Falo com o grupo todo. | Dou mais poder ao capitão para controlar. | Aplico multas a partir de hoje. | Compro um relógio gigante para o balneário.
+{jog} anda a usar o telemóvel durante as palestras. | Peço-lhe que guarde o telemóvel. | Deixo passar uma vez. | Retiro o telemóvel até ao fim da época. | Pergunto-lhe o resultado do jogo de futebol.
+{jog} pede para ser dispensado do treino por dores nas costas. | Peço avaliação médica. | Dou-lhe folga. | Treina na mesma. As dores passam. | Ofereço-lhe uma almofada lombar.
+{jog} e {jog2} tiveram uma discussão por causa de uma namorada. | Peço que deixem os assuntos pessoais fora do pavilhão. | Converso com o {jog}, que parece mais afetado. | Multo os dois se trouxerem isso para o treino. | Não me meto em telenovelas.
+{jog} mostrou desagrado por ter perdido a braçadeira de capitão. | Explico a minha decisão. | Prometo que pode voltar a ser capitão. | A decisão está tomada. Ponto final. | Ofereço-lhe uma braçadeira de lembrança.
+{jog} quer que o pai assista aos treinos. | Aceito, ocasionalmente. | Aceito sempre que quiser. | Recuso. Os treinos são à porta fechada. | Aceito, mas o pai também treina.
+{jog} tem um ritual estranho antes dos jogos que incomoda os colegas. | Converso com ele para adaptar. | Defendo-o. Cada um tem as suas superstições. | Proíbo o ritual. | Junto-me ao ritual.
+Os jogadores querem organizar um jantar de grupo sem a equipa técnica. | Acho ótimo. | Pago eu a conta. | Só depois do próximo jogo. | Aceito se me trouxerem a sobremesa.
+{jog} recusou entrar em jogo nos últimos minutos. | Converso com ele no dia seguinte. | Aceito. Talvez estivesse lesionado. | Fica fora dos próximos jogos. | Entro eu.
+{jog2} acusa {jog} de não se esforçar nos treinos. | Falo com os dois. | Dou razão ao {jog2}. | Ponho o {jog} a treinar com mais carga. | Proponho uma corrida entre os dois.
+{jog} pede para não jogar contra o antigo clube. | Respeito e converso sobre isso. | Aceito. Fica no banco. | Joga. É profissional. | Ofereço-lhe uma máscara.
+{jog} quer mudar a alimentação do grupo para vegetariana. | Converso com o nutricionista. | Introduzo opções vegetarianas. | Recuso. A alimentação é decidida pela equipa médica. | Peço um bife.
+{jog} está a ser criticado pelos adeptos nas redes. | Converso com ele e dou-lhe apoio. | Defendo-o publicamente. | Digo-lhe que tem de responder em pista. | Aconselho-o a desligar a internet.
+{jog} tem um conflito com o preparador físico. | Junto os dois para conversar. | Dou razão ao {jog}. | Dou razão ao preparador. Quem manda é a equipa técnica. | Ponho-os os dois a correr.
+{jog} chegou ao treino com cheiro a álcool. | Converso em privado e ofereço ajuda. | Dou-lhe uma segunda oportunidade. | Suspendo-o imediatamente. | Pergunto se a festa foi boa.
+O balneário quer oferecer uma prenda a {jog}, que faz anos. | Junto-me à iniciativa. | Pago metade da prenda. | Depois do treino. Primeiro trabalha-se. | Ofereço-lhe um par de meias.
+{jog} queixa-se do estado dos patins fornecidos pelo clube. | Peço ao roupeiro que verifique. | Compramos patins novos. | Cada um trata do seu material. | Ofereço-lhe uns patins de gelo.
+{jog} tem faltado às sessões de vídeo. | Pergunto o motivo. | Envio-lhe os vídeos para casa. | Multa por cada falta. | Ofereço pipocas nas sessões.
+{jog} e {jog2} combinaram não passar a bola a um colega. | Reúno-me com os três. | Converso primeiro com o {jog}. | Afasto os dois do próximo jogo. | Faço um treino só de passes.
+{jog} pede-te conselhos sobre um negócio fora do hóquei. | Ouço e aconselho com cuidado. | Apoio a ideia. | Digo-lhe que se concentre no hóquei. | Peço-lhe sociedade.
+{jog} chorou no balneário depois de um erro decisivo. | Converso com ele e dou-lhe confiança. | Peço ao capitão que o apoie. | Digo-lhe que tem de ser mais forte. | Dou-lhe um lenço e um chocolate.
+Os jogadores reclamam que os prémios de jogo foram pagos com atraso. | Falo com a direção. | Prometo que pagam esta semana. | Digo que não é assunto do treinador. | Pago com vales de desconto.
+{jog} quer jogar com um capacete de cor diferente da do clube. | Explico as regras do equipamento. | Aceito, se for permitido. | Recuso. O clube tem cores. | Aceito, mas tem de ser cor-de-rosa.
+{jog} pede para ser o primeiro marcador de penáltis. | Analiso as estatísticas e decido. | Aceito. Confio nele. | Recuso. Ainda não mostrou nada. | Fazemos um torneio de penáltis no treino.
+O grupo quer uma semana sem jogos de preparação. | Ouço e ajusto o calendário. | Aceito. Estão cansados. | Os particulares mantêm-se. | Aceito e vou de férias também.
+{jog} tem-se isolado dos colegas no balneário. | Converso com ele para perceber. | Peço a um colega próximo que o acompanhe. | Digo-lhe que tem de fazer parte do grupo. | Ponho-o a contar piadas.
+{jog} reclama que {jog2} tem tratamento especial do treinador. | Explico que todos são tratados por igual. | Dou-lhe mais atenção. | Digo-lhe que o tratamento depende do esforço. | Digo que sim, porque o {jog2} traz bolachas.
+O preparador físico diz que {jog} não cumpre o plano de ginásio. | Converso com o {jog}. | Peço ao preparador que adapte o plano. | Multa por incumprimento. | Mudo o ginásio para a sala de jogos.
+{jog} quer convidar uma televisão para filmar o balneário. | Recuso com explicação. | Aceito parte do treino. | Proibido. O balneário é sagrado. | Aceito, mas tenho de ir ao cabeleireiro.
+{jog} e {jog2} fizeram as pazes depois de uma discussão. Como reages? | Agradeço aos dois a maturidade. | Elogio-os em frente ao grupo. | Lembro-os de que não pode voltar a acontecer. | Ofereço-lhes um jantar a dois.
+Um veterano pede para treinar menos para durar a época. | Ajusto a carga com o preparador. | Aceito. A experiência dele vale muito. | Recuso. Todos treinam igual. | Aceito, mas carrega as bolas.
+{jog} tem atirado bolas à bancada no aquecimento de forma perigosa. | Converso com ele sobre segurança. | Peço-lhe só que tenha cuidado. | Multa. Pode magoar alguém. | Peço que acerte no presidente.
+{jog} recusa partilhar o balneário com um jogador emprestado. | Converso sobre o espírito de grupo. | Arranjo outra solução. | Ou partilha, ou fica de fora. | Ponho o emprestado no meu gabinete.
+O grupo quer que {jog} seja o novo capitão. | Ouço o grupo e penso nisso. | Aceito a vontade do grupo. | O capitão escolho eu. | Faço uma eleição com urnas.
+{jog} foi apanhado a gravar o treino para as redes sociais. | Explico as regras. | Deixo publicar, se não houver táticas. | Apago e multo. | Peço para ficar no vídeo.
+{jog} gritou com o treinador adjunto no treino. | Converso com os dois. | Ouço a versão do {jog}. | Exijo um pedido de desculpas público. | Ponho o adjunto a gritar com ele.
+{jog} pede um dia livre para resolver um problema familiar. | Pergunto se precisa de ajuda. | Dou-lhe o dia sem perguntas. | Só depois do jogo. | Dou-lhe dois dias, para trazer bolo.
+{jog} diz que não confia no guarda-redes da equipa. | Converso com ele sobre confiança no grupo. | Falo com o guarda-redes para reforçar. | Proíbo críticas aos colegas. | Ponho-o a defender um treino inteiro.
+{jog} faltou ao jantar de grupo sem avisar. | Pergunto o que aconteceu. | Desculpo. Foi só um jantar. | Paga o jantar de todos na próxima vez. | Guardo-lhe a sobremesa.
+Os jogadores pedem para trocar a marca dos equipamentos. | Falo com a direção. | Concordo e apoio o pedido. | Isso é assunto da direção. | Proponho fatos de banho.
+{jog} perdeu a confiança depois de um autogolo. | Converso e dou-lhe confiança. | Ponho-o a jogar já no próximo jogo. | Digo que tem de ultrapassar sozinho. | Digo-lhe que até o meu cão já marcou autogolos.
+{jog} recusa-se a jogar a defesa. | Explico a importância da posição. | Ponho-o a jogar onde prefere. | Ou joga onde mando, ou não joga. | Ponho-o a defender o lanche.
+O balneário está a perder o hábito de festejar golos em conjunto. | Converso com o capitão. | Proponho um festejo de equipa. | Exijo união nos festejos. | Ensino-lhes uma dança.
+{jog} anda a comparar o salário com o de {jog2}. | Explico que os salários são privados. | Prometo falar com a direção. | Proíbo conversas sobre salários. | Mostro-lhe o meu recibo.
+{jog} queixa-se de que os treinos são aborrecidos. | Ouço sugestões. | Introduzo jogos e variedade. | Treino é trabalho, não diversão. | Ponho música de circo.
+{jog} desafiou {jog2} para uma luta de braço de ferro e magoou-se. | Converso sobre responsabilidade. | Desvalorizo. Foi um acidente. | Multo os dois. | Pergunto quem ganhou.
+O capitão pede-te que fales mais com o grupo. | Agradeço e passo a fazer reuniões semanais. | Faço uma palestra já hoje. | Falo quando achar necessário. | Passo a mandar mensagens de voz.
+{jog} foi visto a treinar sozinho à noite. | Elogio o empenho. | Ponho-o como exemplo. | Peço-lhe que descanse. O plano é para cumprir. | Pergunto-lhe se tem medo do escuro.
+{jog} apareceu com um penteado que gerou gozo no balneário. | Peço respeito pelas escolhas de cada um. | Defendo o {jog}. | Digo que é melhor não dar nas vistas. | Faço o mesmo penteado.
+{jog} insiste em fazer jogadas individuais no treino. | Converso sobre jogo coletivo. | Deixo. Precisamos de criatividade. | Ponho-o fora do treino. | Faço um torneio de fintas.
+Os jogadores pedem uma folga depois de uma série de vitórias. | Dou meio dia de folga. | Dou dois dias. Merecem. | Nada de folgas. A época é longa. | Dou folga e vou à praia.
+{jog} reclama que a equipa técnica não lhe explica nada. | Marco uma reunião individual. | Peço ao adjunto que o acompanhe. | Digo-lhe que tem de prestar mais atenção. | Desenho-lhe um esquema com bonecos.
+{jog} e {jog2} chegaram ao treino de mãos dadas a gozar com os rumores. | Rio-me e peço foco. | Acho bem. Bom ambiente. | Peço seriedade. | Junto-me a eles.
+{jog} pediu ao presidente uma reunião sem te consultar. | Converso com ele sobre o caminho certo. | Respeito. É direito dele. | Lembro-lhe quem é o treinador. | Peço para ir também.
+{jog} quer ser o responsável pela escolha da música no autocarro. | Aceito. | Aceito e peço uma canção minha. | Recuso. No autocarro há silêncio. | Aceito se tocar música popular.
+Um jovem da formação recusou-se a carregar as bolas como é tradição. | Explico a tradição. | Deixo passar. | Carrega as bolas a semana toda. | Carrego eu e ele leva-me a mala.
+{jog} queixa-se do barulho dos colegas no hotel durante o estágio. | Peço respeito pelo descanso. | Mudo-o de quarto. | Multo os barulhentos. | Ofereço-lhe tampões.
+{jog} está a dar demasiadas entrevistas. | Converso sobre equilíbrio. | Deixo. É bom para a imagem do clube. | Limito as entrevistas. | Peço-lhe que fale de mim.
+{jog} acusa {jog2} de lhe ter escondido o telemóvel. | Converso com os dois. | Peço ao {jog2} para devolver. | Multo o {jog2}. | Ligo para o telemóvel para o encontrar.
+Os jogadores querem fazer um protesto por causa dos salários em atraso. | Falo com a direção. | Apoio o protesto. | Proíbo protestos públicos. | Peço que protestem cantando.
+{jog} quer dar uma palestra motivacional antes do jogo. | Aceito. | Dou-lhe a palavra inteira. | Recuso. Quem fala sou eu. | Aceito, mas tem de rimar.
+{jog} apareceu no treino lesionado de um jogo de futebol com amigos. | Converso sobre responsabilidade. | Desvalorizo. Acontece. | Multa e proíbo jogos fora do clube. | Pergunto se ganhou.
+{jog} deixou de cumprimentar o treinador. | Converso com ele em privado. | Faço o primeiro gesto. | Não convoco quem não respeita. | Cumprimento-o duas vezes.
+Os veteranos pedem mais influência nas decisões do grupo. | Crio um conselho de capitães. | Dou-lhes mais voz. | As decisões são minhas. | Dou-lhes o comando da televisão.
+{jog} reclama do lugar no autocarro. | Converso e resolvo. | Mudo-o de lugar. | Os lugares não se discutem. | Dou-lhe o meu lugar.
+{jog} pediu para ir à seleção do país de origem em vez de jogar. | Analiso o calendário. | Aceito. É uma honra. | Recuso. O clube vem primeiro. | Aceito, se trouxer chocolates.
+{jog} tem respondido mal aos árbitros nos treinos de jogo. | Converso sobre disciplina. | Compreendo a frustração. | Castigo para aprender. | Ponho-o a arbitrar.
+{jog2} pede para deixar de ser colega de quarto de {jog}, que ressona. | Mudo os quartos. | Ofereço tampões ao {jog2}. | Ficam juntos. É só ressonar. | Gravo o ressonar e ponho no balneário.
+Os jogadores mais velhos não querem fazer o teste físico. | Explico a importância. | Dispenso os mais experientes. | Fazem todos. Sem exceção. | Faço o teste com eles.
+{jog} foi à imprensa defender o treinador. | Agradeço em privado. | Elogio-o em público. | Peço-lhe que não fale em meu nome. | Ofereço-lhe um café.
+{jog} quer ter um dia de treino específico para remate. | Aceito e organizo. | Organizo para todos. | Recuso. O plano está feito. | Aceito, mas o guarda-redes sou eu.
+{jog} disse que o treinador não sabe o que faz. | Converso com ele em privado. | Ignoro, deve ter sido o calor do momento. | Fica fora da equipa. | Digo-lhe que às vezes também não sei.
+{jog} e {jog2} querem abrir um restaurante juntos. | Desejo-lhes sorte. | Apoio e prometo ser cliente. | Concentrem-se no hóquei. | Peço desconto vitalício.
+O grupo quer fazer uma homenagem a um antigo colega. | Apoio a ideia. | Organizo com a direção. | Depois do jogo. | Proponho uma homenagem com bolo.
+{jog} pede para ser substituído sempre aos 40 minutos. | Converso sobre a gestão física. | Aceito. Conheço o corpo dele. | Saio quando eu decidir. | Aceito, se correr mais nos outros 40.
+{jog} desafiou-te para um jogo de matraquilhos no balneário. | Aceito com boa disposição. | Aceito e deixo-o ganhar. | Recuso. Há trabalho a fazer. | Aceito e jogo a sério.
+{jog} trouxe o cão para o pavilhão. | Peço que não volte a acontecer. | Deixo. O cão anima o grupo. | Proíbo animais no pavilhão. | Ponho o cão como mascote.
+{jog} acha que deveria jogar mais minutos do que {jog2}. | Explico os critérios. | Dou-lhe razão e mais minutos. | Digo-lhe que conquiste no treino. | Proponho uma corrida para decidir.
+O grupo está a perder concentração com as provas de seleção. | Converso com todos. | Dou-lhes alguma liberdade. | Exijo foco total no clube. | Ponho a bandeira do clube em todas as paredes.
+{jog} recusou dar autógrafos a crianças no fim do treino. | Converso sobre a responsabilidade. | Talvez estivesse cansado. | Multa e obrigação de ir à escola do clube. | Dou eu os autógrafos.
+{jog} quer mudar de posição em pista. | Analiso nos treinos. | Aceito experimentar. | Fica onde está. | Ponho-o na baliza.
+{jog} gosta de chegar duas horas antes do treino e exige o balneário arrumado. | Elogio o profissionalismo. | Peço aos outros que colaborem. | Cada um arruma as suas coisas. | Ponho-o a arrumar tudo.
+Os jogadores dizem que a comida do estágio é má. | Falo com o hotel. | Mudamos de hotel no próximo estágio. | Comem o que há. | Cozinho eu.
+{jog} não quer jogar com {jog2} na mesma linha. | Converso com os dois. | Separo-os nas linhas. | Jogam juntos. Ponto final. | Ponho-os a dar as mãos no aquecimento.
+O capitão fez uma reunião sem o treinador. | Pergunto o que se passou. | Confio no capitão. | Exijo saber tudo. | Peço a ata.
+{jog} não tem dormido por causa de ansiedade. | Converso e encaminho para o psicólogo. | Dou-lhe uns dias de pausa. | Digo que tem de ser forte. | Ofereço-lhe chá de tília.
+{jog} e {jog2} estão a treinar juntos fora do clube. | Elogio a iniciativa. | Apoio, com supervisão. | Proíbo treinos fora do plano. | Peço para ir também.
+{jog} pede para ser convocado depois de recuperar de lesão. | Ouço o médico primeiro. | Convoco-o. Merece. | Só volta quando eu achar. | Convoco-o para a bancada.
+{jog} riu-se durante a palestra após uma derrota. | Converso com ele depois. | Talvez estivesse nervoso. | Mando-o sair da sala. | Pergunto qual foi a piada.
+{jog} sente que não tem o respeito dos mais novos. | Converso com os jovens. | Dou-lhe mais responsabilidades. | Ganha-se respeito com o exemplo. | Ofereço-lhe um bigode postiço.
+Os jogadores querem uma sala de jogos no pavilhão. | Peço à direção. | Apoio a ideia. | Recuso. Distração a mais. | Monto uma mesa de pingue-pongue.
+{jog} está a ser assediado por empresários no fim dos treinos. | Converso e protejo o jogador. | Falo com a direção para controlar. | Proíbo empresários no pavilhão. | Peço o cartão de um deles.
+{jog} não aceita críticas dos colegas. | Converso sobre o espírito de grupo. | Peço aos colegas mais tato. | Digo-lhe que tem de aceitar. | Ponho-o a ouvir críticas ao espelho.
+{jog} e {jog2} querem ser os dois o melhor marcador. A rivalidade ajuda? | Converso sobre equilíbrio. | Deixo a rivalidade saudável. | Corto a rivalidade antes que estrague. | Ofereço um troféu de plástico.
+{jog} pede um plano de treino individual de força. | Aceito e falo com o preparador. | Organizo logo. | Recuso. O plano é de grupo. | Dou-lhe halteres para casa.
+O grupo acha que o treinador adjunto é demasiado duro. | Converso com o adjunto. | Peço ao adjunto mais calma. | Defendo o adjunto. | Ponho o adjunto a cantar.
+{jog} usa linguagem ofensiva com os árbitros no treino. | Converso com ele. | Desvalorizo. É emoção. | Castigo. | Ofereço-lhe um dicionário.
+{jog} quer jogar com o número 1, que é dos guarda-redes. | Explico a regra. | Procuro outro número de que goste. | Recuso. | Ponho-o na baliza.
+Um jogador estrangeiro tem dificuldades em entender as instruções. | Arranjo aulas de português. | Peço a um colega que traduza. | Exijo que aprenda depressa. | Faço as palestras com mímica.
+{jog} recusou participar numa ação social do clube. | Converso sobre o papel social. | Aceito a recusa desta vez. | Multa. É obrigação contratual. | Vou eu no lugar dele.
+{jog} diz que vai pedir a rescisão se não jogar mais. | Converso sobre o futuro dele. | Prometo-lhe mais minutos. | Que peça. A porta está aberta. | Pergunto se já tem caneta.
+{jog} e {jog2} esqueceram-se do horário do autocarro. | Converso sobre responsabilidade. | Mando um táxi buscá-los. | Ficam fora do jogo. | Mando-os ir de patins.
+O grupo quer ver os jogos da seleção juntos no balneário. | Aceito com gosto. | Organizo com petiscos. | Só se não houver treino no dia seguinte. | Aceito, se não gritarem.
+{jog} desafiou {jog2} para um duelo de livres diretos com dinheiro. | Proíbo apostas a dinheiro. | Deixo, se for por um café. | Multo os dois. | Aposto no {jog2}.
+{jog} quer mudar de massagista. | Ouço e falo com o departamento médico. | Aceito. | Não. O massagista é o do clube. | Massajo-o eu.
+{jog} acredita que há um colega a passar informações à imprensa. | Converso com o grupo. | Agradeço e investigo. | Ameaço multar quem falar. | Planto uma notícia falsa para ver.
+O grupo pediu-te para jogarem com outra tática. | Ouço e analiso. | Experimento a tática deles. | A tática é minha. | Ponho-os a desenhar no quadro.
+{jog} recusa usar a proteção recomendada pelo médico. | Converso sobre segurança. | Deixo, se ele assume. | Não joga sem proteção. | Ofereço-lhe uma armadura.
+{jog} tem falado mal do clube anterior na imprensa. | Peço-lhe contenção. | Deixo. É opinião dele. | Proíbo declarações sobre outros clubes. | Pergunto o que eles tinham de mau.
+{jog} quer levar a família ao estágio. | Explico as regras. | Aceito um dia de visita. | Recuso. Estágio é trabalho. | Aceito, mas a avó tem de fazer o jantar.
+{jog} anda a desafiar colegas no treino com entradas duras. | Converso sobre limites. | Elogio a intensidade, peço cuidado. | Castigo para evitar lesões. | Ponho-o a treinar com colchões.
+O grupo pede-te que deixes de gritar nos jogos. | Ouço e tento mudar. | Prometo gritar menos. | Grito quando for preciso. | Passo a apitar.
+{jog} pediu para treinar com a equipa B para ganhar ritmo. | Acho boa ideia e organizo. | Aceito. | Recuso. Fica com a equipa principal. | Mando-o com patins novos.
+{jog} usa o telemóvel no autocarro para ver vídeos do adversário. | Elogio a dedicação. | Partilho os vídeos com todos. | Peço que descanse durante a viagem. | Peço para ver também.
