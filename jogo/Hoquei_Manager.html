@@ -7383,7 +7383,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 3.99</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.00</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -14388,6 +14388,20 @@ renderView=(prev=>function(){
     if(cvList().some(v=>!clubCoach(v.team)))p.insertAdjacentHTML('beforeend',cvSection());
   }catch(e){console.error(e);}
 })(renderView);
+
+// ===== V4.00 · Correções do sem clube =====
+// nunca abrir vaga num clube que já tem treinador da IA
+cvOpen=(prev=>function(team,why){const c=clubCoach(team);if(c&&!c.user)return;return prev(team,why);})(cvOpen);
+syncCoachOffers=(prev=>function(){if(unemp()){state.coach.offers=[];return;}return prev();})(syncCoachOffers);
+recordAppointment=(prev=>function(team){
+  const before=state.team,wasUnemp=!!unemp();
+  if(!wasUnemp&&before!==team&&before!=null)cvOpen(before,'saída');
+  state.unemployed=null;
+  prev(team);
+  state.coachVac=(state.coachVac??[]).filter(v=>v.team!==team);
+  state.coachJobOffers=[];
+})(recordAppointment);
+boardDecision=(prev=>function(...a){const d=prev(...a);return unemp()?{...d,renew:true}:d;})(boardDecision);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
