@@ -12,3 +12,7 @@ Palavras trocadas pelo jogo:
 
 Palestras (palestra_*.txt): tom | frase
 Linhas começadas por # são ignoradas. Não pode haver perguntas repetidas.
+
+Desde a versão 3.97 só ficam aqui as perguntas das conferências de imprensa (imprensa_*), das palestras
+(palestra_*) e das reuniões pedidas à direção (direcao_*). Os acontecimentos ao acaso (balneário, adeptos,
+direção, pedidos genéricos de jogadores) foram substituídos por notícias com causa e consequência (patch v397).
