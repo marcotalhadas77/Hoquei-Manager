@@ -1834,6 +1834,10 @@ html,body,button,input,select,textarea,h1,h2,h3,h4,h5,h6,p,span,small,b,strong,e
 .mk-mini{padding:4px 9px;font-size:.78rem;border-radius:8px}
 .mk-acts{display:flex;gap:6px;align-items:center;white-space:nowrap}
 .mk-star{color:var(--muted)}.mk-star.on{color:#ffd56e;border-color:#ffd56e}
+
+/* ===== V3.95 ===== */
+.mk-tag{font-size:.66rem;padding:1px 7px;margin-left:4px;vertical-align:middle}
+.fin-page .mk-budget{margin:0}
 </style>
 </head>
 <body><main>
@@ -6435,7 +6439,7 @@ function plantel(){
   const linked=linkedSquadsPanel();
   return callupPanel()+transferProposal()+playerHistory()+reserveOverview()+
     (hasPatients?medicalPanel():'')+'<section class="panel squad-panel" id="squad-list"><div class="bar"><h2>Plantel</h2></div><p><small>A seta junto ao nível indica a evolução da última época.</small></p><div class="scroll"><table class="squad-table"><thead><tr><th>Jogador</th><th>Prep. física</th><th>Nacionalidade</th><th>Posição</th><th>Idade</th><th>Nível</th><th>Atributos</th><th>Jogos jogados</th><th>Golos</th><th>Assistências</th><th>Minutos</th><th>Contrato</th><th>Venda</th></tr></thead><tbody>'+
-  squad().map(p=>'<tr>'+playerColumns(p,true)+'<td>'+(p.gamesPlayed??0)+'</td><td>'+p.goals+'</td><td>'+p.assists+'</td><td>'+p.minutes+'</td><td>'+contractLabel(p)+(isTransferable(p)&&p.contractEnd===state.year?' <button data-act="renew" data-id="'+p.id+'">Renovar até ao fim da próxima época</button>':'')+'</td><td><button data-act="sell" data-id="'+p.id+'" '+(!isTransferable(p)||p.lastMove===state.year||!windowOpen()||squad().length<=6||!canRelease(p)?'disabled':'')+'>Propor venda'+'</button></td></tr>').join('')+'</tbody></table></div></section>'+
+  squad().map(p=>'<tr>'+playerColumns(p,true)+'<td>'+(p.gamesPlayed??0)+'</td><td>'+p.goals+'</td><td>'+p.assists+'</td><td>'+p.minutes+'</td><td>'+contractLabel(p)+(isTransferable(p)&&p.contractEnd===state.year?' <button data-act="renew" data-id="'+p.id+'">Renovar até ao fim da próxima época</button>':'')+'</td><td><button data-act="sell" data-id="'+p.id+'" '+(!isTransferable(p)||p.lastMove===state.year||!windowOpen()||squad().length<=6||!canRelease(p)?'disabled':'')+'>Pôr à venda'+'</button></td></tr>').join('')+'</tbody></table></div></section>'+
     (linked?foldPanel('linked-squads','Equipas A e B',linked):'')+
     squadConfidence()+retiredPlayerHistory();
 }
@@ -7348,7 +7352,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 3.94</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 3.95</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -9114,7 +9118,7 @@ function playerCard(p){
     '<div class="pc-contract"><small>Contrato</small><b>'+contractLabel(p)+(p.wage?' · '+p.wage.toLocaleString('pt-PT')+' €/mês':'')+'</b></div>'+(p.bTeams?.some(t=>owningClub(t)===owningClub(p.team))?'<p class="pc-bteam">Inscrito também na '+p.bTeams.filter(t=>owningClub(t)===owningClub(p.team)).map(t=>esc(club(t))).join(', ')+'</p>':'')+attributePanel(p)+
     '<div class="pc-actions">'+(p.real||p.academy?'<button data-act="player-history" data-id="'+p.id+'">Histórico</button>':'')+
       (isTransferable(p)&&p.contractEnd===state.year?'<button data-act="renew" data-id="'+p.id+'">Renovar</button>':'')+
-      '<button data-act="sell" data-id="'+p.id+'"'+(sellable?'':' disabled')+'>Propor venda</button></div></article>';
+      '<button data-act="sell" data-id="'+p.id+'"'+(sellable?'':' disabled')+'>Pôr à venda</button></div></article>';
 }
 function squadCards(){
   const order=['GR','DefesaMedio','Avancado'],names={GR:'Guarda-redes',DefesaMedio:'Defesas e médios',Avancado:'Avançados'};
@@ -9447,7 +9451,7 @@ function playerCard(p){
     (bt.length?'<p class="pc-bteam">Inscrito também na '+bt.map(t=>esc(club(t))).join(', ')+'</p>':'')+
     '<div class="pc-actions"><button data-player="'+p.id+'">Perfil</button><button data-player="'+p.id+'" data-pp-tab="history">Histórico</button>'+
       (isTransferable(p)&&p.contractEnd===state.year?'<button data-act="renew" data-id="'+p.id+'">Renovar</button>':'')+
-      '<button data-act="sell" data-id="'+p.id+'"'+(sellable?'':' disabled')+'>Propor venda</button></div></article>';
+      '<button data-act="sell" data-id="'+p.id+'"'+(sellable?'':' disabled')+'>Pôr à venda</button></div></article>';
 }
 function plantelHero(){
   const players=squad().filter(p=>!p.retired),day=healthDay();
@@ -10255,7 +10259,7 @@ function finances(){
       (entries.length?'<section class="fx-month"><header><span>Extrato do clube</span></header><div class="scroll"><table class="fx-table"><thead><tr><th>Época</th><th>Movimento</th><th>Valor</th><th>Saldo</th></tr></thead><tbody>'+
         entries.slice().reverse().map(e=>'<tr><td>'+e.year+'/'+(e.year+1)+'</td><td>'+financeTypes[e.type]+(e.note?' · '+esc(e.note):'')+'</td><td>'+cash(e.amount)+'</td><td>'+cash(e.balance)+'</td></tr>').join('')+'</tbody></table></div></section>':'');
   }
-  return '<div class="fx-page fin-page">'+hero+body+'</div>';
+  return '<div class="fx-page fin-page">'+hero+(finView==='resumo'?trBudgetBox():'')+body+'</div>';
 }
 
 // --- Mercado sem "Plantéis": proposta, empréstimo e alvos no perfil do jogador ---
@@ -13584,6 +13588,65 @@ document.addEventListener('click',e=>{
   const b=e.target.closest?.('[data-act="market-tab"]');if(!b||!state)return;
   e.preventDefault();e.stopImmediatePropagation();marketView=b.dataset.view;tab='Mercado';render();
 },true);
+
+// ===== V3.95 · Ligações ao novo mercado =====
+window.addEventListener('click',e=>{
+  if(!state||state.match)return;
+  const b=e.target.closest?.('[data-act="buy"],[data-act="sell"]');if(!b)return;
+  const p=state.players[Number(b.dataset.id)];if(!p)return;
+  if(b.dataset.act==='buy'){e.preventDefault();e.stopImmediatePropagation();if(b.disabled)return;trStart(p);return;}
+  if(b.dataset.act==='sell'&&p.team===state.team){e.preventDefault();e.stopImmediatePropagation();
+    playerPageId=p.id;playerPageTab='contract';prematchOpen=false;render();
+    setTimeout(()=>{document.querySelector('.tr-mk')?.scrollIntoView({block:'start',behavior:'smooth'});},60);
+    message('Escolhe o estado de '+p.name+' (por exemplo «Na lista de transferências») e o preço pedido. As propostas chegam a Mercado › Propostas.');}
+},true);
+// pedido de empréstimo visível em qualquer separador do Mercado
+market=(prev=>function(){
+  let html=prev();
+  if(loanCandidate!=null&&mkView()!=='loans'){const lp=loanProposal();if(lp)html=html.replace('<nav class="mk-nav"',lp+'<nav class="mk-nav"');}
+  return html;
+})(market);
+// renovação: pré-contratos e salário
+renewContract=(prev=>function(id,years){
+  const p=state.players[id];
+  if(p&&p.preAgreed!=null&&owningClub(p.preAgreed)!==owningClub(state.team))return message(p.name+' já assinou pré-contrato com o '+club(p.preAgreed)+'. Não é possível renovar.');
+  const before=p?.contractEnd;prev(id,years);
+  if(p&&p.contractEnd!==before&&p.wage){const old=p.wage;p.wage=Math.round(p.wage*1.05/50)*50;(p.dealLog??=[]).push({day:state.today,text:'Renovou até '+(p.contractEnd+1)+' · salário '+old.toLocaleString('pt-PT')+' → '+p.wage.toLocaleString('pt-PT')+' €'});}
+})(renewContract);
+newsAnswer=(prev=>function(id,key){
+  const n=(state.dailyNews??[]).find(x=>x.id===id),p=state.players[n?.pid];
+  if(n&&p&&key==='renew'&&!n.answered&&p.preAgreed!=null&&owningClub(p.preAgreed)!==owningClub(state.team)){n.answered=p.name+' já assinou pré-contrato com o '+club(p.preAgreed)+'.';return commit();}
+  const wage=p?.wage,end=p?.contractEnd;
+  prev(id,key);
+  if(!p||p.team!==state.team)return;
+  if(key==='renew'&&p.contractEnd!==end&&wage){p.wage=Math.round(wage*1.05/50)*50;(p.dealLog??=[]).push({day:state.today,text:'Renovou até '+(p.contractEnd+1)+' · salário '+wage.toLocaleString('pt-PT')+' → '+p.wage.toLocaleString('pt-PT')+' €'});}
+  if(key==='keep'){p.handsOff=Math.max(p.handsOff??0,state.today+30*DAY);}
+  if(key==='listen'&&!p.tStatus){p.tStatus='disp';}
+})(newsAnswer);
+// etiquetas nas tabelas (Plantel, fichas de clubes, listas)
+function mkTagFor(p,listMap){
+  if(!p)return '';
+  if(p.team===state.team){
+    const m=state.playerMood?.[p.id];
+    const t=[];
+    if(p.tStatus&&p.tStatus!=='none'&&p.tStatus!=='disp')t.push(['mk-'+(p.tStatus==='intrans'?'livre':p.tStatus==='emprest'?'emprest':'lista'),{lista:'Na lista',emprest:'Empréstimo',dispensavel:'Dispensável',intrans:'Intransferível'}[p.tStatus]]);
+    if(m?.wantsOut)t.push(['mk-out','Quer sair']);
+    if(p.preAgreed!=null)t.push(['mk-fim','Sai no fim da época']);
+    return t.map(([c,l])=>'<span class="mk-st mk-tag '+c+'">'+l+'</span>').join('');
+  }
+  const l=listMap.get(p.id);
+  return l?'<span class="mk-st mk-tag '+(l.kind==='lista'?'mk-lista':'mk-emprest')+'" title="'+esc(l.why)+'">'+(l.kind==='lista'?'Na lista':'Empréstimo')+'</span>':'';
+}
+renderView=(prev=>function(){
+  prev();
+  try{
+    if(!state||state.match||titleOpen)return;
+    const app=document.getElementById('app');if(!app||app.querySelector('.mk-page'))return;
+    const links=[...app.querySelectorAll('table [data-player], .pc-grid [data-player]')];if(!links.length)return;
+    const listMap=new Map(trAiListedAll().map(x=>[x.p.id,x]));
+    for(const a of links){if(a.nextElementSibling?.classList?.contains('mk-tag'))continue;const t=mkTagFor(state.players[Number(a.dataset.player)],listMap);if(t)a.insertAdjacentHTML('afterend',' '+t);}
+  }catch(e){console.error(e);}
+})(renderView);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
