@@ -7495,7 +7495,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.12</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.13</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -15487,6 +15487,20 @@ function ibBackCheck(){
   },0);
 }
 renderView=(prev=>function(){prev();try{ibBackCheck();}catch(e){console.error(e);}})(renderView);
+
+// ===== V4.13 · Notícias de renovação resolvidas + sem tarefas quando sem clube =====
+function rnNewsSync(){
+  if(!state)return;
+  for(const n of state.dailyNews??[]){
+    if(n.answered||!n.actions?.includes('renew'))continue;
+    const p=state.players[n.pid];if(!p)continue;
+    const y=new Date(n.day).getUTCFullYear(),seasonAtNews=new Date(n.day).getUTCMonth()>=6?y:y-1;
+    if((p.contractEnd??0)>seasonAtNews)n.answered=p.name+' já renovou até 30/06/'+((p.contractEnd??0)+1)+'.';
+  }
+}
+ibTasks=(prev=>function(){if(typeof unemp==='function'&&unemp())return [];try{rnNewsSync();}catch(e){console.error(e);}return prev();})(ibTasks);
+renderView=(prev=>function(){try{rnNewsSync();}catch(e){console.error(e);}prev();})(renderView);
+newsAnswer=(prev=>function(id,key){try{rnNewsSync();}catch{}const n=(state?.dailyNews??[]).find(x=>x.id===id);if(n?.answered){render();return;}return prev(id,key);})(newsAnswer);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
