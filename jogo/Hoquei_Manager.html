@@ -7579,7 +7579,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.22</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.23</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -15994,7 +15994,7 @@ lnRequestsSec=function(){
 };
 window.addEventListener('click',e=>{
   if(!state)return;
-  const b=e.target.closest?.('[data-ln-accept],[data-ln-refuse]');if(!b)return;
+  const b=e.target.closest?.('[data-ln-accept],[data-ln-refuse]');if(!b)return;ibWatchReturn(e);
   const o=lnOffers().find(x=>x.id===Number(b.dataset.lnAccept??b.dataset.lnRefuse));if(!o||o.status!=='open')return;
   const p=state.players[o.pid];if(!p||p.team!==state.team)return;
   const it=lnInterest(o);
@@ -16041,6 +16041,24 @@ renderView=(prev=>function(){
   try{if(state?.players&&!state.hoFix422){state.hoFix422=true;for(const p of state.players)if(p&&p.handsOff!==undefined)p.handsOff=undefined;}}catch{}
   prev();
 })(renderView);
+
+// ===== V4.23 · Aceitar/recusar pedidos e propostas → volta às mensagens =====
+function ibWatchReturn(e){
+  if(!state||state.match)return;
+  const b=e.target.closest?.('[data-ln-accept],[data-ln-refuse],[data-of="accept"],[data-of="refuse"]');if(!b||b.disabled||b.dataset.ibWatch)return;
+  let o=null;
+  if(b.dataset.lnAccept||b.dataset.lnRefuse)o=lnOffers().find(x=>x.id===Number(b.dataset.lnAccept??b.dataset.lnRefuse));
+  else o=ofIn().find(x=>x.id===Number(b.dataset.id));
+  if(!o)return;
+  const before=o.status;
+  setTimeout(()=>{
+    if(!state||state.match||o.status===before)return; // nada mudou (ex.: mercado fechado): fica no Mercado
+    const note=document.getElementById('notice')?.textContent??'';
+    tab=tabs[0];playerPageId=null;ibSel=null;ibUserPick=false;render();scrollTo(0,0);
+    if(note)message(note);
+  },0);
+}
+window.addEventListener('click',ibWatchReturn,true);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
