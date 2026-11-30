@@ -7579,7 +7579,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.26</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.27</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -16166,6 +16166,14 @@ trAiOneDeal=function(deadline){
   const years=sel.rating>=75?2:1+Math.round(Math.random());
   completeTransfer(sel,buyer.id,fee,years);try{routeProdigy(sel,buyer.id);}catch{}
 };
+
+// ===== V4.27 · Mensagens sem «Responde em Mercado › …» =====
+const RESP_RX=/\s*Responde em Mercado › [^.]*\./g;
+pushNews=(prev=>function(item){const n=prev(item);try{if(n&&typeof n.text==='string')n.text=n.text.replace(RESP_RX,'');}catch{}return n;})(pushNews);
+renderView=(prev=>function(){
+  try{if(state?.dailyNews&&!state.respFix427){state.respFix427=true;for(const n of state.dailyNews)if(typeof n.text==='string')n.text=n.text.replace(RESP_RX,'');}}catch{}
+  prev();
+})(renderView);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
