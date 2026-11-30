@@ -7570,7 +7570,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.18</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.19</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -16005,6 +16005,17 @@ window.addEventListener('click',e=>{
   pushNews({kind:'offer',mine:true,team:o.borrower,pid:p.id,text:p.name+' recusou ir emprestado para o '+club(o.borrower)+': '+r.charAt(0).toLowerCase()+r.slice(1)+'.'});
   commit(p.name+' não quis ir emprestado para o '+club(o.borrower)+'. O empréstimo caiu.');
 },true);
+
+// ===== V4.19 · Valor dos jovens pelo potencial =====
+price=(prev=>function(p){
+  const v=prev(p);
+  if(!p||p.dbValue||!p.potential||p.potential<=p.rating)return v;
+  const age=p.age??25,f=age<=17?.30:age===18?.35:age===19?.40:age<=21?.45:age===22?.35:age===23?.2:0;
+  if(!f)return v;
+  const pv=Math.round((Math.max(0,p.potential-40))**2/10)*250*f;
+  return Math.max(v,Math.round(pv/250)*250);
+})(price);
+trOfferNews=(prev=>function(p,suitor,fee){if(!(fee>=2000))return;return prev(p,suitor,fee);})(trOfferNews);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
