@@ -7486,7 +7486,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.09</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.10</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -15345,6 +15345,26 @@ renderView=(prev=>function(){
     if(s&&box){const r=s.getBoundingClientRect(),b=box.getBoundingClientRect();if(r.top<b.top||r.bottom>b.bottom)box.scrollTop+=r.top-b.top-40;}
   }catch(err){console.error(err);}
 })(renderView);
+
+// ===== V4.10 · Escada da direção por época =====
+advanceSeason=(prev=>function(...a){const y=state?.year;const r=prev(...a);try{if(state&&state.year!==y)state.bdLadder={stage:0,year:state.year};}catch(e){console.error(e);}return r;})(advanceSeason);
+function bdStale(){
+  const L=state?.bdLadder;if(!L||!L.stage)return false;
+  if(L.year!=null)return L.year!==state.year;
+  return nwOfficial().length<(L.base??0)||nwOfficial().length===0;
+}
+for(const fn of ['bdMonthly','bdCheck']){
+  const f=window[fn];if(typeof f!=='function')continue;
+  window[fn]=function(...a){
+    if(bdStale())state.bdLadder={stage:0,year:state.year};
+    const r=f.apply(this,a);
+    const L=state?.bdLadder;if(L&&L.stage&&L.year==null)L.year=state.year;
+    return r;
+  };
+}
+// a escada é verificada também todos os dias (antes só depois de alguns jogos, com um jogo de atraso)
+moodDay=(prev=>function(day){prev(day);try{if(!unemp?.())bdCheck();}catch(e){console.error(e);}})(moodDay);
+renderView=(prev=>function(){try{if(state&&bdStale())state.bdLadder={stage:0,year:state.year};}catch{}prev();})(renderView);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
