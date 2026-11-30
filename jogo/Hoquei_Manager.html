@@ -7579,7 +7579,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.21</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.22</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -13327,8 +13327,7 @@ function trMarketPanel(p){
     '<div class="tn-grid"><label>Preço pedido (€)<input id="trAsk" type="number" min="0" step="250" value="'+(p.askPrice??'')+'" placeholder="'+trRound(price(p)*1.1)+'"></label>'+
     '<label>Propostas<select id="trRule"><option value="none"'+(!p.offerRule||p.offerRule==='none'?' selected':'')+'>Avaliar uma a uma</option><option value="acima"'+(p.offerRule==='acima'?' selected':'')+'>Aceitar as que chegarem ao preço pedido</option><option value="rejeitar"'+(p.offerRule==='rejeitar'?' selected':'')+'>Rejeitar todas</option></select></label>'+
     '<label>&nbsp;<button data-tr-save="'+p.id+'">Guardar</button></label></div>'+
-    '<p class="tr-how">Valor de mercado: '+cash(price(p))+'. Na lista e dispensáveis recebem mais propostas (mais baixas); intransferíveis quase nenhuma (muito altas).</p>'+
-    '<div class="tk-actions">'+(ho?'<span class="muted">Aviso «tirem as mãos» ativo até '+shortDate(p.handsOff)+'.</span>':'<button data-tr-handsoff="'+p.id+'">Aviso «tirem as mãos» (2 meses sem propostas)</button>')+'</div></div></section>';
+    '<p class="tr-how">Valor de mercado: '+cash(price(p))+'. Na lista e dispensáveis recebem mais propostas (mais baixas); intransferíveis quase nenhuma (muito altas).</p>'+'</div></section>';
 }
 ppContractPage=(prev=>function(p){return prev(p)+trMarketPanel(p);})(ppContractPage);
 document.addEventListener('click',e=>{
@@ -13847,7 +13846,7 @@ newsAnswer=(prev=>function(id,key){
   prev(id,key);
   if(!p||p.team!==state.team)return;
   if(key==='renew'&&p.contractEnd!==end&&wage){p.wage=Math.round(wage*1.05/50)*50;(p.dealLog??=[]).push({day:state.today,text:'Renovou até '+(p.contractEnd+1)+' · salário '+wage.toLocaleString('pt-PT')+' → '+p.wage.toLocaleString('pt-PT')+' €'});}
-  if(key==='keep'){p.handsOff=Math.max(p.handsOff??0,state.today+30*DAY);}
+  if(key==='keep'){}
   if(key==='listen'&&!p.tStatus){p.tStatus='disp';}
 })(newsAnswer);
 // etiquetas nas tabelas (Plantel, fichas de clubes, listas)
@@ -14653,10 +14652,9 @@ newsAnswer=(prev=>function(id,key){
   const m=mood(p),bigger=clubBase(clubs[it.suitor])>clubBase(clubs[state.team])+3,open=windowOpen();
   let out='';
   if(key==='keep'){
-    it.stage='closed';p.handsOff=Math.max(p.handsOff??0,state.today+30*DAY);
+    it.stage='closed';
     if(bigger&&(m.wantsOut||Math.random()<.45)){moodShift(p,{unrest:15,confidence:-2});out='O '+club(it.suitor)+' retira-se. '+p.name+' queria ouvir a proposta e ficou desagradado (vê a Felicidade dele).';}
     else{moodShift(p,{unrest:-20,confidence:4,form:1});m.rumourClub=null;out='O '+club(it.suitor)+' retira-se. '+p.name+' agradece a confiança e diz estar focado no clube.';}
-    out+=' Ninguém pode fazer propostas por ele até '+shortDate(p.handsOff)+'.';
   }else if(key==='listen'){
     it.stage='listen';if(!p.tStatus||p.tStatus==='none')p.tStatus='disp';
     it.offerDay=state.today+(1+Math.floor(Math.random()*4))*DAY;
@@ -16037,6 +16035,12 @@ dailyFeed=(prev=>function(){
 // ===== V4.21 · Todas as mensagens na lista =====
 ibDays=100000;
 dailyFeed=(prev=>function(){ibDays=100000;return prev().replace(/<button class="ib-more"[^>]*>[^<]*<\/button>/g,'');})(dailyFeed);
+
+// ===== V4.22 · Sem «tirem as mãos»: os clubes podem tentar sempre =====
+renderView=(prev=>function(){
+  try{if(state?.players&&!state.hoFix422){state.hoFix422=true;for(const p of state.players)if(p&&p.handsOff!==undefined)p.handsOff=undefined;}}catch{}
+  prev();
+})(renderView);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
