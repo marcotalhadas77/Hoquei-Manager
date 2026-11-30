@@ -110,21 +110,6 @@ newsAnswer=(prev=>function(id,key){
   if(key==='renew'){const n=(state.dailyNews??[]).find(x=>x.id===id),p=state.players[n?.pid];if(n&&p&&!n.answered){rnStart(p,id);return;}}
   return prev(id,key);
 })(newsAnswer);
-// Plantel: botão «Renovar» na coluna do contrato (último ano)
-renderView=(prev=>function(){
-  prev();
-  try{
-    if(!state||state.match||tab!=='Plantel'||playerPageId!=null)return;
-    for(const tb of document.querySelectorAll('.app-content table.sq-table')){
-      const ci=[...tb.querySelectorAll('thead th')].findIndex(th=>/^Contrato/.test(th.textContent.trim()));if(ci<0)continue;
-      for(const tr of tb.querySelectorAll('tbody tr')){
-        const a=tr.querySelector('[data-player]'),td=tr.children[ci];if(!a||!td||td.querySelector('[data-rn-open]'))continue;
-        const p=state.players[Number(a.dataset.player)];
-        if(p&&rnOwned(p)&&(p.contractEnd??state.year)<=state.year)td.insertAdjacentHTML('beforeend',' <button class="mk-mini" data-rn-open="'+p.id+'">Renovar</button>');
-      }
-    }
-  }catch(e){console.error(e);}
-})(renderView);
 // perfil › Contrato: caixa «Renovação»
 ppContractPage=(prev=>function(p){
   const h=prev(p);

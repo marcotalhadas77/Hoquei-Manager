@@ -7404,7 +7404,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.05</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.06</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -11079,7 +11079,7 @@ function numbersPage(){
   const rows=list.map(p=>{
     const editable=open||p.numberLock!==state.year;
     const opts=['<option value="">—</option>'].concat([...Array(99)].map((_,i)=>{const n=i+1,h=used.get(n),dis=n===1&&p.role!=='GR';
-      return '<option value="'+n+'"'+(p.shirt===n?' selected':'')+(dis?' disabled':'')+'>'+n+(h?'. '+esc(h.name):n===1?' (só guarda-redes)':'')+'</option>';})).join('');
+      return '<option value="'+n+'"'+(p.shirt===n?' selected':'')+(dis?' disabled':'')+'>'+n+(h?'. '+esc(h.name)+(h.team!==team?' · '+esc(club(h.team)):''):n===1?' (só guarda-redes)':'')+'</option>';})).join('');
     return '<tr><td><select class="shirt-sel" data-shirt="'+p.id+'"'+(editable?'':' disabled')+'>'+opts+'</select></td><td>'+roles[p.role]+'</td><td>'+(p.shirt?'<b class="pc-num">'+p.shirt+'</b> ':'')+playerLink(p)+'</td><td>'+(p.age??'—')+'</td><td>'+(editable?'<span class="g">Pode escolher</span>':'<span class="muted">Fechado</span>')+'</td></tr>';
   }).join('');
   return '<section class="fx-month"><header><span>Numeração · '+esc(club(team))+'</span><small>'+(open?'Escolhe até '+shortDate(d)+' (véspera do primeiro jogo oficial). O n.º 1 é sempre de um guarda-redes.':
@@ -14885,21 +14885,6 @@ newsAnswer=(prev=>function(id,key){
   if(key==='renew'){const n=(state.dailyNews??[]).find(x=>x.id===id),p=state.players[n?.pid];if(n&&p&&!n.answered){rnStart(p,id);return;}}
   return prev(id,key);
 })(newsAnswer);
-// Plantel: botão «Renovar» na coluna do contrato (último ano)
-renderView=(prev=>function(){
-  prev();
-  try{
-    if(!state||state.match||tab!=='Plantel'||playerPageId!=null)return;
-    for(const tb of document.querySelectorAll('.app-content table.sq-table')){
-      const ci=[...tb.querySelectorAll('thead th')].findIndex(th=>/^Contrato/.test(th.textContent.trim()));if(ci<0)continue;
-      for(const tr of tb.querySelectorAll('tbody tr')){
-        const a=tr.querySelector('[data-player]'),td=tr.children[ci];if(!a||!td||td.querySelector('[data-rn-open]'))continue;
-        const p=state.players[Number(a.dataset.player)];
-        if(p&&rnOwned(p)&&(p.contractEnd??state.year)<=state.year)td.insertAdjacentHTML('beforeend',' <button class="mk-mini" data-rn-open="'+p.id+'">Renovar</button>');
-      }
-    }
-  }catch(e){console.error(e);}
-})(renderView);
 // perfil › Contrato: caixa «Renovação»
 ppContractPage=(prev=>function(p){
   const h=prev(p);
@@ -14910,6 +14895,31 @@ ppContractPage=(prev=>function(p){
     '<button class="primary" data-rn-open="'+p.id+'"'+(why?' disabled':'')+'>Renovar contrato</button></div></section>';
   return box+h;
 })(ppContractPage);
+
+// ===== V4.06 · Numeração única no clube (A + B) =====
+teamShirts=function(team,except=null){
+  const m=new Map();
+  for(const t of reserveTeams(team))for(const q of squad(t))if(q!==except&&!q.retired&&Number.isInteger(q.shirt))m.set(q.shirt,q);
+  return m;
+};
+normalizeShirts=function(team){
+  const fam=reserveTeams(team),owner=fam[0];
+  const list=fam.flatMap(t=>squad(t)).filter(q=>!q.retired).sort((a,b)=>(b.numberLock===state.year)-(a.numberLock===state.year)||(a.team===owner?0:1)-(b.team===owner?0:1)||(a.role==='GR')-(b.role==='GR')||b.rating-a.rating);
+  const used=new Set();
+  for(const q of list){if(shirtOk(q,q.shirt)&&!used.has(q.shirt))used.add(q.shirt);else q.shirt=null;}
+  for(const q of list)if(q.shirt==null){q.shirt=freeShirt(q,q.team);if(q.shirt!=null)used.add(q.shirt);}
+};
+function shFamilyFix(){
+  if(!state?.players||state.shirtFamFix)return;
+  const owners=new Set([...parentOf.values()]);
+  for(const o of owners){
+    const seen=new Set();let dup=false;
+    for(const t of reserveTeams(o))for(const q of squad(t))if(!q.retired&&Number.isInteger(q.shirt)){if(seen.has(q.shirt))dup=true;seen.add(q.shirt);}
+    if(dup)normalizeShirts(o);
+  }
+  state.shirtFamFix=true;
+}
+renderView=(prev=>function(){try{shFamilyFix();}catch(e){console.error(e);}prev();})(renderView);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
