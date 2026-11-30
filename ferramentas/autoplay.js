@@ -1,6 +1,8 @@
 // Cola no javascript_tool do browser, já com uma carreira aberta.
 // autoStep(n): carrega nos botões do jogo n vezes (jogos ao vivo, prolongamentos, penáltis, avançar dia).
 // teste(n): corre n passos e devolve erros, data, época e se a gravação é válida.
+// V4.11: os testes automáticos ignoram o bloqueio «Deve responder»
+window.__ibBypass=true;
 window.autoStep=function(n){
   const errs=[];
   for(let i=0;i<n;i++){
