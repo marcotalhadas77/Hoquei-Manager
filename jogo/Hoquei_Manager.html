@@ -7579,7 +7579,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.24</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.25</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -15336,7 +15336,12 @@ clubVisionPage=function(){
     '<div class="fx-tiles vs-tiles">'+tile(tb?cash(Math.max(0,tb.transfer+tb.earned-tb.spent)):'—','Verba para transferências')+
     tile(tb?trWageTotal().toLocaleString('pt-PT')+' / '+tb.wage.toLocaleString('pt-PT')+' €':'—','Salários por mês / limite')+
     tile(cash(trBal(state.team)),'Saldo do clube')+tile(tb?tb.pct+'%':'—','Das vendas reinvestido')+'</div>');
-  return '<div class="fx-page vs-page">'+hero+review+job+board+fans+next+press+meet+nums+hist+'</div>';
+  const VS_TABS=[['situacao','Situação'],['direcao','Direção'],['adeptos','Adeptos'],['imprensa','Imprensa'],['numeros','Clube em números']];
+  if(!VS_TABS.some(([k])=>k===vsTab))vsTab='situacao';
+  const sw='<div class="fx-switch vs-switch">'+VS_TABS.map(([k,v])=>'<button data-vs-tab="'+k+'"'+(vsTab===k?' class="on" aria-pressed="true"':'')+'>'+v+'</button>').join('')+'</div>';
+  const heroTabs=hero.replace('</p></div></div></section>','</p>'+sw+'</div></div></section>');
+  const body={situacao:review+job,direcao:board+meet,adeptos:fans+next,imprensa:press,numeros:nums}[vsTab];
+  return '<div class="fx-page vs-page">'+heroTabs+body+'</div>';
 };
 
 // ===== V4.09 · Caixa de correio =====
@@ -16067,6 +16072,13 @@ renderView=(prev=>function(){
     for(const n of state.dailyNews)if(typeof n.text==='string')n.text=n.text.replace(' (prazo de 7 dias).','.').replace('Mercado › Empréstimos','Mercado › Propostas');}}catch{}
   prev();
 })(renderView);
+
+// ===== V4.25 · Abas da Visão do clube =====
+let vsTab='situacao';
+document.addEventListener('click',e=>{
+  const t=e.target.closest?.('[data-vs-tab]');if(!t||!state)return;
+  e.preventDefault();e.stopImmediatePropagation();vsTab=t.dataset.vsTab;render();
+},true);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
