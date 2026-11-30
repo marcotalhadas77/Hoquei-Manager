@@ -7508,7 +7508,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.15</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.16</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -15663,6 +15663,37 @@ ofRefuse=function(o){
     moodShift(p,{confidence:2});}
   return 'Proposta recusada.';
 };
+
+// ===== V4.16 · Desfecho das propostas na mensagem original =====
+function ofOrigNews(pid,team){let r=null;for(const n of state.dailyNews??[])if((n.ofLink||n.lnLink)&&n.pid===pid&&n.team===team&&state.today-n.day<=30*DAY)r=n;return r;}
+pushNews=(prev=>function(item){
+  try{
+    if(state&&item?.kind==='offer'&&!item.ofLink&&!item.lnLink&&!item.actions&&item.pid!=null){
+      const o=ofOrigNews(item.pid,item.team);
+      const closed=o&&(o.ofLink?(()=>{const x=ofFor(o);return x&&x.status!=='open'&&x.status!=='final';})():(()=>{const x=lnFor(o);return x&&x.status!=='open';})());
+      if(o&&closed&&!o.outcome){o.outcome=item.text;return o;}
+    }
+  }catch(e){console.error(e);}
+  return prev(item);
+})(pushNews);
+function ofFor(n){let r=null;for(const o of (typeof ofIn==='function'?ofIn():[]))if(o.pid===n.pid&&o.suitor===n.team&&(o.day??0)>=n.day-DAY&&(o.day??0)<=n.day+DAY)r=o;return r;}
+function lnFor(n){let r=null;for(const o of (typeof lnOffers==='function'?lnOffers():[]))if(o.pid===n.pid&&o.borrower===n.team&&(o.day??0)>=n.day-DAY&&(o.day??0)<=n.day+DAY)r=o;return r;}
+function ofOutcomeText(o){
+  const last=o.log?.[o.log.length-1]??'';
+  return o.status==='accepted'?'Vendido: '+last.replace(/^Aceite por /,'aceitaste ')+'.':o.status==='refused'?'Recusaste a proposta.':o.status==='expired'?'A proposta expirou sem resposta.':
+    o.status==='playerNo'?'O jogador recusou ir. O negócio caiu.':o.status==='withdrawn'?'Proposta retirada'+(last.includes(':')?': '+last.split(':').slice(1).join(':').trim():'.'):'';
+}
+newsButtons=(prev=>function(n){
+  try{
+    if(n?.ofLink||n?.lnLink){
+      let out=n.outcome??'';
+      if(n.ofLink){const o=ofFor(n);if(o&&o.status!=='open'&&o.status!=='final'&&!out)out=ofOutcomeText(o);if(o&&(o.status==='open'||o.status==='final'))out='';}
+      if(n.lnLink){const o=lnFor(n);if(o&&o.status!=='open'&&!out)out=o.status==='accepted'?'Aceitaste o empréstimo.':o.status==='refused'?'Recusaste o pedido.':'O pedido expirou sem resposta.';if(o&&o.status==='open')out='';}
+      if(out)return '<p class="news-answer">↳ '+esc(out)+'</p>';
+    }
+  }catch(e){console.error(e);}
+  return prev(n);
+})(newsButtons);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
