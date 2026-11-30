@@ -7579,7 +7579,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.27</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.28</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -8717,14 +8717,14 @@ function dayNews(day){
     const ownTarget=false;
     const pool=(ownTarget?mine:state.players.filter(p=>p.team!==state.team&&p.team>=0&&p.rating>=70)).filter(p=>!p.retired&&isTransferable(p));
     const p=pool.length?newsRandom(pool):null;
-    const suitors=p?clubs.filter(c=>c.id!==p.team&&!parentOf.has(c.id)&&owningClub(c.id)!==owningClub(p.team)&&clubBase(c)>=p.rating-10&&(c.country===clubs[p.team].country||clubBase(c)>=p.rating)&&(state.finances?.[c.id]?.balance??0)>=price(p)*.8):[];
+    const suitors=p?rmOtherSuitors(p):[];
     if(p&&suitors.length){
       const s=newsRandom(suitors);
       const text=ownTarget?newsRandom([outlet+' avança: o '+s.name+' está de olho em '+p.name+'. O clube não comenta.',
           'Rumor: '+p.name+' terá recebido uma proposta do '+s.name+'.','Empresário de '+p.name+' visto em reunião com o '+s.name+'.']):
         newsRandom([outlet+' avança: o '+s.name+' quer '+p.name+' ('+club(p.team)+').','Rumor: '+p.name+' pode trocar o '+club(p.team)+' pelo '+s.name+'.',
           'O '+s.name+' prepara proposta por '+p.name+'. O '+club(p.team)+' pede valores elevados.']);
-      pushNews({kind:'rumour',mine:ownTarget,team:s.id,pid:ownTarget?p.id:undefined,suitor:s.id,actions:ownTarget?['keep','listen','ignore']:undefined,text:text+(market?'':' Negócio só na próxima janela.')});
+      pushNews({kind:'rumour',mine:ownTarget,team:s.id,pid:p.id,suitor:s.id,actions:ownTarget?['keep','listen','ignore']:undefined,text:text+(market?'':' Negócio só na próxima janela.')});
       if(ownTarget)rumourHit(p,s.id);
     }
   }
@@ -16174,6 +16174,14 @@ renderView=(prev=>function(){
   try{if(state?.dailyNews&&!state.respFix427){state.respFix427=true;for(const n of state.dailyNews)if(typeof n.text==='string')n.text=n.text.replace(RESP_RX,'');}}catch{}
   prev();
 })(renderView);
+
+// ===== V4.28 · Rumores de outros clubes só com interesse real =====
+function rmOtherSuitors(p){
+  try{
+    const seller=clubBase(clubs[owningClub(p.team)]),fee=price(p);
+    return interestedClubs(p,fee,c=>(c.country===clubs[p.team].country||clubBase(c)>=seller)&&(clubBase(c)>=seller-3||(p.age??25)>=31)).map(x=>x.c);
+  }catch(e){console.error(e);return [];}
+}
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
