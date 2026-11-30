@@ -7579,7 +7579,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.20</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.21</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -16033,6 +16033,10 @@ dailyFeed=(prev=>function(){
     return '<button type="button" class="ib-item '+cls+' ib-read-done"'+attrs+'>'+inner+'</button>';
   });
 })(dailyFeed);
+
+// ===== V4.21 · Todas as mensagens na lista =====
+ibDays=100000;
+dailyFeed=(prev=>function(){ibDays=100000;return prev().replace(/<button class="ib-more"[^>]*>[^<]*<\/button>/g,'');})(dailyFeed);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
