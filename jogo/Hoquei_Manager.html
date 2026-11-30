@@ -7495,7 +7495,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.11</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.12</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -15461,6 +15461,32 @@ dayAction=(prev=>function(...a){
   return prev(...a);
 })(dayAction);
 renderView=(prev=>function(){prev();try{const b=document.getElementById('advanceDay');if(b)b.classList.toggle('must-respond',b.textContent.trim()==='Deve responder');}catch{}})(renderView);
+
+// ===== V4.12 · Voltar às mensagens depois de tratar de uma tarefa =====
+let ibBack=null;
+ibOpenTask=(prev=>function(t){
+  ibBack=null;prev(t);
+  if(t&&state&&!state.match)ibBack={text:t.text,target:t.target,tab};
+})(ibOpenTask);
+function ibBackCheck(){
+  const B=ibBack;if(!B||!state)return;
+  if(state.match||state.matchSummary){ibBack=null;return;}
+  // o utilizador foi para outro menu por conta própria (ou já está nas mensagens): esquece
+  if(tab!==B.tab){ibBack=null;return;}
+  const still=ibTasks().some(x=>x.text===B.text&&x.target===B.target);
+  if(still)return;
+  // uma janela por cima (renovação, negociação, empréstimo, conversa) ainda aberta: espera que a feches
+  const modal=()=>[typeof rnOpen!=='undefined'?rnOpen:null,typeof tnOpen!=='undefined'?tnOpen:null,typeof lnAsk!=='undefined'?lnAsk:null,typeof ixOpen!=='undefined'?ixOpen:null].some(x=>x!=null);
+  if(modal())return;
+  ibBack=null;
+  setTimeout(()=>{
+    if(!state||state.match||state.matchSummary||modal())return;
+    tab=tabs[0];playerPageId=null;ibSel=null;ibUserPick=false;render();scrollTo(0,0);
+    const left=ibBlockers().length;
+    message(left?'Feito. Ainda falta resolver '+left+(left===1?' coisa':' coisas')+' antes de avançar.':'Feito. De volta à caixa de correio.');
+  },0);
+}
+renderView=(prev=>function(){prev();try{ibBackCheck();}catch(e){console.error(e);}})(renderView);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
