@@ -326,6 +326,14 @@ Tudo pensado para o hóquei: plantéis de 10 a 14 jogadores, valores mais baixos
 - **Relatórios de olheiros com «recomendação»** e frases sobre o potencial («potencial enorme», «pouco potencial»). Ter um olheiro bom ajuda a avaliar jovens. ✅ Feito na versão 3.92.
 - **Disponibilidade do jogador** (datas em que não está disponível) e queixas do tipo «demasiados rivais na posição». 🟡 O rival na posição já existe.
 
+### 11.5 Como a IA escolhe jogadores (terceira leitura, com o Ghidra)
+- Cada clube tem uma **lista de necessidades por posição**, calculada a partir do plantel (`update_club_requirements`, `get_playing_staff_for_position`). As lesões e as retiradas atualizam-na.
+- Cada clube tem uma **lista de observados** («shortlist») com jogadores que preenchem essas necessidades.
+- Para um jogador, avança **o clube mais importante** entre os que o observam (`get_best_interested_team_excluding`), com opção de só contar clubes do mesmo país.
+- Uma proposta da IA **não passa a verba** do comprador. Se não chega, tenta outra forma (prestações ou empréstimo). Jogadores na lista saem mais baratos.
+- Cada jogador tem no **máximo 3 propostas abertas** («has too many offers»).
+- ✅ Feito na versão 4.26: necessidades por posição, interesse só de quem precisa, motivo na proposta, mesmas regras nos rumores e nos negócios entre clubes da IA.
+
 ---
 
 ## Ordem recomendada para fazer
