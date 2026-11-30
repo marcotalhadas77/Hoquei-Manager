@@ -1981,6 +1981,9 @@ html,body,button,input,select,textarea,h1,h2,h3,h4,h5,h6,p,span,small,b,strong,e
 .ib-item.ib-task.must{border-left-color:#ff5b5b;background:#ff5b5b10}
 .ib-item.ib-task .news-ico{background:#ffd56e;color:#1a1a1a}
 .ib-read footer .primary{background:#ffd56e;color:#1a1a1a;border-color:#ffd56e}
+
+/* ===== V4.14 ===== */
+.ib-item em.ib-mustx{color:#ff8f8f;font-style:normal;font-weight:800}
 </style>
 </head>
 <body><main>
@@ -7495,7 +7498,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.13</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.14</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -15501,6 +15504,68 @@ function rnNewsSync(){
 ibTasks=(prev=>function(){if(typeof unemp==='function'&&unemp())return [];try{rnNewsSync();}catch(e){console.error(e);}return prev();})(ibTasks);
 renderView=(prev=>function(){try{rnNewsSync();}catch(e){console.error(e);}prev();})(renderView);
 newsAnswer=(prev=>function(id,key){try{rnNewsSync();}catch{}const n=(state?.dailyNews??[]).find(x=>x.id===id);if(n?.answered){render();return;}return prev(id,key);})(newsAnswer);
+
+// ===== V4.14 · Sem tarefas repetidas na caixa de correio =====
+function ibOfferNews(o){let r=null;for(const n of state.dailyNews??[])if(n.kind==='offer'&&n.pid===o.pid&&n.team===o.suitor&&n.day>=(o.day??0)-DAY)r=n;return r;}
+function ibOpenOfferOf(n){try{return n?.kind==='offer'&&n.ofLink?ofOpenIn().find(o=>o.pid===n.pid&&o.suitor===n.team&&ibOfferNews(o)===n)??null:null;}catch{return null;}}
+ibPending=(prev=>function(n){return prev(n)||Boolean(ibOpenOfferOf(n));})(ibPending);
+function ibVisibleNews(){
+  return (state.dailyNews??[]).filter(n=>newsFilter==='all'||(newsFilter==='mine'?n.mine:newsFilter==='injury'?['injury','return'].includes(n.kind):n.kind===newsFilter))
+    .filter(n=>state.today-n.day<=ibDays*calendarDay);
+}
+const ibAllTasks=ibTasks;
+ibTasks=function(){
+  const all=ibAllTasks();
+  try{
+    const vis=new Set(ibVisibleNews().map(n=>n.id));
+    return all.filter(t=>{
+      if(t.target==='offers')return !ofOpenIn().every(o=>{const n=ibOfferNews(o);return n&&vis.has(n.id);});
+      if(t.target==='news')return !openNews().every(n=>vis.has(n.id));
+      return true;
+    });
+  }catch(e){console.error(e);return all;}
+};
+ibBlockers=function(){if(window.__ibBypass||(typeof unemp==='function'&&unemp()))return [];return ibAllTasks().filter(IB_BLOCK);};
+// voltar às mensagens: conta com todas as tarefas (também as que não aparecem na lista)
+ibBackCheck=function(){
+  const B=ibBack;if(!B||!state)return;
+  if(state.match||state.matchSummary){ibBack=null;return;}
+  if(tab!==B.tab){ibBack=null;return;}
+  if(ibAllTasks().some(x=>x.text===B.text&&x.target===B.target))return;
+  const modal=()=>[typeof rnOpen!=='undefined'?rnOpen:null,typeof tnOpen!=='undefined'?tnOpen:null,typeof lnAsk!=='undefined'?lnAsk:null,typeof ixOpen!=='undefined'?ixOpen:null].some(x=>x!=null);
+  if(modal())return;
+  ibBack=null;
+  setTimeout(()=>{
+    if(!state||state.match||state.matchSummary||modal())return;
+    tab=tabs[0];playerPageId=null;ibSel=null;ibUserPick=false;render();scrollTo(0,0);
+    const left=ibBlockers().length;
+    message(left?'Feito. Ainda falta resolver '+left+(left===1?' coisa':' coisas')+' antes de avançar.':'Feito. De volta à caixa de correio.');
+  },0);
+};
+// «Ver propostas» numa mensagem: depois de responder volta às mensagens
+window.addEventListener('click',e=>{
+  if(!state||state.match)return;
+  if(!e.target.closest?.('[data-open-offers]'))return;
+  setTimeout(()=>{try{const t=ibAllTasks().find(x=>x.target==='offers');if(t&&tab==='Mercado')ibBack={text:t.text,target:t.target,tab};}catch{}},0);
+},true);
+dailyFeed=(prev=>function(){return prev().split(' · <em>Responder</em>').join(' · <em class="ib-mustx">Deve responder</em>');})(dailyFeed);
+// «DEVE RESPONDER»: abre a tarefa ou a própria mensagem que falta responder
+dayAction=(prev=>function(...a){
+  if(state&&!state.match&&!state.matchSummary&&!(typeof seasonOver==='function'&&seasonOver())){
+    const b=ibBlockers();
+    if(b.length){
+      message('Antes de avançar tens de resolver: '+b.map(x=>x.text).join(' · ')+'.');
+      tab=tabs[0];playerPageId=null;
+      const t=b[0],shown=ibTasks(),i=shown.findIndex(x=>x.text===t.text&&x.target===t.target);
+      let key=i>=0?'t'+i:null;
+      if(!key&&t.target==='offers'){const o=ofOpenIn()[0],n=o&&ibOfferNews(o);if(n)key='n'+n.id;}
+      if(!key&&t.target==='news'){const n=openNews()[0];if(n)key='n'+n.id;}
+      ibSel=key;ibUserPick=true;render();scrollTo(0,0);
+      return;
+    }
+  }
+  return prev(...a);
+})(dayAction);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
