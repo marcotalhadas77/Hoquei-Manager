@@ -6783,7 +6783,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.62</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.63</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -11162,7 +11162,7 @@ function trSetupTerms(n){
   let w=trBaseWage(p)*1.15;
   if(up>3)w*=.95;if(up<-3)w*=1.2;
   if(trFavClub(p)===owningClub(buyer)){w*=.85;n.fav=true;}
-  n.demand=Math.round(w/50)*50;n.expRole=trExpectedRole(p,buyer);n.expYears=p.age>=31?1:p.rating>=70?3:2;n.patience=4;
+  n.demand=Math.round(w/50)*50;n.expRole=trExpectedRole(p,buyer);n.expYears=p.age>=31?1:p.rating>=70?3:2;n.patience=4;try{n.demand=Math.max(n.demand,clubFairWage(p,buyer,n.expRole));}catch{}
   n.block=null;
   const myTier=trTier(buyer),hisTier=seller===freeAgent?9:trTier(seller);
   if(seller!==freeAgent&&up<-8&&p.rating>=70)n.block={reason:'não quer ir para um clube mais fraco',breakAt:1.6};
@@ -13034,6 +13034,7 @@ function rnStart(p,newsId){
   if(m.refuseRenew)n.block={reason:'recusa renovar: quer jogar noutro clube',breakAt:99};
   else if(m.wantsOut)n.block={reason:'quer sair do clube',breakAt:1.5};
   n.demand=Math.max(n.demand,Math.round((p.wage??0)*1.03/50)*50);
+  try{const f=Math.round(Math.min(clubFairWage(p,p.team,n.expRole)*.9,Math.max(p.wage??0,300)*1.6)/50)*50;n.demand=Math.max(n.demand,f);}catch{}
   const hint=Math.max(Math.round(n.demand*(.95+Math.random()*.12)/50)*50,p.wage??0);
   n.hint='O empresário de '+p.name+' pede à volta de '+hint.toLocaleString('pt-PT')+' €/mês (agora ganha '+(p.wage??0).toLocaleString('pt-PT')+' €), '+n.expYears+(n.expYears===1?' época':' épocas')+' a mais e o estatuto de '+TR_ROLE[n.expRole]+'.'+
     (tone==='g'?' Está contente no clube.':tone==='r'?' Anda descontente, o que encarece a renovação.':'')+(left>=1?' Ainda tem '+(left+1)+' épocas de contrato, por isso não tem pressa.':' Está no último ano de contrato.')+(n.block?' Atenção: '+p.name+' '+n.block.reason+'.':'');
@@ -15933,6 +15934,79 @@ renderView=(prev=>function(){
   try{if(state?.youthFac&&!state.form462){state.form462=true;for(const c of clubs){const f=FORMADORES[c.name];if(f&&state.youthFac[c.id]!=null&&state.youthFac[c.id]<f[0])state.youthFac[c.id]=f[0];}}}catch{}
   prev();
 })(renderView);
+
+// ===== V4.63 · Salários pelo nível do clube (contratações e renovações) e receitas pela reputação =====
+const WAGE_TOP=20000;
+const WG_ROLE={chave:1.1,titular:.85,rotacao:.5,suplente:.3,promessa:.25,jovem:.25};
+const wgTop=list=>{const w=list.filter(x=>x>0).sort((a,b)=>b-a).slice(0,6);return w.length?w.reduce((s,x)=>s+x,0)/w.length:0;};
+let wgRepTable=null;
+function repWageLevel(rep){
+  if(!wgRepTable){
+    wgRepTable=[];baseStaticDepth++;
+    try{for(const c of clubs){if(parentOf.has(c.id))continue;const r=realDb.rosters[c.id];if(!r?.length)continue;
+      const top=wgTop(r.map(e=>realDb.players[e[2]]?.[8]||0));if(top>0)wgRepTable.push([clubBaseStatic(c),top]);}}
+    finally{baseStaticDepth--;}
+  }
+  for(const d of [2,4,7]){const near=wgRepTable.filter(([r])=>Math.abs(r-rep)<=d);if(near.length>=3)return near.reduce((s,[,w])=>s+w,0)/near.length;}
+  return 0;
+}
+function clubWageLevel(team,exclude){
+  const t=owningClub(team);
+  const own=wgTop(squad(t).filter(q=>!q.retired&&q.id!==exclude).map(q=>q.wage||0));
+  let rep=70;try{rep=clubReputation(state,t);}catch{}
+  return Math.max(own,repWageLevel(Math.round(rep))*.8);
+}
+function clubFairWage(p,team,role){
+  const t=owningClub(team);if(!clubs[t]||team===freeAgent)return 0;
+  const top=squad(t).filter(q=>!q.retired&&q.id!==p.id&&(q.role==='GR')===(p.role==='GR')).sort((a,b)=>b.rating-a.rating).slice(0,p.role==='GR'?2:5);
+  const avg=top.length?top.reduce((s,q)=>s+q.rating,0)/top.length:p.rating;
+  const q=Math.max(.6,Math.min(1.3,1+(p.rating-avg)*.03));
+  return Math.min(WAGE_TOP,Math.round(clubWageLevel(t,p.id)*(WG_ROLE[role]??.4)*q/50)*50);
+}
+// a IA paga o salário do seu nível quando contrata
+completeTransfer=(prev=>function(p,buyer,...a){
+  const r=prev(p,buyer,...a);
+  try{if(p&&buyer!==freeAgent&&clubs[buyer]&&owningClub(buyer)!==owningClub(state.team)){
+    const f=clubFairWage(p,buyer,trExpectedRole(p,buyer));if(f>(p.wage||0))p.wage=f;}}catch{}
+  return r;
+})(completeTransfer);
+// renovações automáticas da IA: ajustar ao nível do clube
+// (só baixam salários os clubes que perderam reputação ou estão com o saldo negativo)
+function wgShrinking(team){const t=owningClub(team);try{return clubReputation(state,t)<clubBaseStatic(clubs[t])-3||trBal(t)<0;}catch{return false;}}
+closeContracts=(prev=>function(s,...a){
+  const due=s.players.filter(p=>p&&!p.retired&&p.contractEnd!=null&&p.contractEnd<s.year&&clubs[p.team]&&owningClub(p.team)!==owningClub(s.team));
+  const r=prev(s,...a);
+  try{for(const p of due){
+    if(p.contractEnd!==s.year||!clubs[p.team])continue;
+    const w=p.wage||0,f=clubFairWage(p,p.team,trExpectedRole(p,p.team));if(!f)continue;
+    if(f>w)p.wage=Math.round(Math.min(f,Math.max(w,300)*1.5)/50)*50;
+    else if(w>f*1.3&&wgShrinking(p.team))p.wage=Math.round(Math.max(f*1.3,w*.85)/50)*50;
+  }}catch(e){console.error(e);}
+  return r;
+})(closeContracts);
+// receitas: clube que cresceu em reputação recebe apoio de sócios e empresas
+(function(){
+  if(realDb.basePay)return;
+  const pay={};
+  for(const [gid,r] of Object.entries(realDb.rosters)){const own=owningClub(Number(gid));for(const e of r)pay[own]=(pay[own]??0)+(realDb.players[e[2]]?.[8]||0);}
+  realDb.basePay=pay;
+})();
+function growthSupportOf(team){
+  const t=owningClub(team),c=clubs[t];if(!c||realDb.wageSupport?.[t])return 0;
+  const base=realDb.basePay?.[t]||0;if(!base||!state?.clubReputations)return 0;
+  let k=1;try{k=moneyRepF(clubReputation(state,t))/moneyRepF(clubBaseStatic(c));}catch{}
+  return k>1.02?Math.round(base*(k-1)/100)*100:0;
+}
+payMonthlyWages=(prev=>function(){
+  const before=state?.wageMonth;prev();const after=state?.wageMonth;
+  if(before===undefined||after===undefined||after<=before||!state.finances)return;
+  const label=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+  for(let m=before+1;m<=after;m++){
+    if(m%12===6)continue;
+    for(const c of clubs){if(parentOf.has(c.id))continue;const v=growthSupportOf(c.id);
+      if(v>0&&state.finances[c.id])postFinance(state,c.id,'clubSupport',v,'Apoio de sócios e empresas (clube em crescimento) · '+label[m%12]);}
+  }
+})(payMonthlyWages);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
