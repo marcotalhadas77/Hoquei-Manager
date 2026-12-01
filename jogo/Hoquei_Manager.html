@@ -6783,7 +6783,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.61</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.62</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -15899,6 +15899,38 @@ clubTabsPage=(prev=>function(id,own,extra={}){
 // gravações antigas: subir até ao mínimo uma vez
 renderView=(prev=>function(){
   try{if(state?.youthFac&&!state.form461){state.form461=true;for(const c of clubs){const f=FORMADORES[c.name];if(f&&state.youthFac[c.id]!=null&&state.youthFac[c.id]<f[0])state.youthFac[c.id]=f[0];}}}catch{}
+  prev();
+})(renderView);
+
+// ===== V4.62 · Clubes formadores de Itália, Argentina, França, Brasil, Suíça, Chile e Angola =====
+Object.assign(FORMADORES,{
+  // Itália: Véneto, Toscânia, Lombardia e Piemonte
+  'Hockey Trissino':[90,4,'Escola completa do Véneto, do mini-hóquei à Serie A1'],
+  'Hockey Bassano':[86,4,'Referência histórica do norte de Itália'],'HC Valdagno':[86,4,'Referência histórica do norte de Itália'],
+  'Follonica Hockey':[84,4,'Polo formador da Toscânia'],'CGC Viareggio':[84,4,'Polo formador da Toscânia'],
+  'HC Forte dei Marmi':[84,4,'Polo formador da Toscânia'],'Amatori Lodi':[84,4,'Clube histórico da Lombardia'],
+  'Azzurra Novara':[82,3,'Clube histórico do Piemonte'],
+  // Argentina: San Juan, Mendoza e Buenos Aires
+  'UVT':[88,6,'Uma das maiores escolas de San Juan'],'CPC':[88,6,'Uma das maiores escolas de San Juan'],
+  'Olimpia':[88,6,'Uma das maiores escolas de San Juan'],'Hispano':[84,4,'Pilar da formação de San Juan'],
+  'Valenciano':[84,4,'Pilar da formação de San Juan'],'Richet Zapata':[84,4,'Pilar da formação de San Juan'],
+  'Murialdo':[84,4,'Referência da formação em Mendoza'],'A. Talleres':[84,4,'Referência da formação em Mendoza'],
+  'Huracan':[80,3,'Trabalho de base em Buenos Aires'],
+  // França
+  'SCRA Saint-Omer':[88,4,'A maior massa de jovens atletas de França'],'La Vendéenne':[84,4,'Grande polo formador do oeste de França'],
+  'Dinan Quévert HC':[84,4,'Grande polo formador do oeste de França'],'SA Mérignac':[82,3,'Formação de referência na região de Bordéus'],
+  'CS Noisy Le Grand':[82,3,'Formação de referência na região de Paris'],
+  // Brasil
+  'Sertãozinho HC':[80,4,'Principal referência do hóquei brasileiro («Hóquei na Escola»)'],
+  'Clube Português':[74,3,'Polo formador de Pernambuco'],'Sport':[74,3,'Polo formador de Pernambuco'],
+  'Mogiana HC':[74,3,'Formação histórica em São Paulo'],'Internacional de Regatas':[74,3,'Formação histórica em São Paulo'],
+  // Suíça, Chile e Angola
+  'RHC Diessbach':[76,3,'Lidera a formação suíça'],'RSC Uttigen':[76,3,'Lidera a formação suíça'],'Montreux HC':[76,3,'Lidera a formação suíça'],
+  'Thomas Bata':[74,3,'Base da seleção chilena'],'Estudiantil San Miguel':[74,3,'Base da seleção chilena'],
+  'Petro de Luanda':[76,3,'Centro de formação de talentos em África']
+});
+renderView=(prev=>function(){
+  try{if(state?.youthFac&&!state.form462){state.form462=true;for(const c of clubs){const f=FORMADORES[c.name];if(f&&state.youthFac[c.id]!=null&&state.youthFac[c.id]<f[0])state.youthFac[c.id]=f[0];}}}catch{}
   prev();
 })(renderView);
 
