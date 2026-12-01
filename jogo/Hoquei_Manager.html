@@ -6845,7 +6845,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.84</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.85</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -16909,7 +16909,7 @@ p2Build=(prev=>function(live,e){
 })(p2Build);
 
 // ===== V4.76 · Botões do jogo ao vivo respondem ao carregar (também no modo Rápido) =====
-LV_DELAY[8]=150;LV_DELAY[1]=8000;LV_DELAY[2]=4000;LV_DELAY[4]=2000;
+LV_DELAY[8]=150;LV_DELAY[1]=15000;LV_DELAY[2]=7500;LV_DELAY[4]=3750;
 let lvPd=0;
 window.addEventListener('pointerdown',e=>{
   if(e.button!==0||!state?.match)return;
@@ -17242,6 +17242,23 @@ p2Loop=(prev=>function(ts){P2.lastFrame=performance.now();return prev(ts);})(p2L
 setInterval(()=>{try{if(P2.box&&document.body.contains(P2.box)&&P2.lance&&!P2.lance.done&&performance.now()-(P2.lastFrame??0)>300){P2.last=performance.now()-100;p2Loop(performance.now());}}catch{}},100);
 // enquanto o relato passo a passo escreve, tira o realce de golo antigo
 p2Say=(prev=>function(L){prev(L);try{document.querySelector('.lv2 .lv2-golo')?.remove();}catch{}})(p2Say);
+
+// ===== V4.85 · Relógio desde o início, retoma depois da pausa, pista mais calma =====
+lvSchedule=(prev=>function(ms){
+  if(!LV.paused&&state?.match){const d=LV_DELAY[lvSpeed()]||1500;
+    if(LV.resumeFrac!=null){LV.lastTick=performance.now()-LV.resumeFrac*d;ms=Math.max(150,(1-LV.resumeFrac)*d);LV.resumeFrac=null;}
+    else if(!LV.lastTick)LV.lastTick=performance.now();}
+  return prev(ms);
+})(lvSchedule);
+setInterval(()=>{
+  try{
+    const live=state?.match;if(!live)return;
+    if(LV.paused&&LV.lastTick&&LV.resumeFrac==null&&!atHalfTime(live))LV.resumeFrac=Math.min(.98,(performance.now()-LV.lastTick)/(LV_DELAY[lvSpeed()]||1500));
+    if(LV.paused&&LV.resumeFrac!=null){const el=document.querySelector('.lv2 .bug-clock b');if(el&&!live.et&&!live.so)el.textContent=formatClock(Math.floor((live.minute+LV.resumeFrac)*60));}
+  }catch{}
+},150);
+const P2_SLOW=.5;
+p2Step=(prev=>function(L,dt){return prev(L,dt*P2_SLOW);})(p2Step);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
