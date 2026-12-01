@@ -7045,7 +7045,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.44</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.45</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -15366,11 +15366,11 @@ function drawGameLogo(W=1120,H=460){
   const L=20,R=W-20,w=R-L;
   g.fillStyle=WHITE;g.fillRect(L,40,w,6);
   fit('HOQUEI',L,250,230,w,WHITE);
-  g.fillStyle=GOLD;g.fillRect(L,276,w-210,110);
-  fit('MANAGER',L+34,362,96,w-210-68,NAVY);
-  g.fillStyle=RED;g.fillRect(R-196,276,196,110);
+  g.fillStyle=GOLD;g.fillRect(L,276,w-330,110);
+  fit('MANAGER',L+30,362,96,w-330-60,NAVY);
+  g.fillStyle=RED;g.fillRect(R-316,276,316,110);
   const y=state?.year??2026;
-  g.fillStyle=WHITE;g.font='800 56px Archivo';g.textAlign='center';g.fillText(String(y).slice(-2)+'/'+String(y+1).slice(-2),R-98,352);g.textAlign='left';
+  g.fillStyle=WHITE;g.font='800 52px Archivo';g.textAlign='center';g.fillText(y+'/'+(y+1),R-158,350);g.textAlign='left';
   g.fillStyle=WHITE;g.fillRect(L,408,w,6);
   return c.toDataURL('image/png');
 }
