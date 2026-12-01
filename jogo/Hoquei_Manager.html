@@ -7041,7 +7041,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.47</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.48</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -11220,12 +11220,8 @@ academyPlayer=(prev=>function(s,team,role,names){
 clubTabsPage=(prev=>function(id,own,extra={}){
   const html=prev(id,own,extra);
   if(!/<span>Pavilhão principal<\/span><\/header>/.test(html))return html;
-  const v=youthFacility(id),w=facilityWord(v),me=owningClub(id)===owningClub(state.team);
-  const seats=me?(state.ix?.works?.seats??0):0;
-  const rows=[['Instalações de treino e formação','<span class="fac '+facilityTone(v)+'">'+w+'</span>'],
-    ['Jovens que saem da formação',v>=82?'Muitos com potencial de estrela':v>=58?'Bons jovens, alguns com grande potencial':v>=32?'Poucos jovens com grande potencial':'Raramente sai um jovem de qualidade']];
-  if(me)rows.push(['Obras pedidas à direção',(state.ix?.works?.count??0)?state.ix.works.count+' · +'+seats+' lugares':'Nenhuma']);
-  if(me)rows.push(['Como melhorar','Pede à direção para apostar na formação (Visão do clube › Direção)']);
+  const v=youthFacility(id),ys=Math.max(.5,Math.min(5,Math.round(v/10)/2));
+  const rows=[['Condições das Camadas Jovens',starRow(ys)],['Condições de Treino',starRow(facilOf(id))]];
   const sec='<section class="fx-month ck-one"><header><span>Instalações</span><small>Estão dentro do pavilhão principal</small></header>'+clubRows(rows)+'</section>';
   return html.replace(/(<section class="fx-month ck-one"><header><span>Pavilhão principal<\/span><\/header>[\s\S]*?<\/section>)/,'$1'+sec);
 })(clubTabsPage);
@@ -15279,9 +15275,9 @@ function tpStaffPage(){
   const asked=state.facilAsk&&state.today-state.facilAsk<120*DAY;
   return '<p class="tr-how">A equipa técnica treina os jogadores. Em cada área conta o melhor treinador nessa área, e um segundo bom treinador ainda ajuda um pouco. A qualidade vai de 1 a 20.</p>'+
     '<div class="st-grid">'+card('adj')+card('pf')+card('tgr')+'</div>'+
-    '<section class="fx-month"><header><span>Instalações de treino</span><small>'+starRow(f)+'</small></header>'+
-    '<p class="tr-how">Melhores instalações fazem render mais o treino e deixam os jogadores mais satisfeitos.'+(f>=5?'':' As obras para subir de nível custam '+money(cost)+' e precisam do acordo da direção.')+'</p>'+
-    '<p class="tp-new">'+(f>=5?'<span class="g">Instalações ao nível máximo.</span>':asked?'<span class="muted">Já pediste obras há pouco tempo. Volta a pedir a partir de '+shortDate(state.facilAsk+120*DAY)+'.</span>':'<button data-facil-ask="1">Pedir obras à direção ('+money(cost)+')</button>')+'</p></section>';
+    '<section class="fx-month"><header><span>Condições de treino</span><small>'+starRow(f)+'</small></header>'+
+    '<p class="tr-how">Melhores condições de treino fazem render mais o treino e deixam os jogadores mais satisfeitos.'+(f>=5?'':' As obras para subir de nível custam '+money(cost)+' e precisam do acordo da direção.')+'</p>'+
+    '<p class="tp-new">'+(f>=5?'<span class="g">Condições de treino ao nível máximo.</span>':asked?'<span class="muted">Já pediste obras há pouco tempo. Volta a pedir a partir de '+shortDate(state.facilAsk+120*DAY)+'.</span>':'<button data-facil-ask="1">Pedir obras à direção ('+money(cost)+')</button>')+'</p></section>';
 }
 function money(v){try{return typeof cash==='function'?cash(v):Math.round(v).toLocaleString('pt-PT')+' €';}catch{return v+' €';}}
 trainingPage=function(){
@@ -15307,7 +15303,7 @@ function tpFacilAsk(){
   if(bal<cost*2){ok=false;why='o clube não tem dinheiro para obras agora';}
   else if(bal<cost*4&&Math.random()<.4){ok=false;why='a direção prefere esperar pelo fim da época';}
   if(ok){postFinance(state,t,'works',-cost,'Obras nas instalações de treino');state.facil[owningClub(t)]=f+1;}
-  pushNews({kind:'board',mine:true,team:t,text:ok?'A direção aprovou as obras nas instalações de treino ('+money(cost)+'). As instalações passam a '+(f+1)+' estrelas.':'A direção recusou as obras nas instalações de treino: '+why+'.'});
+  pushNews({kind:'board',mine:true,team:t,text:ok?'A direção aprovou as obras nas instalações de treino ('+money(cost)+'). As condições de treino passam a '+(f+1)+' estrelas.':'A direção recusou as obras nas instalações de treino: '+why+'.'});
   commit(ok?'Obras aprovadas.':'A direção recusou as obras.');
 }
 window.addEventListener('click',e=>{
