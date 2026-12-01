@@ -1,0 +1,128 @@
+declaração repetida: skillValues (2)
+declaração repetida: attributePanel (1)
+declaração repetida: resultTabs (1)
+declaração repetida: renderClubCup (1)
+declaração repetida: academyName (1)
+declaração repetida: sponsorBadge (2)
+declaração repetida: finances (1)
+substituída: syncCoachOffers (2 versões antigas)
+declaração repetida: poisson (1)
+declaração repetida: resolveChance (1)
+declaração repetida: price (1)
+declaração repetida: windowOpen (1)
+declaração repetida: pendingActions (1)
+declaração repetida: standings (1)
+declaração repetida: nationalCups (1)
+declaração repetida: allTransfers (1)
+substituída: loanProposal (1 versões antigas)
+substituída: loanView (1 versões antigas)
+substituída: market (7 versões antigas)
+declaração repetida: officeMediaPanel (1)
+substituída: financePage (1 versões antigas)
+declaração repetida: trainingValidated (1)
+declaração repetida: trainingLocked (1)
+declaração repetida: halfTimeTalkPanel (1)
+declaração repetida: giveTeamTalk (1)
+declaração repetida: bugVenue (1)
+substituída: dailyFeed (3 versões antigas)
+substituída: pressPage (1 versões antigas)
+declaração repetida: tacticsPage (1)
+substituída: offerNews (2 versões antigas)
+declaração repetida: setupScreen (1)
+declaração repetida: compHero (1)
+declaração repetida: plantelHero (2)
+declaração repetida: playerCard (1)
+substituída: plantelTv (1 versões antigas)
+MANTIDO (usado ao carregar): applyRealData
+declaração repetida: realAttrs (1)
+declaração repetida: stars (2)
+declaração repetida: traits (1)
+declaração repetida: potentialStars (1)
+declaração repetida: squadTable (1)
+declaração repetida: squadTableBlock (1)
+declaração repetida: starText (1)
+declaração repetida: headerNavHtml (1)
+substituída: fixNav (1 versões antigas)
+declaração repetida: ourClubPage (2)
+substituída: clubVisionPage (3 versões antigas)
+substituída: firstOfficialDay (1 versões antigas)
+substituída: friendlyPanel (1 versões antigas)
+substituída: teamShirts (1 versões antigas)
+substituída: normalizeShirts (1 versões antigas)
+declaração repetida: captainsPage (1)
+substituída: ensureCoaches (2 versões antigas)
+substituída: fireCheck (1 versões antigas)
+declaração repetida: ixDaily (2)
+substituída: ixScrollToNews (2 versões antigas)
+substituída: ixShowUnread (3 versões antigas)
+substituída: ppContractPage (5 versões antigas)
+substituída: ixTalkStart (1 versões antigas)
+declaração repetida: aiMarketDay (1)
+substituída: trOfferNews (1 versões antigas)
+substituída: trAiOfferForUser (1 versões antigas)
+substituída: trAiOneDeal (1 versões antigas)
+substituída: trMarketPanel (2 versões antigas)
+substituída: ofRefuse (1 versões antigas)
+substituída: marketOffers (2 versões antigas)
+substituída: bdSack (1 versões antigas)
+substituída: lnRequestsSec (1 versões antigas)
+MANTIDO (usado ao carregar): ibTasks
+substituída: ibBlockers (1 versões antigas)
+substituída: ibBackCheck (1 versões antigas)
+substituída: ofInterest (2 versões antigas)
+substituída: ofDue (1 versões antigas)
+nunca usada: formationPreview
+nunca usada: renderPortugueseCup
+nunca usada: renderSpanishCup
+nunca usada: renderFrenchCup
+nunca usada: attributeChange
+nunca usada: replaceDuplicatePlayer
+nunca usada: matchBudgetPanel
+nunca usada: clubArenaPanel
+nunca usada: teamRolesPanel
+nunca usada: actionClubBadge
+nunca usada: quickMatchPanel
+nunca usada: opponentLineup
+nunca usada: matchControlPanel
+nunca usada: matchPanelNav
+nunca usada: simulateClubMarket
+nunca usada: scoutingReport
+nunca usada: recoveryAlerts
+nunca usada: marketTargets
+nunca usada: marketSquads
+nunca usada: matchAnalysis
+nunca usada: commentatorBox
+nunca usada: calendarPage
+nunca usada: calendarShortcut
+nunca usada: ticketSvg
+nunca usada: tripMap
+nunca usada: nextMatchLinks
+nunca usada: liveStatsMini
+nunca usada: opponentHeader
+nunca usada: opponentCards
+nunca usada: talkEffect
+nunca usada: courtEnergy
+nunca usada: countdownLine
+nunca usada: setupLevel
+nunca usada: calendarHub
+nunca usada: roundView
+nunca usada: calendarTv
+nunca usada: roundTv
+nunca usada: squadCards
+nunca usada: playerCard
+nunca usada: squadViewSwitch
+nunca usada: sponsorWordmark
+nunca usada: confidenceRoles
+nunca usada: marketFree
+nunca usada: talkTopic
+nunca usada: ixUnhappy
+nunca usada: marketWindowText
+nunca usada: vsGeneral
+nunca usada: ibRead
+nunca usada: interestBox
+nunca usada: officeForm
+nunca usada: vehicleSvg
+nunca usada: daysToEvent
+nunca usada: calTeam
+nunca usada: calDateCell
+nunca usada: competitionRounds
