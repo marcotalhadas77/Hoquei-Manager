@@ -5605,7 +5605,7 @@ function deal(){
   const years=Number($('offerYears').value),fee=p.team===freeAgent?0:Number($('offerFee').value);
   if(![1,2].includes(years)||!Number.isSafeInteger(fee)||fee<0)return message('Indica um valor válido e um contrato de uma ou duas épocas.');
   if(!isTransferable(p)||activeLoan(p)||p.lastMove===state.year||buy===(p.team===state.team))return message('O jogador já mudou de clube nesta época ou deixou de estar disponível.');
-  if(!canRelease(p)||(buy?squad().length>=22:squad().length<=6))return message('Proposta recusada. Um dos clubes precisa de manter o seu plantel.');
+  if(!canRelease(p)||(buy?squad().length>=SQUAD_MAX:squad().length<=6))return message('Proposta recusada. Um dos clubes precisa de manter o seu plantel.');
   const seller=p.team;
   if(buy&&refusesComparableClub(seller,state.team))
     return message('Proposta recusada pelo clube vendedor. O clube não vende a equipas de reputação semelhante.');
@@ -6772,7 +6772,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.67</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.68</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -11218,7 +11218,7 @@ function trStart(p){
   if(p.preAgreed!=null)return message(p.name+' já tem acordo com outro clube.');
   if(trCooling(p.id))return message('O '+club(p.team)+' e o jogador não querem voltar a negociar tão cedo.');
   if(trBal(state.team)<0)return message('O clube está proibido de contratar: as contas estão no vermelho.');
-  if(squad().length>=22)return message('O plantel está completo.');
+  if(squad().filter(q=>!q.retired).length>=SQUAD_MAX)return message('O plantel está completo: a equipa A já tem '+SQUAD_MAX+' jogadores. Dispensa, vende ou empresta alguém para abrir lugar.');
   if(p.lastMove===state.year)return message('O jogador já mudou de clube nesta época.');
   const pre=p.team!==freeAgent&&p.contractEnd===state.year&&trPreSeason();
   if(!windowOpen()&&!pre)return message('O mercado está fechado.');
@@ -16077,7 +16077,7 @@ function prjDeal(x){
   if(!t.length)return false;
   const short=t.map(p=>({p,s:p.rating+Math.random()*8})).sort((a,b)=>b.s-a.s).slice(0,4),sel=short[Math.floor(Math.random()*short.length)].p,seller=sel.team;
   const fee=seller===freeAgent?0:trRound(minimumFee(sel)*1.1);
-  {const sq=squad(id).filter(p=>!p.retired);if(sq.length>=18){const out=sq.filter(p=>(p.age??25)>21&&!activeLoan(p)&&p.role===sel.role&&p.rating<sel.rating-3).sort((a,b)=>a.rating-b.rating)[0];if(!out)return false;
+  {const sq=squad(id).filter(p=>!p.retired);if(sq.length>=SQUAD_MAX){const out=sq.filter(p=>(p.age??25)>21&&!activeLoan(p)&&p.role===sel.role&&p.rating<sel.rating-3).sort((a,b)=>a.rating-b.rating)[0];if(!out)return false;
     try{rememberClubDeparture(state,out,'contract',state.year);}catch{}out.team=freeAgent;out.contractEnd=null;prjNews(id,'O '+club(id)+' dispensou '+out.name+' para abrir lugar a um reforço.');}}
   completeTransfer(sel,id,fee,2+Math.round(Math.random()));
   try{const f=clubFairWage(sel,id,trExpectedRole(sel,id));sel.wage=Math.min(WAGE_MAX,Math.max(sel.wage||0,Math.round(f*1.2/50)*50));}catch{}
@@ -16126,6 +16126,13 @@ function prjGoal(cid){const x=prjOf(cid);if(!x)return 0;if(x.goal==null)x.goal=M
 // ===== V4.67 · Peso de cada país nos investidores (≈ % dos projetos) =====
 const PRJ_W={'Portugal':25,'Espanha':20,'Itália':18,'Argentina':12,'França':6,'Suíça':4,'Alemanha':3,'Brasil':3,'Chile':2.5,
   'Angola':2,'Inglaterra':1.5,'Colômbia':1.5,'Estados Unidos':.7,'México':.5,'Japão':.3};
+
+// ===== V4.68 · Limite de plantel igual para todos: 19 na equipa A =====
+var SQUAD_MAX=19;
+clubWants=(prev=>function(cid,p,fee){
+  try{if(squad(cid).filter(q=>!q.retired).length>=SQUAD_MAX)return null;}catch{}
+  return prev(cid,p,fee);
+})(clubWants);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
