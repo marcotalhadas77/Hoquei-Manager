@@ -7041,7 +7041,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.49</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.50</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -15348,6 +15348,32 @@ async function applyGameLogo(){
 applyGameLogo();
 // a época no bloco vermelho acompanha a carreira; o ecrã inicial lê o logótipo do topo
 renderView=(prev=>function(){prev();try{if((state?.year??2026)!==gameLogoYear)applyGameLogo();else{const u=document.querySelector('.game-brand img')?.getAttribute('src');for(const i of document.querySelectorAll('.title-logo'))if(i.getAttribute('src')!==u)i.src=u;}}catch{}})(renderView);
+
+// ===== V4.50 · Os outros clubes melhoram as condições =====
+function aiFacilMonth(pm){
+  if(pm%12===6||!state?.finances)return;
+  const me=owningClub(state.team),myLeague=(()=>{try{return trLeague(state.team);}catch{return -1;}})();
+  for(const c of clubs){
+    const id=c.id;if(owningClub(id)!==id||id===me||!state.finances[id])continue;
+    const bal=trBal(id),stars=clubStarValue(id);
+    const news=t=>{try{if(myLeague>=0&&trLeague(id)===myLeague)pushNews({kind:'club',mine:false,team:id,text:t});}catch{}};
+    // Condições de Treino
+    const f=facilOf(id),cap=Math.min(5,Math.round(1+stars*.8)+1),cost=facilCost(id);
+    if(f<cap&&bal>=cost*5&&Math.random()<.03){
+      postFinance(state,id,'works',-cost,'Obras nas condições de treino');state.facil[id]=f+1;
+      news('O '+club(id)+' fez obras nas condições de treino ('+money(cost)+'): passam a '+(f+1)+' estrelas.');
+    }
+    // Condições das Camadas Jovens
+    const v=youthFacility(id),ycap=Math.min(95,facilityBase(id)+20);
+    const ycost=Math.round(Math.max(8000,Math.min(60000,Math.max(0,bal)*.03))/1000)*1000;
+    if(v<ycap&&bal>=ycost*6&&Math.random()<.04){
+      postFinance(state,id,'youth',-ycost,'Investimento na formação');
+      const after=youthFacilityRaise(id,4+Math.floor(Math.random()*5));
+      if(Math.floor(after/20)>Math.floor(v/20))news('O '+club(id)+' investiu na formação ('+money(ycost)+'): as condições das camadas jovens melhoraram.');
+    }
+  }
+}
+monthlyDevelopment=(prev=>function(pm){prev(pm);try{aiFacilMonth(pm);}catch(e){console.error(e);}})(monthlyDevelopment);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
