@@ -7637,7 +7637,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.37</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.38</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -14741,7 +14741,7 @@ function lnEligible(p){return isTransferable(p)&&p.team===state.team&&!activeLoa
 function lnDo(p,borrower,share){
   (state.loans??=[]).push({player:p.id,parent:p.team,borrower,share,year:state.year,openingMinutes:p.minutes,minutes:null});
   state.lineup=state.lineup.filter(id=>id!==p.id);state.bench=state.bench.filter(id=>id!==p.id);
-  p.team=borrower;if(p.tStatus==='emprest')p.tStatus='none';
+  p.team=borrower;p.loanSt=undefined;if(p.tStatus==='emprest')p.tStatus=undefined;
   for(const o of lnOffers())if(o.pid===p.id&&o.status==='open')o.status='expired';
 }
 function lnDay(day){
@@ -14753,7 +14753,7 @@ function lnDay(day){
   const mine=clubBase(clubs[state.team]);
   for(const p of squad().filter(q=>lnEligible(q)&&canLoan(q))){
     if(lnOffers().some(o=>o.pid===p.id&&o.status==='open'))continue;
-    const chance=p.tStatus==='emprest'?.2:(p.age<=21&&(p.gamesPlayed??0)<3?.01:0);
+    const chance=p.loanSt==='emprest'?.2:(p.age<=21&&(p.gamesPlayed??0)<3?.01:0);
     if(Math.random()>=chance)continue;
     const cand=clubs.filter(c=>c.country===clubs[state.team].country&&!parentOf.has(c.id)&&owningClub(c.id)!==owningClub(state.team)&&clubBase(c)<mine&&
       (state.finances?.[c.id]?.balance??0)>=12000&&!lnOffers().some(o=>o.pid===p.id&&o.borrower===c.id&&day-o.day<60*DAY)).map(c=>({c,f:lnFit(p,c.id)})).filter(x=>x.f.ok);
@@ -14791,7 +14791,7 @@ loanView=function(){
   const out=(state.loans??[]).filter(l=>l.parent===state.team&&l.minutes===null);
   const inn=(state.loans??[]).filter(l=>l.borrower===state.team&&l.minutes===null);
   const past=(state.loans??[]).filter(l=>(l.parent===state.team||l.borrower===state.team)&&l.minutes!==null).slice().reverse().slice(0,20);
-  const avail=squad().filter(lnEligible).sort((a,b)=>(b.tStatus==='emprest')-(a.tStatus==='emprest')||a.age-b.age||b.rating-a.rating);
+  const avail=squad().filter(lnEligible).sort((a,b)=>(b.loanSt==='emprest')-(a.loanSt==='emprest')||a.age-b.age||b.rating-a.rating);
   const clubCell=t=>crestBadge(t,18)+' '+esc(club(t))+' <small class="muted">'+esc(leagues[clubs[t].group]??'')+'</small>';
   const sec=(title,sub,body)=>'<section class="fx-month mk-sec ln-sec"><header><span>'+title+'</span><small>'+sub+'</small></header>'+body+'</section>';
   const tbl=(head,rows)=>'<div class="scroll"><table class="fx-table mk-table"><thead><tr>'+head.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+rows+'</tbody></table></div>';
@@ -14804,7 +14804,7 @@ loanView=function(){
   if(inn.length)html+=sec('Emprestados ao teu clube',inn.length+' jogadores · voltam aos clubes no fecho da época',tbl(['Jogador','Posição','Idade','Clube de origem','Salário que pagas','Minutos cá'],
     inn.map(l=>{const p=state.players[l.player];return '<tr><td>'+playerLink(p)+'</td><td>'+esc(roles[p.role]??'')+'</td><td>'+p.age+'</td><td>'+clubCell(l.parent)+'</td><td>'+l.share+'%</td><td>'+mins(l)+'</td></tr>';}).join('')));
   html+=sec('Jogadores que podes emprestar','Todo o plantel · '+(open?'mercado aberto':'mercado fechado: só na próxima janela'),avail.length?tbl(['Jogador','Posição','Idade','Nível','Potencial','Jogos','Estado',''],
-    avail.map(p=>{const seek=p.tStatus==='emprest',can=canLoan(p),req=lnOffers().filter(o=>o.pid===p.id&&o.status==='open').length;
+    avail.map(p=>{const seek=p.loanSt==='emprest',can=canLoan(p),req=lnOffers().filter(o=>o.pid===p.id&&o.status==='open').length;
       return '<tr><td>'+playerLink(p)+'</td><td>'+esc(roles[p.role]??'')+'</td><td>'+p.age+'</td><td>'+starRow(starsFromRating(p.rating))+'</td><td>'+potentialStars(p)+'</td><td>'+(p.gamesPlayed??0)+'</td>'+
         '<td>'+(req?'<span class="mk-st mk-lista">'+req+' pedido'+(req>1?'s':'')+'</span>':seek?'<span class="mk-st mk-emprest">À procura de clube</span>':'<span class="muted">—</span>')+'</td>'+
         '<td><button class="mk-mini" data-ln-seek="'+p.id+'">'+(seek?'Parar de procurar':'Procurar clube')+'</button> <button class="mk-mini" data-act="loan-open" data-id="'+p.id+'"'+(can?'':' disabled')+'>Escolher clube</button></td></tr>';}).join('')):'<p class="fx-empty">Não tens jogadores que possas emprestar.</p>')+
@@ -14818,8 +14818,8 @@ document.addEventListener('click',e=>{
   const b=e.target.closest?.('[data-ln-accept],[data-ln-refuse],[data-ln-seek]');if(!b||!state)return;
   e.preventDefault();e.stopImmediatePropagation();
   if(b.dataset.lnSeek){const p=state.players[Number(b.dataset.lnSeek)];if(!p||p.team!==state.team)return;
-    if(p.tStatus==='emprest'){p.tStatus='none';return commit(p.name+' deixou de procurar clube.');}
-    p.tStatus='emprest';return commit(p.name+' está à procura de clube para ir emprestado.'+(windowOpen()?' Os pedidos chegam nos próximos dias.':' Os pedidos chegam quando o mercado abrir.'));}
+    if(p.loanSt==='emprest'){p.loanSt=undefined;return commit(p.name+' deixou de procurar clube.');}
+    p.loanSt='emprest';return commit(p.name+' está à procura de clube para ir emprestado.'+(windowOpen()?' Os pedidos chegam nos próximos dias.':' Os pedidos chegam quando o mercado abrir.'));}
   const o=lnOffers().find(x=>x.id===Number(b.dataset.lnAccept??b.dataset.lnRefuse));if(!o||o.status!=='open')return;
   const p=state.players[o.pid];
   if(b.dataset.lnRefuse){o.status='refused';return commit('Recusaste emprestar '+(p?.name??'o jogador')+' ao '+club(o.borrower)+'.');}
@@ -16041,7 +16041,7 @@ function lnInterest(o){
   const m=state.playerMood?.[p.id]??{};
   if(m.wantsOut)add(15,'Quer sair do clube');
   try{const h=hapOf(p);if(h.tone==='r')add(8,'Anda descontente no clube');else if(h.tone==='g')add(-5,'Está contente no clube');}catch{}
-  if(p.tStatus==='emprest')add(12,'Pediu para procurar clube (lista de empréstimo)');
+  if(p.loanSt==='emprest')add(12,'Pediu para procurar clube (lista de empréstimo)');
   s+=(trHash(o.id*11+p.id,41)-50)/5;
   const lvl=s>=10?'yes':s>=-6?'maybe':'no';
   const pro=why.filter(x=>x[0]>0).sort((a,b)=>b[0]-a[0]).map(x=>x[1]),con=why.filter(x=>x[0]<0).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
@@ -16705,8 +16705,8 @@ function ppTransferPage(p){
   const own=p.team===state.team,v=price(p),loan=activeLoan(p),free=p.team===freeAgent;
   const lo=Math.round(v*.85/1000),hi=Math.round(v*1.25/1000);
   let sit='Sem estatuto definido';
-  if(own)sit=trStatus(p)==='emprest'?'Sem estado':(TR_STATUS[trStatus(p)]??'Sem estatuto definido');else if(free)sit='Sem clube';else{const ls=trAiListing(p);if(ls)sit=ls.kind==='emprest'?'Disponível para empréstimo':'Na lista · '+ls.why;}
-  const emp=loan?(loan.borrower===p.team?'Por empréstimo do '+esc(club(loan.parent)):'Emprestado ao '+esc(club(loan.borrower))):(own&&trStatus(p)==='emprest'?'Na lista de empréstimo':'Indefinido');
+  if(own)sit=(TR_STATUS[trStatus(p)]??'Sem estatuto definido');else if(free)sit='Sem clube';else{const ls=trAiListing(p);if(ls)sit=ls.kind==='emprest'?'Disponível para empréstimo':'Na lista · '+ls.why;}
+  const emp=loan?(loan.borrower===p.team?'Por empréstimo do '+esc(club(loan.parent)):'Emprestado ao '+esc(club(loan.borrower))):(own&&p.loanSt==='emprest'?'Na lista de empréstimo':'Indefinido');
   const head='<section class="fx-month ppx-sec"><header><span>Informação da transferência</span><small>'+(free?'Sem clube':'Vinculado ao '+esc(club(loan?loan.parent:p.team)))+'</small></header><div class="ppx-tiles">'+
     '<div><small>Valor estimado</small><b class="pp-gold">'+lo.toLocaleString('pt-PT')+' – '+hi.toLocaleString('pt-PT')+' mil €</b></div><div><small>Situação de transferência</small><b>'+esc(sit)+'</b></div><div><small>Empréstimo</small><b>'+emp+'</b></div></div></section>';
   // clubes interessados
@@ -16841,20 +16841,20 @@ renderView=(prev=>function(){prev();hdrLayout();})(renderView);
 let mkPTab='tr';
 trMarketPanel=function(p){
   if(p.team!==state.team)return '';
-  const st=trStatus(p),rule=p.offerRule||'none',loanListed=st==='emprest';
+  const st=trStatus(p),rule=p.offerRule||'none',loanListed=p.loanSt==='emprest';
   const sw='<div class="fx-switch mkp-sw"><button data-mk-ptab="tr"'+(mkPTab==='tr'?' class="on" aria-pressed="true"':'')+'>Situação de transferência</button><button data-mk-ptab="ln"'+(mkPTab==='ln'?' class="on" aria-pressed="true"':'')+'>Empréstimo</button></div>';
   let body;
   if(mkPTab==='ln'){
     const reqs=(typeof lnOffers==='function'?lnOffers():[]).filter(o=>o.pid===p.id&&o.status==='open');
     const loan=activeLoan(p);
     body=ddHtml('Empréstimo',loanListed?'Lista de empréstimo':'Sem estatuto definido',[
-        ['data-tr-status="'+(loanListed?'none':'none')+'" data-pid="'+p.id+'"','Sem estatuto definido',!loanListed],
-        ['data-tr-status="emprest" data-pid="'+p.id+'"','Lista de empréstimo',loanListed]])+
-      '<p class="tr-how">'+(loan?'Está emprestado ao '+esc(club(loan.borrower))+' até ao fim da época.':loanListed?'Os clubes interessados vão pedir o empréstimo: os pedidos chegam a Mercado › Propostas.':'Na lista de empréstimo, os clubes que precisam da posição dele pedem-no emprestado. (Sai da lista de transferências.)')+'</p>'+
+        ['data-ln-st="none" data-pid="'+p.id+'"','Sem estatuto definido',!loanListed],
+        ['data-ln-st="emprest" data-pid="'+p.id+'"','Lista de empréstimo',loanListed]])+
+      '<p class="tr-how">'+(loan?'Está emprestado ao '+esc(club(loan.borrower))+' até ao fim da época.':loanListed?'Os clubes interessados vão pedir o empréstimo: os pedidos chegam a Mercado › Propostas.':'Na lista de empréstimo, os clubes que precisam da posição dele pedem-no emprestado. Pode estar também na lista de transferências.')+'</p>'+
       (reqs.length?'<p class="tr-how"><b>'+reqs.length+' pedido'+(reqs.length===1?'':'s')+' em aberto</b> em Mercado › Propostas.</p>':'')+
       (!loan&&typeof canLoan==='function'&&canLoan(p)?'<button data-act="loan-open" data-id="'+p.id+'">Emprestar a um clube</button>':'');
   }else{
-    const trSt=loanListed?'none':st;
+    const trSt=st==='emprest'?'none':st;
     const opts=Object.entries(TR_STATUS).filter(([k])=>k!=='emprest');
     body=ddHtml('Situação de transferência',TR_STATUS[trSt]??'Sem estado',opts.map(([k,l])=>['data-tr-status="'+k+'" data-pid="'+p.id+'"',l,trSt===k]))+
       ddHtml('Propostas',TR_RULES[rule]??TR_RULES.none,Object.entries(TR_RULES).map(([k,l])=>['data-tr-rule="'+k+'" data-pid="'+p.id+'"',l,rule===k]))+
@@ -16868,6 +16868,24 @@ window.addEventListener('click',e=>{
   const t=e.target.closest?.('[data-mk-ptab]');if(!t||!state)return;
   e.preventDefault();e.stopImmediatePropagation();mkPTab=t.dataset.mkPtab;render();
 },true);
+
+// ===== V4.38 · Estado de empréstimo separado =====
+// qualquer pedido antigo para pôr «Lista de empréstimo» no estado de transferência vai para o estado de empréstimo
+trSetStatus=(prev=>function(p,st){if(st==='emprest'){p.loanSt='emprest';return;}return prev(p,st);})(trSetStatus);
+window.addEventListener('click',e=>{
+  const t=e.target.closest?.('[data-ln-st]');if(!t||!state)return;
+  e.preventDefault();e.stopImmediatePropagation();
+  const p=state.players[Number(t.dataset.pid)];if(!p||p.team!==state.team)return;
+  const on=t.dataset.lnSt==='emprest';p.loanSt=on?'emprest':undefined;
+  commit(on?p.name+' está na lista de empréstimo.'+(windowOpen()?' Os pedidos chegam nos próximos dias.':' Os pedidos chegam quando o mercado abrir.'):p.name+' saiu da lista de empréstimo.');
+},true);
+// etiqueta «Empréstimo» nas tabelas
+mkTagFor=(prev=>function(p,listMap){const h=prev(p,listMap);if(p&&p.team===state.team&&p.loanSt==='emprest'&&!/mk-emprest/.test(h))return h+'<span class="mk-st mk-tag mk-emprest">Empréstimo</span>';return h;})(mkTagFor);
+// gravações antigas
+renderView=(prev=>function(){
+  try{if(state?.players&&!state.loanFix438){state.loanFix438=true;for(const p of state.players)if(p&&p.tStatus==='emprest'){p.tStatus=undefined;p.loanSt='emprest';}}}catch{}
+  prev();
+})(renderView);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
