@@ -7041,7 +7041,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.48</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.49</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -15199,7 +15199,7 @@ hapOf=(prev=>function(p){
 })(hapOf);
 
 // ---- ecrãs ----
-const TP_VIEWS=[['planos','Planos de treino'],['evolucao','Evolução'],['condicao','Condição física'],['equipa','Equipa técnica']];
+const TP_VIEWS=[['planos','Planos de treino'],['evolucao','Evolução'],['condicao','Condição física'],['equipa','Equipa técnica e condições']];
 function tpSatTag(p){const v=p.tSat??12;return v>=15?'<span class="tg g">Gosta · '+v+'</span>':v>=8?'<span class="tg y">Normal · '+v+'</span>':'<span class="tg r">Infeliz · '+v+'</span>';}
 function tpPlansPage(){
   const plans=tpPlans(),players=squad().filter(p=>!p.retired);
