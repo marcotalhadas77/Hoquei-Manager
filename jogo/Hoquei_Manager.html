@@ -6772,7 +6772,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.66</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.67</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -16007,10 +16007,9 @@ function prjSeason(){
     const r=clubReputation(state,c.id);return r>=64&&r<=84;});
   let n=(Math.random()<.65?1:0)+(Math.random()<.25?1:0);
   while(n-->0&&pool.length){
-    let cand=pool;const same=pool.filter(c=>c.country===clubs[me]?.country);
-    if(same.length&&Math.random()<.4)cand=same;
-    else{const by=new Map();for(const c of pool)if(c.country!==clubs[me]?.country){if(!by.has(c.country))by.set(c.country,[]);by.get(c.country).push(c);}
-      const ks=[...by.keys()];if(ks.length){const w=ks.map(k=>Math.sqrt(by.get(k).length)),tot=w.reduce((a,b)=>a+b,0);let r=Math.random()*tot,i=0;while(i<ks.length-1&&(r-=w[i])>0)i++;cand=by.get(ks[i]);}}
+    let cand=pool;
+    {const by=new Map();for(const c of pool){if(!by.has(c.country))by.set(c.country,[]);by.get(c.country).push(c);}
+      const ks=[...by.keys()];if(ks.length){const w=ks.map(k=>PRJ_W[countries[k]]??.5),tot=w.reduce((a,b)=>a+b,0);let r=Math.random()*tot,i=0;while(i<ks.length-1&&(r-=w[i])>0)i++;cand=by.get(ks[i]);}}
     const c=cand[Math.floor(Math.random()*cand.length)];pool.splice(pool.indexOf(c),1);
     const amount=Math.round(Math.max(80000,Math.min(1500000,prjPay(c.id)*14))/10000)*10000;
     prjList().push({team:c.id,year:state.year,rep0:clubReputation(state,c.id),amount,paid:state.year,signed:0,goal:Math.round(teamLevel(c.id)+10)});
@@ -16123,6 +16122,10 @@ monthlyDevelopment=(prev=>function(pm){
 
 // ===== V4.66 · Projetos: objetivo de reforços (sem limite por janela) =====
 function prjGoal(cid){const x=prjOf(cid);if(!x)return 0;if(x.goal==null)x.goal=Math.round(teamLevel(cid)+10);return x.goal;}
+
+// ===== V4.67 · Peso de cada país nos investidores (≈ % dos projetos) =====
+const PRJ_W={'Portugal':25,'Espanha':20,'Itália':18,'Argentina':12,'França':6,'Suíça':4,'Alemanha':3,'Brasil':3,'Chile':2.5,
+  'Angola':2,'Inglaterra':1.5,'Colômbia':1.5,'Estados Unidos':.7,'México':.5,'Japão':.3};
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
