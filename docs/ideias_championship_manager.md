@@ -334,6 +334,7 @@ Tudo pensado para o hóquei: plantéis de 10 a 14 jogadores, valores mais baixos
 - Cada jogador tem no **máximo 3 propostas abertas** («has too many offers»).
 - ✅ Feito na versão 4.26: necessidades por posição, interesse só de quem precisa, motivo na proposta, mesmas regras nos rumores e nos negócios entre clubes da IA.
 - ✅ Feito na versão 4.29: clubes interessados no perfil, cláusula de recompra, pagamentos por objetivos (20 jogos), IA em prestações ou a pedir emprestado quando não tem verba.
+- ✅ Feito na versão 4.30: o interesse do utilizador deixa o jogador inquieto (e pode pedir para sair), empréstimos com opção de compra e cláusula de regresso, direito de preferência.
 
 ---
 
