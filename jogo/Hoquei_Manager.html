@@ -1878,6 +1878,11 @@ html,body,button,input,select,textarea,h1,h2,h3,h4,h5,h6,p,span,small,b,strong,e
 .pl-table td small{display:block;color:var(--muted);font-size:.74rem}
 .pl-r{text-align:right;font-weight:800;width:3.5em}
 .pl-r.g{color:#7be0a0}.pl-r.y{color:#ffd56e}.pl-r.r{color:#ff8f8f}
+
+/* V4.55 · entrosamento */
+.fam-box{margin:10px 0 14px}
+.fam-bar{padding:10px 16px 0}
+.fam-bar .pc-bar{flex:1}
 </style>
 </head>
 <body><main>
@@ -6770,7 +6775,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.54</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.55</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -15122,7 +15127,7 @@ createFrenchCup=staticBase(createFrenchCup);reviewedRating=staticBase(reviewedRa
 const PL_POSS=1.5;// posses de bola por minuto e por equipa
 const plClamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 let plCache=new Map();
-function plSk(p){let s=plCache.get(p.id);if(!s){const k=skillValues(p),m=(.7+.003*(p.fitness??80))*playerMult(p);s={};for(const key in k)s[key]=(k[key]??0)*m;plCache.set(p.id,s);}return s;}
+function plSk(p){let s=plCache.get(p.id);if(!s){const fit=p.fitness??80,k=skillValues(p),m=(fit>=60?.7+.003*fit:.88-(60-fit)*.008)*playerMult(p);s={};for(const key in k)s[key]=(k[key]??0)*m;plCache.set(p.id,s);}return s;}
 function plPick(list,f){const w=list.map(x=>Math.max(.05,f(x)));let r=Math.random()*w.reduce((a,b)=>a+b,0);for(let i=0;i<list.length;i++){r-=w[i];if(r<=0)return list[i];}return list.at(-1);}
 function plAdd(live,id,k,n=1){const s=(live.pst??={})[id]??={};s[k]=(s[k]??0)+n;}
 function plTeam(live,side){const t=(live.plt??={a:{poss:0,pas:0,ok:0,rec:0,rem:0},b:{poss:0,pas:0,ok:0,rec:0,rem:0}});return t[side];}
@@ -15328,6 +15333,64 @@ play=(prev=>function(home,away,label,round,knockout,fixture={}){
   }
   return game;
 })(play);
+
+// ===== V4.55 · Entrosamento da tática =====
+const FAM_KEYS=['organizedAttack','attackingTransition','defensiveTransition','organizedDefense'];
+const famKey=plan=>FAM_KEYS.map(k=>plan?.[k]??'').join('|');
+function famStore(){
+  const f=state.fam??={};
+  if(f.team!==state.team){state.fam={team:state.team,v:{}};}
+  const v=state.fam.v;const k=famKey(state.tactic);if(v[k]==null)v[k]=70;
+  return v;
+}
+function famOf(plan){
+  if(!state?.tactic)return 66;
+  const v=famStore(),parts=famKey(plan).split('|');let best=0;
+  for(const [k,val] of Object.entries(v)){const kp=k.split('|');const same=kp.filter((x,i)=>x===parts[i]).length;best=Math.max(best,val*(.2+.8*same/4));}
+  return Math.round(best);
+}
+const famFactor=v=>v>=66?1+(v-66)*.03/34:1-(66-v)*.06/66;
+strength=(prev=>function(team,five,plan,instructions){
+  const r=prev(...arguments);
+  try{
+    if(team===state.team&&!unempSafe()&&r){
+      const f=famFactor(famOf(arguments.length>=3&&plan?plan:state.tactic));
+      for(const k of ['organizedAttack','attackingTransition','organizedDefense','defensiveTransition'])if(Number.isFinite(r[k]))r[k]*=f;
+    }
+  }catch(e){console.error(e);}
+  return r;
+})(strength);
+tpDay=(prev=>function(day){
+  prev(day);
+  try{
+    if(!state?.tactic||unempSafe())return;
+    const v=famStore(),cur=famKey(state.tactic);
+    const pl=squad().filter(p=>!p.retired);
+    const tat=pl.length?pl.reduce((s,p)=>s+tpIntensities(p).tat,0)/pl.length:0;
+    v[cur]=Math.min(100,v[cur]+.06+.16*tat);
+    for(const k of Object.keys(v))if(k!==cur){v[k]=Math.max(0,v[k]-.15);if(v[k]<=1)delete v[k];}
+  }catch(e){console.error(e);}
+})(tpDay);
+finishLive=(prev=>function(){
+  const live=state?.match;let used=null;
+  try{if(live&&[live.home,live.away].includes(state.team))used=famKey(live.tactic??state.tactic);}catch{}
+  const r=prev();
+  try{if(used){const v=famStore();v[used]=Math.min(100,(v[used]??famOf(live.tactic??state.tactic))+3);}}catch(e){console.error(e);}
+  return r;
+})(finishLive);
+function famLabel(v){return v>=85?['Excelente','g']:v>=66?['Bom','g']:v>=45?['Razoável','y']:['Fraco','r'];}
+tacticsPage=(prev=>function(){
+  let html=prev();
+  try{
+    const v=famOf(state.tactic),[l,c]=famLabel(v),f=famFactor(v),pct=Math.round((f-1)*1000)/10;
+    const box='<section class="fx-month fam-box"><header><span>Entrosamento da tática</span><small class="'+c+'">'+l+' · '+v+'%</small></header>'+
+      '<div class="tr-bar fam-bar"><div class="pc-bar'+(v<45?' low':'')+'"><span style="width:'+v+'%"></span></div><b>'+v+'%</b></div>'+
+      '<p class="tr-how">Quanto melhor a equipa conhece esta tática, mais rende nos jogos: agora '+(pct>=0?'+':'')+String(pct).replace('.',',')+'% na força da equipa. '+
+      'Sobe ao jogar com esta tática e ao treinar a área Tática nos planos de treino. Mudar a tática faz baixar o entrosamento (mudar só uma parte aproveita o que a equipa já sabe).</p></section>';
+    html=html.replace('<section class="panel open-panel tactics-page"><h2>Tática e instruções</h2>','<section class="panel open-panel tactics-page"><h2>Tática e instruções</h2>'+box);
+  }catch(e){console.error(e);}
+  return html;
+})(tacticsPage);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
