@@ -2,10 +2,12 @@
 // autoStep(n): carrega nos botões do jogo n vezes (jogos ao vivo, prolongamentos, penáltis, avançar dia).
 // teste(n): corre n passos e devolve erros, data, época e se a gravação é válida.
 // V4.11: os testes automáticos ignoram o bloqueio «Deve responder»
+// V4.83: no ecrã do jogo (sem «Lance seguinte») o teste avança o jogo minuto a minuto com lvStep
 window.__ibBypass=true;
 window.autoStep=function(n){
   const errs=[];
   for(let i=0;i<n;i++){
+    if(window.state&&state.match&&document.querySelector('.lv2')&&typeof lvStep==='function'){LV.paused=true;try{lvStep(state.match)}catch(e){errs.push(e.message)}continue;}
     const vis=[...document.querySelectorAll('button')].filter(x=>x.offsetParent&&!x.disabled);
     const pick=vis.find(x=>/^(chance|so-|et-|direct|shot|pen|live-talk)/.test(x.dataset.act||''))||
       vis.find(x=>x.dataset.act==='live-step')||vis.find(x=>x.dataset.act==='live-action')||
