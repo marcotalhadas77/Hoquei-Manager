@@ -1,0 +1,4 @@
+.lv2-low   (classe «lv2-low» não é usada)
+.lv2-panel   (classe «lv2-panel» não é usada)
+.lv2-side .sh-energy .energy-bar   (classe «energy-bar» não é usada)
+.lv2-low   (classe «lv2-low» não é usada)

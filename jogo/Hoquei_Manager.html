@@ -1914,8 +1914,6 @@ html,body,button,input,select,textarea,h1,h2,h3,h4,h5,h6,p,span,small,b,strong,e
 .lv2 .p2d{margin:0 0 14px;padding:10px}.lv2 .p2d canvas{max-width:none;margin:0}.lv2 .p2d>header{display:none}
 .lv2 .p2d .p2d-cap{margin:8px 0 2px}
 .lv2 .p2d [data-p2="speed"],.lv2 .p2d [data-p2="off"]{display:none}
-.lv2-low{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
-.lv2-panel{padding:14px 16px}
 .lv2-feed{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:.86rem}
 .lv2-feed li{display:grid;grid-template-columns:46px 22px 1fr;gap:8px;align-items:start;padding:6px 8px;border-radius:8px;background:rgba(255,255,255,.03)}
 .lv2-feed li.goal{background:rgba(255,213,110,.12);border:1px solid rgba(255,213,110,.35)}
@@ -1924,8 +1922,8 @@ html,body,button,input,select,textarea,h1,h2,h3,h4,h5,h6,p,span,small,b,strong,e
 .lv2-side .sheet{margin:0}.lv2-side .sheet-table{font-size:.8rem}
 .lv2-side .sheet-table th:first-child,.lv2-side .sheet-table td:first-child{width:14px;padding-left:4px;padding-right:0}
 .lv2-side .sheet-table select{max-width:118px;font-size:.74rem;padding:3px 4px}
-.lv2-side .sh-energy .energy,.lv2-side .sh-energy .energy-bar{max-width:46px}
-@media (max-width:1280px){.lv2-grid{grid-template-columns:minmax(0,1fr)}.lv2-low{grid-template-columns:minmax(0,1fr)}}
+.lv2-side .sh-energy .energy{max-width:46px}
+@media (max-width:1280px){.lv2-grid{grid-template-columns:minmax(0,1fr)}}
 
 /* ===== V4.71 · Centro do jogo ao jeito do CM4 ===== */
 .lv2-tabs{display:flex;gap:4px;margin:0 0 8px;flex-wrap:wrap}
@@ -4412,10 +4410,7 @@ function applyShootout(game,live){
   game.penaltyScore=penalties.score;
   if(live)game.penaltyShots=penalties.shots;
 }
-function directScores(player,keeper){
-  const difference=Math.min(20,scale20(player.directFreeHit)+activeTraining(player.team).direct)-skillValues(keeper).directStops;
-  return Math.random()<Math.max(.1,Math.min(.85,.42+.065*difference));
-}
+function directScores(){}
 const expectedGoals=(attack,defense,bonus)=>Math.max(.75,Math.min(8,3.5+(attack-defense)/11+bonus));
 function spendEnergy(p,load,minutes){
   p.minutes+=minutes;
@@ -6845,7 +6840,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.76</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.77</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -16361,36 +16356,9 @@ function p2Step(L,dt){
       if(L.outc==='defesa'){L.ball.x=40-P2_GL-p2rnd(2.5,4);L.ball.y=(L.gk?.y??10)+p2rnd(-2.5,2.5);}
       P2.cap.innerHTML+=' · <b class="p2d-res p2d-'+L.outc+'">'+L.end+'</b>';}else p2Prep(L);}
 }
-function p2Draw(){
-  const cv=P2.cv,c=cv?.getContext('2d');if(!c)return;const W=cv.width,H=cv.height,S=W/40;
-  const L=P2.lance,dir=L?.dir??1,X=x=>(dir>0?x:40-x)*S,Y=y=>y*S;
-  c.clearRect(0,0,W,H);c.fillStyle='#dcdcd8';c.fillRect(0,0,W,H);
-  c.strokeStyle='#1e1e1e';c.lineWidth=2.5;c.strokeRect(1.5,1.5,W-3,H-3);c.lineWidth=2;
-  c.beginPath();c.moveTo(W/2,0);c.lineTo(W/2,H);c.stroke();c.beginPath();c.arc(W/2,H/2,3*S,0,7);c.stroke();
-  c.fillStyle='#1e1e1e';c.beginPath();c.arc(W/2,H/2,4,0,7);c.fill();
-  for(const side of [0,1]){const gx=side?W-P2_GL*S:P2_GL*S,s=side?-1:1;
-    c.strokeRect(side?gx-P2_AREA_D*S:gx,(10-P2_AREA_W/2)*S,P2_AREA_D*S,P2_AREA_W*S);
-    c.beginPath();c.arc(gx+s*P2_PEN*S,H/2,4,0,7);c.fill();c.beginPath();c.arc(gx+s*P2_FREE*S,H/2,4,0,7);c.fill();
-    c.beginPath();c.arc(gx,H/2,1.3*S,0,7);c.fill();}
-  const live=state?.match;let A,D,cA,cD;
-  if(L){A=L.A;D=L.D;cA=L.col.att;cD=L.col.def;}
-  else if(live){const T=p2Teams(live),own=p2Five(live,T.own),riv=p2Five(live,T.rival),b=p2Base(own,riv,'start');
-    b.D.forEach(q=>{if(q.p?.role!=='GR')q.x=40-q.x+ (q.x>28?-2:2);});A=b.A;D=b.D.map(q=>q.p?.role==='GR'?q:{...q,x:Math.max(21,q.x)});cA=T.colOwn;cD=T.colRiv;}
-  const dot=(q,col)=>{if(!q?.p)return;c.fillStyle=col;c.beginPath();c.arc(X(q.x),Y(q.y),13,0,7);c.fill();c.lineWidth=2;c.strokeStyle='#111';c.stroke();
-    c.fillStyle=p2Ink(col);c.font='700 12px Archivo, sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillText(String(p2Num(q.p)),X(q.x),Y(q.y)+.5);};
-  (D??[]).forEach(q=>dot(q,cD));(A??[]).forEach(q=>dot(q,cA));
-  const b=L?.ball??{x:20,y:10};c.fillStyle='#f28c1b';c.beginPath();c.arc(X(b.x),Y(b.y),6,0,7);c.fill();c.lineWidth=1.5;c.strokeStyle='#5a2d00';c.stroke();
-}
+function p2Draw(){}
 function p2Ink(col){try{const m=/^#?([0-9a-f]{6})$/i.exec(String(col).trim());if(!m)return '#fff';const n=parseInt(m[1],16),r=n>>16,g=n>>8&255,b=n&255;return (r*299+g*587+b*114)/1000>150?'#111':'#fff';}catch{return '#fff';}}
-function p2Loop(ts){
-  P2.raf=0;if(!P2.box||!document.body.contains(P2.box))return;
-  const dt=P2.last?Math.min(.05,(ts-P2.last)/1000):0;P2.last=ts;
-  if(!p2Set().off){
-    if(P2.lance?.done&&P2.queue.length&&performance.now()-P2.lance.doneAt>900){P2.lance=P2.queue.shift();p2Start(P2.lance);}
-    p2Step(P2.lance,dt);p2Draw();
-  }
-  P2.raf=requestAnimationFrame(p2Loop);
-}
+function p2Loop(){}
 // novos lances do jogo
 function p2Collect(){
   const live=state?.match;if(!live?.events)return;
@@ -16439,26 +16407,7 @@ function lvStep(live){
   if(live.minute>=matchLength&&!live.actionQueue?.length)return endOfRegulation(live);
   advanceLive(1);
 }
-function lvFeed(live){
-  const list=live.events.map((e,i)=>({e,i})).filter(x=>x.e.type!=='phase').slice(-9).reverse();
-  if(!list.length)return '<p class="lv2-empty">O jogo vai começar.</p>';
-  return '<ol class="lv2-feed">'+list.map(({e,i})=>{let t='';try{t=playByPlay(e,i);}catch{}
-    if(!t)return '';const big=e.type==='goal';
-    return '<li class="'+(big?'goal':'')+'"><b>'+formatClock(Math.round((e.minute??0)*60))+'</b>'+crestBadge(e.team,20)+'<span>'+t+'</span></li>';}).join('')+'</ol>';
-}
-function lv2View(live){
-  const sh=teamSheets(live),parts=sh.split('<section class="panel sheet">').slice(1).map((x,i,a)=>'<section class="panel sheet">'+(i===a.length-1?x.replace(/<\/div>\s*$/,''):x));
-  const s=lvSpeed(),half=atHalfTime(live),status=LV.paused?'Em pausa':half?'Intervalo':live.minute>=matchLength?'Fim do tempo':'A jogar';
-  const sp=[[1,'1×'],[2,'2×'],[4,'4×'],[8,'Rápido']].map(([v,l])=>'<button type="button" data-lv="sp" data-v="'+v+'"'+(s===v?' class="on" aria-pressed="true"':'')+'>'+l+'</button>').join('');
-  const bar='<div class="lv2-bar"><button type="button" class="primary lv2-play" data-lv="pause">'+(LV.paused?'▶ Continuar':'❚❚ Pausa')+'</button>'+
-    '<span class="lv2-status'+(LV.paused?' paused':'')+'">'+status+'</span><div class="lv2-speed"><small>Velocidade</small>'+sp+'</div>'+
-    '<div class="lv2-tools"><button type="button" data-lv="replay">Rever lance</button><button type="button" data-act="live-action">Lance seguinte</button><button type="button" data-act="match-panel" data-view="tactics" data-lv="tactics">Tática</button><button type="button" data-act="live-timeout">Desconto de tempo</button></div></div>';
-  return '<div class="match-screen lv2">'+matchBug(live,false)+bar+
-    '<div class="lv2-grid"><aside class="lv2-side">'+(parts[0]??'')+'</aside>'+
-    '<main class="lv2-centre"><div id="lv2Pista"></div><div class="lv2-low"><section class="panel lv2-panel"><h2 class="col-title">Relato</h2>'+lvFeed(live)+'</section>'+
-    '<section class="panel lv2-panel lv2-stats">'+matchCentre(live)+'</section></div></main>'+
-    '<aside class="lv2-side">'+(parts[1]??'')+'</aside></div>'+suspensionPanel(live)+'</div>';
-}
+function lv2View(){}
 liveView=(prev=>function(){
   const live=state?.match;
   if(!live||live.so||live.et||activeMatchPanel==='tactics'||activeMatchPanel==='feed')return prev();
