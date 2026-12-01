@@ -7041,7 +7041,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.50</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.51</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -15358,13 +15358,14 @@ function aiFacilMonth(pm){
     const bal=trBal(id),stars=clubStarValue(id);
     const news=t=>{try{if(myLeague>=0&&trLeague(id)===myLeague)pushNews({kind:'club',mine:false,team:id,text:t});}catch{}};
     // Condições de Treino
-    const f=facilOf(id),cap=Math.min(5,Math.round(1+stars*.8)+1),cost=facilCost(id);
+    const rep=clubReputation(state,id),cost=facilCost(id);
+    const cap=bal>=cost*12?5:Math.min(5,Math.max(2,Math.round((rep-45)/10)+(stars>=4?1:0)));const f=facilOf(id);
     if(f<cap&&bal>=cost*5&&Math.random()<.03){
       postFinance(state,id,'works',-cost,'Obras nas condições de treino');state.facil[id]=f+1;
       news('O '+club(id)+' fez obras nas condições de treino ('+money(cost)+'): passam a '+(f+1)+' estrelas.');
     }
     // Condições das Camadas Jovens
-    const v=youthFacility(id),ycap=Math.min(95,facilityBase(id)+20);
+    const v=youthFacility(id),ycap=Math.min(95,Math.max(facilityBase(id)+20,Math.round(clubReputation(state,id))+5,bal>=400000?95:0));
     const ycost=Math.round(Math.max(8000,Math.min(60000,Math.max(0,bal)*.03))/1000)*1000;
     if(v<ycap&&bal>=ycost*6&&Math.random()<.04){
       postFinance(state,id,'youth',-ycost,'Investimento na formação');
@@ -15374,6 +15375,20 @@ function aiFacilMonth(pm){
   }
 }
 monthlyDevelopment=(prev=>function(pm){prev(pm);try{aiFacilMonth(pm);}catch(e){console.error(e);}})(monthlyDevelopment);
+
+// ===== V4.51 · A dimensão do clube acompanha a reputação =====
+const clubBaseStatic=clubBase;
+let baseStaticDepth=0;
+clubBase=function(c){
+  const st=clubBaseStatic(c);
+  if(baseStaticDepth||!c||!state?.clubReputations)return st;
+  const r=state.clubReputations[c.id];
+  return Number.isFinite(r)?Math.round(r):st;
+};
+// contas do arranque e validação: dimensão do início
+const staticBase=prev=>function(...a){baseStaticDepth++;try{return prev.apply(this,a);}finally{baseStaticDepth--;}};
+validate=staticBase(validate);initBoard=staticBase(initBoard);rankedLeague=staticBase(rankedLeague);
+createFrenchCup=staticBase(createFrenchCup);reviewedRating=staticBase(reviewedRating);facilityBase=staticBase(facilityBase);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
