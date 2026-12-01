@@ -7591,7 +7591,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.30</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.31</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -9792,7 +9792,7 @@ function playerPage(p){
   const value=price(p),lo=Math.round(value*.85/1000),hi=Math.round(value*1.25/1000);
   const day=healthDay(),inj=injuredOn(p,day);
   const nav='<div class="pp-nav"><button data-pp="back">← Voltar</button>'+
-    [['overview','Visão geral'],['contract','Contrato'],['promises','Promessas'],['history','Histórico']].map(([k,v])=>'<button data-pp-tab="'+k+'"'+(playerPageTab===k?' class="on" aria-pressed="true"':'')+'>'+v+'</button>').join('')+'</div>';
+    [['overview','Visão geral'],['contract','Contrato'],['history','Histórico']].map(([k,v])=>'<button data-pp-tab="'+k+'"'+(playerPageTab===k?' class="on" aria-pressed="true"':'')+'>'+v+'</button>').join('')+'</div>';
   const hero='<section class="fx-hero pp-hero" style="--h:'+tint+'">'+
     '<div class="pp-id"><span class="pp-num">'+(p.shirt??'–')+'</span><div><span class="fx-kicker">'+roles[p.role]+(p.hand?' · '+(p.hand==='Esquerda'?'Canhoto':'Destro'):'')+'</span>'+
       '<h2>'+esc(p.name)+'</h2><p>'+natCell(p.nationality)+' · '+p.age+' anos'+(p.birth&&!p.simulatedAge?' ('+p.birth.split('-').reverse().join('/')+')':'')+'</p></div></div>'+
@@ -12480,9 +12480,9 @@ function ixPromiseScan(){
       let e=open.find(x=>x.type===p.promise.type);
       if(!e){for(const o of open){o.status='replaced';o.end=state.today;}
         e={pid:p.id,type:p.promise.type,day:state.today,status:'open',left:p.promise.left??null,total:p.promise.left??null,year:p.promise.year??state.year};log.push(e);}
-      e.left=p.promise.left??null;
+      e.left=p.promise.left??null;e.until=p.promise.until??null;
     }else if(open.length){
-      for(const o of open){o.status=p.promiseResult==='broken'?'broken':p.promiseResult==='kept'?'kept':'kept';o.end=state.today;o.left=0;}
+      for(const o of open){o.status=p.promiseResult==='broken'?'broken':p.promiseResult==='void'?'void':'kept';o.end=state.today;o.left=0;}
       p.promiseResult=null;
     }
   }
@@ -12656,8 +12656,8 @@ function promisesPage(){
   const open=log.filter(x=>x.status==='open'),closed=log.filter(x=>x.status!=='open');
   const kept=closed.filter(x=>x.status==='kept').length,broken=closed.filter(x=>x.status==='broken').length;
   const who=x=>x.pid==null?'<span class="muted">Imprensa'+(x.opp!=null&&clubs[x.opp]?' · contra '+esc(club(x.opp)):'')+'</span>':state.players[x.pid]?playerLink(state.players[x.pid]):'—';
-  const st=x=>x.status==='open'?'<span class="pr-st y">Em curso</span> <small class="muted">'+(x.type==='renew'?'até ao fim da época':x.left!=null?'faltam '+x.left+' jogo'+(x.left===1?'':'s'):'')+'</small>':
-    x.status==='kept'?'<span class="pr-st g">Cumprida</span>':x.status==='broken'?'<span class="pr-st r">Quebrada</span>':'<span class="pr-st n">Substituída</span>';
+  const st=x=>x.status==='open'?'<span class="pr-st y">Em curso</span> <small class="muted">'+(x.type==='renew'?'até ao fim da época':x.until?'até '+shortDate(x.until):x.left!=null?'faltam '+x.left+' jogo'+(x.left===1?'':'s'):'')+'</small>':
+    x.status==='kept'?'<span class="pr-st g">Cumprida</span>':x.status==='broken'?'<span class="pr-st r">Quebrada</span>':x.status==='void'?'<span class="pr-st n">Sem efeito</span>':'<span class="pr-st n">Substituída</span>';
   const row=x=>'<tr><td>'+who(x)+'</td><td>'+esc(IX_PROM[x.type]??x.type)+'</td><td>'+shortDate(x.day)+'</td><td>'+st(x)+'</td><td>'+(x.end?shortDate(x.end):'—')+'</td></tr>';
   const tableHtml=list=>'<div class="scroll"><table class="fx-table"><thead><tr><th>Jogador</th><th>Promessa</th><th>Feita</th><th>Estado</th><th>Fechada</th></tr></thead><tbody>'+list.map(row).join('')+'</tbody></table></div>';
   const total=kept+broken,rate=total?Math.round(100*kept/total):null;
@@ -13921,7 +13921,7 @@ function hapOf(p){
   if(st==='suplente'||st==='dispensavel'){const avg=squad().reduce((a,q)=>a+q.rating,0)/Math.max(1,squad().length);if(p.rating>=avg+2){R.push(['-','Acha que merece mais do que ser '+ST_ROLES[st].toLowerCase()]);s-=6;}}
   if(p.tStatus==='lista'&&!m.wantsOut){R.push(['-','Magoado por estar na lista de transferências']);s-=6;}
   const log=(state.promiseLog??[]).filter(x=>x.pid===p.id);
-  if(p.promise)R.push(['~','À espera que cumpras a promessa: '+(IX_PROM[p.promise.type]??'').toLowerCase()]);
+  for(const l of promLines(p))R.push(['~',l]);
   if(log.some(x=>x.status==='broken'&&state.today-(x.end??0)<=60*DAY)){R.push(['-','Sente-se enganado: quebraste uma promessa']);s-=10;}
   else if(log.some(x=>x.status==='kept'&&state.today-(x.end??0)<=60*DAY)){R.push(['+','Cumpriste o que lhe prometeste']);s+=5;}
   if(p.contractEnd===state.year&&p.preAgreed==null&&new Date(state.today).getUTCMonth()<=5)R.push(['~','Quer saber se vai renovar o contrato']);
@@ -16503,6 +16503,100 @@ ofAccept=(prev=>function(o){
   if(o.status!=='accepted')o.fee=orig;
   return r;
 })(ofAccept);
+
+// ===== V4.31 · Promessas como no CM4 =====
+IX_PROM.renew='Contrato melhor no fim da época';
+IX_PROM.goodRenew='Contrato novo se jogar bem no próximo mês';
+IX_PROM.renewNow='Contrato novo (jogou bem)';
+IX_PROM.sell='Vendê-lo no fim da época';
+function promLines(p){
+  const out=[],pr=p.promise,n=x=>x+(x===1?' jogo':' jogos');
+  if(pr){
+    if(pr.type==='start')out.push('Prometeste-lhe: ser titular nos próximos jogos'+(pr.left!=null?' (faltam '+n(pr.left)+')':''));
+    else if(pr.type==='play')out.push('Prometeste-lhe: jogar nos próximos jogos'+(pr.left!=null?' (faltam '+n(pr.left)+')':''));
+    else if(pr.type==='renew')out.push('Prometeste-lhe: um contrato melhor no fim da época');
+    else if(pr.type==='goodRenew')out.push('Prometeste-lhe: contrato novo se jogar bem (avalias a '+shortDate(pr.until)+')');
+    else if(pr.type==='renewNow')out.push('Prometeste-lhe contrato novo e ele jogou bem: espera-o até '+shortDate(pr.until));
+    else if(pr.type==='sell')out.push('Prometeste-lhe: vendê-lo no fim da época (até '+shortDate(pr.until-DAY)+'/'+new Date(pr.until).getUTCFullYear()+', fecho do mercado)');
+    else out.push('Prometeste-lhe: '+(IX_PROM[pr.type]??'').toLowerCase());
+  }
+  const t=p.told??{};
+  if(t.stay&&t.stay>=state.year)out.push('Disseste-lhe que fica no clube');
+  if(p.noRenew)out.push('Disseste-lhe que não vai ter contrato novo');
+  if(t.wait&&t.wait>=state.year)out.push('Disseste-lhe que vai ter a oportunidade quando chegar a altura');
+  return out;
+}
+// conversas: as duas promessas que faltavam
+try{
+  if(!HC.out.a.some(x=>x[0]==='sell'))HC.out.a.splice(1,0,['sell','Prometo vender-te no fim da época','Promessa: vendê-lo no fim da época']);
+  if(!HC.wage.a.some(x=>x[0]==='good'))HC.wage.a.splice(2,0,['good','Se jogares bem no próximo mês, tens contrato novo','Promessa: contrato novo se jogar bem']);
+}catch(e){console.error(e);}
+hcApply=(prev=>function(p,key,ans){
+  const k=key+':'+ans,m=mood(p);
+  if(k==='out:sell'){
+    p.promise={type:'sell',until:Date.UTC(state.year+1,9,16),year:state.year};moodShift(p,{unrest:-20,confidence:2});m.wantsOut=false;
+    p.talkCooldownUntil=state.today+28*DAY;m.talkedDay=state.today;
+    return p.name+' aceita esperar. Prometeste vendê-lo no fim da época: tens até ao fecho do mercado de verão ('+shortDate(p.promise.until-DAY)+'/'+new Date(p.promise.until).getUTCFullYear()+').';
+  }
+  if(k==='wage:good'){
+    p.promise={type:'goodRenew',until:state.today+30*DAY,gp0:p.gamesPlayed??0,year:state.year};moodShift(p,{unrest:-12,confidence:3});
+    p.talkCooldownUntil=state.today+28*DAY;m.talkedDay=state.today;
+    return p.name+' aceita o desafio. Daqui a um mês vê se jogou bem: se sim, espera contrato novo.';
+  }
+  const r=prev(p,key,ans);
+  try{
+    p.told??={};
+    if(k==='out:no')p.told.stay=state.year;
+    if(k==='minutes:wait')p.told.wait=state.year;
+  }catch{}
+  return r;
+})(hcApply);
+// recusar uma proposta por quem queria ir também conta como «disseste-lhe que fica»
+ofRefuse=(prev=>function(o){const r=prev(o);try{const p=state.players[o.pid];if(p&&p.team===state.team){const it=ofInterest(o);if(it.lvl==='yes'){(p.told??={}).stay=state.year;}}}catch{}return r;})(ofRefuse);
+function promDay(day){
+  if(!state?.players||(typeof unemp==='function'&&unemp()))return;
+  const sq=ixSquad();
+  for(const p of sq){
+    const pr=p.promise;if(!pr)continue;const m=mood(p);
+    if(pr.type==='goodRenew'&&day>=pr.until){
+      let g=(p.gamesPlayed??0)-(pr.gp0??0);if(g<0)g=p.gamesPlayed??0;
+      if(g>=2&&(m.form??0)>=0){
+        p.promise={type:'renewNow',until:day+14*DAY,end0:p.contractEnd??state.year,year:state.year};
+        pushNews({kind:'unrest',mine:true,team:state.team,pid:p.id,text:p.name+' fez um bom mês e lembra-te da promessa: espera contrato novo até '+shortDate(day+14*DAY)+' (perfil › Contrato › Renovação).'});
+      }else{
+        p.promise=null;p.promiseResult='void';
+        pushNews({kind:'unrest',mine:true,team:state.team,pid:p.id,text:p.name+' não jogou o suficiente no último mês: aceita que o contrato novo fica para depois.'});
+      }
+      continue;
+    }
+    if(pr.type==='renewNow'){
+      if((p.contractEnd??0)>(pr.end0??0)){p.promise=null;p.promiseResult='kept';moodShift(p,{confidence:5,unrest:-10});pushNews({kind:'unrest',mine:true,team:state.team,pid:p.id,text:p.name+' ficou satisfeito: cumpriste a promessa e deste-lhe contrato novo.'});}
+      else if(day>pr.until){p.promise=null;p.promiseResult='broken';m.unrest=Math.min(100,(m.unrest??0)+25);p.confidence=Math.max(25,(p.confidence??70)-8);if(m.unrest>=60)m.wantsOut=true;
+        pushNews({kind:'unrest',mine:true,team:state.team,pid:p.id,text:p.name+' diz aos jornais que se sente enganado: jogou bem e não recebeu o contrato novo prometido.'+(m.wantsOut?' Já pediu para sair.':'')});}
+      continue;
+    }
+    if(pr.type==='sell'){
+      if(!pr.warned&&day>=pr.until-8*DAY){pr.warned=true;pushNews({kind:'unrest',mine:true,team:state.team,pid:p.id,text:p.name+' está preocupado: prometeste vendê-lo e o mercado fecha a '+shortDate(pr.until-DAY)+'. Põe-no na lista ou aceita uma proposta.'});}
+      if(day>pr.until){p.promise=null;p.promiseResult='broken';m.unrest=Math.min(100,(m.unrest??0)+30);m.wantsOut=true;p.confidence=Math.max(25,(p.confidence??70)-10);
+        pushNews({kind:'unrest',mine:true,team:state.team,pid:p.id,text:p.name+' está furioso: prometeste vendê-lo no fim da época e continua no clube. Queixou-se aos jornais.'});}
+      continue;
+    }
+    if(pr.type==='renew'&&!pr.warned&&new Date(day).getUTCMonth()===4&&(p.contractEnd??state.year)<=state.year){
+      pr.warned=true;pushNews({kind:'unrest',mine:true,team:state.team,pid:p.id,text:p.name+' está preocupado: prometeste-lhe um contrato melhor no fim da época e ainda não falaram.'});
+    }
+  }
+  // compromissos de jogadores que já saíram do clube
+  const ids=new Set(sq.map(p=>p.id));
+  for(const x of state.promiseLog??[]){
+    if(x.status!=='open'||x.pid==null||ids.has(x.pid))continue;
+    x.status=x.type==='sell'?'kept':'void';x.end=day;
+    const p=state.players[x.pid];if(p&&p.team!==state.team)p.promise=null;
+  }
+}
+moodDay=(prev=>function(day){prev(day);try{promDay(day);}catch(e){console.error(e);}})(moodDay);
+// nova época: os avisos «fica no clube» e «vais ter a tua oportunidade» deixam de valer
+advanceSeason=(prev=>function(...a){const r=prev(...a);try{for(const p of state.players??[])if(p.told){delete p.told.wait;if((p.told.stay??0)<state.year)delete p.told.stay;}}catch{}return r;})(advanceSeason);
+renderView=(prev=>function(){try{if(typeof playerPageTab!=='undefined'&&playerPageTab==='promises')playerPageTab='overview';}catch{}prev();})(renderView);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
