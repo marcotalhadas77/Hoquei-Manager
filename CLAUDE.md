@@ -19,6 +19,7 @@ Jogo de gestão de hóquei em patins: um único ficheiro HTML (JavaScript puro, 
 - `base/emblemas/<nome do clube>.png` — emblemas enviados pelo utilizador; o nome do ficheiro tem de ser igual ao nome do clube no jogo (ex.: `Sporting.png`, `HC Braga.png`). O patch v363 converte-os e põe-nos no jogo em cada construção.
 - `base/camisolas/<nome do clube>.webp|png` — camisolas mostradas em Clube › Informação do clube (patch v364); clubes sem imagem mostram uma camisola desenhada com as cores do emblema. As cores do clube (tom das páginas) são tiradas da camisola quando existe (patch v365).
 
+- `base/Equipa_tecnica.xlsx` — equipa técnica real (Clube · Função Adjunto/Preparador físico/Treinador de guarda-redes · nome · nacionalidade · ano), preenchida pelo utilizador; o modelo cria-se/atualiza-se com `python ferramentas/equipa_tecnica_modelo.py` (não apaga o preenchido). O patch v442 põe-na no jogo (`window.__REAL_STAFF__`); clubes sem dados têm nomes fictícios e a qualidade vem sempre da reputação do clube. O zerozero não tem estes cargos (só o treinador principal).
 - `base/treinadores.json` — treinadores reais (Placard, OK Liga, Serie A1, N1 Élite; fonte zerozero/hoqueipatins). Os outros clubes têm treinadores fictícios com a reputação do clube (patch v370).
 
 ## Comandos do projeto

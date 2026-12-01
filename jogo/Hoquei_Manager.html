@@ -7047,7 +7047,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.41</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.42</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -15176,6 +15176,7 @@ renderView=(prev=>function(){
   prev();
 })(renderView);
 
+window.__REAL_STAFF__={};
 // ===== V4.41 · Treino com base no CM4 =====
 const TP_INT=[0,.5,1,1.4],TP_INT_L=['Nenhuma','Leve','Média','Intensa'];
 const TP_AREAS=[
