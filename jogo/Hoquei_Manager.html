@@ -4336,7 +4336,7 @@ function applyShootout(game,live){
 }
 function directScores(player,keeper){
   const difference=Math.min(20,scale20(player.directFreeHit)+activeTraining(player.team).direct)-skillValues(keeper).directStops;
-  return difference===0?Math.random()<.5:difference>0;
+  return Math.random()<Math.max(.1,Math.min(.85,.42+.065*difference));
 }
 const expectedGoals=(attack,defense,bonus)=>Math.max(.75,Math.min(8,3.5+(attack-defense)/11+bonus));
 function spendEnergy(p,load,minutes){
@@ -6775,7 +6775,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.55</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.56</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -15321,6 +15321,7 @@ play=(prev=>function(home,away,label,round,knockout,fixture={}){
   try{game=prev(home,away,label,round,knockout,fixture);}
   finally{
     const ctx=plAi;plAi=null;
+    try{for(const [t,pl] of Object.entries(ctx.plans??{}))if(!fixture.friendly)aiFamGrow(Number(t),pl);}catch(e){console.error(e);}
     try{
       if(game&&Number.isFinite(game.a)&&Number.isFinite(game.b)){
         const apps=new Set(Object.keys(ctx.pst).map(Number));
@@ -15391,6 +15392,64 @@ tacticsPage=(prev=>function(){
   }catch(e){console.error(e);}
   return html;
 })(tacticsPage);
+
+// ===== V4.56 · Táticas variadas e entrosamento nos outros clubes =====
+const profileByLabel=l=>coachProfiles.find(p=>p.label===l);
+function coachStyle(team){
+  const c=clubs[team];let co=null;try{co=clubCoach(team);}catch{}
+  const seed=co?(co.id*7+String(co.first??'').length*3+String(co.last??'').length):(c.id+c.country+c.seed);
+  return coachProfiles[Math.abs(seed)%coachProfiles.length];
+}
+function aiMatchPlan(team,opp,prof){
+  let diff=0;try{diff=clubStrength(team)-clubStrength(opp);}catch{}
+  const r=Math.random();
+  if(diff<=-1.2&&r<.55)return {...(profileByLabel('Bloco baixo e contra-ataque')??prof).plan};
+  if(diff>=1.2&&r<.45)return {...(profileByLabel('Pressão alta')??prof).plan};
+  if(r>.88){const o=coachProfiles[Math.floor(Math.random()*coachProfiles.length)];return {...o.plan};}
+  return {...prof.plan};
+}
+opponentProfile=(prev=>function(team){
+  let prof;try{prof=state?.coaches&&clubs[team]?coachStyle(team):prev(team);}catch{prof=prev(team);}
+  if(plAi&&(team===plAi.home||team===plAi.away)&&team!==state.team){
+    plAi.plans??={};
+    if(!plAi.plans[team])plAi.plans[team]=aiMatchPlan(team,team===plAi.home?plAi.away:plAi.home,prof);
+    return {...prof,plan:plAi.plans[team]};
+  }
+  return prof;
+})(opponentProfile);
+opponentPlan=function(live,team){
+  if(!live.aiPlan||live.aiPlanTeam!==team){live.aiPlan=aiMatchPlan(team,state.team,opponentProfile(team));live.aiPlanTeam=team;}
+  return {...live.aiPlan,...opponentAdjustments[live.opponentMode??'base'].plan};
+};
+function aiFamEntry(team){
+  const f=state.famAI??={};let co=null;try{co=clubCoach(team)?.id??null;}catch{}
+  let e=f[team];
+  if(!e||e.c!==co){e=f[team]={c:co,k:famKey(coachStyle(team).plan),v:e?50:70};}
+  return e;
+}
+function aiFamOf(team,plan){
+  const e=aiFamEntry(team),a=e.k.split('|'),b=famKey(plan).split('|');
+  const same=a.filter((x,i)=>x===b[i]).length;
+  return Math.round(e.v*(.2+.8*same/4));
+}
+function aiFamGrow(team,plan){try{const e=aiFamEntry(team);if(famKey(plan)===e.k)e.v=Math.min(100,e.v+1);}catch(e){console.error(e);}}
+strength=(prev=>function(team,five,plan,instructions){
+  const r=prev(...arguments);
+  try{
+    if(team!==state.team&&clubs[team]&&r){
+      const f=famFactor(aiFamOf(team,plan??standardPlan));
+      for(const k of ['organizedAttack','attackingTransition','organizedDefense','defensiveTransition'])if(Number.isFinite(r[k]))r[k]*=f;
+    }
+  }catch(e){console.error(e);}
+  return r;
+})(strength);
+finishLive=(prev=>function(){
+  const live=state?.match;let rival=null,plan=null;
+  try{if(live&&!live.friendly){rival=live.home===state.team?live.away:live.home;plan=live.aiPlan;}}catch{}
+  const r=prev();
+  if(rival!=null&&plan)aiFamGrow(rival,plan);
+  return r;
+})(finishLive);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
