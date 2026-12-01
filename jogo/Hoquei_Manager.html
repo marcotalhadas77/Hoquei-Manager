@@ -6840,7 +6840,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.77</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.78</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -16915,6 +16915,13 @@ window.addEventListener('pointerdown',e=>{
 window.addEventListener('click',e=>{
   if(!e.isTrusted||!lvPd||performance.now()-lvPd>900)return;
   if(e.target.closest?.('.lv2')||!e.target.closest?.('select, input, textarea')){e.preventDefault();e.stopImmediatePropagation();lvPd=0;}
+},true);
+
+// ===== V4.78 · Separadores do jogo e «Próximo penálti» respondem ao clique =====
+window.addEventListener('click',e=>{
+  const b=e.target.closest?.('[data-lv="tab"],[data-lv="step"]');if(!b||!state?.match)return;
+  e.preventDefault();e.stopImmediatePropagation();
+  try{if(b.dataset.lv==='tab'){LV.tab=b.dataset.t;render();}else lvStep(state.match);}catch(err){console.error(err);}
 },true);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
