@@ -6845,7 +6845,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.73</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.74</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -16858,6 +16858,39 @@ p2Build=(prev=>function(live,e){
   }catch(err){console.error(err);}
   return L;
 })(p2Build);
+
+// ===== V4.74 · Mais linguagem do hóquei no relato =====
+(function(){
+  const add=(st,k,arr)=>{const P=P2_LINES[st];if(P)(P[k]??=[]).push(...arr);};
+  add('bomba','goal',['Remate de longe que levava lume. Golo!']);
+  add('bomba','save',['Remate que levava lume, mas o guarda-redes faz a mancha e segura.','Tiro da zona frontal e grande parada do guarda-redes!']);
+  add('desvio','miss',['Remate cruzado a atravessar toda a área e não aparece ninguém para a emenda.']);
+  add('isolado','goal',['Fura, livre de marcação, fica na cara do guarda-redes e faz o golo!']);
+  add('isolado','save',['O guarda-redes bascula entre os postes e fecha junto ao poste. Grande defesa!','Na cara do guarda-redes, mas ele faz a mancha e tira-lhe o golo da boca!','Defesa com a máscara! O guarda-redes está em todas.']);
+  add('recarga','goal',['O guarda-redes fica no chão depois da primeira defesa e a recarga, a simular o remate, mete a bola por cima!']);
+  add('poste','miss',['A bola anda a passear junto à linha de golo, mas não entra!']);
+  add('transicao','goal',['Jogo partido, a bola cá, a bola lá — e desta vez entra!']);
+  add('transicao','miss',['Jogo partido: a transição sai rápida, mas o remate vai à bancada.']);
+  add('combinacao','save',['Tenta furar pelo meio, mas encontra uma muralha e o guarda-redes fica com a bola.']);
+  add('powerplay','miss',['Na superioridade, a bola circula mas os jogadores estão parados; o remate sai ao lado.']);
+})();
+// contra-ataque em que quem recupera é o mesmo que segue com a bola
+plViaText=(prev=>function(v){
+  if(v&&v.c&&v.r&&v.r===v.rc){const N=n=>'<strong>'+reportName(n)+'</strong>';
+    let t='Contra-ataque! '+N(v.r)+' recupera a bola'+(v.ro?' a '+reportName(v.ro):'')+' e sai a toda a velocidade'+(v.m?', deixando '+reportName(v.m)+' para trás':'')+'.';
+    if(v.s&&v.s!==v.rc)t+=' A bola chega a '+N(v.s)+'.';return t+' ';}
+  return prev(v);
+})(plViaText);
+lvGoalCtx=(prev=>function(e){
+  let t=prev(e);
+  try{const live=state?.match;if(!live?.events?.includes(e))return t;
+    const m=e.minute??0,half=matchLength/2,end=m<=half?half:matchLength;
+    if(end-m<=.5&&end-m>=0&&!live.et)t='Golo ao cair do pano! '+t;
+    const goals=live.events.filter(x=>x.type==='goal');
+    if(goals.length===1&&m>half+10&&!live.et)t+='Golo solitário a decidir, para já. ';
+  }catch{}
+  return t;
+})(lvGoalCtx);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
