@@ -6775,7 +6775,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.57</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.58</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -15454,7 +15454,7 @@ finishLive=(prev=>function(){
 
 // ===== V4.57 · As jogadas decidem o jogo =====
 const PL_V2=true;
-let PL_DNG=.1,PL_GOAL=.66;const PLK={m1:.009,m2:.012,d:.006,rateExp:.4};// calibração: remate perigoso por remate; golo por remate perigoso (jogos simulados)
+let PL_DNG=.1,PL_GOAL=.59;const PLK={m1:.005,m2:.0065,d:.0035,rateExp:.2};const PL_HOME=[1.14,.92];// calibração: remate perigoso por remate; golo por remate perigoso (jogos simulados)
 const PL_TAC={
   oa:{square:{},diamond:{pas:-.01,ent:.04},perimeter:{pas:.06,ent:-.02,dng:-.005,poss:.2},rotation:{pas:-.03,ent:.04}},
   at:{secure:{ctr:.2,cq:0,pas:.04,safe:.65},quick:{ctr:.4,cq:.06,safe:1},wide:{ctr:.3,cq:.03,ent:.02,safe:.9}},
@@ -15546,10 +15546,13 @@ attackRate=(prev=>function(a,d,b){
         const planOf=t=>t===state.team?state.tactic:(plAi.plans?.[t]??opponentProfile(t).plan);
         const homeBonus=b??0;
         const sides={a:plSide(a,planOf(ta),prev(a,d,homeBonus)),b:plSide(d,planOf(td),prev(d,a,0))};
+        if(homeBonus>0){sides.a.rate*=PL_HOME[0];sides.b.rate*=PL_HOME[1];}
         plCache=new Map();
         const res=plRun(plAi,sides,matchLength);
         const xa=res.a.reduce((s,c)=>s+plGoalProb(c.shooter,d.keeper),0),xb=res.b.reduce((s,c)=>s+plGoalProb(c.shooter,a.keeper),0);
         plAi.xg.set(a,plClamp(xa,.3,10));plAi.xg.set(d,plClamp(xb,.3,10));
+        const draw=(list,keeper)=>list.reduce((s,c)=>s+(Math.random()<plGoalProb(c.shooter,keeper)?1:0),0);
+        plAi.goalsOf=new Map([[plAi.xg.get(a),draw(res.a,d.keeper)],[plAi.xg.get(d),draw(res.b,a.keeper)]]);
         plAi.chains[ta]=res.a;plAi.chains[td]=res.b;
         plAi.busy=false;
       }
@@ -15578,6 +15581,7 @@ queueMinute=(prev=>function(live){
     const sRiv=plSide(cRiv?.a??cOwn?.d,opponentPlan(live,rival),cRiv?.r??3.5,markedId);
     if(!cOwn)sOwn.sk=[];if(!cRiv)sRiv.sk=[];
     const sides=own==='a'?{a:sOwn,b:sRiv}:{a:sRiv,b:sOwn};
+    if(!live.neutral){sides.a.rate*=PL_HOME[0];sides.b.rate*=PL_HOME[1];}
     const res=plRun(live,sides,1);
     for(const side of ['a','b'])for(const c of res[side]){
       live.actionQueue.push({side,type:'shot',buildUp:c.counter?'transition':'organized',scorer:c.shooter.id,assist:c.assist?.id??null,q:plClamp(1+c.margin*.02,.82,1.18),via:c.via});
@@ -15617,6 +15621,12 @@ playByPlay=(prev=>function(e,index){
   try{if(e?.via&&['goal','chance','miss'].includes(e.type)&&!e.direct)return plViaText(e.via)+t;}catch{}
   return t;
 })(playByPlay);
+
+// ===== V4.58 · golos contados oportunidade a oportunidade nos jogos simulados =====
+poisson=(prev=>function(l){
+  if(plAi?.goalsOf?.has(l)){const v=plAi.goalsOf.get(l);plAi.goalsOf.delete(l);return v;}
+  return prev(l);
+})(poisson);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
