@@ -7,7 +7,7 @@ window.__ibBypass=true;
 window.autoStep=function(n){
   const errs=[];
   for(let i=0;i<n;i++){
-    if(window.state&&state.match&&document.querySelector('.lv2')&&typeof lvStep==='function'){LV.paused=true;try{lvStep(state.match)}catch(e){errs.push(e.message)}continue;}
+    if(typeof state!=='undefined'&&state&&state.match&&document.querySelector('.lv2')&&typeof lvStep==='function'){LV.paused=true;try{lvStep(state.match)}catch(e){errs.push(e.message)}continue;}
     const vis=[...document.querySelectorAll('button')].filter(x=>x.offsetParent&&!x.disabled);
     const pick=vis.find(x=>/^(chance|so-|et-|direct|shot|pen|live-talk)/.test(x.dataset.act||''))||
       vis.find(x=>x.dataset.act==='live-step')||vis.find(x=>x.dataset.act==='live-action')||
