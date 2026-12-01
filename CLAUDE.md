@@ -29,6 +29,7 @@ Jogo de gestão de hóquei em patins: um único ficheiro HTML (JavaScript puro, 
 
 ## Regras do jogo (decididas pelo utilizador)
 - Uma só letra em todo o jogo (Archivo).
+- Logótipo (patch v444, estilo clássico de manager escolhido pelo utilizador): desenhado pelo jogo em canvas (`drawGameLogo`/`applyGameLogo`) — linha branca, HOQUEI, faixa dourada com MANAGER, bloco vermelho com a época da carreira, linha branca; sem «By Marco Talhadas» (fica por baixo com a versão). A antiga imagem webp saiu.
 - Visual uniforme: fundo escuro, títulos em maiúsculas com ponto dourado (`fx-month`, `fx-hero`, `fx-tile`), dourado `#ffd56e`.
 - A base v9 do utilizador é a referência: nomes curtos dos clubes, pavilhões, orçamentos (capital inicial), salários mensais.
 - Só jogadores da base; 5 jovens da formação por clube e por época (a partir da 2.ª).
