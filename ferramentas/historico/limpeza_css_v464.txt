@@ -1,0 +1,2 @@
+/* V4.59 · notas e árbitros */
+.pp-notes   (classe «pp-notes» não é usada)
