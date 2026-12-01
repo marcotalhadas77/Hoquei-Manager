@@ -7633,7 +7633,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.35</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.36</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -13401,7 +13401,6 @@ document.addEventListener('click',e=>{
 playerPage=(prev=>function(p){
   let html=prev(p);
   html=html.replace(/Fazer proposta · [^<]*/,'Fazer proposta');
-  if(p&&p.team===state.team&&p.tStatus)html=html.replace('</h2>',' <span class="tr-tag">'+esc(TR_STATUS[p.tStatus])+'</span></h2>');
   if(p&&p.preAgreed!=null)html=html.replace('</h2>',' <span class="tr-tag">Acordo com '+esc(club(p.preAgreed))+'</span></h2>');
   return html;
 })(playerPage);
@@ -13477,7 +13476,7 @@ document.addEventListener('click',e=>{
 playerPage=(prev=>function(p){
   let html=prev(p);
   const l=p&&trAiListing(p);
-  if(l)html=html.replace('</h2>',' <span class="tr-tag">'+(l.kind==='lista'?'Na lista do clube':'Para empréstimo')+' · '+esc(l.why)+'</span></h2>');
+
   return html;
 })(playerPage);
 // qualquer clique (fora do «Avançar dia») pára os dias a correr sozinhos
