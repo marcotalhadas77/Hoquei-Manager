@@ -6772,7 +6772,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.65</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.66</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -16007,12 +16007,15 @@ function prjSeason(){
     const r=clubReputation(state,c.id);return r>=64&&r<=84;});
   let n=(Math.random()<.65?1:0)+(Math.random()<.25?1:0);
   while(n-->0&&pool.length){
-    let cand=pool;if(Math.random()<.5){const same=pool.filter(c=>c.country===clubs[me]?.country);if(same.length)cand=same;}
+    let cand=pool;const same=pool.filter(c=>c.country===clubs[me]?.country);
+    if(same.length&&Math.random()<.4)cand=same;
+    else{const by=new Map();for(const c of pool)if(c.country!==clubs[me]?.country){if(!by.has(c.country))by.set(c.country,[]);by.get(c.country).push(c);}
+      const ks=[...by.keys()];if(ks.length){const w=ks.map(k=>Math.sqrt(by.get(k).length)),tot=w.reduce((a,b)=>a+b,0);let r=Math.random()*tot,i=0;while(i<ks.length-1&&(r-=w[i])>0)i++;cand=by.get(ks[i]);}}
     const c=cand[Math.floor(Math.random()*cand.length)];pool.splice(pool.indexOf(c),1);
-    const amount=Math.round(Math.max(150000,Math.min(1500000,prjPay(c.id)*14))/10000)*10000;
-    prjList().push({team:c.id,year:state.year,rep0:clubReputation(state,c.id),amount,paid:state.year,signed:0});
+    const amount=Math.round(Math.max(80000,Math.min(1500000,prjPay(c.id)*14))/10000)*10000;
+    prjList().push({team:c.id,year:state.year,rep0:clubReputation(state,c.id),amount,paid:state.year,signed:0,goal:Math.round(teamLevel(c.id)+10)});
     postFinance(state,c.id,'investor',amount,'Investidor · época '+state.year+'/'+(state.year+1));
-    prjNews(c.id,'Novo projeto: um investidor entrou no '+club(c.id)+' com '+cash(amount)+' por época, durante três épocas. O objetivo é subir de patamar: o clube vai contratar acima do seu nível e pagar bem.',true);
+    prjNews(c.id,'Novo projeto: um investidor entrou no '+club(c.id)+' ('+countries[c.country]+') com '+cash(amount)+' por época, durante três épocas. O objetivo é subir de patamar: o clube vai contratar acima do seu nível e pagar bem.',true);
   }
   // pavilhões que crescem
   for(const c of clubs){
@@ -16042,7 +16045,7 @@ clubNeeds=(prev=>function(cid){
   try{const sq=squad(cid).filter(p=>!p.retired);
     for(const role of Object.keys(TR_NEED)){if(out.some(n=>n.role===role))continue;
       const list=sq.filter(p=>p.role===role).sort((a,b)=>b.rating-a.rating),weak=list[TR_START[role]-1];
-      if(weak)out.push({role,kind:'melhorar',bar:Math.round(weak.rating+3),why:'Projeto ambicioso: o investidor quer jogadores para subir de patamar.'});}}catch{}
+      if(weak&&weak.rating<prjGoal(cid))out.push({role,kind:'melhorar',bar:Math.round(weak.rating+3),why:'Projeto ambicioso: o investidor quer jogadores para subir de patamar.'});}}catch{}
   return out;
 })(clubNeeds);
 clubWants=(prev=>function(cid,p,fee){
@@ -16050,7 +16053,7 @@ clubWants=(prev=>function(cid,p,fee){
   const c=clubs[cid];if(!c||!p)return null;
   const need=clubNeeds(cid).find(n=>n.role===p.role);if(!need)return null;
   const lvl=teamLevel(cid);
-  if(p.rating<Math.max(need.bar,lvl-2)||p.rating>lvl+20)return null;
+  if(p.rating<Math.max(need.bar,lvl-2)||p.rating>Math.min(lvl+20,prjGoal(cid)+10))return null;
   if(fee>Math.max(0,trBal(cid))*.6)return null;
   return {score:clubBase(c)+10+Math.random()*10,need,why:'Projeto ambicioso: o investidor quer jogadores para subir de patamar.'};
 })(clubWants);
@@ -16067,14 +16070,16 @@ function prjWilling(p,buyer){
   return s>=0;
 }
 function prjDeal(x){
-  const id=x.team;if(squad(id).filter(p=>!p.retired).length>=16)return false;
+  const id=x.team;
   const needs=clubNeeds(id);if(!needs.length)return false;
   const lvl=teamLevel(id),budget=Math.max(0,trBal(id)*.5),roles=new Set(needs.map(n=>n.role)),bar=r=>needs.find(n=>n.role===r)?.bar??0;
   const t=state.players.filter(p=>roles.has(p.role)&&!p.retired&&isTransferable(p)&&p.team!==id&&p.team!==state.team&&owningClub(p.team)!==owningClub(state.team)&&owningClub(p.team)!==id&&
-    p.lastMove!==state.year&&p.preAgreed==null&&!activeLoan(p)&&minimumFee(p)<=budget&&(p.team===freeAgent||canRelease(p))&&p.rating>=Math.max(bar(p.role),lvl-2)&&p.rating<=lvl+20&&prjWilling(p,id));
+    p.lastMove!==state.year&&p.preAgreed==null&&!activeLoan(p)&&minimumFee(p)<=budget&&(p.team===freeAgent||canRelease(p))&&p.rating>=Math.max(bar(p.role),lvl-2)&&p.rating<=Math.min(lvl+20,prjGoal(id)+10)&&prjWilling(p,id));
   if(!t.length)return false;
   const short=t.map(p=>({p,s:p.rating+Math.random()*8})).sort((a,b)=>b.s-a.s).slice(0,4),sel=short[Math.floor(Math.random()*short.length)].p,seller=sel.team;
   const fee=seller===freeAgent?0:trRound(minimumFee(sel)*1.1);
+  {const sq=squad(id).filter(p=>!p.retired);if(sq.length>=18){const out=sq.filter(p=>(p.age??25)>21&&!activeLoan(p)&&p.role===sel.role&&p.rating<sel.rating-3).sort((a,b)=>a.rating-b.rating)[0];if(!out)return false;
+    try{rememberClubDeparture(state,out,'contract',state.year);}catch{}out.team=freeAgent;out.contractEnd=null;prjNews(id,'O '+club(id)+' dispensou '+out.name+' para abrir lugar a um reforço.');}}
   completeTransfer(sel,id,fee,2+Math.round(Math.random()));
   try{const f=clubFairWage(sel,id,trExpectedRole(sel,id));sel.wage=Math.min(WAGE_MAX,Math.max(sel.wage||0,Math.round(f*1.2/50)*50));}catch{}
   try{routeProdigy(sel,id);}catch{}
@@ -16087,7 +16092,7 @@ aiMarketDay=(prev=>function(day){
   try{const w=marketWindowOn(day);if(!w||!state?.projects)return;
     const d=new Date(day),last=(d.getUTCMonth()===9||d.getUTCMonth()===0)&&d.getUTCDate()===15,key=state.year+'-'+w;
     for(const x of prjList()){if(x.end!=null)continue;if(x.win!==key){x.win=key;x.winN=0;}
-      if(x.winN<3&&Math.random()<(last?.6:.12)&&prjDeal(x))x.winN++;}}catch(e){console.error(e);}
+      if(Math.random()<(last?.6:.15)&&prjDeal(x))x.winN++;}}catch(e){console.error(e);}
 })(aiMarketDay);
 ofInterest=(prev=>function(o){
   const r=prev(o);
@@ -16115,6 +16120,9 @@ monthlyDevelopment=(prev=>function(pm){
   try{if(!state?.finances)return;prjCrisisMonth();
     const mo=pm%12;if((mo===7||mo===8||mo===9)&&state.prjYear!==state.year){state.prjYear=state.year;prjSeason();}}catch(e){console.error(e);}
 })(monthlyDevelopment);
+
+// ===== V4.66 · Projetos: objetivo de reforços (sem limite por janela) =====
+function prjGoal(cid){const x=prjOf(cid);if(!x)return 0;if(x.goal==null)x.goal=Math.round(teamLevel(cid)+10);return x.goal;}
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
