@@ -7616,7 +7616,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.32</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.33</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -16174,7 +16174,7 @@ trAiOfferForUser=function(){
       const cheap=interestedClubs(p,0).map(x=>({...x,cap:trRound(trBal(x.c.id)*.4)})).filter(x=>x.cap>=fee*.6);
       if(cheap.length){const b=pickBest(cheap);fee=Math.min(fee,b.cap);list=[b];}
     }
-    const best=pickBest(list);if(!best){if(aiFallbackOffer(p,fee))return;continue;}
+    const raw=list;list=aiWillingFirst(p,list);const best=pickBest(list);if(!best){if(!raw.length&&aiFallbackOffer(p,fee))return;continue;}
     const s=best.c;
     if(p.offerRule==='rejeitar'){pushNews({kind:'offer',mine:true,team:s.id,pid:p.id,text:'O '+club(s.id)+' ofereceu '+cash(fee)+' por '+p.name+'. Proposta recusada automaticamente (regra: rejeitar todas).'});return;}
     if(p.offerRule==='acima'&&p.askPrice&&fee>=p.askPrice){trSellAuto(p,s.id,fee);return;}
@@ -16267,7 +16267,7 @@ let ofForceNow=false;
 function aiFallbackOffer(p,fee){
   try{
     if(!windowOpen())return false;
-    const cand=interestedClubs(p,0);
+    const cand=aiWillingFirst(p,interestedClubs(p,0));
     for(const x of cand.slice(0,6)){
       const cap=trBal(x.c.id)*.4;
       if(cap>=fee/3||cap>=fee/6){
@@ -16726,6 +16726,25 @@ function ppTransferPage(p){
   }else if(free){side+='<section class="fx-month ppx-agent"><header><span>Ações</span></header><button class="primary" data-act="buy" data-id="'+p.id+'">Contratar</button></section>';}
   return '<div class="ppx-wrap"><div class="ppx-main">'+head+interest+'</div><aside class="ppx-side">'+extra.join('')+side+'</aside></div>';
 }
+
+// ===== V4.33 · Correções da revisão =====
+window.addEventListener('click',e=>{if(e.target.closest?.('[data-act="open-pending"][data-view="Treino"]')){try{trainView='semanal';}catch{}}},true);
+function aiWillingFirst(p,list){
+  if(!list?.length||p?.team!==state.team)return list??[];
+  const nid=(state.ofSeq??0)+1;
+  const ok=list.filter(x=>{try{return ofInterest({id:nid,pid:p.id,suitor:x.c.id}).lvl!=='no';}catch{return true;}});
+  if(ok.length)return ok;
+  return Math.random()<.05?list:[];
+}
+prefResolve=(prev=>function(x,match,expired){
+  if(!match&&!windowOpen()){
+    const p=state.players[x.pid];state.prefPending=(state.prefPending??[]).filter(y=>y!==x);
+    const n=[...(state.dailyNews??[])].reverse().find(m=>m.pref&&m.pid===x.pid&&m.day===x.day);
+    if(n)n.answered='O mercado fechou: o negócio do '+club(x.buyer)+' caiu e '+(p?.name??'o jogador')+' fica no '+club(x.seller)+'.';
+    return n?.answered??'';
+  }
+  return prev(x,match,expired);
+})(prefResolve);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
