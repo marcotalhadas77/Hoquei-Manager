@@ -6845,7 +6845,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.83</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.84</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -16909,7 +16909,7 @@ p2Build=(prev=>function(live,e){
 })(p2Build);
 
 // ===== V4.76 · Botões do jogo ao vivo respondem ao carregar (também no modo Rápido) =====
-LV_DELAY[8]=150;LV_DELAY[1]=4000;LV_DELAY[2]=2000;LV_DELAY[4]=1000;
+LV_DELAY[8]=150;LV_DELAY[1]=8000;LV_DELAY[2]=4000;LV_DELAY[4]=2000;
 let lvPd=0;
 window.addEventListener('pointerdown',e=>{
   if(e.button!==0||!state?.match)return;
