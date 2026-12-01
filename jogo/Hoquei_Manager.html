@@ -7045,7 +7045,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.45</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.46</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -15251,7 +15251,7 @@ function tpPlansPage(){
     return '<tr><td>'+playerLink(p)+'</td><td>'+esc(roles[p.role]??p.role)+'</td><td>'+p.age+'</td><td><select class="tp-sel" data-tp-player="'+p.id+'">'+opts(pl)+'</select>'+(inj?' <small class="r">lesionado: não treina</small>':'')+'</td><td>'+tpSatTag(p)+'</td><td>'+
       (mon>0?'<span class="g">▲ '+mon+'</span>':mon<0?'<span class="r">▼ '+(-mon)+'</span>':'<span class="muted">=</span>')+'</td></tr>';
   }).join('');
-  return '<p class="tr-how">Como no CM4: cada jogador treina no seu plano, todos os dias. Nas áreas com intensidade, o jogador vai juntando progresso e sobe atributos dessa área. Nas áreas sem treino, a partir dos 23 anos, vai perdendo aos poucos. Os jovens evoluem mais depressa e, a partir dos 30, o físico cai (treinar o físico trava a queda). A equipa técnica, as instalações, a Disciplina, a moral e a satisfação com o treino aceleram ou travam a evolução. Com carga pesada, os jogadores cansam-se, lesionam-se mais e ficam infelizes. Com carga leve, perdem preparação física.</p>'+
+  return ''+
     '<div class="tp-plans">'+cards+'</div>'+(plans.length<8?'<p class="tp-new"><button data-tp-new="1">+ Criar plano de treino</button></p>':'')+
     '<section class="fx-month"><header><span>Jogadores e planos</span><small>Os lesionados não treinam até recuperarem</small></header><div class="scroll"><table class="fx-table tr-table"><thead><tr><th>Jogador</th><th>Posição</th><th>Idade</th><th>Plano</th><th>Satisfação com o treino</th><th>Este mês</th></tr></thead><tbody>'+rows+'</tbody></table></div></section>';
 }
