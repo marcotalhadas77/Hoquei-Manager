@@ -4507,7 +4507,7 @@ function play(home,away,label,round,knockout,fixture={}){
     defender.keeper.saves+=poisson(attackRate(attacker,defender,side==='a'&&!fixture.neutral ? .4 : 0)*.35);
     const taker=bestTaker([attacker.keeper,...attacker.skaters]);
     const discipline=cards[side==='a'?'b':'a'];
-    const directCount=Math.max(0,Math.floor(against/5)-1)+discipline.blue+discipline.red;
+    const directCount=Math.max(0,Math.floor(against/5)-1)+bpThin(discipline.blue)+discipline.red+poisson(BP_AI_PEN);
     for(let count=0;count<directCount;count++){
       taker.directAttempts++;
       if(directScores(taker,defender.keeper)){goals[side]++;creditGoal(taker);taker.directGoals++;}
@@ -6845,7 +6845,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.74</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.75</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -7132,7 +7132,7 @@ function matchCentre(live){
     ['Remates',t=>count(t,(e,x)=>e.team===x&&shotTypes.includes(e.type)&&!(e.type==='goal'&&e.direct))],
     ['Golos de bola corrida',t=>count(t,(e,x)=>e.team===x&&e.type==='goal'&&!e.direct)],
     ['Defesas do guarda-redes',t=>count(t,(e,x)=>e.team!==x&&[live.home,live.away].includes(e.team)&&(e.type==='chance'||e.type==='direct'&&!e.scored&&e.keeper))],
-    ['Livres diretos (marcados/batidos)',t=>count(t,(e,x)=>e.team===x&&e.type==='direct'&&e.scored)+'/'+count(t,(e,x)=>e.team===x&&e.type==='direct')],
+    ['Livres diretos e penáltis (marcados/batidos)',t=>count(t,(e,x)=>e.team===x&&e.type==='direct'&&e.scored)+'/'+count(t,(e,x)=>e.team===x&&e.type==='direct')],
     ['Faltas de equipa',t=>t===live.home?live.fouls.a:live.fouls.b],
     ['Cartões',t=>count(t,(e,x)=>e.team===x&&e.type==='card')]
   ];
@@ -16891,6 +16891,68 @@ lvGoalCtx=(prev=>function(e){
   }catch{}
   return t;
 })(lvGoalCtx);
+
+// ===== V4.75 · Bolas paradas com os números reais =====
+var BP={ldBase:.22,penBase:.27,k:.04,min:.06,max:.6},BP_AI_PEN=.9,BP_LIVE_PEN=.9,BP_CARD_LD=.25;
+function bpThin(n){let c=0;for(let i=0;i<n;i++)if(Math.random()<BP_CARD_LD)c++;return c;}
+// cartão azul só dá livre direto quando a falta trava um jogador que seguia isolado num lance do jogo (regra do utilizador):
+// num contra-ataque perigoso, por vezes o defesa derruba o atacante → azul + livre direto; os outros azuis não dão livre
+var BP_ISO_FOUL=.09;let bpIso=null;
+awardDirect=(prev=>function(live,defending,reason){
+  if(reason==='blue'){const c=live.events.findLast?.(e=>e.type==='card'&&e.color==='blue');if(c&&c.isolado==null){c.isolado=Boolean(bpIso);if(bpIso)c.isoName=bpIso;}if(!bpIso)return;}
+  return prev(live,defending,reason);
+})(awardDirect);
+runMatchAction=(prev=>function(live,action){
+  try{if(live&&action?.type==='shot'&&action.via?.c&&!live.et&&!live.so&&Math.random()<BP_ISO_FOUL){
+    const def=action.side==='a'?'b':'a';bpIso=action.via.rc||action.via.s||'o atacante';
+    try{addCard(live,def,'blue');}finally{bpIso=null;}
+    return;}}catch(e){console.error(e);bpIso=null;}
+  return prev(live,action);
+})(runMatchAction);
+playByPlay=(prev=>function(e,index){let t=prev(e,index);try{if(e?.type==='card'&&e.color==='blue'&&e.isolado!=null){
+  t=t.replace(/\s*(Cartão azul e livre direto|Azul e livre direto|Livre direto e cartão azul)\./,' Cartão azul.').replace(/O árbitro mostra (o )?azul e assinala livre direto\./,'O árbitro mostra o azul.');
+  return t+(e.isolado?' '+(e.isoName?reportName(e.isoName)+' seguia isolado':'Seguia isolado')+': livre direto!':' Não seguia isolado: só cartão azul, sem livre direto.');}}catch{}return t;})(playByPlay);
+PL_GOAL=.61; // menos golos de livre direto → bola corrida um pouco mais certeira (7,3 golos por jogo)
+let bpPen=false;
+directScores=function(player,keeper){
+  const difference=Math.min(20,scale20(player.directFreeHit)+activeTraining(player.team).direct)-skillValues(keeper).directStops;
+  return Math.random()<Math.max(BP.min,Math.min(BP.max,(bpPen?BP.penBase:BP.ldBase)+BP.k*difference));
+};
+function bpPenalty(live,side){
+  const team=side==='a'?live.home:live.away,def=side==='a'?live.away:live.home;
+  const five=activeFive(live,team).map(id=>state.players[id]).filter(Boolean),kid=activeFive(live,def)[0],keeper=state.players[kid];
+  if(five.length<2||!keeper)return;
+  const taker=bestTaker(five),before=live.events.length;
+  bpPen=true;try{takeDirect(live,side,taker,keeper);}finally{bpPen=false;}
+  const why=Math.random()<.55?'area':'isolado';
+  for(const e of live.events.slice(before))if(e.type==='direct'||(e.type==='goal'&&e.direct)){e.pen=true;e.penWhy=why;if(e.type==='direct'){const r=Math.random();e.style=r<.7?'remate':r<.85?'cueca':'finta';}}
+}
+queueMinute=(prev=>function(live){
+  prev(live);
+  try{if(live&&!live.et&&!live.so&&live.minute<matchLength)for(const side of ['a','b'])if(Math.random()<BP_LIVE_PEN/matchLength)bpPenalty(live,side);}catch(e){console.error(e);}
+})(queueMinute);
+const BP_PEN_TXT={remate:{goal:'remata do ponto dos 5,4 metros, seco e colocado. Golo!',save:'remata do ponto e o guarda-redes faz a defesa!'},
+  cueca:{goal:'a bola passa por baixo do guarda-redes — cueca! Golo!',save:'tenta a cueca, mas o guarda-redes fecha as pernas a tempo.'},
+  finta:{goal:'arranca do ponto, finta o guarda-redes e encosta. Golo!',save:'tenta a finta, mas o guarda-redes não se deixa enganar.'}};
+playByPlay=(prev=>function(e,index){
+  try{
+    if(e?.pen&&e.type==='direct'){const T=BP_PEN_TXT[e.style]??BP_PEN_TXT.remate;
+      const why=e.penWhy==='isolado'?'Derrubado quando seguia isolado: grande penalidade! ':'Falta dentro da área: grande penalidade! ';
+      return why+reportName(e.name)+' '+(e.scored?T.goal:T.save+' '+reportName(e.keeper??'')+' trava o penálti.');}
+    if(e?.pen&&e.type==='goal'&&e.direct){let c='';try{c=lvGoalCtx(e);}catch{}return 'Golo de grande penalidade de <strong>'+reportName(e.name)+'</strong>! '+c+e.a+'–'+e.b+'.';}
+  }catch(err){console.error(err);}
+  return prev(e,index);
+})(playByPlay);
+// pista: o penálti sai do ponto dos 5,4 m
+p2Build=(prev=>function(live,e){
+  if(!e?.pen||e.type!=='direct')return prev(live,e);
+  const L=p2PenLance(live,{team:e.team,name:e.name,keeper:e.keeper,scored:e.scored},e.minute);if(!L)return prev(live,e);
+  const sh=L.acts[0].o;
+  if(e.style==='cueca')L.acts=[{k:'move',m:[[sh,P2_GX-P2_PEN+.6,10]],d:.5,o:sh},{k:'shot',f:sh,d:.25,low:true}];
+  else if(e.style==='finta'){const sd=p2pick([8.4,11.6]);L.acts=[{k:'move',m:[[sh,P2_GX-2.4,10]],d:.6,o:sh},{k:'move',m:[[sh,P2_GX-1.1,sd]],d:.4,o:sh,fake:20-sd},{k:'shot',f:sh,d:.25,near:true}];}
+  L.kind='Grande penalidade';L.text=reportName(e.name)+' bate a grande penalidade';
+  return L;
+})(p2Build);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
