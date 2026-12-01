@@ -5654,12 +5654,7 @@ function activeTraining(team){
   return training?.team===team&&training.year===state.year&&training.round===state.round?
     trainingPlans[training.focus]:neutralTraining;
 }
-function trainingPanel(){
-  const plan=trainingPlans[state.training??'recovery'],done=trainingValidated();
-  return '<section class="panel"><h2>Treino semanal</h2><div class="bar"><span><strong>'+esc(plan.label)+'</strong> · '+esc(plan.description)+'</span>'+
-    '<span class="status-pill '+(done?'ready':'manage')+'">'+(done?'Validado':'Por validar')+'</span></div>'+
-    '<p><button data-act="tab" data-id="'+tabs.indexOf('Treino')+'">Abrir o treino</button></p></section>';
-}
+function trainingPanel(){}
 function manageRound(){
   if(nationalPause(state))return playNationalDate();
   if(state.round===seasonLength)return advanceSeason();
@@ -7047,7 +7042,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.42</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.43</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -7095,16 +7090,6 @@ function objRow(comp,goal,status,fill,cls){
 function objGroup(title,rows){return rows?'<h3 class="obj-title">'+title+'</h3>'+rows:'';}
 
 // ---------- Treino ----------
-let trainingDraft=null;
-function validateTraining(){
-  if(trainingLocked()){message('O treino desta semana já foi validado.');return;}
-  const focus=trainingDraft??state.training??'recovery';
-  if(!Object.hasOwn(trainingPlans,focus)||state.match)return;
-  state.training=focus;
-  state.trainingConfirmed={year:state.year,round:state.round,team:state.team,focus};
-  trainingDraft=null;
-  commit('Treino validado: '+trainingPlans[focus].label+'.');
-}
 const trainingArt={
   recovery:'<svg viewBox="0 0 200 90" aria-hidden="true"><path class="anim a-ecg" d="M10 50 H60 L70 30 L82 72 L94 18 L104 60 L112 50 H190" fill="none" stroke="#82dcb0" stroke-width="3" stroke-linejoin="round"/>'+
     '<rect x="160" y="14" width="22" height="62" rx="5" fill="none" stroke="#e6eef7" stroke-width="2"/><rect class="anim a-fill" x="164" y="18" width="14" height="54" rx="3" fill="#82dcb0"/></svg>',
@@ -7115,38 +7100,7 @@ const trainingArt={
   direct:'<svg viewBox="0 0 200 90" aria-hidden="true"><defs><linearGradient id="td-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a6aa3"/><stop offset="1" stop-color="#0f3354"/></linearGradient><radialGradient id="td-light" cx=".5" cy="0" r=".9"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><radialGradient id="td-ball" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#ffd3a3"/><stop offset=".45" stop-color="#ff7a1a"/><stop offset="1" stop-color="#b44a06"/></radialGradient><pattern id="td-mesh" width="3.2" height="3.2" patternUnits="userSpaceOnUse"><path d="M0 0L3.2 3.2M3.2 0L0 3.2" stroke="#fff" stroke-opacity=".42" stroke-width=".45"/></pattern></defs><rect width="200" height="90" fill="url(#td-floor)"/><rect width="200" height="90" fill="url(#td-light)"/><rect width="200" height="20" fill="#081420"/><rect x="6" y="9" width="32" height="7" rx="1" fill="#ffffff14"/><rect x="46" y="9" width="32" height="7" rx="1" fill="#ffffff0d"/><rect x="86" y="9" width="32" height="7" rx="1" fill="#ffffff14"/><rect x="126" y="9" width="32" height="7" rx="1" fill="#ffffff0d"/><rect x="166" y="9" width="32" height="7" rx="1" fill="#ffffff14"/><rect y="18" width="200" height="2" fill="#d7e3ef" fill-opacity=".55"/><g transform="translate(100,42)"><g class="anim td-net"><path d="M-22 -12 H22 V12 H-22 Z" fill="url(#td-mesh)"/><path d="M-26 -16 L-22 -12 V12 L-26 16 Z M26 -16 L22 -12 V12 L26 16 Z" fill="url(#td-mesh)" opacity=".8"/></g></g><path d="M74 58 V26 H126 V58" fill="none" stroke="#e33a2c" stroke-width="3" stroke-linejoin="round"/><path d="M74 58 H126" stroke="#e6eef7" stroke-opacity=".6" stroke-width=".8"/><circle class="anim td-lamp" cx="100" cy="22.5" r="2.2" fill="#ff3b30" opacity=".15"/><path d="M22 72 Q100 62 178 72" fill="none" stroke="#e6eef7" stroke-opacity=".45" stroke-width=".9"/><ellipse cx="100" cy="79.5" rx="2" ry=".9" fill="#e6eef7" fill-opacity=".8"/><ellipse cx="100" cy="58.5" rx="15" ry="2" fill="#000" fill-opacity=".35"/><g transform="translate(100,58)"><g class="anim td-keeper"><rect x="-13" y="-13" width="11" height="13" rx="3" fill="#eef1f4" stroke="#9aa3ad" stroke-width=".5"/><rect x="2" y="-13" width="11" height="13" rx="3" fill="#eef1f4" stroke="#9aa3ad" stroke-width=".5"/><path d="M-11 -9 H-4 M4 -9 H11 M-11 -5 H-4 M4 -5 H11" stroke="#b9c1ca" stroke-width=".6"/><path d="M-10 -29 Q0 -35 10 -29 L10 -13 L-10 -13 Z" fill="#2f3742"/><path d="M-10 -22 H10" stroke="#ffd56e" stroke-width="1.6"/><circle cy="-33" r="5.2" fill="#dfe5ec" stroke="#3a424d" stroke-width=".7"/><path d="M-2.8 -35.4 V-30.4 M0 -35.8 V-30 M2.8 -35.4 V-30.4 M-3.9 -32.8 H3.9" stroke="#3a424d" stroke-width=".55"/><circle cx="-15" cy="-19" r="4.4" fill="#eef1f4" stroke="#9aa3ad" stroke-width=".5"/><circle cx="15" cy="-19" r="4.4" fill="#eef1f4" stroke="#9aa3ad" stroke-width=".5"/><path d="M15 -16 L17 -1 Q17.5 .5 21 .5" fill="none" stroke="#c9a76c" stroke-width="1.8" stroke-linecap="round"/></g></g><g transform="translate(100,78)"><ellipse class="anim td-shadow" cx="0" cy="1.8" rx="3.2" ry=".9" fill="#000" fill-opacity=".45"/><circle class="anim td-ball td-trail2" fill="url(#td-ball)" r="3" opacity="0"/><circle class="anim td-ball td-trail1" fill="url(#td-ball)" r="3" opacity="0"/><circle class="anim td-ball" fill="url(#td-ball)" r="3"/></g><g transform="translate(78,92)"><g class="anim td-shooter"><ellipse cx="0" cy="-1" rx="16" ry="2.2" fill="#000" fill-opacity=".35"/><path d="M-9 -5.6 h6.2 q1.6 0 1.8 1.6 v1.2 h-8 z" fill="#14161a"/><rect x="-9.4" y="-3" width="8.6" height="1" fill="#6d737c"/><circle cx="-8.40" cy="-1.4" r="1.05" fill="#d7dbe0"/><circle cx="-6.15" cy="-1.4" r="1.05" fill="#d7dbe0"/><circle cx="-3.90" cy="-1.4" r="1.05" fill="#d7dbe0"/><circle cx="-1.65" cy="-1.4" r="1.05" fill="#d7dbe0"/><path d="M4 -5.6 h6.2 q1.6 0 1.8 1.6 v1.2 h-8 z" fill="#14161a"/><rect x="3.6" y="-3" width="8.6" height="1" fill="#6d737c"/><circle cx="4.60" cy="-1.4" r="1.05" fill="#d7dbe0"/><circle cx="6.85" cy="-1.4" r="1.05" fill="#d7dbe0"/><circle cx="9.10" cy="-1.4" r="1.05" fill="#d7dbe0"/><circle cx="11.35" cy="-1.4" r="1.05" fill="#d7dbe0"/><path d="M-3 -20 L-6 -11 L-6 -5.6 M3 -20 L6 -11 L7 -5.6" fill="none" stroke="#1b2029" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M-7 -12 H-4.5 M4.5 -12 H7" stroke="#f4f6f9" stroke-width="1.8"/><path d="M-7.5 -26 H7.5 L8 -18.5 H-8 Z" fill="#16191e"/><path d="M-8 -26 L-9 -40 Q0 -45 9 -40 L8 -26 Z" style="fill:var(--club)"/><text x="0" y="-30" text-anchor="middle" font-family="Archivo,system-ui,sans-serif" font-size="8" font-weight="800" fill="#fff">10</text><circle cy="-46" r="4.6" fill="#2a1d14"/><path d="M-4.4 -44.6 Q0 -41.6 4.4 -44.6 V-43 Q0 -40.4 -4.4 -43 Z" fill="#c8946b"/><path d="M-8.5 -38 L-12 -30 L-6 -24" fill="none" style="stroke:var(--club)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.5 -38 L12 -31 L9 -25" fill="none" style="stroke:var(--club)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(9,-25)"><g class="anim td-stick"><path d="M0 0 L9 11 Q10.5 12.6 13 12 L15.5 11" fill="none" stroke="#c9a76c" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/><circle r="2" fill="#1a1c20"/></g></g></g></g></svg>'
 };
 const trainingChips={recovery:'+12 de energia',tactics:'+4 a defender',finishing:'+4 a atacar',direct:'+1 nos livres diretos'};
-function trainingAdvice(){
-  const tired=squad().filter(p=>!p.retired&&p.fitness<65).length;
-  if(tired>=3)return ['recovery',tired+' jogadores estão abaixo de 65% de energia. Recuperar é a prioridade.'];
-  const row=table(teamGroup()).find(r=>r.id===state.team);
-  if(row&&row.j>=3&&row.a>row.f)return ['tactics','A equipa sofreu mais golos do que marcou na liga. Vale a pena trabalhar a organização defensiva.'];
-  if(row&&row.j>=3&&row.f<row.j*3)return ['finishing','Marcamos menos de três golos por jogo na liga. Um treino de finalização pode ajudar.'];
-  return ['direct','O plantel está fresco. Aproveita para afinar os livres diretos, que decidem muitos jogos.'];
-}
-function trainingPage(){
-  const locked=trainingLocked(),current=state.training??'recovery',draft=locked?current:trainingDraft??current,plan=trainingPlans[draft];
-  const done=locked;
-  const {next}=nextFixtureInfo();
-  const [adviceKey,adviceText]=trainingAdvice();
-  const players=squad().filter(p=>!p.retired);
-  const avg=players.length?Math.round(players.reduce((s,p)=>s+p.fitness,0)/players.length):0;
-  const after=players.length?Math.round(players.reduce((s,p)=>s+Math.min(100,p.fitness+plan.energy),0)/players.length):0;
-  return '<section class="panel open-panel"><div class="train-head"><h2 style="margin:0">Treino semanal</h2>'+
-    (done?'<span class="stamp">Treino validado</span>':'<span class="status-pill manage">Por validar</span>')+'</div>'+
-    '<p>'+(next?'Preparação para '+esc(club(next.home))+' × '+esc(club(next.away))+' · '+matchDate(next)+'.':'Sem jogo marcado nesta ronda.')+' Escolhe o foco da semana e valida o plano.</p>'+
-    '<div class="train-grid" role="group" aria-label="Foco do treino">'+Object.entries(trainingPlans).map(([id,p])=>
-      '<button class="train-card" data-act="training-pick" data-key="'+id+'" aria-pressed="'+(id===draft)+'"'+(locked?' disabled':'')+'>'+trainingArt[id]+
-      '<strong>'+esc(p.label)+'</strong><span class="train-chip">'+trainingChips[id]+'</span><span>'+esc(p.description)+'</span>'+
-      (id===adviceKey?'<span class="train-chip" style="background:var(--club-wash)">Sugestão do adjunto</span>':'')+'</button>').join('')+'</div></section>'+
-    '<div class="train-preview"><section class="panel open-panel"><h2>Plano escolhido · '+esc(plan.label)+'</h2><p>'+esc(plan.description)+'</p>'+
-    (plan.energy?'<div class="goal-bar"><div class="fan-mood-row"><span>Energia média do plantel</span><strong>'+avg+'% → '+after+'%</strong></div>'+
-      '<div class="fan-mood-bar goal-track ok"><span style="width:'+after+'%"></span></div></div>':
-      '<p><small>Este treino não recupera energia. Energia média atual: '+avg+'%.</small></p>')+
-    '<div class="validate-row"><button class="primary" data-act="training-validate"'+(state.match||locked?' disabled':'')+'>'+(locked?'Treino da semana validado':'Validar treino')+'</button>'+
-    '<small>'+(locked?'Só podes validar o treino uma vez por semana. Volta a escolher depois da próxima ronda.':'O treino só conta depois de validado. Só podes validar uma vez por semana.')+'</small></div></section>'+
-    '<section class="panel open-panel advice"><strong>Sugestão do adjunto</strong><p>'+esc(adviceText)+'</p>'+
-    (adviceKey!==draft&&!locked?'<button data-act="training-pick" data-key="'+adviceKey+'">Escolher '+esc(trainingPlans[adviceKey].label)+'</button>':(adviceKey===draft?'<small>Já escolheste o treino sugerido.</small>':'<small>O treino desta semana já está validado. Podes seguir a sugestão na próxima semana.</small>'))+'</section></div>';
-}
+function trainingPage(){}
 
 // ---------- Calendário ao estilo do Gabinete ----------
 const monthFormat=new Intl.DateTimeFormat('pt-PT',{month:'long',year:'numeric',timeZone:'UTC'});
@@ -8114,7 +8068,6 @@ function dayNews(day){
   }
   // Contagem para o próximo jogo
   const left=Math.round((healthDay()-day)/calendarDay),fixture=managedFixtures()[0];
-  if(fixture&&!nationalPause(state)&&left===1&&!trainingLocked())pushNews({kind:'training',mine:true,team:state.team,text:'Lembrete: hoje é o último dia para validar o treino semanal antes do jogo.'});
   if(fixture&&!nationalPause(state)){
     const who=club(fixture.home)+' × '+club(fixture.away)+' · '+fixture.label;
     if(left<=0)pushNews({kind:'match',mine:true,team:state.team,text:'Dia de jogo! '+who+'. Carrega em JOGO quando estiveres pronto.'});
@@ -9013,17 +8966,7 @@ function traits(p,a){
 trainingPlans.physical={label:'Físico',description:'Sobe a preparação física e trabalha velocidade, aceleração, resistência, força, patinagem e agilidade.',energy:0,tactics:0,finishing:0,direct:0};
 trainingArt.physical='<svg viewBox="0 0 120 70" aria-hidden="true"><rect x="8" y="30" width="16" height="10" rx="3" fill="currentColor" opacity=".35"/><rect x="96" y="30" width="16" height="10" rx="3" fill="currentColor" opacity=".35"/><rect x="24" y="22" width="8" height="26" rx="2" fill="currentColor"/><rect x="88" y="22" width="8" height="26" rx="2" fill="currentColor"/><rect x="32" y="32" width="56" height="6" rx="3" fill="currentColor" opacity=".7"/></svg>';
 trainingChips.physical='+ preparação física';
-Object.assign(trainingPlans.recovery,{description:'Recupera até 12 pontos de energia. Os atributos evoluem pouco, mas protege quem está cansado ou a voltar de lesão.'});
-Object.assign(trainingPlans.tactics,{description:'+4 a defender no próximo jogo e trabalha os atributos mentais: posicionamento, antecipação, visão de jogo, decisão e concentração.'});
-Object.assign(trainingPlans.finishing,{description:'+4 a atacar no próximo jogo e trabalha a técnica: remate, drible, condução e passe (nos guarda-redes: reflexos e 1 contra 1).'});
-Object.assign(trainingPlans.direct,{label:'Bolas paradas',description:'+1 nos livres diretos do próximo jogo e trabalha livres diretos e, nos guarda-redes, a defesa de livres e penáltis.'});
-const FOCUS_ATTRS={
-  recovery:[],
-  tactics:['Posicionamento','Antecipação','Visão de jogo','Decisão','Concentração','Trabalho de equipa','Marcação','Colocação','Comunicação'],
-  finishing:['Remate','Drible','Condução','Passe','Desarme','Reflexos','1 contra 1','Jogo de joelheiras','Reposição'],
-  direct:['Livres diretos','Remate','Defesa de livres/penáltis','Concentração'],
-  physical:['Velocidade','Aceleração','Resistência','Força','Patinagem','Agilidade']
-};
+trainingPlans.direct.label='Bolas paradas';
 const PHYSICAL_ATTRS=['Velocidade','Aceleração','Resistência','Agilidade','Patinagem','Força'];
 const monthKeyOf=ms=>{const d=new Date(ms);return d.getUTCFullYear()*12+d.getUTCMonth();};
 const monthNames=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
@@ -9043,93 +8986,13 @@ function ensureDelta(p){
   p.attrDelta=Object.fromEntries(keys.map(k=>[k,shift]));
   return p.attrDelta;
 }
-function weightedPick(list,weight){
-  const w=list.map(weight),t=w.reduce((s,x)=>s+x,0);
-  if(t<=0)return list[Math.floor(Math.random()*list.length)];
-  let r=Math.random()*t;for(let i=0;i<list.length;i++){r-=w[i];if(r<=0)return list[i];}
-  return list.at(-1);
-}
-function monthlyDevelopment(pm){
-  if(pm%12===6)return; // julho: férias
-  const owner=owningClub(state.team);
-  const log=state.trainLog??{};
-  const foci=Object.keys(trainingPlans).map(k=>[k,log[pm+':'+k]||0]);
-  const validated=foci.reduce((s,x)=>s+x[1],0);
-  const y=Math.floor(pm/12),mo=pm%12,start=Date.UTC(y,mo,1),end=Date.UTC(y,mo+1,1);
-  const report=[];
-  for(const p of state.players){
-    if(p.retired||p.team<0)continue;
-    const own=owningClub(p.team)===owner;
-    const age=p.age??25;
-    const injured=p.injury&&p.injury.until>start+10*calendarDay&&p.injury.from<end;
-    let q=age<=20?.9:age<=23?.6:age<=26?.3:age<=29?.1:age<=31?-.2:age<=33?-.5:-.9;
-    q+=((p.morale??65)-60)/50+((p.prep??75)-70)/100+(attrOf(p,'Disciplina',10)-10)/25;
-    if(own)q+=validated?.25:-.35;
-    let grade=injured?null:Math.round(Math.max(1,Math.min(10,6+q*2+(Math.random()*2-1)))*10)/10;
-    const room=(p.potential??100)-p.rating;
-    let ups=0,downs=0;
-    if(grade===null){downs=Math.random()<.7?1:0;if(p.injury.until-p.injury.from>30*calendarDay)downs++;}
-    else{
-      ups=grade>=8?2:grade>=6.8?1:0;
-      downs=grade<=3.5?2:grade<=4.8?1:0;
-      if(age<=21&&room>=10&&Math.random()<.5)ups++;
-      if(age>=31&&Math.random()<(age>=34?.6:.35))downs++;
-    }
-    if(room<=0)ups=0;
-    const changes=[];
-    const a=realAttrs(p);
-    if(a){
-      const d=ensureDelta(p),keys=Object.keys(a);
-      const pool=own?keys.filter(k=>foci.some(([f,n])=>n&&FOCUS_ATTRS[f]?.includes(k))):[];
-      for(let i=0;i<ups;i++){
-        const list=(pool.length&&Math.random()<.75?pool:keys).filter(k=>a[k]+(changes.filter(c=>c[0]===k).reduce((s,c)=>s+c[1],0))<20);
-        if(!list.length)break;
-        const k=weightedPick(list,k=>own?1+foci.reduce((s,[f,n])=>s+(FOCUS_ATTRS[f]?.includes(k)?n:0),0):1);
-        d[k]=(d[k]??0)+1;changes.push([k,1]);
-      }
-      for(let i=0;i<downs;i++){
-        const phys=keys.filter(k=>PHYSICAL_ATTRS.includes(k));
-        const list=((injured||age>=31)&&phys.length?phys:keys).filter(k=>a[k]+(changes.filter(c=>c[0]===k).reduce((s,c)=>s+c[1],0))>1);
-        if(!list.length)break;
-        const k=list[Math.floor(Math.random()*list.length)];
-        d[k]=(d[k]??0)-1;changes.push([k,-1]);
-      }
-      const vals=Object.values(d),mean=vals.length?vals.reduce((s,x)=>s+x,0)/vals.length:0;
-      p.rating=Math.max(5,Math.min(100,(p.baseRating??p.rating)+Math.round(mean*5)));
-      if(p.role!=='GR'&&d['Livres diretos']!==undefined){
-        const base=realDb.players[p.db][9][realDb.fp.indexOf('Livres diretos')];
-        p.directFreeHit=Math.max(15,Math.min(100,(base+d['Livres diretos'])*5));
-      }
-    }else{
-      const delta=ups-downs;
-      if(delta){p.rating=Math.max(5,Math.min(p.potential??100,p.rating+delta));changes.push(['Evolução geral',delta]);}
-    }
-    p.trainGrade=grade;
-    if(own){
-      p.trainHist=(p.trainHist??[]).concat([{m:pm,g:grade,c:changes}]).slice(-6);
-      if(changes.length)report.push([p,changes]);
-    }
-  }
-  if(report.length){
-    const up=report.filter(([,c])=>c.some(x=>x[1]>0)).length,down=report.filter(([,c])=>c.some(x=>x[1]<0)).length;
-    pushNews({kind:'training',mine:true,team:state.team,text:'Avaliação do treino de '+monthNames[mo]+': '+up+' jogador'+(up===1?'':'es')+' evoluíram e '+down+' perderam qualidade. Vê os detalhes no Treino.'});
-  }
-}
+function monthlyDevelopment(){}
 payMonthlyWages=(prev=>function(){
   const before=state?.wageMonth;
   prev();
   const after=state?.wageMonth;
   if(before!==undefined&&after!==undefined)for(let m=before+1;m<=after;m++)monthlyDevelopment(m-1);
 })(payMonthlyWages);
-validateTraining=(prev=>function(){
-  const was=trainingLocked();
-  prev();
-  if(!was&&trainingLocked()&&state){
-    const k=monthKeyOf(state.today)+':'+(state.training??'recovery');
-    (state.trainLog??={})[k]=(state.trainLog[k]||0)+1;
-    if(state.training==='physical')for(const p of squad())p.prep=Math.min(100,(p.prep??70)+3);
-  }
-})(validateTraining);
 developPlayer=(prev=>function(p){
   if(!isTransferable(p))return;
   const start=p.seasonStartRating??p.baseRating??p.rating;
@@ -9142,44 +9005,9 @@ function trainingCard(p){
   const ch=(last?.c??[]).map(([k,v])=>'<li class="'+(v>0?'g':'r')+'">'+(v>0?'▲ +':'▼ ')+v+' '+esc(k)+'</li>').join('');
   return '<p class="pp-big">'+big+(g!=null?'<small> / 10</small>':'')+'</p><p class="muted">Nota do último mês de treino</p><ul class="pp-factors">'+(ch||'<li class="n">Sem mudanças nos atributos</li>')+'</ul>';
 }
-function trainingDevelopmentPanel(){
-  const now=new Date(state.today),next=Date.UTC(now.getUTCFullYear(),now.getUTCMonth()+1,1);
-  const left=Math.max(0,Math.round((next-state.today)/calendarDay));
-  const players=[...squad()].filter(p=>!p.retired).sort((a,b)=>(b.trainGrade??-1)-(a.trainGrade??-1));
-  const gcls=g=>g==null?'n':g>=7?'g':g>=5?'y':'r';
-  const rows=players.map(p=>{
-    const h=p.trainHist??[],last=h.at(-1),trend=h.slice(-3).flatMap(x=>x.c).reduce((s,c)=>s+c[1],0);
-    const inj=p.injury&&injuredOn(p,healthDay());
-    return '<tr><td>'+playerLink(p)+'</td><td>'+p.age+'</td><td><span class="tg '+gcls(p.trainGrade)+'">'+(p.trainGrade==null?'—':String(p.trainGrade).replace('.',','))+'</span></td><td class="tr-ch">'+
-      ((last?.c??[]).map(([k,v])=>'<span class="'+(v>0?'g':'r')+'">'+(v>0?'+':'')+v+' '+esc(k)+'</span>').join(' ')||'<span class="muted">—</span>')+'</td><td>'+
-      (trend>0?'<span class="g">▲ '+trend+'</span>':trend<0?'<span class="r">▼ '+(-trend)+'</span>':'<span class="muted">=</span>')+'</td><td>'+
-      (inj?'<span class="r">Lesionado</span>':(p.morale??65)<45?'<span class="r">Moral baixa</span>':prepOf(p)<55?'<span class="y">Pouca preparação</span>':'<span class="g">Normal</span>')+'</td></tr>';
-  }).join('');
-  return '<section class="fx-month tr-dev"><header><span>Evolução mensal dos atributos</span><small>Próxima avaliação a 1 de '+monthNames[new Date(next).getUTCMonth()]+' · '+(left<=1?'amanhã':'daqui a '+left+' dias')+'</small></header>'+
-    '<p class="tr-how">No início de cada mês cada jogador recebe uma nota de treino (1 a 10). Quem treina bem sobe atributos nas áreas que mais treinaste nesse mês; quem treina mal, tem moral baixa, pouca preparação ou está lesionado perde atributos. Os jovens evoluem mais depressa e os mais velhos perdem físico.</p>'+
-    '<div class="scroll"><table class="fx-table tr-table"><thead><tr><th>Jogador</th><th>Idade</th><th>Nota</th><th>Último mês</th><th>3 meses</th><th>Estado</th></tr></thead><tbody>'+rows+'</tbody></table></div></section>';
-}
-function conditionPanel(){
-  const players=[...squad()].filter(p=>!p.retired).sort((a,b)=>prepOf(a)-prepOf(b));
-  const bar=(v,low)=>'<div class="pc-bar'+(v<low?' low':'')+'"><span style="width:'+Math.max(0,Math.min(100,v))+'%"></span></div>';
-  return '<section class="fx-month tr-cond"><header><span>Condição física e recuperação</span><small>Preparação física, energia para o próximo jogo e lesões</small></header>'+
-    '<div class="scroll"><table class="fx-table tr-table"><thead><tr><th>Jogador</th><th>Preparação física</th><th>Energia</th><th>Lesão</th></tr></thead><tbody>'+
-    players.map(p=>{const inj=p.injury&&injuredOn(p,healthDay());return '<tr><td>'+playerLink(p)+'</td><td><div class="tr-bar">'+bar(prepOf(p),55)+'<b>'+prepOf(p)+'%</b></div></td><td><div class="tr-bar">'+bar(p.fitness,65)+'<b>'+Math.round(p.fitness)+'%</b></div></td><td>'+
-      (inj?'<span class="r">'+esc(injuryTypes[p.injury.kind]?.label??'Lesionado')+' · até '+new Date(p.injury.until).toLocaleDateString('pt-PT')+'</span>':'<span class="muted">—</span>')+'</td></tr>';}).join('')+
-    '</tbody></table></div></section>';
-}
-let trainView='semanal';
-trainingPage=(prev=>function(){
-  const tint=crestTint(state.team).club;
-  const sw='<div class="fx-switch vs-switch">'+[['semanal','Treino semanal'],['evolucao','Evolução mensal dos atributos'],['condicao','Condição física e recuperação']].map(([k,v])=>'<button data-train-view="'+k+'"'+(trainView===k?' class="on" aria-pressed="true"':'')+'>'+v+'</button>').join('')+'</div>';
-  const hero='<section class="fx-hero" style="--h:'+tint+'"><div class="fx-hero-id">'+crestBadge(state.team,64)+'<div><span class="fx-kicker">Treino · Época '+state.year+'/'+String(state.year+1).slice(-2)+'</span><h2>'+esc(club(state.team))+'</h2>'+
-    '<p class="ck-sub">'+trainingDeadlineText()+'</p>'+sw+'</div></div></section>';
-  let body;
-  if(trainView==='evolucao')body=trainingDevelopmentPanel();
-  else if(trainView==='condicao'){let med='';try{med=squad().some(p=>injuredOn(p,healthDay())||returningOn(p,healthDay()))?medicalPanel():'';}catch{}body=conditionPanel()+med;}
-  else body=prev();
-  return '<div class="fx-page tr-page">'+hero+body+'</div>';
-})(trainingPage);
+function trainingDevelopmentPanel(){}
+function conditionPanel(){}
+let trainView='planos';
 
 // --- Gabinete: só o próximo jogo, recinto e dias que faltam ---
 function officeNextBody(next,pause,finished,venue,pauseLabel){
@@ -9492,25 +9320,6 @@ const DAY=calendarDay;
 const weekStart=ms=>{const d=Math.floor(ms/DAY);return (d-((d+3)%7))*DAY;}; // segunda-feira
 const weekId=ms=>Math.floor(weekStart(ms)/DAY/7);
 const shortDate=ms=>new Date(ms).toLocaleDateString('pt-PT',{timeZone:'UTC',day:'2-digit',month:'2-digit'});
-function trainingLocked(){const c=state.trainingConfirmed;return Boolean(c&&c.team===state.team&&c.week===weekId(state.today));}
-function trainingValidated(){const c=state.trainingConfirmed;return trainingLocked()&&c.focus===(state.training??'recovery');}
-validateTraining=(prev=>function(){
-  if(trainingLocked()){message('O treino desta semana já foi validado.');return;}
-  prev();
-  if(state.trainingConfirmed)state.trainingConfirmed.week=weekId(state.today);
-  render();
-})(validateTraining);
-function trainingDue(){
-  state.careerStart??=state.today;
-  const mon=weekStart(state.today),next=mon+7*DAY;
-  if(mon<state.careerStart)return {late:false,today:false,due:next};
-  return {late:state.today>mon,today:state.today===mon,due:mon};
-}
-function trainingDeadlineText(){
-  const mon=weekStart(state.today),next=mon+7*DAY,d=trainingDue();
-  if(trainingLocked())return '✔ Treino desta semana validado · próximo prazo: segunda-feira, '+shortDate(next);
-  return d.today?'⚠ Valida hoje o treino da semana (segunda-feira, '+shortDate(mon)+')':d.late?'⚠ Treino em atraso · o prazo era segunda-feira, '+shortDate(mon):'Valida o treino até segunda-feira, '+shortDate(d.due);
-}
 
 // --- tarefas do Portal dentro das notícias, com prazos ---
 newsKinds.task=['Tarefa','!'];newsKinds.friendly=['Jogo particular','⚑'];
@@ -9519,10 +9328,6 @@ function portalTasks(){
   const finished=state.round===seasonLength,rows=[];
   const preferred=naturalStarters();
   const mon=weekStart(state.today),next=mon+7*DAY;
-  if(!finished&&!nationalPause(state)&&!trainingLocked()){
-    const d=trainingDue();
-    rows.push({text:d.late?'Validar o treino semanal (em atraso)':'Validar o treino semanal',due:d.today?'Prazo: hoje, segunda-feira '+shortDate(mon):d.late?'Prazo: era segunda-feira '+shortDate(mon)+' · ainda podes validar até domingo':'Prazo: segunda-feira, '+shortDate(d.due),urgent:d.today||d.late,target:'Treino'});
-  }
   const first=firstOfficialDay();
   if(!finished&&Object.keys(sponsorSlots).some(slot=>sponsorOffers(state,state.team,slot).length))
     rows.push({text:'Escolher patrocinadores',due:first&&first>state.today?'Prazo: '+shortDate(first)+' (primeiro jogo oficial)':'Prazo: o mais cedo possível',urgent:first&&first-state.today<=7*DAY,target:'sponsors'});
@@ -9836,16 +9641,6 @@ document.addEventListener('click',e=>{
 // ===== V3.68 =====
 // --- avaliação mensal da direção (notícia no Portal) ---
 newsKinds.board=['Direção','D'];
-monthlyDevelopment=(prev=>function(pm){
-  prev(pm);
-  return;
-  try{
-    const g=boardProgress(false),b=state.board;
-    const place=g.place==null?'ainda sem jogos na liga':g.place+'.º lugar ('+(g.league?'dentro':'abaixo')+' do objetivo: '+(b.goal==='title'?'título':b.goal==='survival'?'manutenção':'top '+b.target)+')';
-    const youth=g.youth==null?'sem minutos registados':g.youth+'% dos minutos para jovens ('+(g.youth>=10?'cumprido':'por cumprir')+')';
-    pushNews({kind:'board',mine:true,team:state.team,text:'Avaliação mensal da direção ('+monthNames[pm%12]+'): '+place+' · '+youth+'.'});
-  }catch{}
-})(monthlyDevelopment);
 
 // --- seleções: a convocatória tem sempre 10 jogadores (2 GR), mesmo quando faltam jogadores dessa nacionalidade ---
 buildNationalRosters=(prev=>function(st,index){
@@ -10241,7 +10036,6 @@ function expectedPlace(id){
   const ranked=[...state.groups[g]].sort((a,b)=>clubStarValue(b)-clubStarValue(a));return {exp:ranked.indexOf(id)+1,size:ranked.length,g};
 }
 function fireCheck(){}
-monthlyDevelopment=(prev=>function(pm){prev(pm);try{ensureCoaches();creditCoaches();if([11,0,1,2,3].includes(pm%12))fireCheck(false);}catch(e){console.error(e);}})(monthlyDevelopment);
 advanceSeason=(prev=>function(...a){if(state&&state.coachYear!==state.year){state.coachYear=state.year;try{ensureCoaches();creditCoaches();coachSeasonEnd();fireCheck(true);}catch(e){console.error(e);}}return prev(...a);})(advanceSeason);
 payMonthlyWages=(prev=>function(){
   const before=state?.wageMonth;prev();const after=state?.wageMonth;
@@ -15033,7 +14827,7 @@ function ppTransferPage(p){
 }
 
 // ===== V4.33 · Correções da revisão =====
-window.addEventListener('click',e=>{if(e.target.closest?.('[data-act="open-pending"][data-view="Treino"]')){try{trainView='semanal';}catch{}}},true);
+window.addEventListener('click',e=>{if(e.target.closest?.('[data-act="open-pending"][data-view="Treino"]')){try{trainView='planos';}catch{}}},true);
 function aiWillingFirst(p,list){
   if(!list?.length||p?.team!==state.team)return list??[];
   const nid=(state.ofSeq??0)+1;
@@ -15403,9 +15197,6 @@ monthlyDevelopment=function(pm){
 // o relatório antigo do adjunto (só nomes) dá lugar ao relatório do treino
 pushNews=(prev=>function(item){if(/^Relatório do treinador adjunto:/.test(String(item?.text??'')))return {id:-1,...item};return prev(item);})(pushNews);
 // ---- sem validação às segundas: o plano e a preparação do jogo ficam ativos até os mudares ----
-trainingLocked=function(){return true;};
-trainingValidated=function(){return true;};
-trainingDeadlineText=function(){return 'Os planos e a preparação do jogo ficam ativos até os mudares.';};
 trainingPanel=function(){
   const plan=trainingPlans[state.training??'recovery'];
   return '<section class="panel"><h2>Treino</h2><div class="bar"><span>Preparação do jogo: <strong>'+esc(plan.label)+'</strong> · '+tpPlans().length+' planos de treino ativos</span></div>'+
@@ -15525,7 +15316,7 @@ trainingPage=function(){
   const tint=crestTint(state.team).club;
   const sw='<div class="fx-switch vs-switch">'+TP_VIEWS.map(([k,v])=>'<button data-train-view="'+k+'"'+(trainView===k?' class="on" aria-pressed="true"':'')+'>'+v+'</button>').join('')+'</div>';
   const hero='<section class="fx-hero" style="--h:'+tint+'"><div class="fx-hero-id">'+crestBadge(state.team,64)+'<div><span class="fx-kicker">Treino · Época '+state.year+'/'+String(state.year+1).slice(-2)+'</span><h2>'+esc(club(state.team))+'</h2>'+
-    '<p class="ck-sub">'+trainingDeadlineText()+'</p>'+sw+'</div></div></section>';
+    '<p class="ck-sub">Os planos e a preparação do jogo ficam ativos até os mudares.</p>'+sw+'</div></div></section>';
   let body='';
   try{
     if(trainView==='evolucao')body=trainingDevelopmentPanel();
@@ -15801,8 +15592,6 @@ $('app').addEventListener('click',e=>{
     case 'title-new':titleOpen=false;if(state)void selectSavedCareer(null,'new');else{render();$('setupTeam')?.focus();}break;
     case 'title-load':titleOpen=false;void openCareerMenu();break;
     case 'title-import':$('import').click();break;
-    case 'training-pick':if(Object.hasOwn(trainingPlans,button.dataset.key)&&!trainingLocked()){trainingDraft=button.dataset.key;render();}break;
-    case 'training-validate':validateTraining();break;
     case 'club':if(clubs[id]){if(tab!=='Ficha do clube')clubBackTab=tab;clubProfile=id;tab='Ficha do clube';render();scrollTo(0,0);}break;
     case 'club-back':tab=tabs.includes(clubBackTab)&&clubBackTab!=='Ficha do clube'?clubBackTab:'Gabinete';render();scrollTo(0,0);break;
     case 'tactic-pick':{
@@ -15959,12 +15748,6 @@ $('app').addEventListener('change',e=>{
     profileId=el.value===''?null:Number(el.value);
     render();
     $('playerHistory')?.scrollIntoView({block:'nearest'});
-    return;
-  }
-  if(el.id==='trainingFocus'&&Object.hasOwn(trainingPlans,el.value)&&!state.match){
-    state.training=el.value;
-    commit('Treino semanal atualizado.');
-    $('trainingFocus')?.focus();
     return;
   }
   if(el.dataset.individual!==undefined){
