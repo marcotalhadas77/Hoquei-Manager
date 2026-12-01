@@ -6845,7 +6845,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.75</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.76</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -16953,6 +16953,20 @@ p2Build=(prev=>function(live,e){
   L.kind='Grande penalidade';L.text=reportName(e.name)+' bate a grande penalidade';
   return L;
 })(p2Build);
+
+// ===== V4.76 · Botões do jogo ao vivo respondem ao carregar (também no modo Rápido) =====
+LV_DELAY[8]=150;
+let lvPd=0;
+window.addEventListener('pointerdown',e=>{
+  if(e.button!==0||!state?.match)return;
+  const b=e.target.closest?.('.lv2-bar button, .lv2-tabs button, .lv2 .p2d-bar button');if(!b||b.disabled)return;
+  e.preventDefault();lvPd=performance.now();
+  b.click();
+},true);
+window.addEventListener('click',e=>{
+  if(!e.isTrusted||!lvPd||performance.now()-lvPd>900)return;
+  if(e.target.closest?.('.lv2')||!e.target.closest?.('select, input, textarea')){e.preventDefault();e.stopImmediatePropagation();lvPd=0;}
+},true);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
