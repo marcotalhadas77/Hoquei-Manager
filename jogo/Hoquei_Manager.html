@@ -6840,7 +6840,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.81</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.82</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -17196,6 +17196,18 @@ p2Line=(prev=>function(L,A,i){
   if(i===0&&L.kind?.startsWith('Cinco contra quatro'))return 'Cinco contra quatro, com o guarda-redes fora…';
   return prev(L,A,i);
 })(p2Line);
+
+// ===== V4.82 · Nacionalidade da base de dados também nas gravações carregadas =====
+validate=(prev=>function(s,...a){
+  const r=prev(s,...a);
+  try{for(const p of (r&&r.players?r:s)?.players??[]){if(p&&p.db!==undefined&&p.db!==null){const n=realDb.players[p.db]?.[3];if(n)p.nationality=n;}}}catch(e){console.error(e);}
+  return r;
+})(validate);
+// a gravação aberta agora também fica corrigida
+renderView=(prev=>function(){
+  try{if(state?.players&&!state.natFix482){state.natFix482=true;for(const p of state.players){if(p&&p.db!==undefined&&p.db!==null){const n=realDb.players[p.db]?.[3];if(n)p.nationality=n;}}}}catch{}
+  prev();
+})(renderView);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
