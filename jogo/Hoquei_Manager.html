@@ -2337,6 +2337,15 @@ body{font-size:1rem}
 .oth-opt.on{color:#ffd56e;font-weight:700}
 .oth-opt i{font-style:normal;font-size:.7rem;color:#7ee2a0;font-weight:700}
 .oth-opt small{margin-left:auto;color:#9aa4b2;font-size:.72rem}
+
+/* ===== V5.21 · Substituições nas fichas ===== */
+.gs-subsec details>summary{list-style:none;cursor:pointer}
+.gs-subsec details>summary::-webkit-details-marker{display:none}
+.gs-subsec h4 small{color:#9aa4b2;font-weight:400;margin-left:6px}
+.gs-sub i{font-style:normal;font-weight:700;margin:0 3px}
+.gs-sub i.in,.gs-lin .gs-in{color:#7ee2a0}
+.gs-sub i.out,.gs-lin .gs-out{color:#ff8a7a}
+.gs-lin li.gs-unused{opacity:.45}
 </style>
 </head>
 <body><main>
@@ -5377,8 +5386,7 @@ function manageEmptyNet(live,id=null){
 function queueMinute(live){
   replaceExpelled(live);
   manageReturningPlayers(live);
-  if(aiRotateMinute(live)&&
-    !live.opponent.some(id=>isSuspended(live,id)))rotateAI(live.opponentCalled,live.opponent,live);
+  if(aiRotateMinute(live))rotateAI(live.opponentCalled,live.opponent,live);
   const own=live.home===state.team?'a':'b',other=own==='a'?'b':'a';
   const players=ids=>ids.map(id=>state.players[id]);
   const rival=own==='a'?live.away:live.home;
@@ -7173,7 +7181,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 5.20</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 5.21</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -19185,7 +19193,7 @@ function jrNavBtns(label){
   let d=null;try{ixCompIndex();d=ixCompMap.get(label);}catch{}
   if(!d)return '';
   const a=d.league!=null?'data-nav-league="'+d.league+'"':d.euro!=null?'data-nav-euro="'+d.euro+'"':'data-nav-cup="'+esc(d.cup)+'" data-country="'+d.country+'"';
-  return '<div class="jr-btns"><button '+a+'>Jogos ›</button><button '+a+'>Classificação ›</button></div>';
+  return '<div class="jr-btns"><button '+a+'>Ver competição ›</button></div>';
 }
 function jrPvHtml(J){
   const days=[];for(const [i,g] of J.games.entries()){let d=days.find(x=>x.d===g.d);if(!d)days.push(d={d:g.d,g:[]});d.g.push([i,g]);}
@@ -19641,6 +19649,94 @@ window.addEventListener('pointerdown',e=>{
   else OTHC.open=!OTHC.open;
   render();
 },true);
+
+// ===== V5.21 · Substituições e notas nas fichas, botão da numeração =====
+// substituições dos jogos simulados (rotateAI sem jogo ao vivo troca ids no cinco a cada 10 minutos)
+const GS21=new WeakMap();
+rotateAI=(prev=>function(ids,five,live=null){
+  const C=GS.cur;
+  if(live||!C||!five?.length)return prev(ids,five,live);
+  const before=five.slice();
+  const r=prev(ids,five,live);
+  try{
+    const n=(GS21.get(five)??0)+1;GS21.set(five,n);
+    const t=state.players[five[0]]?.team,s=t===C.home?0:t===C.away?1:-1;
+    if(s>=0){C.subs??=[];for(let i=0;i<five.length;i++)if(five[i]!==before[i])C.subs.push([Math.max(1,n*10-Math.floor(Math.random()*4)),s,before[i],five[i]]);}
+  }catch(e){console.error(e);}
+  return r;
+})(rotateAI);
+// quem jogou e não teve a bola vezes suficientes recebe nota na mesma (cinco inicial e quem entrou)
+plRatings=(prev=>function(g){
+  const out=prev(g),C=GS.cur;
+  try{
+    if(!C||g.home!==C.home||g.away!==C.away||g.events?.some?.(e=>e.type==='sub'))return out;
+    const have=new Set(out.map(x=>x.id)),played=new Set();
+    for(const L of C.lin??[])for(const id of L?.[0]??[])played.add(id);
+    for(const x of C.subs??[])played.add(x[3]);
+    for(const id of played){
+      const p=state.players[id];if(!p||have.has(id)||p.role==='GR'||![g.home,g.away].includes(p.team))continue;
+      const gf=p.team===g.home?g.a:g.b,ga=p.team===g.home?g.b:g.a,w=gf>ga?.3:gf<ga?-.3:0;
+      const r=5.9+w+(Math.random()-.5)*.7;
+      out.push({id,team:p.team,name:p.name,role:p.role,r:Math.round(plClamp(r,3,10)*10)/10,g:0,a:0,sv:0,s:{}});
+    }
+    out.sort((x,y)=>y.r-x.r);
+  }catch(e){console.error(e);}
+  return out;
+})(plRatings);
+gsStore=(prev=>function(g,C){
+  prev(g,C);
+  try{if(g.sh&&C.subs?.length)g.sh.s=C.subs.slice();}catch(e){console.error(e);}
+})(gsStore);
+gsData=(prev=>function(g){
+  const D=prev(g);
+  try{
+    if(Array.isArray(g.events)){
+      const ids=s=>[...(D.lin[s]?.[0]??[]),...(D.lin[s]?.[1]??[])];
+      const byName=(s,nm)=>ids(s).find(id=>state.players[id]?.name===nm)??null;
+      D.subs=g.events.filter(e=>e.type==='sub').map(e=>{const s=e.team===g.home?0:1;return {m:e.minute??0,s,o:byName(s,e.out),i:byName(s,e.in),on:e.out,inn:e.in};});
+    }else D.subs=(g.sh?.s??[]).map(x=>({m:x[0],s:x[1],o:x[2],i:x[3]}));
+  }catch(e){console.error(e);D.subs=[];}
+  return D;
+})(gsData);
+gsHtml=(prev=>function(g,lim=Infinity){
+  const html=prev(g,lim);
+  try{
+    const subs=(gsData(g).subs??[]).filter(x=>x.m<=lim).sort((a,b)=>a.m-b.m);
+    if(!subs.length)return html;
+    const tpl=document.createElement('template');tpl.innerHTML=html;
+    const box=tpl.content.querySelector('.gs-box');if(!box)return html;
+    const nm=(id,name)=>{const p=state.players[id];return p?esc(p.name):esc(name??'—');};
+    const rows=subs.map(x=>{
+      const t='<span class="gs-sub"><i class="in">↑</i>'+nm(x.i,x.inn)+' <i class="out">↓</i>'+nm(x.o,x.on)+'</span>';
+      return '<div class="gs-ev"><span class="h">'+(x.s===0?t:'')+'</span><b>'+Math.max(1,Math.round(x.m))+'′</b><span class="a">'+(x.s===1?t:'')+'</span></div>';
+    }).join('');
+    const sec=document.createElement('section');sec.className='gs-sec gs-subsec';
+    sec.innerHTML='<details open><summary><h4>Substituições <small>'+subs.length+'</small></h4></summary>'+rows+'</details>';
+    const lin=box.querySelector('.gs-lin')?.closest('.gs-sec');
+    if(lin)box.insertBefore(sec,lin);else box.appendChild(sec);
+    // marcas nas equipas: ↑ minuto em quem entrou, ↓ em quem saiu, suplentes que não jogaram apagados
+    const firstIn=new Map(),firstOut=new Map();
+    for(const x of subs){if(x.i!=null&&!firstIn.has(x.i))firstIn.set(x.i,x.m);if(x.o!=null&&!firstOut.has(x.o))firstOut.set(x.o,x.m);}
+    for(const li of box.querySelectorAll('.gs-lin li')){
+      const b=li.querySelector('[data-player]');if(!b)continue;
+      const id=Number(b.dataset.player),span=li.querySelector('.nm');if(!span)continue;
+      const bench=li.parentElement?.previousElementSibling?.textContent==='Suplentes';
+      if(firstIn.has(id)&&bench)span.insertAdjacentHTML('beforeend',' <small class="gs-in">↑'+Math.max(1,Math.round(firstIn.get(id)))+'′</small>');
+      else if(firstOut.has(id)&&!bench)span.insertAdjacentHTML('beforeend',' <small class="gs-out">↓'+Math.max(1,Math.round(firstOut.get(id)))+'′</small>');
+      else if(bench&&state.players[id]?.role!=='GR')li.classList.add('gs-unused');
+    }
+    return tpl.innerHTML;
+  }catch(e){console.error(e);return html;}
+})(gsHtml);
+// aviso da numeração com botão
+newsButtons=(prev=>function(n){
+  const h=prev(n);
+  try{
+    if(n?.kind==='club'&&n.mine&&/escolher a numeração/i.test(n.text??'')&&numbersOpen()&&state.numbersConfirmed!==state.year)
+      return h+'<div class="news-actions"><button data-act="open-pending" data-view="numbers">Escolher os números ›</button></div>';
+  }catch(e){console.error(e);}
+  return h;
+})(newsButtons);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
