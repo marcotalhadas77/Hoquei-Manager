@@ -1,4 +1,7 @@
-"""Cria o fundo do jogo (base/fundo/fundo.webp) a partir das fotos do utilizador em base/fundo/.
+"""ANTIGO (substituído na V5.02): o fundo do jogo é agora o desenho do utilizador em base/fundo/fundo.webp.
+Este script só cria uma alternativa em base/fundo/fundo_fotos.webp (não mexe no fundo do jogo).
+
+Cria um fundo a partir das fotos do utilizador em base/fundo/.
 
 - foto_benfica.webp: o jogador de vermelho e o guarda-redes, à esquerda.
 - foto_selecao.webp: só a parte de baixo (sticks, patins e pernas), à direita — sem as caras das jogadoras.
@@ -92,8 +95,8 @@ def main():
     random.seed(3)
     noise = Image.effect_noise((W, H), 22).convert('RGB')
     canvas = Image.blend(canvas, noise, .06)
-    canvas.save(BASE / "fundo.webp", "WEBP", quality=72, method=6)
-    print("ok", (BASE / "fundo.webp").stat().st_size)
+    canvas.save(BASE / "fundo_fotos.webp", "WEBP", quality=72, method=6)
+    print("ok", (BASE / "fundo_fotos.webp").stat().st_size)
 
 
 if __name__ == "__main__":
