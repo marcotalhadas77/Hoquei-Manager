@@ -7082,7 +7082,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.99</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 5.00</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -18559,6 +18559,35 @@ function tqNearSlot(e){
 }
 document.addEventListener('dragover',e=>{const el=e.target.closest?.('.tq-page [data-dnd]')??tqNearSlot(e);if(!el||tqDragId==null)return;e.preventDefault();document.querySelectorAll('.tq-drop').forEach(x=>x!==el&&x.classList.remove('tq-drop'));el.classList.add('tq-drop');});
 document.addEventListener('drop',e=>{const el=e.target.closest?.('.tq-page [data-dnd]')??tqNearSlot(e);if(!el||tqDragId==null)return;e.preventDefault();const src=tqDragId;tqDragId=null;try{tqDrop(src,Number(el.dataset.dnd));}catch(err){console.error(err);}});
+
+// ===== V5.00 · Guarda-redes e substituições na Tática do jogo =====
+function tqResolvePending(live){
+  try{
+    if(live.pendingDirect){const b=bestTaker(activeFive(live,state.team).map(id=>state.players[id]).filter(Boolean));if(b)chooseDirect(b.id,true);}
+    if(live.pendingChance)resolveChance(-1,true);
+  }catch(e){console.error(e);}
+}
+// avisos visíveis na Tática do jogo (no ecrã do jogo continuam escondidos)
+message=(prev=>function(text){
+  if(document.querySelector('.tq-live')){const el=document.getElementById('notice');clearTimeout(message.t2);if(el){el.textContent=text??'';if(text)message.t2=setTimeout(()=>{if(el.textContent===text)el.textContent='';},5000);}return;}
+  return prev(text);
+})(message);
+tqDrop=(prev=>function(src,dst){
+  const P=state.players;if(!P[src]||!P[dst]||src===dst)return prev(src,dst);
+  if((P[src].role==='GR')!==(P[dst].role==='GR'))return message('O guarda-redes só pode trocar com outro guarda-redes.');
+  const live=document.querySelector('.tq-live')?state.match:null;
+  if(live&&(live.pendingChance||live.pendingDirect))tqResolvePending(live);
+  return prev(src,dst);
+})(tqDrop);
+// a lista do jogador também deixa substituir no momento de um lance (o lance decide-se primeiro)
+tqLiveSubSel=(prev=>function(live,idx,p){
+  const pc=live.pendingChance,pd=live.pendingDirect;live.pendingChance=null;live.pendingDirect=null;
+  try{return prev(live,idx,p);}finally{live.pendingChance=pc;live.pendingDirect=pd;}
+})(tqLiveSubSel);
+document.addEventListener('change',e=>{
+  const el=e.target;if(!el?.matches?.('.tq-live select[data-sub]'))return;
+  const live=state?.match;if(live&&(live.pendingChance||live.pendingDirect))tqResolvePending(live);
+},true);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
