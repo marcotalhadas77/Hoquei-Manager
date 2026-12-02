@@ -2197,6 +2197,10 @@ body{font-size:1rem}
 #app table th{padding-top:7px!important;padding-bottom:7px!important;font-size:.78rem!important}
 #app table td select,#app table td button:not(.plink){padding-top:2px!important;padding-bottom:2px!important;min-height:0!important;line-height:1.2}
 #app table td .energy,#app table td .tq-cond .energy{height:6px}
+
+/* ===== V5.07 · Nome do jogador na tabela da Tática (sem lista) ===== */
+.tq-table td.tq-pl .tq-name{font-weight:700;color:#fff;text-align:left}
+.tq-table tr[data-dnd]{cursor:grab}
 </style>
 </head>
 <body><main>
@@ -7065,7 +7069,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 5.06</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 5.07</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -18079,6 +18083,7 @@ tqRink=(prev=>function(...a){
 })(tqRink);
 
 // ===== V4.92 · Tática como no FM: escolhas na tabela da direita, pista e suplentes só a mostrar =====
+const tqFull=p=>p?'<button class="plink tq-name" data-player="'+p.id+'">'+esc(p.name)+'</button>':'<b class="tq-name">—</b>';
 const tqLink=p=>p?'<button class="plink tq-name" data-player="'+p.id+'">'+esc(surname(p.name))+'</button>':'<b class="tq-name">—</b>';
 tqRink=(prev=>function(plan,slots,five){
   let h=prev(plan,slots,five),k=0;const order=[...slots.map(s=>s.p),five[0]];
@@ -18105,10 +18110,10 @@ tqTable=function(slots,five){
   const iSel=p=>'<select class="tq-tins" data-tq-instr="'+p.id+'" aria-label="Instrução individual">'+option('','Sem instrução',rules[p.id]??'')+Object.entries(individualRoles).map(([k,v])=>option(k,v,rules[p.id]??'')).join('')+'</select>';
   const stats=p=>p?'<td>'+stars(p.rating)+'</td>':'<td></td>';
   const tail=p=>p?'<td><span class="tq-cond">'+energyBar(prepOf(p))+'<b>'+prepOf(p)+'%</b></span></td><td>'+mor(p)+'</td>'+nat(p)+'<td>'+last5(p)+'</td><td>'+(p.goals??0)+'</td><td>'+mrCell(p)+'</td>':'<td colspan="6"></td>';
-  const row=(pos,fun,idx,p,gk,cls)=>'<tr class="'+cls+'"><td class="tq-pos">'+pos+'</td><td class="tq-fun">'+fun+'</td>'+stats(p)+'<td class="tq-pl">'+pSel(idx,p?.id??null,gk)+'</td>'+tail(p)+'</tr>';
+  const row=(pos,fun,idx,p,gk,cls)=>'<tr class="'+cls+'"><td class="tq-pos">'+pos+'</td><td class="tq-fun">'+fun+'</td>'+stats(p)+'<td class="tq-pl">'+(p?tqFull(p):pSel(idx,null,gk))+'</td>'+tail(p)+'</tr>';
   const st=slots.map(s=>row(s.short,'<span>'+esc(s.label)+'</span>'+(s.p?iSel(s.p):''),s.p?callup.indexOf(s.p.id):-1,s.p,false,'tq-start'));
   const out=p=>'<tr class="tq-out"><td class="tq-pos">—</td><td class="tq-fun">'+(playerUnavailable(p,healthDay())?'Indisponível':'—')+'</td>'+stats(p)+'<td class="tq-pl">'+playerLink(p)+'</td>'+tail(p)+'</tr>';
-  return '<section class="fx-month tq-table"><header><span>Seleção</span><small>'+inside.size+'/10 convocados · escolhe aqui os jogadores e as instruções</small></header><div class="tq-scroll"><table class="fx-table"><thead><tr><th>Pos.</th><th>Função</th><th>Nível</th><th>Jogador</th><th>Prep.</th><th>Moral</th><th title="Posição natural">Nat.</th><th>Últimos 5</th><th title="Golos na época">G</th><th>Nota</th></tr></thead><tbody>'+
+  return '<section class="fx-month tq-table"><header><span>Seleção</span><small>'+inside.size+'/10 convocados · arrasta um jogador para cima de outro para trocar</small></header><div class="tq-scroll"><table class="fx-table"><thead><tr><th>Pos.</th><th>Função</th><th>Nível</th><th>Jogador</th><th>Prep.</th><th>Moral</th><th title="Posição natural">Nat.</th><th>Últimos 5</th><th title="Golos na época">G</th><th>Nota</th></tr></thead><tbody>'+
     row('GR','Guarda-redes',0,five[0],true,'tq-start')+st.join('')+
     callup.slice(5).map((id,i)=>row('S'+(i+1),'Suplente',5+i,state.players[id],i===0,'tq-bench-row')).join('')+
     (others.length?'<tr class="tq-sep"><td colspan="10">Fora da convocatória</td></tr>'+others.map(out).join(''):'')+
@@ -18229,10 +18234,10 @@ function tqLivePage(live){
   const en=p=>'<span class="tq-cond">'+energyBar(p.fitness)+'<b>'+Math.round(p.fitness)+'%</b></span>';
   const row=(pos,fun,p,cell,cls)=>'<tr class="'+cls+'"><td class="tq-pos">'+pos+'</td><td class="tq-fun">'+fun+'</td><td>'+stars(p.rating)+'</td><td class="tq-pl">'+cell+'</td><td>'+en(p)+'</td><td>'+mor(p)+'</td><td>'+nat(p)+'</td><td>'+goals(p)+'</td><td>'+mrCell(p)+'</td></tr>';
   const gk=fiveP[0];
-  const rows=(gk?row('GR','Guarda-redes'+(flag(gk)?'<small>'+flag(gk)+'</small>':''),gk,tqLiveSubSel(live,0,gk),'tq-start'):'')+
-    slots.filter(s=>s.p).map(s=>row(s.short,'<span>'+esc(s.label)+'</span>'+iSel(s.p)+(flag(s.p)?'<small>'+flag(s.p)+'</small>':''),s.p,tqLiveSubSel(live,live.five.indexOf(s.p.id),s.p),'tq-start')).join('')+
-    benchIds.map((id,i)=>{const p=state.players[id];return p?row('S'+(i+1),'Suplente'+(flag(p)?'<small>'+flag(p)+'</small>':''),p,tqLink(p),'tq-bench-row'):'';}).join('');
-  const table='<section class="fx-month tq-table"><header><span>Em pista e suplentes</span><small>Escolhe um suplente na lista do jogador para fazer a substituição</small></header><div class="tq-scroll"><table class="fx-table"><thead><tr><th>Pos.</th><th>Função</th><th>Nível</th><th>Jogador</th><th>Energia</th><th>Moral</th><th>Nat.</th><th title="Golos neste jogo">G</th><th>Nota</th></tr></thead><tbody>'+rows+'</tbody></table></div></section>';
+  const rows=(gk?row('GR','Guarda-redes'+(flag(gk)?'<small>'+flag(gk)+'</small>':''),gk,tqFull(gk),'tq-start'):'')+
+    slots.filter(s=>s.p).map(s=>row(s.short,'<span>'+esc(s.label)+'</span>'+iSel(s.p)+(flag(s.p)?'<small>'+flag(s.p)+'</small>':''),s.p,tqFull(s.p),'tq-start')).join('')+
+    benchIds.map((id,i)=>{const p=state.players[id];return p?row('S'+(i+1),'Suplente'+(flag(p)?'<small>'+flag(p)+'</small>':''),p,tqFull(p),'tq-bench-row'):'';}).join('');
+  const table='<section class="fx-month tq-table"><header><span>Em pista e suplentes</span><small>Arrasta um suplente para cima de um jogador (na pista ou na tabela) para fazer a substituição</small></header><div class="tq-scroll"><table class="fx-table"><thead><tr><th>Pos.</th><th>Função</th><th>Nível</th><th>Jogador</th><th>Energia</th><th>Moral</th><th>Nat.</th><th title="Golos neste jogo">G</th><th>Nota</th></tr></thead><tbody>'+rows+'</tbody></table></div></section>';
   const strip='<div class="tq-live-bar"><button class="primary" data-act="match-panel" data-view="main">◀ Voltar ao jogo</button>'+
     '<span class="tq-live-t">Tática · '+formatClock(Math.round((live.minute??0)*60))+'</span>'+
     '<span class="tq-live-s">'+crestBadge(state.team,26)+'<b>'+esc(club(state.team))+'</b><em>'+gf+' – '+ga+'</em><b>'+esc(club(rival))+'</b>'+crestBadge(rival,26)+'</span>'+
