@@ -29,7 +29,7 @@ Jogo de gestão de hóquei em patins: um único ficheiro HTML (JavaScript puro, 
 - `/importar-base` — importar base nova ou o Excel das nacionalidades.
 
 ## Regras do jogo (decididas pelo utilizador)
-- Uma só letra em todo o jogo (Archivo).
+- Uma só letra em todo o jogo (Archivo), tamanho do FM (patch v503, pedido do utilizador com imagem do FM24): letra base 13 (`html{font-size:13px}`, `body{font-size:1rem}`; quase tudo no jogo está em rem), linhas das tabelas ≈30 (`#app table td` 5 px), cabeçalhos das colunas .78rem. O `frFit` passou a não encolher listas abaixo de 280 px e sem as duas colunas automáticas (ficavam feias); o que não couber desce na zona do conteúdo.
 - Logótipo (patch v444, estilo clássico de manager escolhido pelo utilizador): desenhado pelo jogo em canvas (`drawGameLogo`/`applyGameLogo`) — linha branca, HOQUEI, faixa dourada com MANAGER, bloco vermelho com a época da carreira por extenso, «2026/2027» (patch v445), linha branca; sem «By Marco Talhadas» (fica por baixo com a versão). A antiga imagem webp saiu.
 - Visual uniforme: fundo escuro, títulos em maiúsculas com ponto dourado (`fx-month`, `fx-hero`, `fx-tile`), dourado `#ffd56e`.
 - A base v9 do utilizador é a referência: nomes curtos dos clubes, pavilhões, orçamentos (capital inicial), salários mensais.
