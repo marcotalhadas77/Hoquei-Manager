@@ -7080,7 +7080,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 5.10</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 5.11</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -18543,6 +18543,14 @@ function lvKitHead(live){
     return '<section class="lvk">'+side(live.home,live.a)+side(live.away,live.b)+'</section>';
   }catch(e){console.error(e);return '';}
 }
+
+// ===== V5.11 · «Intensidade» → «Esforço físico» =====
+tqBar=(prev=>function(label,v,txt,cls){
+  if(label!=='Intensidade')return prev(label,v,txt,cls);
+  const T={'Baixa':'Baixo · cansam-se pouco','Média':'Médio','Alta':'Alto · cansam-se mais','Muito alta':'Muito alto · cansam-se muito'};
+  const why='Quanto os jogadores correm e pressionam com esta tática (e por isso quanto se cansam). Sobe com: Pressionar ao perder a bola, Contra-ataque rápido, sistema com rotação, defesa individual, instrução «Pressionar o portador» e mentalidade ofensiva.';
+  return prev('Esforço físico',v,T[txt]??txt,cls).replace('<div class="tq-meter">','<div class="tq-meter" title="'+esc(why)+'">');
+})(tqBar);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
