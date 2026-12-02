@@ -2192,6 +2192,7 @@ html,body,button,input,select,textarea,h1,h2,h3,h4,h5,h6,p,span,small,b,strong,e
 .tq-table td.tq-fun small{display:block;color:#ff9a90;font-size:.66rem}
 /* as substituições saem das fichas do ecrã do jogo */
 .lv2 .sheet-table td.sh-sub,.lv2 .sheet-table thead th:nth-child(6){display:none}
+#app [hidden]{display:none!important}
 </style>
 </head>
 <body><main>
@@ -7075,7 +7076,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 4.97</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 4.98</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -16697,6 +16698,7 @@ p2Draw=function(){
   c.strokeStyle=WL;c.lineWidth=3;
   c.beginPath();c.moveTo(W/2,6);c.lineTo(W/2,H-6);c.stroke();c.beginPath();c.arc(W/2,H/2,3*S,0,7);c.stroke();
   c.fillStyle=WL;c.beginPath();c.arc(W/2,H/2,5,0,7);c.fill();
+  try{p2HomeCrest(c,W,H,S);}catch{}
   for(const side of [0,1]){const gx=side?W-P2_GL*S:P2_GL*S,s=side?-1:1;
     c.strokeStyle=WL;c.lineWidth=3;c.strokeRect(side?gx-P2_AREA_D*S:gx,(10-P2_AREA_W/2)*S,P2_AREA_D*S,P2_AREA_W*S);
     c.beginPath();c.moveTo(gx,(10-P2_AREA_W/2)*S);c.lineTo(gx,(10+P2_AREA_W/2)*S);c.lineWidth=2;c.stroke();
@@ -18466,13 +18468,35 @@ function p2Floor(W,H,S){
   // logótipo dos dois lados do círculo central, ao alto
   if(P2_LOGO.complete&&P2_LOGO.naturalWidth){
     const lw=S*5.2,lh=lw*P2_LOGO.naturalHeight/P2_LOGO.naturalWidth,off=3*S+S*.7+lh/2;
-    for(const side of [-1,1]){c.save();c.translate(W/2+side*off,H/2);c.rotate(side*Math.PI/2);c.globalAlpha=.92;
+    for(const side of [-1,1]){c.save();c.translate(W/2,H/2+side*off);c.rotate(side<0?Math.PI:0);c.globalAlpha=.92;
       c.shadowColor='rgba(60,30,10,.35)';c.shadowBlur=2;c.drawImage(P2_LOGO,-lw/2,-lh/2,lw,lh);c.restore();}
   }
   P2.floorCv=cv;P2.floorKey=key;return cv;
 }
 // sai a caixa «Últimos minutos» (abordagem e guarda-redes fora) da Tática do jogo: a mentalidade já faz esse papel
 closingControls=function(){return '';};
+
+// ===== V4.98 · Emblema da equipa da casa no círculo central =====
+const P2_CREST={};
+function p2CrestImg(team){
+  if(P2_CREST[team])return P2_CREST[team];
+  const m=/src="([^"]+)"/.exec(crestBadge(team,128)??'');if(!m)return null;
+  const im=new Image();im.onload=()=>{try{if(P2.cv&&(!P2.lance||P2.lance.done))p2Draw();}catch{}};im.src=m[1];
+  return P2_CREST[team]=im;
+}
+function p2HomeCrest(c,W,H,S){
+  const live=state?.match;if(!live||live.neutral)return;
+  const im=p2CrestImg(live.home);if(!im?.complete||!im.naturalWidth)return;
+  const sz=S*4.3,r=im.naturalWidth/im.naturalHeight,w=r>=1?sz:sz*r,h=r>=1?sz/r:sz;
+  c.save();c.globalAlpha=.9;c.shadowColor='rgba(60,30,10,.35)';c.shadowBlur=3;c.drawImage(im,W/2-w/2,H/2-h/2,w,h);c.restore();
+}
+// a Tática do jogo abre sempre a página nova, mesmo no momento de um lance por decidir (antes aparecia o ecrã antigo
+// «1 contra 1 · Rematar!»); o lance é decidido sozinho quando se volta ao jogo
+liveView=(prev=>function(){
+  const live=state?.match;
+  if(live&&activeMatchPanel==='tactics'&&!live.so&&!live.et&&(live.pendingChance||live.pendingDirect)){try{return tqLivePage(live);}catch(e){console.error(e);}}
+  return prev.apply(this,arguments);
+})(liveView);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
