@@ -7065,7 +7065,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 5.04</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 5.05</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -15159,7 +15159,7 @@ function tpSatDay(p,L,I){
   if(Math.random()<.12&&p.tSat!==t)p.tSat+=p.tSat<t?1:-1;
   if(p.tSat<=6&&why.length&&(!p.tSatNews||state.today-p.tSatNews>45*DAY)&&Math.random()<.2){
     p.tSatNews=state.today;
-    pushNews({kind:'club',mine:true,team:p.team,pid:p.id,text:p.name+' está infeliz com o treino: '+why[0]+'. Vê o plano dele em Treino › Planos de treino.'});
+    pushNews({kind:'club',mine:true,team:p.team,pid:p.id,text:p.name+' está infeliz com o treino: '+why[0]+'. Vê o plano dele em Treino › Jogadores e planos.'});
   }
 }
 updateCondition=(prev=>function(){
@@ -15225,7 +15225,7 @@ hapOf=(prev=>function(p){
 })(hapOf);
 
 // ---- ecrãs ----
-const TP_VIEWS=[['planos','Planos de treino'],['evolucao','Evolução'],['condicao','Condição física'],['equipa','Equipa técnica e condições']];
+const TP_VIEWS=[['planos','Planos de treino'],['jogadores','Jogadores e planos'],['evolucao','Evolução'],['condicao','Condição física'],['equipa','Equipa técnica e condições']];
 function tpSatTag(p){const v=p.tSat??12;return v>=15?'<span class="tg g">Gosta · '+v+'</span>':v>=8?'<span class="tg y">Normal · '+v+'</span>':'<span class="tg r">Infeliz · '+v+'</span>';}
 function tpPlansPage(){
   const plans=tpPlans(),players=squad().filter(p=>!p.retired);
@@ -15250,8 +15250,8 @@ function tpPlansPage(){
     return '<tr><td>'+playerLink(p)+'</td><td>'+esc(roles[p.role]??p.role)+'</td><td>'+p.age+'</td><td><select class="tp-sel" data-tp-player="'+p.id+'">'+opts(pl)+'</select>'+(inj?' <small class="r">lesionado: não treina</small>':'')+'</td><td>'+tpSatTag(p)+'</td><td>'+
       (mon>0?'<span class="g">▲ '+mon+'</span>':mon<0?'<span class="r">▼ '+(-mon)+'</span>':'<span class="muted">=</span>')+'</td></tr>';
   }).join('');
+  if(trainView!=='jogadores')return '<div class="tp-plans">'+cards+'</div>'+(plans.length<8?'<p class="tp-new"><button data-tp-new="1">+ Criar plano de treino</button></p>':'');
   return ''+
-    '<div class="tp-plans">'+cards+'</div>'+(plans.length<8?'<p class="tp-new"><button data-tp-new="1">+ Criar plano de treino</button></p>':'')+
     '<section class="fx-month"><header><span>Jogadores e planos</span><small>Os lesionados não treinam até recuperarem</small></header><div class="scroll"><table class="fx-table tr-table"><thead><tr><th>Jogador</th><th>Posição</th><th>Idade</th><th>Plano</th><th>Satisfação com o treino</th><th>Este mês</th></tr></thead><tbody>'+rows+'</tbody></table></div></section>';
 }
 function stQTag(q){q=Math.round(q);return '<span class="tg '+(q>=14?'g':q>=9?'y':'r')+'">'+q+'</span>';}
