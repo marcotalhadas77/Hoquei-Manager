@@ -7060,7 +7060,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 5.15</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 5.16</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -18938,6 +18938,15 @@ updateSquadConfidence=(prev=>function(live,result){
   }catch(e){console.error(e);}
 })(updateSquadConfidence);
 
+// ===== V5.16 · Página do dia de jogo só no dia do jogo =====
+function pmValid(){
+  try{
+    const ok=!!friendlyToday()||(state.today>=healthDay()&&!nationalPause(state)&&managedFixtures().length>0);
+    if(!ok)prematchOpen=false;
+    return ok;
+  }catch(e){console.error(e);prematchOpen=false;return false;}
+}
+
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
 function crestFor(team){return clubCrests[reserveCrestClubs[team]??team]??null;}
@@ -19088,7 +19097,7 @@ function renderView(){
   $('identity').textContent=club(state.team)+' · '+countries[clubs[state.team].country]+' · '+state.year+'/'+(state.year+1)+' · '+cash(state.budget)+(clubs[state.team].country===0?' · '+leagues[teamGroup()]:'');
   if(state.matchSummary){$('app').innerHTML=renderMatchSummary(state.matchSummary);return;}
   if(state.match){$('app').innerHTML=liveView();return;}
-  $('app').innerHTML='<div class="app-shell">'+sideNav()+'<div class="app-content">'+(prematchOpen&&!state.match&&!state.matchSummary?prematchPage():playerPageOpen()?playerPage(state.players[playerPageId]):[center,squadPage,finances,standings,nationalCups,international,world,europa,america,market,coachView,clubRankingPanel,calendarOverview,scoutPage,financePage,recoveryPage,trainingPage,clubPage,boardPage,pressPage,tacticsPage,ourClubPage,clubVisionPage][tabs.indexOf(tab)]())+'</div></div>';
+  $('app').innerHTML='<div class="app-shell">'+sideNav()+'<div class="app-content">'+(prematchOpen&&!state.match&&!state.matchSummary&&pmValid()?prematchPage():playerPageOpen()?playerPage(state.players[playerPageId]):[center,squadPage,finances,standings,nationalCups,international,world,europa,america,market,coachView,clubRankingPanel,calendarOverview,scoutPage,financePage,recoveryPage,trainingPage,clubPage,boardPage,pressPage,tacticsPage,ourClubPage,clubVisionPage][tabs.indexOf(tab)]())+'</div></div>';
 }
 $('app').addEventListener('toggle',e=>{
   if(e.target.dataset?.fold)openSections.set(e.target.dataset.fold,e.target.open);
