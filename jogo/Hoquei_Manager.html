@@ -5254,7 +5254,7 @@ function closingControls(){}
 function queueMinute(live){
   replaceExpelled(live);
   manageReturningPlayers(live);
-  if([10,20,25,35,45].includes(live.minute)&&
+  if(aiRotateMinute(live)&&
     !live.opponent.some(id=>isSuspended(live,id)))rotateAI(live.opponentCalled,live.opponent,live);
   const own=live.home===state.team?'a':'b',other=own==='a'?'b':'a';
   const players=ids=>ids.map(id=>state.players[id]);
@@ -7080,7 +7080,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 5.11</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 5.12</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -18551,6 +18551,32 @@ tqBar=(prev=>function(label,v,txt,cls){
   const why='Quanto os jogadores correm e pressionam com esta tática (e por isso quanto se cansam). Sobe com: Pressionar ao perder a bola, Contra-ataque rápido, sistema com rotação, defesa individual, instrução «Pressionar o portador» e mentalidade ofensiva.';
   return prev('Esforço físico',v,T[txt]??txt,cls).replace('<div class="tq-meter">','<div class="tq-meter" title="'+esc(why)+'">');
 })(tqBar);
+
+// ===== V5.12 · Rotação dos treinadores adversários no jogo ao vivo =====
+function aiRotateMinute(live){const m=live.minute;return m>=3&&m<matchLength&&(m%3===0||m===matchLength/2);}
+function aiRotQ(p,k){const f=p.fitness??100;return (p.rating??50)-Math.max(0,72-f)*k-Math.max(0,50-f)*k*1.5;}
+function aiRotateLive(ids,five,live){
+  const k=live.aiRotK??=(.55+Math.random()*.2);
+  live.aiIn??={};let changes=0;
+  const order=five.map((id,i)=>i).filter(i=>i>0&&five[i]!=null).sort((a,b)=>(state.players[five[a]]?.fitness??100)-(state.players[five[b]]?.fitness??100));
+  for(const i of order){
+    if(changes>=2)break;
+    const out=state.players[five[i]];if(!out||out.role==='GR'||isSuspended(live,out.id))continue;
+    if(live.minute-(live.aiIn[out.id]??-99)<4)continue;
+    let best=null,bs=-1e9;
+    for(const id of ids){
+      const p=state.players[id];
+      if(!p||five.includes(id)||p.role==='GR'||!canEnterLive(p,live)||p.fitness<out.fitness+10)continue;
+      const s=aiRotQ(p,k)-(p.role!==out.role?3:0);
+      if(s>bs){bs=s;best=p;}
+    }
+    if(best&&bs>aiRotQ(out,k)+1.5){substituteLive(live,five,i,best);live.aiIn[best.id]=live.minute;changes++;}
+  }
+}
+rotateAI=(prev=>function(ids,five,live=null){
+  if(!live)return prev(ids,five,live);
+  try{return aiRotateLive(ids,five,live);}catch(e){console.error(e);return prev(ids,five,live);}
+})(rotateAI);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
