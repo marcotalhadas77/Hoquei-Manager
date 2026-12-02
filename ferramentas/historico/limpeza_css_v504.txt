@@ -1,0 +1,15 @@
+.closing-panel   (classe «closing-panel» não é usada)
+.closing-panel h2   (classe «closing-panel» não é usada)
+.closing-panel select   (classe «closing-panel» não é usada)
+/* V4.55 · entrosamento */
+.fam-box   (classe «fam-box» não é usada)
+.fam-bar   (classe «fam-bar» não é usada)
+.fam-bar .pc-bar   (classe «fam-bar» não é usada)
+.tq-side   (classe «tq-side» não é usada)
+.tq-st small.tq-st-pos   (classe «tq-st-pos» não é usada)
+.tq-st .tq-side-instr   (classe «tq-side-instr» não é usada)
+/* ===== V4.95 · Duas colunas quando o ecrã não cabe ===== */
+.fr-colwrap   (classe «fr-colwrap» não é usada)
+.fr-colwrap>*   (classe «fr-colwrap» não é usada)
+.tq-closing .closing-panel   (classe «closing-panel» não é usada)
+.tq-closing .closing-panel h2   (classe «closing-panel» não é usada)

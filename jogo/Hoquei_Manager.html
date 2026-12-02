@@ -571,9 +571,6 @@ button.club-link:focus-visible{outline:2px solid var(--club-glow);outline-offset
 .instr-panel h3{margin:6px 0 0}
 .instr-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
 .instr-card .energy{grid-column:auto}
-.closing-panel{border:1px solid #ffd56e;box-shadow:0 0 0 1px #ffd56e55,0 18px 40px -22px #000;background:linear-gradient(180deg,rgb(255 213 110 / .1),var(--card) 40%)}
-.closing-panel h2{color:#ffd56e}
-.closing-panel select{width:100%}
 .match-tactics>h2{margin-bottom:12px}
 @media(max-width:900px){.tactic-rinks,.tactic-phases{grid-template-columns:minmax(0,1fr)}}
 
@@ -1878,11 +1875,6 @@ html,body,button,input,select,textarea,h1,h2,h3,h4,h5,h6,p,span,small,b,strong,e
 .pl-table td small{display:block;color:var(--muted);font-size:.74rem}
 .pl-r{text-align:right;font-weight:800;width:3.5em}
 .pl-r.g{color:#7be0a0}.pl-r.y{color:#ffd56e}.pl-r.r{color:#ff8f8f}
-
-/* V4.55 · entrosamento */
-.fam-box{margin:10px 0 14px}
-.fam-bar{padding:10px 16px 0}
-.fam-bar .pc-bar{flex:1}
 .pp-lastn{display:flex;gap:8px;align-items:center;padding:10px 16px}
 .pp-lastn b{padding:3px 8px;border-radius:8px;background:#ffffff0d}
 .pp-lastn small{color:var(--muted)}
@@ -2072,10 +2064,7 @@ html,body,button,input,select,textarea,h1,h2,h3,h4,h5,h6,p,span,small,b,strong,e
 
 /* ===== V4.91 · Pista só com a equipa ===== */
 .tq-field{grid-template-columns:1fr 200px}
-.tq-side{display:flex;flex-direction:column;gap:14px}
-.tq-st small.tq-st-pos{font-size:.64rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#ffd56e;margin-bottom:2px}
 .tq-st select{margin-top:2px}
-.tq-st .tq-side-instr{color:#9fc3ff;font-size:.68rem}
 .tq-shirt.sm.st{background:#ffffff26}
 .tq-slot .tq-name{display:block;margin-top:2px;padding:1px 8px;border-radius:6px;background:#0c121bdd;font-size:.8rem;white-space:nowrap}
 .tq-slot .tq-ins{font-size:.64rem;color:#9fc3ff;background:#0c121bdd;border-radius:6px;padding:0 6px;white-space:nowrap}
@@ -2172,10 +2161,7 @@ html,body,button,input,select,textarea,h1,h2,h3,h4,h5,h6,p,span,small,b,strong,e
   #app>.sm-body{overflow-y:auto;scrollbar-width:thin;scrollbar-color:#ffffff40 transparent;padding-right:6px}
   #app>.sm-body>*{margin-top:0}
 }
-/* ===== V4.95 · Duas colunas quando o ecrã não cabe ===== */
-.fr-colwrap{column-count:2;column-gap:14px}
 @media (min-width:1100px) and (min-height:600px){.pp-bottom{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))!important}}
-.fr-colwrap>*{break-inside:avoid;width:100%;box-sizing:border-box;margin-top:0!important;margin-bottom:12px!important}
 
 /* ===== V4.96 · Tática nova no jogo ao vivo ===== */
 .tq-live{display:flex;flex-direction:column;gap:10px}
@@ -2184,8 +2170,6 @@ html,body,button,input,select,textarea,h1,h2,h3,h4,h5,h6,p,span,small,b,strong,e
 .tq-live-s{display:flex;align-items:center;gap:10px;margin:0 auto;font-size:.95rem}
 .tq-live-s em{font-style:normal;font-weight:900;font-size:1.3rem;padding:2px 12px;border-radius:8px;background:#ffffff10}
 .tq-live .tq-grid{margin:0}
-.tq-closing .closing-panel{margin:0;padding:10px 12px}
-.tq-closing .closing-panel h2{font-size:.9rem;margin:0}
 .tq-right{display:flex;flex-direction:column;gap:12px;min-width:0}
 .tq-closing .tactic-phases{grid-template-columns:1fr 1fr!important;gap:8px}
 .tq-closing .phase-options{flex-wrap:wrap}
@@ -5251,22 +5235,7 @@ function manageEmptyNet(live,id=null){
   live.extraAttacker=id;
   live.events.push({type:'empty-net',minute:live.minute,team:state.team,in:skater.name,out:(previous??keeper).name});
 }
-function closingControls(live){
-  if(live.minute<40)return '';
-  const extra=extraSkater(live);
-  const eligible=live.called.map(id=>state.players[id]).filter(p=>
-    p.role!=='GR'&&!live.five.includes(p.id)&&canEnterLive(p,live));
-  const locked=live.pendingChance||live.pendingDirect||servingSuspensions(live,state.team).length;
-  return '<section class="panel closing-panel"><div class="duel-head"><h2>Últimos minutos</h2><span class="duel-read"><b>Reta final</b> '+
-    (matchLength-live.minute)+' minutos para jogar</span></div><div class="tactic-phases">'+
-    '<div class="phase-card"><div class="phase-head"><strong>Abordagem</strong></div><div class="phase-options">'+
-      Object.entries(closingPlans).map(([id,p])=>'<button data-act="closing-pick" data-value="'+id+'" aria-pressed="'+((live.closingPlan??'normal')===id)+'">'+esc(p.label)+'</button>').join('')+
-    '</div><p class="phase-hint">Gerir a vantagem fecha a defesa. Pressionar arrisca mais no ataque e cansa mais.</p></div>'+
-    '<div class="phase-card"><div class="phase-head"><strong>Guarda-redes ou jogador extra</strong></div>'+
-      '<select id="extraAttacker" '+(locked?'disabled':'')+'>'+option('','Guarda-redes em pista',extra?.id??'')+eligible.map(p=>option(p.id,p.name,extra?.id)).join('')+'</select>'+
-      '<p class="phase-hint">'+(extra?'Baliza aberta · '+esc(extra.name)+' em pista.':'Um jogador extra reforça o ataque e deixa a baliza aberta. O guarda-redes regressa para os livres diretos.')+'</p></div>'+
-    '</div></section>';
-}
+function closingControls(){}
 function queueMinute(live){
   replaceExpelled(live);
   manageReturningPlayers(live);
@@ -7096,7 +7065,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 5.03</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 5.04</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -10186,7 +10155,7 @@ function captainsPage(){
     '<div class="cap-grid"><div class="cap-card"><span class="cap-badge">C</span><div><small>Capitão</small><b>'+(cap?playerLink(cap):'Automático')+'</b>'+sel('captain')+'</div></div>'+
     '<div class="cap-card"><span class="cap-badge v">V</span><div><small>Vice-capitão</small><b>'+(vice?playerLink(vice):'Automático')+'</b>'+sel('vice')+'</div></div></div></section>';
 }
-function tacticsPage(){return '<section class="panel open-panel tactics-page"><h2>Tática e instruções</h2>'+tacticalControls(state.tactic)+individualPanel()+'</section>';}
+function tacticsPage(){}
 
 // --- menu Países em cascata (abre para a esquerda) ---
 headerNavHtml=(prev=>function(){
@@ -15705,18 +15674,6 @@ finishLive=(prev=>function(){
   return r;
 })(finishLive);
 function famLabel(v){return v>=85?['Excelente','g']:v>=66?['Bom','g']:v>=45?['Razoável','y']:['Fraco','r'];}
-tacticsPage=(prev=>function(){
-  let html=prev();
-  try{
-    const v=famOf(state.tactic),[l,c]=famLabel(v),f=famFactor(v),pct=Math.round((f-1)*1000)/10;
-    const box='<section class="fx-month fam-box"><header><span>Entrosamento da tática</span><small class="'+c+'">'+l+' · '+v+'%</small></header>'+
-      '<div class="tr-bar fam-bar"><div class="pc-bar'+(v<45?' low':'')+'"><span style="width:'+v+'%"></span></div><b>'+v+'%</b></div>'+
-      '<p class="tr-how">Quanto melhor a equipa conhece esta tática, mais rende nos jogos: agora '+(pct>=0?'+':'')+String(pct).replace('.',',')+'% na força da equipa. '+
-      'Sobe ao jogar com esta tática e ao treinar a área Tática nos planos de treino. Mudar a tática faz baixar o entrosamento (mudar só uma parte aproveita o que a equipa já sabe).</p></section>';
-    html=html.replace('<section class="panel open-panel tactics-page"><h2>Tática e instruções</h2>','<section class="panel open-panel tactics-page"><h2>Tática e instruções</h2>'+box);
-  }catch(e){console.error(e);}
-  return html;
-})(tacticsPage);
 
 // ===== V4.56 · Táticas variadas e entrosamento nos outros clubes =====
 const profileByLabel=l=>coachProfiles.find(p=>p.label===l);
@@ -17002,56 +16959,7 @@ p2Draw=(prev=>function(){
   const cv=P2.cv,c=cv.getContext('2d'),S=cv.width/40,X=x=>(L.dir>0?x:40-x)*S;
   c.fillStyle='rgba(0,0,0,.35)';c.beginPath();c.ellipse(X(g.x),g.y*S,7,4,0,0,7);c.fill();
 })(p2Draw);
-function p2StyleActs(live,e,L){
-  const st=e.style,fA=L.st.A.filter(q=>q.p&&q.p.role!=='GR');if(fA.length<2)return;
-  const sh=fA.find(q=>q.p===L.shooter)??fA.at(-1),oth=fA.filter(q=>q!==sh),h1=oth[0],h2=oth[1]??oth[0];
-  const asg=typeof e.assist==='string'?fA.find(q=>q.p.name===e.assist):null;
-  const side=Math.random()<.5,yS=side?6.5:13.5,yO=side?13.5:6.5,rnd=p2rnd;
-  const nearDef=q=>L.st.D.filter(d=>d.p?.role!=='GR').sort((a,b)=>Math.hypot(a.x-q.x,a.y-q.y)-Math.hypot(b.x-q.x,b.y-q.y))[0];
-  const acts=[];let kind=L.kind;
-  if(st==='desvio'){const lg=asg&&asg!==sh?asg:h1;kind='Desvio à boca da baliza';
-    acts.push({k:'move',m:[[lg.p,P2_GX-rnd(9.5,11),yS],[sh.p,P2_GX-1.3,side?9.1:10.9],[h2.p,P2_GX-6,yO]],d:1,o:lg.p});
-    acts.push({k:'pass',f:lg.p,to:sh.p,d:.3});acts.push({k:'shot',f:sh.p,d:.15,near:true});}
-  else if(st==='bomba'){kind='Bomba de meia distância';
-    acts.push({k:'move',m:[[sh.p,P2_GX-rnd(11,13.5),rnd(7.5,12.5)],[h1.p,P2_GX-5,yS],[h2.p,P2_GX-5,yO]],d:1,o:sh.p});acts.push({k:'shot',f:sh.p,d:.2});}
-  else if(st==='bloqueio'){kind='Bloqueio e remate';const to={x:P2_GX-8.5,y:side?8:12},d=nearDef(to);
-    acts.push({k:'move',m:[[sh.p,to.x-2,to.y],[h1.p,(d?.x??to.x+1)-.8,(d?.y??to.y)+.3]],d:.9,o:sh.p,beat:d?.p??null});
-    acts.push({k:'move',m:[[sh.p,to.x,to.y]],d:.45,o:sh.p});acts.push({k:'shot',f:sh.p,d:.3});}
-  else if(st==='picadinha'){kind='Picadinha';const d=nearDef(sh);
-    acts.push({k:'move',m:[[sh.p,P2_GX-6,rnd(8.5,11.5)]],d:.9,o:sh.p,beat:d?.p??null});acts.push({k:'move',m:[[sh.p,P2_GX-2.8,rnd(9.3,10.7)]],d:.6,o:sh.p});
-    acts.push({k:'shot',f:sh.p,d:.6,lob:true,near:true});}
-  else if(st==='tras'){kind='Por trás da baliza';
-    acts.push({k:'move',m:[[sh.p,P2_GX-.6,side?6.6:13.4],[h1.p,P2_GX-6,yO]],d:.9,o:sh.p});acts.push({k:'move',m:[[sh.p,39.1,10]],d:.55,o:sh.p});
-    acts.push({k:'move',m:[[sh.p,P2_GX-.2,side?13.2:6.8]],d:.4,o:sh.p});acts.push({k:'shot',f:sh.p,d:.2,near:true});}
-  else if(st==='combinacao'){kind='Tabela na área';const b=asg&&asg!==sh?asg:h1;
-    acts.push({k:'move',m:[[sh.p,P2_GX-7,yS],[b.p,P2_GX-4.5,side?9:11]],d:.9,o:sh.p});acts.push({k:'pass',f:sh.p,to:b.p,d:.3,m:[[sh.p,P2_GX-3.8,side?7.8:12.2]]});
-    acts.push({k:'pass',f:b.p,to:sh.p,d:.3,m:[[sh.p,P2_GX-3,side?8.6:11.4]]});acts.push({k:'shot',f:sh.p,d:.2,near:true});}
-  else if(st==='meiavolta'){kind='Remate à meia-volta';const b=asg&&asg!==sh?asg:h1;
-    acts.push({k:'move',m:[[b.p,P2_GX-9,yS],[sh.p,P2_GX-4.5,10]],d:.9,o:b.p});acts.push({k:'pass',f:b.p,to:sh.p,d:.35});
-    acts.push({k:'move',m:[[sh.p,P2_GX-4.2,side?10.8:9.2]],d:.35,o:sh.p});acts.push({k:'shot',f:sh.p,d:.25});}
-  else if(st==='transicao'){kind=fA.length>=3?'Transição: 3 para 2':'Transição: 2 para 1';
-    const tri=[sh,h1,h2].filter((q,i,a)=>a.indexOf(q)===i);tri.forEach((q,i)=>{q.x=rnd(13,16);q.y=[10,4.5,15.5][i]??10;});
-    L.st.D.forEach(d=>{if(d.p?.role!=='GR'){d.x=rnd(17,21);}});const c=tri[1]??tri[0];
-    acts.push({k:'move',m:tri.map((q,i)=>[q.p,rnd(24,27),[10,5,15][i]??10]),d:1.1,o:c.p});
-    acts.push({k:'pass',f:c.p,to:sh.p,d:.4,m:[[sh.p,P2_GX-6,9.5]]});acts.push({k:'move',m:[[sh.p,P2_GX-3.6,side?9:11]],d:.5,o:sh.p});acts.push({k:'shot',f:sh.p,d:.25});}
-  else if(st==='isolado'){kind='Particular com o guarda-redes';sh.x=19;sh.y=10;L.st.D.forEach(d=>{if(d.p?.role!=='GR'){d.x=rnd(13,17);}});
-    acts.push({k:'move',m:[[sh.p,P2_GX-4,rnd(9.2,10.8)]],d:1.4,o:sh.p});
-    if(L.outc!=='golo'&&Math.random()<.5)acts.push({k:'move',m:[[sh.p,P2_GX-3.4,10]],d:.6,o:sh.p});
-    acts.push({k:'shot',f:sh.p,d:.25,near:true});}
-  else if(st==='recarga'){kind='Recarga — segundo momento';const s1=h1;
-    acts.push({k:'move',m:[[s1.p,P2_GX-7,yS],[sh.p,P2_GX-4,yO]],d:.9,o:s1.p});acts.push({k:'shot',f:s1.p,d:.3,out:'defesa'});
-    acts.push({k:'pass',f:null,to:sh.p,d:.35,m:[[sh.p,P2_GX-2.4,side?11:9]]});acts.push({k:'shot',f:sh.p,d:.2,near:true});}
-  else if(st==='poste'){kind='Bola ao poste';acts.push({k:'move',m:[[sh.p,P2_GX-rnd(7,9),rnd(8,12)]],d:1,o:sh.p});acts.push({k:'shot',f:sh.p,d:.3,post:true});}
-  else if(st==='powerplay'){kind='Superioridade numérica';
-    const rm=L.st.D.filter(d=>d.p?.role!=='GR').at(-1);if(rm)L.st.D=L.st.D.filter(d=>d!==rm);
-    const spots=[[P2_GX-5.5,4.6],[P2_GX-10,8.2],[P2_GX-10,11.8],[P2_GX-5.5,15.4]],four=[...fA].slice(0,4);
-    const ord=side?four:[...four].reverse();ord.forEach((q,i)=>{q.x=spots[i][0]-2;q.y=spots[i][1];});
-    if(!ord.includes(sh)){ord[ord.length-1]=sh;}
-    acts.push({k:'move',m:ord.map((q,i)=>[q.p,spots[i][0],spots[i][1]]),d:.8,o:ord[0].p});
-    for(let i=1;i<ord.length;i++)acts.push({k:'pass',f:ord[i-1].p,to:ord[i].p,d:.4});
-    acts.push({k:'move',m:[[ord.at(-1).p,P2_GX-4,ord.at(-1).y<10?7:13]],d:.45,o:ord.at(-1).p});acts.push({k:'shot',f:ord.at(-1).p,d:.25});}
-  if(acts.length){L.acts=acts;L.kind=kind;}
-}
+function p2StyleActs(){}
 p2Build=(prev=>function(live,e){
   const L=prev(live,e);if(!L||!e?.style)return L;
   try{
@@ -17849,13 +17757,7 @@ function tqRink(plan,slots,five){
   const gk=five[0];
   return '<div class="tq-rink">'+svg+slots.map(slot).join('')+'<div class="tq-slot" style="left:50%;top:86%">'+shirt(gk,true)+'<span class="tq-role">Guarda-redes</span>'+pSel(gk,true)+'</div></div>';
 }
-function tqBench(){
-  const slots=callupSlots(),avail=sortPlayers(squad().filter(p=>!playerUnavailable(p,healthDay()))),n=slots.slice(5).filter(id=>id!=null).length;
-  return '<div class="tq-bench"><h4>Suplentes <small>'+n+'/5</small></h4>'+slots.slice(5).map((id,i)=>{const p=state.players[id],gk=i===0;
-    return '<div class="tq-sub"><i class="tq-shirt sm'+(gk?' gk':'')+'">'+(p?.shirt??'')+'</i><div><select data-callup="'+(5+i)+'" aria-label="Suplente '+(i+1)+'">'+(id==null?option('','Sem jogador',''):'')+
-      avail.filter(x=>(x.role==='GR')===gk).map(x=>option(x.id,surname(x.name)+' · '+starText(x.rating),id)).join('')+'</select><small>'+(gk?'GR':roles[p?.role]??'')+'</small></div></div>';}).join('')+
-    '<button data-act="callup-auto" class="tq-auto">Escolher automaticamente</button></div>';
-}
+function tqBench(){}
 function tqCard(k,title,lines,phases,plan){
   const open=TQ.open===k;
   const opts=open?phases.map(ph=>{const P=tacticalPhases[ph];return '<div class="tq-opts"><small>'+esc(P.label)+'</small>'+Object.entries(P.options).map(([v,l])=>
@@ -17863,22 +17765,7 @@ function tqCard(k,title,lines,phases,plan){
   return '<section class="tq-card'+(open?' open':'')+'"><h4>'+title+'</h4>'+lines.map(([b,t])=>'<p><b>'+esc(b)+'</b>'+(t?'<span>'+esc(t)+'</span>':'')+'</p>').join('')+opts+
     '<button class="tq-change" data-tq="open:'+k+'">'+(open?'✓ Fechar':'» Mudar')+'</button></section>';
 }
-function tqTable(slots,five){
-  const callup=callupSlots(),bench=callup.slice(5).map(id=>state.players[id]).filter(Boolean),inside=new Set(callup.filter(id=>id!=null));
-  const others=sortPlayers(squad().filter(p=>!p.retired&&!inside.has(p.id)));
-  const rules=state.instructions?.[state.team]??{};
-  const last5=p=>{const L=(p.mrL??[]).slice(-5);return L.length?'<span class="tq-l5">'+L.map(v=>'<i class="'+(v>=7.2?'g':v>=6.2?'y':'r')+'">'+String(v.toFixed(1)).replace('.',',')+'</i>').join('')+'</span>':'<span class="muted">—</span>';};
-  const mor=p=>{const v=moraleOf(p);return '<span class="tq-mor '+(v>=65?'g':v>=50?'y':'r')+'" title="'+esc(moraleLabel(v))+'"><i></i>'+v+'</span>';};
-  const row=(pos,fun,p,cls)=>p?'<tr class="'+(cls??'')+'"><td class="tq-pos">'+pos+'</td><td class="tq-fun">'+fun+'</td><td>'+stars(p.rating)+'</td><td class="tq-pl">'+playerLink(p)+'</td>'+
-    '<td><span class="tq-cond">'+energyBar(prepOf(p))+'<b>'+prepOf(p)+'%</b></span></td><td>'+mor(p)+'</td><td title="'+esc(roles[p.role])+'">'+({GR:'GR',DefesaMedio:'D/M',Avancado:'AV'}[p.role]??roles[p.role])+'</td><td>'+last5(p)+'</td><td>'+(p.goals??0)+'</td><td>'+mrCell(p)+'</td></tr>':
-    '<tr class="'+(cls??'')+'"><td class="tq-pos">'+pos+'</td><td class="tq-fun">'+fun+'</td><td colspan="8" class="muted">Sem jogador</td></tr>';
-  const fun=(s,p)=>esc(s)+(p&&rules[p.id]?'<small>'+esc(individualRoles[rules[p.id]]??'')+'</small>':'');
-  return '<section class="fx-month tq-table"><header><span>Seleção</span><small>'+[...inside].length+'/10 convocados</small></header><div class="tq-scroll"><table class="fx-table"><thead><tr><th>Pos.</th><th>Função</th><th>Nível</th><th>Jogador</th><th>Prep.</th><th>Moral</th><th title="Posição natural">Pos. nat.</th><th>Últimos 5</th><th title="Golos na época">G</th><th>Nota</th></tr></thead><tbody>'+
-    row('GR','Guarda-redes',five[0],'tq-start')+slots.map(s=>row(s.short,fun(s.label,s.p),s.p,'tq-start')).join('')+
-    bench.map((p,i)=>row('S'+(i+1),'Suplente',p,'tq-bench-row')).join('')+
-    (others.length?'<tr class="tq-sep"><td colspan="10">Fora da convocatória</td></tr>'+others.map(p=>row('—',playerUnavailable(p,healthDay())?'Indisponível':'—',p,'tq-out')).join(''):'')+
-    '</tbody></table></div></section>';
-}
+function tqTable(){}
 function tqSetPieces(){
   const a=state.leadership?.[state.team]??{},players=[...squad()].filter(p=>!p.retired&&p.role!=='GR').sort((x,y)=>{try{return (skillValues(y).direct??0)-(skillValues(x).direct??0);}catch{return 0;}});
   const sk=p=>{try{return skillValues(p).direct??'—';}catch{return '—';}};
@@ -17946,7 +17833,6 @@ const tqAbbr=t=>String(t).replace('Avançado','Av.').replace('Exterior','Ext.').
 tqRink=(prev=>function(...a){
   return prev(...a).replace(/<span class="tq-role">([^<]*)<\/span>/g,(m,t)=>'<span class="tq-role" title="'+t+'">'+tqAbbr(t)+'</span>');
 })(tqRink);
-tqTable=(prev=>function(...a){return prev(...a).replace('>Pos. nat.</th>','>Nat.</th>');})(tqTable);
 const tqSysShort=k=>(attackSystems[k]?.label??'').split(' ')[0];
 tacticsPage=(prev=>function(){
   if(TQ.sub!=='geral')return prev();
@@ -18146,10 +18032,7 @@ function tqModal(){
     '<div class="tqm-body">'+TQ_GROUPS[k].map(cards).join('')+'</div>'+
     '<footer>'+fam+'<div class="tqm-act"><button type="button" data-tqm="close">Cancelar</button><button type="button" class="primary" data-tqm="ok"'+(changed?'':' disabled')+'>Validar</button></div></footer></div></div>';
 }
-function tqCard490(k,lines){
-  return '<section class="tq-card"><h4>'+esc(TQ_TITLES[k])+'</h4>'+lines.map(([b,t])=>'<p><b>'+esc(b)+'</b>'+(t?'<span>'+esc(t)+'</span>':'')+'</p>').join('')+
-    '<button class="tq-change" data-tqm="open:'+k+'">» Mudar</button></section>';
-}
+function tqCard490(){}
 tacticsPage=(prev=>function(){
   if(TQ.sub!=='geral')return prev();
   const html=prev();
@@ -18194,19 +18077,6 @@ tqRink=(prev=>function(...a){
   h=h.replace(/<select class="tq-instr"[^>]*>[\s\S]*?<\/select>/g,s=>{const t=sel(s);return t&&t!=='Sem instrução'?'<small class="tq-ins">'+t+'</small>':'';});
   return h;
 })(tqRink);
-tqBench=(prev=>function(){
-  let start='';
-  try{
-    const five=selection(state.team),slots=tqAssign(state.tactic,five),all=callupSlots(),rules=state.instructions?.[state.team]??{};
-    const avail=sortPlayers(squad().filter(p=>!playerUnavailable(p,healthDay())));
-    const pSel=(p,gk)=>{const idx=p?all.indexOf(p.id):-1;if(idx<0)return '<b>—</b>';
-      return '<select data-callup="'+idx+'" aria-label="Jogador">'+avail.filter(x=>(x.role==='GR')===gk).map(x=>option(x.id,surname(x.name)+' · '+starText(x.rating),p.id)).join('')+'</select>';};
-    const iSel=p=>'<select class="tq-side-instr" data-tq-instr="'+p.id+'" aria-label="Instrução individual">'+option('','Sem instrução',rules[p.id]??'')+Object.entries(individualRoles).map(([k,v])=>option(k,v,rules[p.id]??'')).join('')+'</select>';
-    const row=(lab,p,gk)=>'<div class="tq-sub tq-st"><i class="tq-shirt sm'+(gk?' gk':' st')+'">'+(p?.shirt??'')+'</i><div><small class="tq-st-pos">'+esc(lab)+'</small>'+pSel(p,gk)+(p&&!gk?iSel(p):'')+'</div></div>';
-    start='<div class="tq-bench tq-five"><h4>Cinco inicial</h4>'+row('Guarda-redes',five[0],true)+slots.map(s=>row(s.short==='M'?'Mobilidade':s.label,s.p,false)).join('')+'</div>';
-  }catch(e){console.error(e);}
-  return '<div class="tq-side">'+start+prev()+'</div>';
-})(tqBench);
 
 // ===== V4.92 · Tática como no FM: escolhas na tabela da direita, pista e suplentes só a mostrar =====
 const tqLink=p=>p?'<button class="plink tq-name" data-player="'+p.id+'">'+esc(surname(p.name))+'</button>':'<b class="tq-name">—</b>';
@@ -18257,26 +18127,7 @@ function frKey(){
     return String(tab)+'|'+String(typeof playerPageId!=='undefined'?playerPageId:'')+'|'+(c?.querySelector('h2,h1')?.textContent??'').trim().slice(0,60);}catch{return '';}
 }
 // listas compridas (tabelas dentro de .scroll) encolhem e descem dentro da sua caixa até a página caber na janela
-function frFit(){
-  try{
-    const c=document.querySelector('#app .app-content');if(!c||!FR493())return;
-    const boxes=[...c.querySelectorAll('.scroll,.vs-obj')].filter(b=>!b.closest('.tq-ov,.tk-overlay'));
-    boxes.forEach(b=>{if(b.dataset.fr){b.style.maxHeight='';b.style.overflowY='';delete b.dataset.fr;}});
-    let over=c.scrollHeight-c.clientHeight;if(over<=0)return;
-    // duas ou mais listas grandes no mesmo ecrã (ex.: Finanças): ficam em separadores, uma de cada vez
-    const secs=[...new Set(boxes.filter(b=>b.getBoundingClientRect().height>300).map(b=>b.closest('section')).filter(Boolean))];
-    if(secs.length>=2&&!c.querySelector('.fr-tabs')){
-      const k=frKey();FRT[k]??=0;const bar=document.createElement('div');bar.className='fx-switch vs-switch fr-tabs';
-      secs.forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.textContent=(s.querySelector('header span,h2,h3')?.textContent??'Lista '+(i+1)).trim();
-        if(i===FRT[k])b.className='on';s.hidden=i!==FRT[k];
-        b.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();FRT[k]=i;secs.forEach((q,j)=>q.hidden=j!==i);[...bar.children].forEach((x,j)=>x.classList.toggle('on',j===i));frFit();});bar.append(b);});
-      secs[0].before(bar);over=c.scrollHeight-c.clientHeight;if(over<=0)return;
-    }
-    const MIN=160,big=boxes.map(b=>({b,h:b.getBoundingClientRect().height})).filter(x=>x.h>MIN+20);
-    const room=big.reduce((s,x)=>s+(x.h-MIN),0);if(room<=0)return;
-    for(const x of big){const cut=Math.min(x.h-MIN,Math.ceil(over*(x.h-MIN)/room));x.b.style.maxHeight=Math.floor(x.h-cut)+'px';x.b.style.overflowY='auto';x.b.dataset.fr='1';}
-  }catch(e){console.error(e);}
-}
+function frFit(){}
 const FRT={};
 // Treino › Planos: um plano de cada vez, escolhido em separadores (antes eram 4 caixas umas por baixo das outras)
 const TPV={i:0};
@@ -18311,51 +18162,6 @@ message=(prev=>function(text){
 renderView=(prev=>function(){prev();try{if(state?.match&&document.querySelector('.match-screen')){const el=document.getElementById('notice');if(el)el.textContent='';}}catch{}})(renderView);
 
 // ===== V4.95 · Tudo sem descer (parte 2): listas de jogos com barra própria e duas colunas quando não cabe =====
-frFit=function(){
-  try{
-    const c=document.querySelector('#app .app-content');if(!c||!FR493())return;
-    const over=()=>c.scrollHeight-c.clientHeight;
-    const SEL='.scroll,.vs-obj,.fx-round-games,.of-list,.ix-pm';
-    const boxesOf=()=>[...c.querySelectorAll(SEL+',[data-frs]')].filter(b=>!b.closest('.tq-ov,.tk-overlay')&&!b.parentElement.closest(SEL));
-    // volta ao estado sem ajustes
-    for(const b of c.querySelectorAll('[data-fr]')){b.style.maxHeight='';b.style.overflowY='';delete b.dataset.fr;}
-    for(const b of c.querySelectorAll('[data-frs]'))delete b.dataset.frs;
-    for(const w of c.querySelectorAll('.fr-colwrap')){while(w.firstChild)w.before(w.firstChild);w.remove();}
-    if(over()<=0)return;
-    // duas ou mais listas grandes: separadores, uma de cada vez
-    const secs=[...new Set(boxesOf().filter(b=>b.getBoundingClientRect().height>300).map(b=>b.closest('section')).filter(Boolean))];
-    if(secs.length>=2&&!c.querySelector('.fr-tabs')){
-      const k=frKey();FRT[k]??=0;const bar=document.createElement('div');bar.className='fx-switch vs-switch fr-tabs';
-      secs.forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.textContent=(s.querySelector('header span,h2,h3')?.textContent??'Lista '+(i+1)).trim();
-        if(i===FRT[k])b.className='on';s.hidden=i!==FRT[k];
-        b.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();FRT[k]=i;secs.forEach((q,j)=>q.hidden=j!==i);[...bar.children].forEach((x,j)=>x.classList.toggle('on',j===i));frFit();});bar.append(b);});
-      secs[0].before(bar);if(over()<=0)return;
-    }
-    const shrink=()=>{for(let k=0;k<5&&over()>0;k++)shrink1();};
-    const shrink1=()=>{
-      let o=over();if(o<=0)return;
-      const MIN=160,big=boxesOf().filter(b=>!b.closest('[hidden]')).map(b=>({b,h:b.getBoundingClientRect().height})).filter(x=>x.h>MIN+20);
-      const room=big.reduce((s,x)=>s+(x.h-MIN),0);if(room<=0)return;
-      for(const x of big){const cut=Math.min(x.h-MIN,Math.ceil((o+3)*(x.h-MIN)/room));x.b.style.maxHeight=(Math.floor(x.h-cut)-1)+'px';x.b.style.overflowY='auto';x.b.dataset.fr='1';}
-    };
-    shrink();if(over()<=0)return;
-    // caixas altas sem lista própria (ex.: quadro da taça) também descem por dentro
-    for(const sct of c.querySelectorAll('section.fx-month,section.panel'))if(!sct.hidden&&sct.getBoundingClientRect().height>420&&!sct.querySelector(SEL)&&!sct.closest(SEL))sct.dataset.frs='1';
-    shrink();if(over()<=0)return;
-    // ainda não cabe: as caixas (menos o cabeçalho) passam a duas colunas
-    const root=c.children.length===1&&c.firstElementChild.children.length>2?c.firstElementChild:c;
-    const kids=[...root.children].filter(x=>!x.hidden&&getComputedStyle(x).display!=='none');
-    let head=0;while(head<kids.length&&(/fx-hero|hero|match-banner|comp-hero|fx-switch|mk-nav|sq-sub/.test(kids[head].className)||kids[head].tagName==='NAV'))head++;
-    const flow=kids.slice(head).filter(x=>!x.classList.contains('fr-tabs'));
-    if(flow.length<2||root.querySelector('.fr-tabs'))return;
-    const before=over();
-    for(const b of c.querySelectorAll('[data-fr]')){b.style.maxHeight='';b.style.overflowY='';delete b.dataset.fr;}
-    const w=document.createElement('div');w.className='fr-colwrap';flow[0].before(w);for(const x of flow)w.append(x);
-    shrink();
-    const wide=[...w.querySelectorAll('table,.scroll')].some(t=>t.scrollWidth>t.clientWidth+4&&!t.classList.contains('scroll'))||w.scrollWidth>w.clientWidth+4;
-    if(wide||over()>=before){while(w.firstChild)w.before(w.firstChild);w.remove();for(const b of c.querySelectorAll('[data-fr]')){b.style.maxHeight='';b.style.overflowY='';delete b.dataset.fr;}shrink();}
-  }catch(e){console.error(e);}
-};
 
 // resumo do jogo: o que vem depois do resultado fica em separadores (como no FM), cada um com barra própria
 const SMV={sel:null,sum:null};
