@@ -7060,7 +7060,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 5.16</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 5.17</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -18946,6 +18946,25 @@ function pmValid(){
     return ok;
   }catch(e){console.error(e);prematchOpen=false;return false;}
 }
+
+// ===== V5.17 · Notícias do clube com resposta (convites para particulares, avarias) contam como por responder =====
+function nwClubOpen(n){
+  if(!n||!n.clubAct||n.answered||!n.actions?.length)return false;
+  if(state.today-n.day>10*DAY)return false;
+  if(n.fr&&n.fr.day<=state.today)return false;
+  if(n.pid!=null&&state.players[n.pid]?.team===state.team)return false;// já contadas pelas regras antigas
+  return true;
+}
+openNews=(prev=>function(){
+  const a=prev(),ids=new Set(a.map(n=>n.id));
+  for(const n of state.dailyNews??[])if(!ids.has(n.id)&&nwClubOpen(n))a.push(n);
+  return a;
+})(openNews);
+ibPending=(prev=>function(n){return prev(n)||nwClubOpen(n);})(ibPending);
+newsButtons=(prev=>function(n){
+  if(n?.clubAct&&!n.answered&&n.fr&&n.fr.day<=state.today)return '';
+  return prev(n);
+})(newsButtons);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
