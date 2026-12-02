@@ -1,0 +1,10 @@
+.blink-gold   (classe «blink-gold» não é usada)
+.closing-alert   (classe «closing-alert» não é usada)
+.blink-gold   (classe «blink-gold» não é usada)
+bloco vazio removido: @media(prefers-reduced-motion:reduce)
+/* ===== V3.91 ===== */
+.trl-why   (classe «trl-why» não é usada)
+.trl-table td   (classe «trl-table» não é usada)
+.tq-closing .tactic-phases   (classe «tq-closing» não é usada)
+.tq-closing .phase-options   (classe «tq-closing» não é usada)
+.lvk-crest   (classe «lvk-crest» não é usada)

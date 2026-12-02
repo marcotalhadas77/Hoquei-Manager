@@ -118,6 +118,25 @@ while(changed&&round<8){
     kill.add(d);changed=true;report.push('nunca usada: '+name);
   }
 }
+// ---------- 3) (opção --embrulhos, patch v515) funções que só são embrulhadas/substituídas mas nunca chamadas ----------
+if(process.argv.includes('--embrulhos')){
+  const outside=html.slice(0,best.index)+html.slice(best.index+best[0].length);
+  const winRef=name=>sig.some((t,k)=>t.t==='id'&&t.v===name&&sig[k-1]?.v==='.'&&/^(window|globalThis|self)$/.test(sig[k-2]?.v??''));
+  let ch=true,r2=0;
+  while(ch&&r2<8){
+    ch=false;r2++;
+    const live=items.filter(alive);
+    const names=new Set(live.map(it=>it.name));
+    for(const name of names){
+      if(/^(state|tab|render|window|document)$/.test(name))continue;
+      const mine=live.filter(it=>it.name===name);
+      if(!(byName.get(name)??[]).some(it=>it.kind==='decl'))continue;// só funções declaradas (também as que já só tinham a declaração vazia)
+      const used=(refs.get(name)??[]).some(k=>!mine.some(it=>k>=it.ks&&k<=it.ke)&&!items.some(it=>kill.has(it)&&k>=it.ks&&k<=it.ke));
+      if(used||inStrings(name)||winRef(name)||new RegExp('(^|[^\w$])'+name+'([^\w$]|$)').test(outside))continue;
+      for(const it of mine)kill.add(it);ch=true;report.push('nunca chamada (só embrulhada): '+name+' ('+mine.length+' blocos)');
+    }
+  }
+}
 // ---------- aplicar ----------
 // nomes que deixam de ter declaração mas continuam a ser atribuídos (nome=function…) precisam de uma declaração (modo estrito)
 const stubs=new Map();
