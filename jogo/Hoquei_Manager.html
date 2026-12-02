@@ -7069,7 +7069,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 5.07</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 5.08</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -8076,7 +8076,7 @@ function dayNews(day){
     const expiring=mine.filter(p=>isTransferable(p)&&p.contractEnd===state.year);
     const open=expiring.filter(p=>!mood(p).refuseRenew&&!mood(p).retireAtEnd);
     for(const p of open)moodShift(p,{unrest:2});
-    if(open.length){const p=newsRandom(open);pushNews({kind:'contract',mine:true,team:state.team,pid:p.id,actions:['renew','wait'],text:p.name+' continua sem renovação. O contrato termina no fim da época.'});}
+    if(open.length){const p=newsRandom(open);pushNews({kind:'contract',mine:true,team:state.team,pid:p.id,actions:['renew','wait'],text:p.name+' continua sem renovação. O contrato termina no fim da época e, se não renovar, sai a custo zero.'});}
   }
   // Treino
   if(Math.random()<.45&&mine.length){
@@ -13325,7 +13325,7 @@ function rnStart(p,newsId){
   n.demand=Math.min(n.demand,WAGE_MAX);
   const hint=Math.min(WAGE_MAX,Math.max(Math.round(n.demand*(.95+Math.random()*.12)/50)*50,p.wage??0));
   n.hint='O empresário de '+p.name+' pede à volta de '+hint.toLocaleString('pt-PT')+' €/mês (agora ganha '+(p.wage??0).toLocaleString('pt-PT')+' €), '+n.expYears+(n.expYears===1?' época':' épocas')+' a mais e o estatuto de '+TR_ROLE[n.expRole]+'.'+
-    (tone==='g'?' Está contente no clube.':tone==='r'?' Anda descontente, o que encarece a renovação.':'')+(left>=1?' Ainda tem '+(left+1)+' épocas de contrato, por isso não tem pressa.':' Está no último ano de contrato.')+(n.block?' Atenção: '+p.name+' '+n.block.reason+'.':'');
+    (tone==='g'?' Está contente no clube.':tone==='r'?' Anda descontente, o que encarece a renovação.':'')+(left>=1?' Ainda tem '+(left+1)+' épocas de contrato, por isso não tem pressa.':' Está no último ano de contrato: se não renovar, sai a custo zero no fim da época.')+(n.block?' Atenção: '+p.name+' '+n.block.reason+'.':'');
   const firstEnd=Math.max(state.year+1,(p.contractEnd??state.year)+1);
   n.terms={wage:Math.max(hint,p.wage??0),years:Math.min(state.year+4,Math.max(firstEnd,state.year+n.expYears))-state.year,sign:0,role:n.expRole,gb:p.goalBonus??0};
   rnOpen=n;tnOpen=null;render();
@@ -13381,7 +13381,12 @@ window.addEventListener('click',e=>{
     pushNews({kind:'transfer',mine:true,team:state.team,pid:p.id,text:p.name+' renovou até 30/06/'+(end+1)+' ('+t.wage.toLocaleString('pt-PT')+' €/mês, estatuto de '+TR_ROLE[t.role]+').'});
     n.msg=p.name+' renovou até 30/06/'+(end+1)+'!';n.stage='done';rnFinish(n,true,'Renovou até 30/06/'+(end+1)+'.');commit();return;
   }
-  if(r.end){p.rnCool=state.today+30*DAY;n.stage='done';rnFinish(n,false,'As conversas para renovar falharam.');commit();return;}
+  if(r.end){p.rnCool=state.today+30*DAY;n.stage='done';
+    const back=' O empresário só volta a conversar a partir de '+shortDate(p.rnCool)+'.',last=(p.contractEnd??state.year)<=state.year&&p.preAgreed==null;
+    const warn=last?' Atenção: se não renovar até ao fim da época, '+p.name+' sai a custo zero.':'';
+    n.msg=(n.msg?n.msg+' ':'')+back.trim()+warn;
+    try{pushNews({kind:'contract',mine:true,team:state.team,pid:p.id,text:'As conversas para renovar com '+p.name+' falharam.'+back+warn});}catch{}
+    rnFinish(n,false,'As conversas para renovar falharam.');commit();return;}
   render();
 },true);
 // «Propor renovação» nas notícias abre a janela
