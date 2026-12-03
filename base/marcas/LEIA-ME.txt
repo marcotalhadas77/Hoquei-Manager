@@ -1,0 +1,152 @@
+Logótipos dos patrocinadores (V5.29). Nome do ficheiro = nome da empresa no jogo, sem apóstrofos.
+Para trocar ou acrescentar, põe aqui um png/webp/jpg com esse nome e constrói outra vez.
+Origem (Wikimedia Commons, propriedade «logótipo» da Wikidata):
+
+AXA: https://commons.wikimedia.org/wiki/File:AXA_Logo.svg
+Ageas: https://commons.wikimedia.org/wiki/File:Ageas.svg
+Aldi: https://commons.wikimedia.org/wiki/File:AldiNord-WorldwideLogo.svg
+Allianz: https://commons.wikimedia.org/wiki/File:Allianz.svg
+Alpina: https://commons.wikimedia.org/wiki/File:Alpina_S.A._logo.svg
+Arcor: https://commons.wikimedia.org/wiki/File:Grupo_arcor_logo.svg
+Asahi: https://commons.wikimedia.org/wiki/File:Asahi_logo.svg
+Avianca: https://commons.wikimedia.org/wiki/File:Avianca_2023_wordmark.svg
+Aviva: https://commons.wikimedia.org/wiki/File:Aviva_Logo.svg
+BAI: https://commons.wikimedia.org/wiki/File:BAI_-_.jpg
+BBVA: https://commons.wikimedia.org/wiki/File:BBVA_2019.svg
+BNP Paribas: https://commons.wikimedia.org/wiki/File:BNP_Paribas.svg
+BT: https://commons.wikimedia.org/wiki/File:BT_logo_2019.svg
+Balocco: https://commons.wikimedia.org/wiki/File:Logo_di_Balocco.png
+Banco Atlântico: https://commons.wikimedia.org/wiki/File:Banco_Millennium_Atlântico.png
+Banco Galicia: https://commons.wikimedia.org/wiki/File:GaliciaMas-Logo_(2024).png
+Banco Nación: https://commons.wikimedia.org/wiki/File:Banco_Nación.svg
+Banco de Chile: https://commons.wikimedia.org/wiki/File:Banco_de_Chile_Logotipo.svg
+Banco do Brasil: https://commons.wikimedia.org/wiki/File:Banco_do_Brasil_Americas_logo.svg
+Bancolombia: https://commons.wikimedia.org/wiki/File:Bancolombia_S.A._logo.svg
+Bank of America: https://commons.wikimedia.org/wiki/File:Bank_of_America_logo.svg
+Banorte: https://commons.wikimedia.org/wiki/File:Banorte.png
+Barclays: https://commons.wikimedia.org/wiki/File:Barclays_logo.jpeg
+Barilla: https://commons.wikimedia.org/wiki/File:Barilla_logo.svg
+Bial: https://commons.wikimedia.org/wiki/File:Bial.svg
+Bimbo: https://commons.wikimedia.org/wiki/File:Logo_Grupo_BIMBO.svg
+Birra Moretti: https://commons.wikimedia.org/wiki/File:Birra_Moretti_Logo_2023.png
+Bitburger: https://commons.wikimedia.org/wiki/File:Bitburger_Brauerei_(Logo).jpg
+Bonduelle: https://commons.wikimedia.org/wiki/File:Bonduelle_WW_Corporate_Brand-Legal-v.svg
+Bradesco: https://commons.wikimedia.org/wiki/File:Banco_Bradesco_logo.svg
+Brahma: https://commons.wikimedia.org/wiki/File:Logotipo_da_Brahma_(2025).svg
+Brisa: https://commons.wikimedia.org/wiki/File:Brisa_logo.svg
+CTT: https://commons.wikimedia.org/wiki/File:Logotipo_dos_CTT.svg
+Caixa: https://commons.wikimedia.org/wiki/File:Caixa_Econômica_Federal_logo_2026.svg
+Caixa Geral de Depósitos: https://commons.wikimedia.org/wiki/File:Logo_of_Caixa_Geral_de_Depósitos.svg
+CaixaBank: https://commons.wikimedia.org/wiki/File:Logo_CaixaBank.svg
+Cemex: https://commons.wikimedia.org/wiki/File:Cemex_logo.svg
+Chick-fil-A: https://commons.wikimedia.org/wiki/File:Chick-fil-A_Logo.svg
+Chupa Chups: https://commons.wikimedia.org/wiki/File:Chupa_Chups_logo_(NO_R).svg
+Claro: https://commons.wikimedia.org/wiki/File:Claro_logo_(2017).svg
+Codorníu: https://commons.wikimedia.org/wiki/File:CODORNIU.png
+ColaCao: https://commons.wikimedia.org/wiki/File:Cola_Cao_Logo.png
+Concha y Toro: https://commons.wikimedia.org/wiki/File:Logo_Concha_y_Toro.svg
+Continente: https://commons.wikimedia.org/wiki/File:Logo_Continente.svg
+Copec: https://commons.wikimedia.org/wiki/File:Copec_Logo_2023.svg
+Corona: https://commons.wikimedia.org/wiki/File:Corona_Extra_text_logo.svg
+Corticeira Amorim: https://commons.wikimedia.org/wiki/File:Logo_Amorim.jpg
+Crédit Agricole: https://commons.wikimedia.org/wiki/File:Crédit_Agricole_2020_logo.svg
+Cuétara: https://commons.wikimedia.org/wiki/File:Logo_de_Cuétara.jpg
+Delta Cafés: https://commons.wikimedia.org/wiki/File:Logo_Delta_Cafés.tif
+Deutsche Telekom: https://commons.wikimedia.org/wiki/File:Deutsche_Telekom.svg
+E.Leclerc: https://commons.wikimedia.org/wiki/File:E.Leclerc_logo.svg
+EDP: https://commons.wikimedia.org/wiki/File:EDP_2022.svg
+Ecopetrol: https://commons.wikimedia.org/wiki/File:Ecopetrol_wordmark.svg
+El Corte Inglés: https://commons.wikimedia.org/wiki/File:Logo_Corte_Inglés.svg
+Emmi: https://commons.wikimedia.org/wiki/File:Emmi_Group_Logo.svg
+Enel: https://commons.wikimedia.org/wiki/File:Enel_Group_logo.svg
+Entel: https://commons.wikimedia.org/wiki/File:EntelChile_Logo.svg
+Estrella Galicia: https://commons.wikimedia.org/wiki/File:Estrella_Galicia_escudo_color_vectorial_HDJR.svg
+Falabella: https://commons.wikimedia.org/wiki/File:Falabella.svg
+Ferrero: https://commons.wikimedia.org/wiki/File:Ferrero_-_logo_brown_(Italy,_1964-).svg
+Freixenet: https://commons.wikimedia.org/wiki/File:Freixenet.jpg
+Galp: https://commons.wikimedia.org/wiki/File:Galp_Logo_2024.svg
+Gatorade: https://commons.wikimedia.org/wiki/File:Gatorade_logo.svg
+Generali: https://commons.wikimedia.org/wiki/File:Generali_wordmark_logo.svg
+Groupama: https://commons.wikimedia.org/wiki/File:Groupama_logo.svg
+Guaraná Antarctica: https://commons.wikimedia.org/wiki/File:Guarana-antarctica_2020.svg
+HSBC: https://commons.wikimedia.org/wiki/File:HSBC_logo_(2018).svg
+Haribo: https://commons.wikimedia.org/wiki/File:Haribo_Logo_2024.svg
+Havaianas: https://commons.wikimedia.org/wiki/File:Logotipo_da_Havaianas.svg
+Havanna: https://commons.wikimedia.org/wiki/File:Havanna_logo.png
+Iberdrola: https://commons.wikimedia.org/wiki/File:Logo_Iberdrola_(2023).svg
+Illy: https://commons.wikimedia.org/wiki/File:Logo_Illy.svg
+Intermarché: https://commons.wikimedia.org/wiki/File:Intermarché_logo_2009_classic.svg
+Intesa Sanpaolo: https://commons.wikimedia.org/wiki/File:Intesa_Sanpaolo_-_logo_(Italy,_2007-).svg
+Jumex: https://commons.wikimedia.org/wiki/File:Grupo_Jumex_logo.svg
+Kimbo: https://commons.wikimedia.org/wiki/File:Kimbo.svg
+Kirin: https://commons.wikimedia.org/wiki/File:Kirin_logo.svg
+Kronenbourg: https://commons.wikimedia.org/wiki/File:Logo_Brasseries_Kronenbourg_2023.png
+LATAM: https://commons.wikimedia.org/wiki/File:Latam-logo_-v_(Indigo).svg
+La Serenísima: https://commons.wikimedia.org/wiki/File:La_Serenisima_logo.png
+Lavazza: https://commons.wikimedia.org/wiki/File:Lavazza_-_logo_(Italy,_1995).svg
+Lidl: https://commons.wikimedia.org/wiki/File:Lidl-Logo.svg
+Lindt: https://commons.wikimedia.org/wiki/File:Lindt_sprungli_textlogo.png
+MEO: https://commons.wikimedia.org/wiki/File:Logo_MEO.svg
+Magazine Luiza: https://commons.wikimedia.org/wiki/File:Magalu_(2019).svg
+Mahou: https://commons.wikimedia.org/wiki/File:Mahou-san_miguel_logo.svg
+Mercado Libre: https://commons.wikimedia.org/wiki/File:Mercado_Libre_wordmark_(Spanish_version).svg
+Mercadona: https://commons.wikimedia.org/wiki/File:Logo_Mercadona_(color-300-alpha).png
+Michelin: https://commons.wikimedia.org/wiki/File:Michelin_Wordmark.svg
+Migros: https://commons.wikimedia.org/wiki/File:Migros.svg
+Millennium bcp: https://commons.wikimedia.org/wiki/File:Millennium_bcp_2024_logo.svg
+Mota-Engil: https://commons.wikimedia.org/wiki/File:LogoME.jpg
+Movistar: https://commons.wikimedia.org/wiki/File:Movistar_isotype_2025.png
+NOS: https://commons.wikimedia.org/wiki/File:NOS_Portugal_logo.svg
+Natura: https://commons.wikimedia.org/wiki/File:Natura_logo.svg
+Nestlé: https://commons.wikimedia.org/wiki/File:Nestlé_textlogo.svg
+Nocilla: https://commons.wikimedia.org/wiki/File:Logo_de_Nocilla.jpg
+Novo Banco: https://commons.wikimedia.org/wiki/File:Novobanco_logo.svg
+Orange: https://commons.wikimedia.org/wiki/File:Orange_logo.svg
+Oxxo: https://commons.wikimedia.org/wiki/File:Oxxo_Logo.svg
+Panasonic: https://commons.wikimedia.org/wiki/File:Panasonic_Group_logo.svg
+Pemex: https://commons.wikimedia.org/wiki/File:Logo_Petróleos_Mexicanos.svg
+Pepsi: https://commons.wikimedia.org/wiki/File:Pepsi_2023.svg
+Peroni: https://commons.wikimedia.org/wiki/File:LOGO_PERONI_CORPORATE_RGB.png
+Personal: https://commons.wikimedia.org/wiki/File:Personal_logonuevo.png
+Petrobras: https://commons.wikimedia.org/wiki/File:Petrobras_horizontal_logo.svg
+Pingo Doce: https://commons.wikimedia.org/wiki/File:Pingo-doce_1993.svg
+Pirelli: https://commons.wikimedia.org/wiki/File:Pirelli_-_logo_full_(Italy,_1997).svg
+Pocari Sweat: https://commons.wikimedia.org/wiki/File:Pocari_Sweat_logo.png
+Postobón: https://commons.wikimedia.org/wiki/File:Postobón_S._A._logo.svg
+Puma: https://commons.wikimedia.org/wiki/File:Puma-logo-(text).svg
+Quilmes: https://commons.wikimedia.org/wiki/File:Quilmes_Logo.svg
+Raiffeisen: https://commons.wikimedia.org/wiki/File:Raiffeisen_Schweiz_Logo.svg
+Rakuten: https://commons.wikimedia.org/wiki/File:Rakuten_logo.svg
+Renault: https://commons.wikimedia.org/wiki/File:2021_Renault_Group_logo.svg
+Renova: https://commons.wikimedia.org/wiki/File:Renova_Logo.png
+Repsol: https://commons.wikimedia.org/wiki/File:Repsol_2025.svg
+Ricola: https://commons.wikimedia.org/wiki/File:Ricola_Logo.svg
+Rivella: https://commons.wikimedia.org/wiki/File:Rivella_logo.svg
+Sadia: https://commons.wikimedia.org/wiki/File:Sadia.svg
+Sainsbury's: https://commons.wikimedia.org/wiki/File:Sainsbury's_Logo.svg
+San Pellegrino: https://commons.wikimedia.org/wiki/File:Sanpelegrino.svg
+Seur: https://commons.wikimedia.org/wiki/File:Logo_SEUR_y_DPDgroup.png
+Société Générale: https://commons.wikimedia.org/wiki/File:Logo-SG-Société-Générale.svg
+Sonangol: https://commons.wikimedia.org/wiki/File:Sonangol_Logo.svg
+Sparkasse: https://commons.wikimedia.org/wiki/File:Sparkassen_Finanzgruppe_Logo.svg
+State Farm: https://commons.wikimedia.org/wiki/File:State_Farm_logo.svg
+Subway: https://commons.wikimedia.org/wiki/File:Subway_2016_logo.svg
+Sumol: https://commons.wikimedia.org/wiki/File:Logo_Sumol.svg
+Super Bock: https://commons.wikimedia.org/wiki/File:Super_bock.png
+Swiss Life: https://commons.wikimedia.org/wiki/File:Swiss-life-select-logo.svg
+Swisscom: https://commons.wikimedia.org/wiki/File:Swisscom_Logo.svg
+TIM: https://commons.wikimedia.org/wiki/File:Telecom_Italia_logo_(2016-present).svg
+Telcel: https://commons.wikimedia.org/wiki/File:Telcel_logo.svg
+Tesco: https://commons.wikimedia.org/wiki/File:Tesco_logo.png
+TotalEnergies: https://commons.wikimedia.org/wiki/File:Total_wordmark_(2003-2021).svg
+Toyota: https://commons.wikimedia.org/wiki/File:Registered_trademark_img_06.png
+Tranquilidade: https://commons.wikimedia.org/wiki/File:Generali_Tranquilidade_logo.svg
+UBS: https://commons.wikimedia.org/wiki/File:UBS_Logo.png
+UniCredit: https://commons.wikimedia.org/wiki/File:Unicredit_logo.svg
+Uniqlo: https://commons.wikimedia.org/wiki/File:UNIQLO_logo.svg
+Unitel: https://commons.wikimedia.org/wiki/File:Unitel_Logo_2005.svg
+Verizon: https://commons.wikimedia.org/wiki/File:Verizon_2015_logo_-vector.svg
+Vodafone: https://commons.wikimedia.org/wiki/File:Vodafone_logo_1997.png
+Volkswagen: https://commons.wikimedia.org/wiki/File:VWAG-Logo.svg
+YPF: https://commons.wikimedia.org/wiki/File:Logo_de_YPF.svg
+Yamaha: https://commons.wikimedia.org/wiki/File:Yamaha_logo.svg
