@@ -7352,7 +7352,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 5.32</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 5.33</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -21138,6 +21138,50 @@ plBans=function(){
   }
 };
 // gravações antigas: castigos por 2.º amarelo já dados continuam (não há maneira de os distinguir)
+
+
+// ===== V5.33 · Castigo cumprido na competição da expulsão =====
+// a jogar por outra equipa do mesmo clube (A ↔ B) enquanto tem castigo por cumprir
+function c533OtherTeam(p,team=p.team){
+  return p.banTeam!=null&&team!==p.banTeam&&owningClub(team)===owningClub(p.banTeam);
+}
+function c533Any(p){return Object.values(p.competitionBans??{}).some(n=>n>0);}
+bannedFor=function(p,label){
+  if(!c532Official(label))return false;
+  return (p.competitionBans?.[label]??0)>0||(c533Any(p)&&c533OtherTeam(p));
+};
+kickoffBans=function(home,away,label,day){
+  const ids=new Set();
+  for(const team of [home,away]){
+    const players=squad(team);
+    if(c532Official(label))for(const p of players){
+      const here=(p.competitionBans?.[label]??0)>0,other=c533Any(p)&&c533OtherTeam(p,team);
+      if(!here&&!other)continue;
+      ids.add(p.id);
+      // só cumpre na mesma competição e pela equipa em que foi castigado
+      if(here&&!other){
+        if(--p.competitionBans[label]<=0)delete p.competitionBans[label];
+        if(!c533Any(p))delete p.banTeam;
+      }
+    }
+    const eligible=players.filter(p=>!playerUnavailable(p,day)&&!ids.has(p.id));
+    const keepers=eligible.filter(p=>p.role==='GR').length;
+    const names=new Set(state.players.map(p=>p.name));
+    for(const [role,count] of [['GR',Math.max(0,1-keepers)],['DefesaMedio',Math.max(0,4-(eligible.length-keepers))]]){
+      for(let i=0;i<count;i++)academyPlayer(state,team,role,names);
+    }
+  }
+  return ids;
+};
+plBans=function(){
+  for(const p of ixSquad()){
+    const tot=Object.values(p.competitionBans??{}).reduce((a,b)=>a+b,0),seen=p.banSeen??0;
+    if(tot>seen){const label=Object.entries(p.competitionBans).find(([,v])=>v>0)?.[0];
+      pushNews({kind:'injury',mine:true,team:state.team,pid:p.id,banLabel:label,actions:['appeal','acceptban'],
+        text:p.name+' foi castigado com '+tot+(tot===1?' jogo':' jogos')+' de suspensão em '+label+'. Cumpre nos próximos jogos dessa competição e até lá não pode jogar por outra equipa do clube.'});}
+    p.banSeen=tot;
+  }
+};
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
