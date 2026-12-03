@@ -1,5 +1,5 @@
 # Palestra no fim do jogo · resultado | tom | frase   (resultado: v vitória, e empate, d derrota)
-# tom: 1 calmo · 2 elogiar/motivar · 3 exigir/criticar · 4 descontrair/humor
+# tom: 1 calmo · 2 elogiar/motivar · 3 exigir/criticar · 4 sem análise, deixar para depois (sem piadas desde a V5.25)
 v | 1 | Boa vitória. Agora descansem e pensem já no próximo.
 v | 1 | Fizemos o nosso trabalho. Pés no chão.
 v | 1 | Ganhámos com calma e inteligência. É este o caminho.

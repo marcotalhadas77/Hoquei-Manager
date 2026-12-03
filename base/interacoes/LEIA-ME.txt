@@ -10,7 +10,8 @@ A ordem das respostas indica o tom (o efeito fica escondido até escolher):
 Palavras trocadas pelo jogo:
   {adv} adversário · {clube} o teu clube · {jog} um jogador · {jog2} outro jogador
 
-Palestras (palestra_*.txt): tom | frase
+Palestra do fim do jogo (palestra_fim.txt): resultado v|e|d | tom | frase
+(A palestra antes do jogo saiu na versão 5.26: desde a 5.22 é o balneário do dia de jogo.)
 Linhas começadas por # são ignoradas. Não pode haver perguntas repetidas.
 
 Desde a versão 3.97 só ficam aqui as perguntas das conferências de imprensa (imprensa_*), das palestras
