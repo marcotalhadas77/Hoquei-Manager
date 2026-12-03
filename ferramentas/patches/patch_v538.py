@@ -27,8 +27,10 @@ renderView=(prev=>function(){
     const el=document.querySelector('.ib-read[data-ib-open]');if(!el)return;
     const sub=(el.querySelector('header h3')?.textContent??'').trim(),p=el.querySelector('.ib-body > p');
     if(!sub||!p)return;
-    const t=p.textContent;if(!t.startsWith(sub))return;
-    let rest=t.slice(sub.length).replace(/^[.:!?]?\s*/,'');
+    // o assunto troca os espaços especiais (ex.: nos valores em euros) por espaços normais
+    const t=p.textContent,rx=new RegExp('^'+sub.replace(/[.*+?^${}()|[\]\\]/g,'\\$&').replace(/ /g,'\\s+'));
+    const m=t.match(rx);if(!m)return;
+    let rest=t.slice(m[0].length).replace(/^[.:!?]?\s*/,'');
     if(!rest){p.remove();return;}
     p.textContent=rest.charAt(0).toUpperCase()+rest.slice(1);
   }catch(e){console.error(e);}
