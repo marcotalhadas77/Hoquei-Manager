@@ -4357,7 +4357,7 @@ function validate(s){
     if(!Object.values(live.fouls).every(n=>Number.isInteger(n)&&n>=0)||!Number.isInteger(live.fouls.a)||!Number.isInteger(live.fouls.b)||!validPending)throw Error('Contagem de faltas inválida.');
   }
   if(live&&(!validPair([live.home,live.away])||![live.home,live.away].includes(s.team)||
-    !Number.isInteger(live.minute)||live.minute<0||live.minute>50||(live.minute===50&&!live.pendingDirect&&!live.pendingChance&&!live.actionQueue?.length)||
+    !Number.isInteger(live.minute)||live.minute<0||live.minute>50||(live.minute===50&&!live.et&&!live.so&&!live.pendingDirect&&!live.pendingChance&&!live.actionQueue?.length)||
     !Number.isInteger(live.a)||!Number.isInteger(live.b)||!validEvents(live.events)||!validPlan(live.tactic)||
     !validFive(live.five,s.team)||!validFive(live.opponent,live.home===s.team?live.away:live.home)))throw Error('Jogo inválido.');
   if(live?.pendingChance){
@@ -7347,7 +7347,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 5.27</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 5.28</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
