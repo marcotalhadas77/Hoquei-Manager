@@ -5,7 +5,7 @@ A ordem das respostas indica o tom (o efeito fica escondido até escolher):
   1 = calmo / diplomático / compreensivo
   2 = confiante / ambicioso / prometer
   3 = duro / frontal / castigar
-  4 = evasivo / humor / deixar passar
+  4 = evasivo / deixar passar (sem piadas desde a V5.25)
 
 Palavras trocadas pelo jogo:
   {adv} adversário · {clube} o teu clube · {jog} um jogador · {jog2} outro jogador

@@ -1,61 +1,61 @@
 # Conferência de imprensa depois de um empate
-Mister, empate com o {adv}. Sabe a pouco? | Um ponto que respeitamos. | Sabe a pouco. Merecíamos ganhar. | Sabe a derrota. | Sabe a sopa sem sal.
-O resultado é justo? | Acho que sim. Duas equipas equilibradas. | Não. Fomos melhores. | Justo para quem jogou tão pouco como nós. | Justo como um empate.
-Faltou eficácia? | Faltou nos momentos decisivos. | Faltou só um golo para ganharmos com justiça. | Faltou muita eficácia, e não só. | Faltou pontaria e óculos.
-O {jog} falhou uma oportunidade clara no fim. O que lhe diz? | Acontece. Vai marcar no próximo. | Que é por isso que vai marcar muitos. | Que tem de decidir aqueles lances. | Que a baliza estava lá, sem se mexer.
-O {adv} pôs-vos em dificuldades. Esperava? | É uma boa equipa. Esperava um jogo difícil. | Esperava, mas controlámos. | Não esperava ver-nos tão passivos. | Esperava mais trânsito.
-O ponto conquistado é bom? | Todos os pontos contam. | Bom não, mas aceitável. | Não serve. Queremos três. | É bom para o colesterol.
-O que faltou para ganhar? | Mais frescura no fim. | Um bocadinho de sorte. | Ambição. | Faltou o golo, essencialmente.
-Considera dois pontos perdidos? | Considero um ponto ganho. | Dois perdidos, claro. | Dois perdidos, e por culpa nossa. | Considero meio copo cheio.
-Que nota dá à exibição? | Razoável. | Boa, faltou só o golo. | Fraca. | Nota de empate.
-O {clube} esteve melhor na primeira ou segunda parte? | Na segunda, com mais iniciativa. | Nas duas, mas sem sorte. | Em nenhuma esteve bem. | No intervalo esteve ótimo.
-A equipa geriu mal a vantagem? | Faltou alguma calma. | Não. O {adv} teve uma bola feliz. | Geriu muito mal. | Geriu como um condomínio.
-O guarda-redes do {adv} foi o melhor em pista? | Fez um grande jogo. | Teve uma noite de sorte. | Foi, e nós facilitámos a vida dele. | Foi o mais bem penteado.
-O empate complica as contas? | Ainda há muito campeonato. | Não. Vamos recuperar já. | Complica, e muito. | Complica a matemática, que já era difícil.
-Os jogadores saíram frustrados? | Um pouco, querem sempre ganhar. | Estão com raiva, e isso é bom. | Deviam sair envergonhados. | Saíram com fome.
-O que retira de positivo? | A capacidade de reação. | Muita coisa. Fomos superiores. | Pouco. | O bom ambiente nas bancadas.
-O {adv} veio para empatar? | Jogou com as suas armas. | Veio, e conseguiu porque falhámos. | Não interessa. Nós é que não soubemos ganhar. | Veio de autocarro, isso sei.
-Mudaria algo nas substituições? | Talvez uma ou outra. | Não. Foram as certas. | Mudava os jogadores que entraram sem vontade. | Mudava a cor das camisolas.
-O empate fora é um bom resultado? | É positivo, num pavilhão difícil. | É bom, mas podíamos ter ganho. | Não. Viemos para ganhar. | É um resultado com boa vista para o mar.
-Faltou um jogador de referência? | Fez falta, mas os outros responderam. | Com ele teríamos ganho. | Faltaram vários, mesmo estando em pista. | Faltou o massagista.
-O {clube} está a perder gás? | É uma fase de menos golos. | Não. Estamos fortes. | Está, e isso preocupa-me. | Perdemos gás, vamos chamar o técnico.
-A arbitragem condicionou o resultado? | Não vou falar disso. | Houve um penálti claro por marcar. | Condicionou, e toda a gente viu. | Condicionou o meu humor.
-A equipa precisa de mais um avançado? | Vamos ver o que o mercado oferece. | Temos avançados de qualidade. | Precisa de avançados que marquem. | Precisa de um avançado de bigode.
-O empate tem sabor amargo? | Um pouco. | Bastante. | Muito amargo. | Sabe a café sem açúcar.
-Os jovens estiveram bem? | Cumpriram e ganharam experiência. | Estiveram muito bem. | Alguns sim, outros não. | Estiveram bem vestidos.
-O {adv} merecia ganhar? | Ninguém merecia perder. | Não. Mereciamos nós. | Talvez, se tivessem acreditado mais. | Merecia um empate, e teve.
-Que mensagem para o próximo jogo? | Corrigir e voltar a ganhar. | Vamos ganhar. | Não admito outro tropeção. | Que comece a horas.
-Faltou ambição no fim? | Talvez. Arriscámos pouco. | Não. Arriscámos tudo. | Faltou, e é imperdoável. | Faltou o apito da ambição.
-Ficou satisfeito com a defesa? | Sim, sofremos pouco. | Muito. Foi sólida. | Não. Sofremos um golo evitável. | Fiquei satisfeito com a defesa da minha honra.
-A equipa jogou abaixo do habitual? | Um pouco. | Não. Jogou bem, sem sorte. | Muito abaixo. | Jogou abaixo do nível do mar.
-Que balanço faz desta jornada? | Equilibrado. | Positivo, apesar do empate. | Negativo. | Faço balanço na balança.
-O empate frente ao líder é positivo? | Mostra que podemos competir com todos. | Mostra que somos melhores. | Positivo seria ganhar. | Positivo como uma pilha.
-O {jog} esteve apagado. Porquê? | Teve marcação muito apertada. | Foi um dia normal. Vai voltar. | Esteve, e tem de reagir. | Estava com a lâmpada fundida.
-O {clube} teve azar? | Algum, nos remates ao poste. | Muito. Três bolas no poste. | Azar é desculpa de quem não trabalha. | Tivemos azar no sorteio do balneário.
-O resultado deixa-o preocupado? | Atento, não preocupado. | Nada. Vamos ganhar os próximos. | Preocupado com a atitude. | Preocupado com o trânsito.
-Vai mexer no ataque? | Vamos ver no treino. | Não. O ataque é ótimo. | Vou, porque não marcou o suficiente. | Vou mexer no atacador dos patins.
-Teve receio de perder? | Houve momentos de aflição. | Não. Controlámos sempre. | Tive, e isso diz muito do jogo. | Tive receio de perder o casaco.
-Foi um jogo de xadrez? | Muito tático, sim. | Fizemos xeque, faltou o mate. | Foi aborrecido, isso sim. | Foi, mas sem rainha.
-Os adeptos saíram desiludidos. Comenta? | Compreendo. Queríamos dar-lhes a vitória. | Vão ter vitórias nos próximos jogos. | Têm razão para isso. | Saíram desiludidos com o bar fechado.
-A preparação foi a certa? | Foi. Os pormenores falharam. | Foi perfeita. | Não. Vou rever tudo. | Foi preparada com amor.
-Faltou criatividade no último terço? | Faltou um pouco. | O {adv} fechou-se muito bem. | Faltou ousadia. | Faltou um artista.
-O empate prejudica a luta pelos objetivos? | Pouco. Há muito para jogar. | Não. Vamos recuperar. | Prejudica, sem dúvida. | Prejudica o meu sono.
-O {clube} perdeu a oportunidade de subir na tabela? | Perdeu, mas vai ter outras. | Vamos subir na próxima. | Perdeu, e por culpa própria. | Subimos ao autocarro, pelo menos.
-O ritmo do jogo foi baixo? | Foi um jogo muito tático. | O {adv} quis um ritmo baixo. | Foi baixo porque não impusemos o nosso. | O ritmo era de valsa.
-Mesmo sem ganhar, os jogadores deram tudo? | Deram o que tinham. | Deram tudo e mais alguma coisa. | Alguns sim, outros não. | Deram tudo, menos o golo.
-Ficou com vontade de mais tempo de jogo? | Mais cinco minutos davam jeito. | Com mais tempo ganhávamos. | Não. Tivemos tempo suficiente. | Fiquei com vontade de ir embora.
-Que comentário à exibição do {adv}? | Muito competentes. | Fizeram o jogo da vida deles. | Defenderam com tudo. Mérito deles. | Tinham boas meias.
-É um ponto que pode valer muito no fim? | Pode, sim. | Pode valer o título. | Só se ganharmos os outros. | Vale um ponto, que eu saiba.
-Que vai pedir na semana de treinos? | Mais eficácia no remate. | Mais golos. | Muito mais. | Mais fruta no lanche.
-Considera o empate merecido para ambos? | Sim, foi equilibrado. | Não. Merecíamos mais nós. | Para eles sim. Para nós, foi pouco. | Merecido para o árbitro.
-Que nota merecem os defesas? | Positiva. | Muito boa. | Não chega a positiva. | Nota de defesa de tese.
-O {clube} quebrou a série de vitórias. Preocupa? | Um empate não é uma derrota. | Nada. Vamos começar outra série. | Preocupa a forma como aconteceu. | Preocupa-me mais a série da televisão.
-O que faria diferente? | Arriscaria mais cedo. | Nada. Fizemos tudo bem. | Mudaria a atitude da equipa. | Teria vindo de sapatilhas.
-O empate deixa marcas no balneário? | Não. O grupo está unido. | Nenhumas. | Algumas, e ainda bem. | Deixa marcas de lama.
-A equipa está cansada? | Um pouco, depois de muitos jogos. | Não. Está fresca. | Cansada de não ganhar. | Cansada de ouvir as minhas piadas.
-O {adv} complicou com o guarda-redes avançado. Como respondeu? | Com calma, mas faltou finalizar. | Bem. Quase marcámos à baliza vazia. | Mal. Ficámos sem reação. | Respondemos com educação.
-Faltou o {jog}? | Faz falta, claro. | Com ele teríamos ganho. | Faltou ele e faltaram outros. | Faltou porque estava constipado.
-O jogo pode ser visto como um aviso? | É um alerta para corrigirmos. | Não. Foi um acaso. | É um aviso sério. | É um aviso para o guarda-redes deles: voltamos.
-Os jogadores responderam às indicações ao intervalo? | Responderam, sim. | Na perfeição, faltou só o golo. | Não. E isso aborrece-me. | Responderam com um sim, mister.
-Que peso tem este ponto no fim da época? | Pode ser decisivo. | Pode dar-nos o título. | Pouco, se continuarmos a empatar. | Peso de um ponto final.
-O {clube} tem de ser mais matador? | Tem. Temos de concretizar melhor. | Vai ser, a partir do próximo jogo. | Tem, e quem não marcar vai sair. | Matador só nas touradas, e eu não gosto.
+Mister, empate com o {adv}. Sabe a pouco? | Um ponto que respeitamos. | Sabe a pouco. Merecíamos ganhar. | Sabe a derrota. | É o resultado. Agora é pensar no próximo.
+O resultado é justo? | Acho que sim. Duas equipas equilibradas. | Não. Fomos melhores. | Justo para quem jogou tão pouco como nós. | Não vou discutir o resultado.
+Faltou eficácia? | Faltou nos momentos decisivos. | Faltou só um golo para ganharmos com justiça. | Faltou muita eficácia, e não só. | Vamos rever o jogo com calma.
+O {jog} falhou uma oportunidade clara no fim. O que lhe diz? | Acontece. Vai marcar no próximo. | Que é por isso que vai marcar muitos. | Que tem de decidir aqueles lances. | Isso fica entre mim e ele.
+O {adv} pôs-vos em dificuldades. Esperava? | É uma boa equipa. Esperava um jogo difícil. | Esperava, mas controlámos. | Não esperava ver-nos tão passivos. | Não. Preparámos o jogo como sempre.
+O ponto conquistado é bom? | Todos os pontos contam. | Bom não, mas aceitável. | Não serve. Queremos três. | Um ponto é um ponto.
+O que faltou para ganhar? | Mais frescura no fim. | Um bocadinho de sorte. | Ambição. | Vamos analisar no treino.
+Considera dois pontos perdidos? | Considero um ponto ganho. | Dois perdidos, claro. | Dois perdidos, e por culpa nossa. | As contas fazem-se no fim.
+Que nota dá à exibição? | Razoável. | Boa, faltou só o golo. | Fraca. | Prefiro não dar notas.
+O {clube} esteve melhor na primeira ou segunda parte? | Na segunda, com mais iniciativa. | Nas duas, mas sem sorte. | Em nenhuma esteve bem. | Houve momentos bons e menos bons nas duas partes.
+A equipa geriu mal a vantagem? | Faltou alguma calma. | Não. O {adv} teve uma bola feliz. | Geriu muito mal. | Não vou entrar nisso agora.
+O guarda-redes do {adv} foi o melhor em pista? | Fez um grande jogo. | Teve uma noite de sorte. | Foi, e nós facilitámos a vida dele. | Fez o trabalho dele.
+O empate complica as contas? | Ainda há muito campeonato. | Não. Vamos recuperar já. | Complica, e muito. | Ainda falta muito campeonato.
+Os jogadores saíram frustrados? | Um pouco, querem sempre ganhar. | Estão com raiva, e isso é bom. | Deviam sair envergonhados. | É normal. Amanhã já passou.
+O que retira de positivo? | A capacidade de reação. | Muita coisa. Fomos superiores. | Pouco. | Prefiro ver o jogo outra vez antes de falar.
+O {adv} veio para empatar? | Jogou com as suas armas. | Veio, e conseguiu porque falhámos. | Não interessa. Nós é que não soubemos ganhar. | Cada um joga com as suas armas.
+Mudaria algo nas substituições? | Talvez uma ou outra. | Não. Foram as certas. | Mudava os jogadores que entraram sem vontade. | As decisões tomam-se no momento.
+O empate fora é um bom resultado? | É positivo, num pavilhão difícil. | É bom, mas podíamos ter ganho. | Não. Viemos para ganhar. | É um ponto. Vamos ver no fim quanto vale.
+Faltou um jogador de referência? | Fez falta, mas os outros responderam. | Com ele teríamos ganho. | Faltaram vários, mesmo estando em pista. | Não vou falar de quem não estava.
+O {clube} está a perder gás? | É uma fase de menos golos. | Não. Estamos fortes. | Está, e isso preocupa-me. | Não. É um empate, nada mais.
+A arbitragem condicionou o resultado? | Não vou falar disso. | Houve um penálti claro por marcar. | Condicionou, e toda a gente viu. | Não comento arbitragens.
+A equipa precisa de mais um avançado? | Vamos ver o que o mercado oferece. | Temos avançados de qualidade. | Precisa de avançados que marquem. | Isso fala-se dentro do clube, não aqui.
+O empate tem sabor amargo? | Um pouco. | Bastante. | Muito amargo. | Não gosto de empatar, mas é o resultado.
+Os jovens estiveram bem? | Cumpriram e ganharam experiência. | Estiveram muito bem. | Alguns sim, outros não. | Ninguém se destacou pela negativa.
+O {adv} merecia ganhar? | Ninguém merecia perder. | Não. Mereciamos nós. | Talvez, se tivessem acreditado mais. | Isso decidem os adeptos.
+Que mensagem para o próximo jogo? | Corrigir e voltar a ganhar. | Vamos ganhar. | Não admito outro tropeção. | Vamos preparar o jogo com a mesma seriedade.
+Faltou ambição no fim? | Talvez. Arriscámos pouco. | Não. Arriscámos tudo. | Faltou, e é imperdoável. | Não me parece. Foi um jogo equilibrado.
+Ficou satisfeito com a defesa? | Sim, sofremos pouco. | Muito. Foi sólida. | Não. Sofremos um golo evitável. | Há coisas a melhorar. Vemos isso no treino.
+A equipa jogou abaixo do habitual? | Um pouco. | Não. Jogou bem, sem sorte. | Muito abaixo. | Não foi o nosso melhor dia.
+Que balanço faz desta jornada? | Equilibrado. | Positivo, apesar do empate. | Negativo. | Um ponto. Vamos à próxima.
+O empate frente ao líder é positivo? | Mostra que podemos competir com todos. | Mostra que somos melhores. | Positivo seria ganhar. | É um resultado. Seguimos em frente.
+O {jog} esteve apagado. Porquê? | Teve marcação muito apertada. | Foi um dia normal. Vai voltar. | Esteve, e tem de reagir. | Há dias assim. Não é preciso fazer disso um caso.
+O {clube} teve azar? | Algum, nos remates ao poste. | Muito. Três bolas no poste. | Azar é desculpa de quem não trabalha. | Não gosto de falar de sorte.
+O resultado deixa-o preocupado? | Atento, não preocupado. | Nada. Vamos ganhar os próximos. | Preocupado com a atitude. | Não. Estamos tranquilos.
+Vai mexer no ataque? | Vamos ver no treino. | Não. O ataque é ótimo. | Vou, porque não marcou o suficiente. | Vou ver. Ainda não decidi.
+Teve receio de perder? | Houve momentos de aflição. | Não. Controlámos sempre. | Tive, e isso diz muito do jogo. | Num jogo equilibrado, tudo pode acontecer.
+Foi um jogo de xadrez? | Muito tático, sim. | Fizemos xeque, faltou o mate. | Foi aborrecido, isso sim. | Foi um jogo equilibrado. Não sei se era xadrez.
+Os adeptos saíram desiludidos. Comenta? | Compreendo. Queríamos dar-lhes a vitória. | Vão ter vitórias nos próximos jogos. | Têm razão para isso. | Compreendo. Eles também querem ganhar.
+A preparação foi a certa? | Foi. Os pormenores falharam. | Foi perfeita. | Não. Vou rever tudo. | Preparámos como sempre.
+Faltou criatividade no último terço? | Faltou um pouco. | O {adv} fechou-se muito bem. | Faltou ousadia. | Faltou o golo. Vamos trabalhar nisso.
+O empate prejudica a luta pelos objetivos? | Pouco. Há muito para jogar. | Não. Vamos recuperar. | Prejudica, sem dúvida. | Ainda há muito para jogar.
+O {clube} perdeu a oportunidade de subir na tabela? | Perdeu, mas vai ter outras. | Vamos subir na próxima. | Perdeu, e por culpa própria. | A classificação vê-se no fim.
+O ritmo do jogo foi baixo? | Foi um jogo muito tático. | O {adv} quis um ritmo baixo. | Foi baixo porque não impusemos o nosso. | Teve fases. Não vou entrar em pormenores.
+Mesmo sem ganhar, os jogadores deram tudo? | Deram o que tinham. | Deram tudo e mais alguma coisa. | Alguns sim, outros não. | Esforço houve. Faltou o golo.
+Ficou com vontade de mais tempo de jogo? | Mais cinco minutos davam jeito. | Com mais tempo ganhávamos. | Não. Tivemos tempo suficiente. | O jogo tem 50 minutos. É o que é.
+Que comentário à exibição do {adv}? | Muito competentes. | Fizeram o jogo da vida deles. | Defenderam com tudo. Mérito deles. | Estiveram bem. Não vou dizer mais.
+É um ponto que pode valer muito no fim? | Pode, sim. | Pode valer o título. | Só se ganharmos os outros. | Pode valer. Só sabemos no fim.
+Que vai pedir na semana de treinos? | Mais eficácia no remate. | Mais golos. | Muito mais. | O trabalho de sempre.
+Considera o empate merecido para ambos? | Sim, foi equilibrado. | Não. Merecíamos mais nós. | Para eles sim. Para nós, foi pouco. | É o resultado. Respeitamos.
+Que nota merecem os defesas? | Positiva. | Muito boa. | Não chega a positiva. | Prefiro não dar notas.
+O {clube} quebrou a série de vitórias. Preocupa? | Um empate não é uma derrota. | Nada. Vamos começar outra série. | Preocupa a forma como aconteceu. | Não. As séries acabam.
+O que faria diferente? | Arriscaria mais cedo. | Nada. Fizemos tudo bem. | Mudaria a atitude da equipa. | Vamos rever o jogo antes de responder.
+O empate deixa marcas no balneário? | Não. O grupo está unido. | Nenhumas. | Algumas, e ainda bem. | Não. É um resultado normal.
+A equipa está cansada? | Um pouco, depois de muitos jogos. | Não. Está fresca. | Cansada de não ganhar. | É normal nesta fase. Vamos gerir.
+O {adv} complicou com o guarda-redes avançado. Como respondeu? | Com calma, mas faltou finalizar. | Bem. Quase marcámos à baliza vazia. | Mal. Ficámos sem reação. | Respondemos como treinámos.
+Faltou o {jog}? | Faz falta, claro. | Com ele teríamos ganho. | Faltou ele e faltaram outros. | Isso fica entre nós.
+O jogo pode ser visto como um aviso? | É um alerta para corrigirmos. | Não. Foi um acaso. | É um aviso sério. | Prefiro não fazer leituras.
+Os jogadores responderam às indicações ao intervalo? | Responderam, sim. | Na perfeição, faltou só o golo. | Não. E isso aborrece-me. | Os jogadores esforçaram-se. É o que posso dizer.
+Que peso tem este ponto no fim da época? | Pode ser decisivo. | Pode dar-nos o título. | Pouco, se continuarmos a empatar. | Só no fim saberemos.
+O {clube} tem de ser mais matador? | Tem. Temos de concretizar melhor. | Vai ser, a partir do próximo jogo. | Tem, e quem não marcar vai sair. | Temos de concretizar mais. Vamos trabalhar nisso.

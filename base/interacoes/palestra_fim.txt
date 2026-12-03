@@ -23,13 +23,13 @@ v | 3 | Ganhámos a jogar mal. Contra uma equipa melhor, perdíamos.
 v | 3 | Ninguém sai daqui a pensar que é estrela. Há muito por fazer.
 v | 3 | Não chega. Quero mais intensidade no próximo jogo.
 v | 3 | Foi pouco para o que valem. Exijo mais.
-v | 4 | Hoje o jantar é por minha conta. Bom, talvez.
-v | 4 | Ganhámos! Agora já posso dormir descansado.
-v | 4 | Música alta no autocarro, autorizada.
-v | 4 | O roupeiro vai ter muito trabalho com estas camisolas suadas de vitória.
-v | 4 | Bom trabalho. Quem marcou paga os cafés.
-v | 4 | Vou deixar-vos em paz. Hoje mereceram.
-v | 4 | Que grande jogo. Até o árbitro sorriu.
+v | 4 | Boa vitória. Hoje descansem, amanhã falamos.
+v | 4 | Ganhámos. Não há muito mais a dizer.
+v | 4 | Fizeram o que pedi. Agora recuperem bem.
+v | 4 | Bom trabalho. Os pormenores ficam para o treino.
+v | 4 | Vitória merecida. Aproveitem a noite com a família.
+v | 4 | Hoje não há reparos. Mereceram.
+v | 4 | Três pontos. Agora é pensar no próximo.
 d | 1 | Perdemos. Cabeça erguida. Amanhã analisamos com calma.
 d | 1 | Não foi o nosso dia. Acontece. Vamos aprender com isto.
 d | 1 | Deram tudo. Às vezes não chega. Fica a lição.
@@ -54,12 +54,12 @@ d | 3 | Não quero ouvir desculpas. Quero ver reação.
 d | 3 | Perdemos porque não lutámos. Ponto.
 d | 3 | Envergonharam os adeptos. Pensem nisso.
 d | 3 | Alguns de vocês jogaram para a fotografia. Acabou.
-d | 4 | Bom, pelo menos o autocarro é confortável.
-d | 4 | Hoje o jantar vai saber a pouco. Amanhã há mais.
-d | 4 | Vou fingir que não vi este jogo. Vocês também.
-d | 4 | O árbitro também teve um dia mau. Não somos os únicos.
-d | 4 | Tomem banho, comam bem e esqueçam. Amanhã é outro dia.
-d | 4 | Perdemos, mas os cabelos estavam impecáveis.
+d | 4 | Não vou falar agora. Amanhã vemos o jogo com calma.
+d | 4 | Hoje não correu. Amanhã há treino.
+d | 4 | Cabeça levantada. Falamos depois.
+d | 4 | Não é altura para análises. Descansem.
+d | 4 | Tomem banho, comam bem e descansem. Amanhã é outro dia.
+d | 4 | Não digo mais nada hoje. Amanhã trabalhamos.
 d | 4 | Não digo nada. O silêncio fala por mim.
 e | 1 | Um ponto. Não é o que queríamos, mas conta.
 e | 1 | Empate justo. Vamos ver o que podemos melhorar.
@@ -79,9 +79,9 @@ e | 3 | Não aceito empates contra equipas destas.
 e | 3 | Falhámos demasiado. Amanhã treino de finalização.
 e | 3 | Tiveram o jogo nas mãos e deixaram fugir.
 e | 3 | Empate com sabor a derrota. E a culpa é nossa.
-e | 4 | Nem vitória nem derrota. Um empate como o café sem açúcar.
-e | 4 | Ponto ganho, jantar garantido.
-e | 4 | Ninguém ganhou, ninguém perdeu, toda a gente cansada.
-e | 4 | Ao menos ninguém se lesionou.
-e | 4 | Pelo menos não perdemos. Isso já é alguma coisa.
-e | 4 | Vamos guardar os golos para o próximo jogo.
+e | 4 | Um ponto. Amanhã vemos o que faltou.
+e | 4 | Não perdemos. Agora recuperem.
+e | 4 | Foi um jogo duro. Descansem bem.
+e | 4 | Ninguém se lesionou. Isso também conta.
+e | 4 | Pelo menos não perdemos. Seguimos em frente.
+e | 4 | Os golos que faltaram hoje vão aparecer.
