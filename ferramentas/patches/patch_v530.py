@@ -1,6 +1,7 @@
 """V5.30 · Propostas de patrocínio param os dias a correr (indicação do utilizador: «não parou para poder escolher»).
-- Quando chega uma proposta nova de patrocínio, o «Avançar dia» que está a correr sozinho pára e abre a mensagem
+- Quando chega uma proposta nova de patrocínio, o «Avançar dia» que está a correr sozinho pára
   (`SP7SEEN` = propostas abertas no clique em «Avançar dia»; `ixShouldStop` pára se houver outra).
+  V5.36 (pedido do utilizador): já não salta para a proposta; abre a mensagem mais antiga por ler, como sempre.
 - Na caixa de correio a proposta aberta aparece como «Responder» e entra no filtro «À espera de resposta» (`ibPending`).
 - Continua a não bloquear o «Avançar dia»: se não responderes, acaba ao fim de 7 dias."""
 import pathlib, sys
@@ -25,15 +26,7 @@ ixShouldStop=(prev=>function(before){
   if(prev(before))return true;
   try{return sp7OpenIds().some(id=>!SP7SEEN.has(id));}catch{return false;}
 })(ixShouldStop);
-// quando os dias param por causa de uma proposta, abre essa mensagem
-ixShowUnread=(prev=>function(){
-  prev();
-  try{
-    if(!state||state.match||state.matchSummary||tab!==tabs[0]||playerPageId!=null)return;
-    const o=(state.sp7?.off??[]).filter(o=>o.st==='open'&&o.team===state.team&&!SP7SEEN.has(o.id)).at(-1);
-    if(o?.nid!=null){ibSel='n'+o.nid;ibUserPick=true;SP7SEEN.add(o.id);render();}
-  }catch(e){console.error(e);}
-})(ixShowUnread);
+// (V5.36: os dias param, mas o jogo NÃO salta para a proposta — o utilizador lê de baixo para cima e chega lá)
 ibPending=(prev=>function(n){
   if(prev(n))return true;
   try{if(n?.kind!=='sp7'||n.outcome)return false;const o=sp7Find(n.sp7);return Boolean(o&&o.st==='open'&&o.team===state.team);}catch{return false;}

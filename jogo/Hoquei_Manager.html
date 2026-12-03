@@ -7355,7 +7355,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 5.35</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 5.36</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -20937,15 +20937,7 @@ ixShouldStop=(prev=>function(before){
   if(prev(before))return true;
   try{return sp7OpenIds().some(id=>!SP7SEEN.has(id));}catch{return false;}
 })(ixShouldStop);
-// quando os dias param por causa de uma proposta, abre essa mensagem
-ixShowUnread=(prev=>function(){
-  prev();
-  try{
-    if(!state||state.match||state.matchSummary||tab!==tabs[0]||playerPageId!=null)return;
-    const o=(state.sp7?.off??[]).filter(o=>o.st==='open'&&o.team===state.team&&!SP7SEEN.has(o.id)).at(-1);
-    if(o?.nid!=null){ibSel='n'+o.nid;ibUserPick=true;SP7SEEN.add(o.id);render();}
-  }catch(e){console.error(e);}
-})(ixShowUnread);
+// (V5.36: os dias param, mas o jogo NÃO salta para a proposta — o utilizador lê de baixo para cima e chega lá)
 ibPending=(prev=>function(n){
   if(prev(n))return true;
   try{if(n?.kind!=='sp7'||n.outcome)return false;const o=sp7Find(n.sp7);return Boolean(o&&o.st==='open'&&o.team===state.team);}catch{return false;}
