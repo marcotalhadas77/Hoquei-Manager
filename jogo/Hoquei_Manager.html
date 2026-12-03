@@ -7378,7 +7378,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 5.37</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 5.38</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -21441,6 +21441,25 @@ portalTasks=(prev=>function(){
     if(x?.kind==='press_ap'){r.text='Conferência de imprensa de apresentação';r.due='Os jornalistas esperam por ti';r.urgent=true;}}}catch(e){console.error(e);}
   return rows;
 })(portalTasks);
+
+
+// ===== V5.38 · Mensagens sem repetições =====
+newsButtons=(prev=>function(n){
+  try{if(n?.kind==='sp7'){const o=sp7Find(n.sp7);if((o&&o.st==='ok'&&o.team===state.team)||/^Assinaste com /.test(n.outcome??''))return '';}}catch{}
+  return prev(n);
+})(newsButtons);
+renderView=(prev=>function(){
+  prev();
+  try{
+    const el=document.querySelector('.ib-read[data-ib-open]');if(!el)return;
+    const sub=(el.querySelector('header h3')?.textContent??'').trim(),p=el.querySelector('.ib-body > p');
+    if(!sub||!p)return;
+    const t=p.textContent;if(!t.startsWith(sub))return;
+    let rest=t.slice(sub.length).replace(/^[.:!?]?\s*/,'');
+    if(!rest){p.remove();return;}
+    p.textContent=rest.charAt(0).toUpperCase()+rest.slice(1);
+  }catch(e){console.error(e);}
+})(renderView);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
