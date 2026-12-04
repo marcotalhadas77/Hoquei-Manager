@@ -2970,7 +2970,7 @@ const lowerDivisionReduction=c=>c?.country===0?[0,0,8,14][division(c.group)]:0;
 const seasonDate=(year,month,day)=>month===9?Date.UTC(year,9,28+day):month===8&&day===1?Date.UTC(year,8,1):Date.UTC(year,month-1,day);
 const calendarFormat=new Intl.DateTimeFormat('pt-PT',{day:'2-digit',month:'2-digit',year:'numeric',timeZone:'UTC'});
 function baseRoundDay(round,year){
-  const start=seasonDate(year,9,1),end=seasonDate(year+1,6,1);
+  const start=seasonDate(year,9,1),end=Math.max(seasonDate(year+1,6,1),ld52End(year)+3*86400000);
   return Math.round((end-start)/86400000*(round-1)/(seasonLength-1));
 }
 function roundDay(round,year=state.year,offset=0){
@@ -2982,8 +2982,8 @@ function roundDay(round,year=state.year,offset=0){
 const roundDate=(round,year=state.year,offset=0)=>calendarFormat.format(roundDay(round,year,offset));
 const baseFixtureDay=(game,year=state.year)=>game.openingDay!==undefined?seasonDate(year,9,game.openingDay):game.label===portugueseCup.label&&game.neutral?
   roundDay(seasonLength,year,game.stage==='Final'?0:-1):game.slot!==undefined?roundDay(game.slot+1,year,3):
-  roundDay(cups.includes(game.label)?europeanRounds[game.round]+1:game.round,year);
-const fixtureDay=(game,year=state.year)=>baseFixtureDay(game,year)+dayShift(game)*86400000;
+  (ld52Game(game,year)??roundDay(cups.includes(game.label)?europeanRounds[game.round]+1:game.round,year));
+const fixtureDay=(game,year=state.year)=>ld52Cup(game,year,baseFixtureDay(game,year)+dayShift(game)*86400000);
 const matchDate=(game,year=state.year)=>calendarFormat.format(fixtureDay(game,year));
 
 const teamGroup=()=>membership(state.groups,state.team);
@@ -2996,7 +2996,7 @@ function candidates(){
 }
 function groupTeams(group){
   if(!promotionGroups.includes(group))return state.groups[group];
-  if(state.round<regularLength)return [];
+  if(!ld52RegDone(group))return [];
   const c=candidates();
   return group===promotion2?c.runners2:c.runners3;
 }
@@ -3016,7 +3016,7 @@ function leagueSchedule(group){
   return teams.length>1?fixtures(calendarDraw(state,'liga-'+group,teams),group!==2,state.year>=(state.alternatingFrom??Infinity)):[];
 }
 function roundFixtures(group){
-  return leagueSchedule(group)[state.round-(promotionGroups.includes(group)?regularLength:0)]??[];
+  return leagueSchedule(group)[ld52Played(group)]??[];
 }
 function geographicOrder(id){
   const c=clubs[id];
@@ -4076,7 +4076,7 @@ function gameAccounts(team){
 }
 function payClubs(){
   payMonthlyWages();
-  const games=state.games.filter(g=>g.round===state.round+1);
+  const games=ld52PayGames();
   const active=new Set(games.flatMap(g=>[g.home,g.away]));
   const wage=new Map();
   const activeLoans=new Map((state.loans??[]).filter(l=>l.minutes===null).map(l=>[l.player,l]));
@@ -4159,7 +4159,7 @@ function coachSeasonSummary(){
   for(let group=0;group<leagues.length;group++){
     if(second.includes(group)||third.includes(group)||promotionGroups.includes(group))continue;
     const scheduleLength=leagueSchedule(group).length;
-    if(!scheduleLength||state.round<scheduleLength)continue;
+    if(!scheduleLength||ld52Played(group)<scheduleLength)continue;
     const [leader]=table(group);
     if(leader?.id===coachAt(year,scheduleLength-1))titles.push(leagues[group]);
   }
@@ -4848,15 +4848,16 @@ const injuryDraw=Object.entries(injuryTypes).flatMap(([kind,t])=>Array(t.weight)
 function healthDay(){
   if(!state)return roundDay(1,2026);
   if(state.match)return fixtureDay(state.match);
-  if(state.openingDay)return seasonDate(state.year,9,state.openingDay);
+  if(state.openingDay){const own=managedFixtures();return own.length?Math.min(...own.map(g=>fixtureDay(g))):seasonDate(state.year,9,state.openingDay);}
   if(nationalPause(state)){
     const round=state.nationalBreaks[state.year]?.round??0;
-    return seasonDate(state.year,9,1)+(baseRoundDay(nationalBreakRound,state.year)+6+round*daysPerRound)*calendarDay;
+    const nd=seasonDate(state.year,9,1)+(baseRoundDay(nationalBreakRound,state.year)+6+round*daysPerRound)*calendarDay;
+    const lg=ld52OwnLeague();return lg.length?Math.min(nd,...lg.map(g=>fixtureDay(g))):nd;
   }
-  const hk=[state.year,state.round,state.team,state.openingDay,state.playedMatches?.length].join('|');
+  const hk=[state.year,state.round,state.team,state.openingDay,state.playedMatches?.length,ld52Key()].join('|');
   const hc=healthDay.cache??={};if(hc.key!==hk){const own=managedFixtures();healthDay.cache={key:hk,day:own.length?Math.min(...own.map(g=>fixtureDay(g))):null};}
   if(healthDay.cache.day!==null)return healthDay.cache.day;
-  return roundDay(Math.min(state.round+1,seasonLength));
+  return ld52Idle();
 }
 function injuredOn(p,day){
   return Boolean(p.injury&&p.injury.from<=day&&day<p.injury.until);
@@ -5163,18 +5164,15 @@ function play(home,away,label,round,knockout,fixture={}){
 }
 const matchLength=50;
 function managedFixtures(){
-  if(state.openingDay)return openingFixtures().filter(g=>[g.home,g.away].includes(state.team));
-  const fixtures=[];
-  for(const group of [teamGroup(),promotion2,promotion3]){
-    const domestic=roundFixtures(group).find(pair=>pair.includes(state.team));
-    if(domestic)fixtures.push({home:domestic[0],away:domestic[1],label:leagues[group],round:state.round+1,knockout:false});
+  const lg=ld52OwnLeague(),ld=lg.length?Math.min(...lg.map(g=>fixtureDay(g))):Infinity;
+  if(state.openingDay){
+    const od=seasonDate(state.year,9,state.openingDay);
+    return ld<od?lg.filter(g=>fixtureDay(g)===ld):openingFixtures().filter(g=>[g.home,g.away].includes(state.team));
   }
-  const round=europeanRounds.indexOf(state.round);
-  if(round>=0)state.cups.forEach((cup,i)=>{
-    const fixture=cup.pairs.find(pair=>pair.includes(state.team));
-    if(fixture)fixtures.push({home:fixture[0],away:fixture[1],label:cups[i],round,knockout:true});
-  });
-  return fixtures.concat(clubCupGamesAt(state.round).filter(g=>[g.home,g.away].includes(state.team)));
+  const sl=ld52OwnSlot();
+  const sd=state.round>=seasonLength||nationalPause(state)?Infinity:sl.length?Math.min(...sl.map(g=>fixtureDay(g))):roundDay(state.round+1);
+  const E=Math.min(ld,sd);
+  return [...lg.filter(g=>fixtureDay(g)===E),...(sd===E?sl:[])];
 }
 function prepareMatchEnergy(fixture){
   for(const team of [fixture.home,fixture.away]){
@@ -6010,14 +6008,14 @@ const trainingPlans={
 };
 function trainingPanel(){}
 function manageRound(){
-  if(nationalPause(state))return playNationalDate();
-  if(state.round===seasonLength)return advanceSeason();
+  if(nationalPause(state)&&!ld52LeagueFirst())return playNationalDate();
+  if(state.round===seasonLength&&ld52AllDone())return advanceSeason();
   state.previousClubRank=clubRanking().map(row=>row.id);
   state.latest=[];
   state.preparedTraining={year:state.year,round:state.round,team:state.team,focus:state.training??'recovery'};
   const day=healthDay();
   const days=openingDaysFor(state.year),openingIndex=days.indexOf(state.openingDay);
-  const previous=openingIndex>0?seasonDate(state.year,9,days[openingIndex-1]):roundDay(Math.max(1,state.round));
+  const previous=openingIndex>0?seasonDate(state.year,9,days[openingIndex-1]):(ld52S().prev??roundDay(Math.max(1,state.round)));
   const rest=openingIndex>0?Math.min(55,(day-previous)/calendarDay*12):state.round===0?42:Math.max(14,Math.min(55,Math.round((day-previous)/calendarDay*5)));
   for(const p of state.players)p.fitness=Math.min(medicalEnergyCap(p,day),p.fitness+rest);
   const fixture=managedFixtures()[0];
@@ -6096,15 +6094,10 @@ function advanceSeason(destination=null){
   commit((movement>0?'Subida confirmada · '+leagues[nextGroup]:movement<0?'Descida confirmada · '+leagues[nextGroup]:'Nova época · '+leagues[nextGroup]) +'.'+contractUpdate+' Quatro jovens entraram no plantel.'+(retired.length?' Retiradas: '+retired.join(', ')+'.':''));
 }
 function finishRound(){
-  if(state.openingDay)return finishOpeningDay();
-  for(let i=0;i<leagues.length;i++){
-    for(const [home,away] of roundFixtures(i)){
-      const game=play(home,away,leagues[i],state.round+1,false);
-      state.games.push(game);
-      if(home===state.team||away===state.team)state.latest.push(game);
-    }
-  }
-  const euroRound=europeanRounds.indexOf(state.round);
+  if(state.openingDay&&!ld52LeagueOnly())return finishOpeningDay();
+  ld52CatchUp(state.today);
+  const ld52Slot=ld52SlotDue();
+  const euroRound=ld52Slot?europeanRounds.indexOf(state.round):-1;
   if(euroRound!==-1){
     state.cups.forEach((c,i)=>{
       const winners=c.byes.concat(c.pairs.map(([home,away])=>{
@@ -6118,21 +6111,23 @@ function finishRound(){
       if(winners.length===1){c.champion=winners[0];c.pairs=[];}else{c.pairs=pair(winners);}
     });
   }
+  if(ld52Slot){
   finishClubCupRound();
   finishPortugueseCupRound();
   finishSpanishCupRound();
-  finishFrenchCupRound();
+  finishFrenchCupRound();}
   payClubs();
   state.preparedTraining=null;
-  state.round++;
-  updateBoard();
+  if(ld52Slot){state.round++;
+  updateBoard();}
+  ld52S().prev=state.today;
   syncInternational(state);state.match=null;state.playedMatches=[];tab=tabs[0];
   
   const before=state.coach.offerWindow;
   syncCoachOffers();
   const hasOffers=before!==state.coach.offerWindow&&state.coach.offers.length;
-  if(state.round===seasonLength)archiveSeasonBackup();
-  commit(hasOffers?'Recebeste convites de outros clubes. Abre o separador Treinador.':nationalPause(state)?'Começa a pausa para as seleções.':'');
+  if(ld52Slot&&state.round===seasonLength)archiveSeasonBackup();
+  commit(hasOffers?'Recebeste convites de outros clubes. Abre o separador Treinador.':ld52Slot&&nationalPause(state)?'Começa a pausa para as seleções.':'');
 }
 const freeAgent=-1;
 let negotiation=null;
@@ -7393,7 +7388,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 5.51</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 5.52</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -8335,6 +8330,7 @@ function dayAction(){
   dayNews(state.today);
   moodDay(state.today);
   payMonthlyWages();
+  ld52CatchUp(state.today-calendarDay);
   for(let guard=0;guard<6&&!seasonOver()&&!nationalPause(state)&&state.today>=healthDay()&&!managedFixtures().length;guard++)manageRound();
   state.dailyNews=state.dailyNews.slice(-160);
   commit();
@@ -8591,7 +8587,7 @@ let setupClub=null,setupLevels=null;
 // ===== V3.49 · Calendário com horários e jornadas =====
 
 function isLeagueGame(g){return leagues.includes(g.label)&&g.slot===undefined&&g.openingDay===undefined&&!cups.includes(g.label);}
-function dayShift(g){return isLeagueGame(g)?textSeed('dia',g.label,g.round,g.home,g.away)%2:0;}
+function dayShift(g){return 0;}
 const kickoffTimes={0:['16:00','17:00','18:00','19:00','21:00'],1:['12:00','17:00','19:00','20:30'],3:['18:00','20:00','20:30'],4:['18:00','20:30','20:45']};
 function kickoff(g){
   const list=cups.includes(g.label)?['18:00','19:30','20:00','20:30']:!isLeagueGame(g)?['15:00','17:00','18:30','21:00']:
@@ -19258,7 +19254,7 @@ function jrRoundGames(label){
   try{
     if(state.openingDay){for(const g of openingFixtures())if(g.label===label)out.push({...g});return out;}
     const li=jrLeagueIdx(label);
-    if(li>=0)for(const [h,a] of roundFixtures(li))out.push({home:h,away:a,label,round:state.round+1,knockout:false});
+    if(li>=0)for(const [h,a] of roundFixtures(li))out.push({home:h,away:a,label,round:ld52Round(li),knockout:false});
     const ci=cups.indexOf(label),er=europeanRounds.indexOf(state.round);
     if(ci>=0&&er>=0)for(const [h,a] of state.cups[ci]?.pairs??[])out.push({home:h,away:a,label,round:er,knockout:true});
     for(const g of clubCupGamesAt(state.round))if(g.label===label)out.push({...g});
@@ -19295,7 +19291,7 @@ function jrPreviewDay(day){
     const s=jrS();
     for(const f of managedFixtures()){
       const left=Math.round((fixtureDay(f)-day)/DAY);if(left<0||left>2)continue;
-      const key=state.year+'|'+(state.openingDay!=null?'o'+state.openingDay:'r'+state.round)+'|'+f.label;
+      const key=state.year+'|'+(state.openingDay!=null?'o'+state.openingDay:'r'+(isLeagueGame(f)?'L'+f.round:state.round))+'|'+f.label;
       if(s.pv.includes(key))continue;
       s.pv.push(key);if(s.pv.length>60)s.pv.splice(0,s.pv.length-60);
       jrPreview(f);
@@ -22640,6 +22636,182 @@ rotateAI=(prev=>function(ids,five,live=null){
   }catch(e){console.error(e);}
   return r;
 })(rotateAI);
+
+// ===== V5.52 · Cada liga joga nas suas datas =====
+const LD52={"epoca":2026,"ligas":{"Campeonato Placard":{"jornadas":{"1":"2026-11-08","2":"2026-11-14","3":"2026-11-21","4":"2026-11-28","5":"2026-12-02","6":"2026-12-05","7":"2026-12-16","8":"2027-01-10","9":"2027-01-27","10":"2027-01-30","11":"2027-02-06","12":"2027-02-09","13":"2027-02-20","14":"2027-02-28","15":"2027-03-03","16":"2027-03-06","17":"2027-03-20","18":"2027-04-03","19":"2027-04-10","20":"2027-04-17","21":"2027-04-24","22":"2027-04-28","23":"2027-05-08","24":"2027-05-12","25":"2027-05-15","26":"2027-05-22"},"total":26},"2.ª Divisão · Norte":{"jornadas":{"1":"2026-10-24","2":"2026-10-31","3":"2026-11-07","4":"2026-11-14","5":"2026-11-21","6":"2026-11-28","7":"2026-12-05","8":"2026-12-08","9":"2026-12-12","10":"2027-01-09","11":"2027-01-23","12":"2027-01-30","13":"2027-02-06","14":"2027-02-09","15":"2027-02-20","16":"2027-02-27","17":"2027-03-06","18":"2027-03-20","19":"2027-03-26","20":"2027-04-03","21":"2027-04-10","22":"2027-04-17","23":"2027-04-24","24":"2027-05-08","25":"2027-05-15","26":"2027-05-22"},"total":26},"2.ª Divisão · Sul":{"jornadas":{"1":"2026-10-24","2":"2026-10-31","3":"2026-11-07","4":"2026-11-14","5":"2026-11-21","6":"2026-11-28","7":"2026-12-05","8":"2026-12-08","9":"2026-12-12","10":"2027-01-09","11":"2027-01-23","12":"2027-01-30","13":"2027-02-06","14":"2027-02-09","15":"2027-02-20","16":"2027-02-27","17":"2027-03-06","18":"2027-03-20","19":"2027-03-26","20":"2027-04-03","21":"2027-04-10","22":"2027-04-17","23":"2027-04-24","24":"2027-05-08","25":"2027-05-15","26":"2027-05-22"},"total":26},"3.ª Divisão · Norte A":{"jornadas":{"1":"2026-10-25","2":"2026-11-01","3":"2026-11-08","4":"2026-11-15","5":"2026-11-22","6":"2026-12-06","7":"2026-12-08","8":"2026-12-13","9":"2027-01-10","10":"2027-01-24","11":"2027-01-31","12":"2027-02-07","13":"2027-02-09","14":"2027-02-21","15":"2027-02-28","16":"2027-03-07","17":"2027-03-21","18":"2027-03-26","19":"2027-04-04","20":"2027-04-11","21":"2027-04-18","22":"2027-04-25","23":"2027-05-09","24":"2027-05-16","25":"2027-05-23","26":"2027-05-30"},"total":26},"3.ª Divisão · Norte B":{"jornadas":{"1":"2026-10-25","2":"2026-11-01","3":"2026-11-08","4":"2026-11-15","5":"2026-11-22","6":"2026-12-06","7":"2026-12-08","8":"2026-12-13","9":"2027-01-10","10":"2027-01-24","11":"2027-01-31","12":"2027-02-07","13":"2027-02-09","14":"2027-02-21","15":"2027-02-28","16":"2027-03-07","17":"2027-03-21","18":"2027-03-26","19":"2027-04-04","20":"2027-04-11","21":"2027-04-18","22":"2027-04-25","23":"2027-05-09","24":"2027-05-16","25":"2027-05-23","26":"2027-05-30"},"total":26},"3.ª Divisão · Sul A":{"jornadas":{"1":"2026-10-25","2":"2026-11-01","3":"2026-11-08","4":"2026-11-15","5":"2026-11-22","6":"2026-12-06","7":"2026-12-08","8":"2026-12-13","9":"2027-01-10","10":"2027-01-24","11":"2027-01-31","12":"2027-02-07","13":"2027-02-09","14":"2027-02-21","15":"2027-02-28","16":"2027-03-07","17":"2027-03-21","18":"2027-03-26","19":"2027-04-04","20":"2027-04-11","21":"2027-04-18","22":"2027-04-25","23":"2027-05-09","24":"2027-05-16","25":"2027-05-23","26":"2027-05-30"},"total":26},"3.ª Divisão · Sul B":{"jornadas":{"1":"2026-10-25","2":"2026-11-01","3":"2026-11-08","4":"2026-11-15","5":"2026-11-22","6":"2026-12-06","7":"2026-12-08","8":"2026-12-13","9":"2027-01-10","10":"2027-01-24","11":"2027-01-31","12":"2027-02-07","13":"2027-02-09","14":"2027-02-21","15":"2027-02-28","16":"2027-03-07","17":"2027-03-21","18":"2027-03-26","19":"2027-04-04","20":"2027-04-11","21":"2027-04-18","22":"2027-04-25","23":"2027-05-09","24":"2027-05-16","25":"2027-05-23","26":"2027-05-30"},"total":26},"OK Liga":{"jornadas":{"1":"2026-10-31","2":"2026-11-07","3":"2026-11-14","4":"2026-11-21","5":"2026-11-28","6":"2026-12-02","7":"2026-12-05","8":"2026-12-12","9":"2026-12-19","10":"2026-12-22","11":"2027-01-03","12":"2027-01-09","13":"2027-01-16","14":"2027-01-23","15":"2027-01-30","20":"2027-02-27","21":"2027-03-10","22":"2027-04-03","23":"2027-04-10","24":"2027-04-14","25":"2027-04-17","26":"2027-04-25"},"total":30},"Nationale 1 Élite":{"jornadas":{"1":"2026-10-24","2":"2026-10-31","3":"2026-11-07","4":"2026-11-11","5":"2026-11-14","6":"2026-12-05","7":"2026-12-12","8":"2026-12-19","9":"2027-01-23","10":"2027-02-06","11":"2027-02-27","12":"2027-03-06","13":"2027-03-20","14":"2027-04-03","15":"2027-04-10","16":"2027-04-17","17":"2027-05-01","18":"2027-05-08","19":"2027-05-22","20":"2027-05-29","21":"2027-06-05","22":"2027-06-12"},"total":22},"Serie A1":{"jornadas":{"1":"2026-10-31","2":"2026-11-07","3":"2026-11-11","4":"2026-11-14","5":"2026-11-18","6":"2026-11-21","7":"2026-11-28","8":"2026-12-02","9":"2026-12-05","10":"2026-12-12","11":"2026-12-16","12":"2026-12-19","13":"2026-12-23","14":"2027-01-05","15":"2027-01-09","16":"2027-01-13","17":"2027-01-16","18":"2027-01-20","19":"2027-01-24","20":"2027-01-27","21":"2027-01-30","22":"2027-02-06","23":"2027-02-13","24":"2027-02-20","25":"2027-02-27","26":"2027-03-13","27":"2027-03-20","28":"2027-04-03","29":"2027-04-10","30":"2027-04-17"},"total":30},"1. Bundesliga":{"jornadas":{"1":"2026-10-03","2":"2026-10-10","3":"2026-10-17","4":"2026-10-24","5":"2026-10-31","6":"2026-11-21","7":"2026-12-12","8":"2027-01-09","9":"2027-01-16","10":"2027-01-23","11":"2027-01-30","12":"2027-02-13","13":"2027-02-27","14":"2027-04-03","15":"2027-04-17"},"total":15},"Premier League":{"jornadas":{"1":"2026-09-19","2":"2026-09-26","3":"2026-10-03","4":"2026-10-17","5":"2026-10-24","6":"2026-10-31","7":"2026-11-07","8":"2026-11-14","9":"2026-11-21","10":"2026-11-28"},"total":10}}};
+const LD52C=new Map(),LD52E=new Map(),DAY52=86400000;
+function ld52Shift(year){return Math.round((year-LD52.epoca)*365.2425/7)*7*DAY52;}
+function ld52Xmas(t){const d=new Date(t),m=d.getUTCMonth(),dd=d.getUTCDate();return (m===11&&dd>=20)||(m===0&&dd<=2);}
+function ld52Next(t){t+=7*DAY52;while(ld52Xmas(t))t+=7*DAY52;return t;}
+function ld52R(g){
+  if(promotionGroups.includes(g)){const n=(g===promotion2?second:third).length;return n<2?0:(n%2?n:n-1)*2;}
+  const n=state?.groups?.[g]?.length??0;if(n<2)return 0;
+  const r=n%2?n:n-1;return g===2?r:2*r;
+}
+function ld52Base(g,R){
+  const t=LD52.ligas[leagues[g]];
+  if(!t){const a=[Date.UTC(LD52.epoca,10,7)];while(a.length<R)a.push(ld52Next(a.at(-1)));return a.slice(0,R);}
+  const N=Math.max(t.total,...Object.keys(t.jornadas).map(Number));
+  const a=Array.from({length:N},(_,i)=>t.jornadas[i+1]?Date.parse(t.jornadas[i+1]+'T00:00:00Z'):null);
+  let last=-1;
+  for(let i=0;i<N;i++)if(a[i]!=null){
+    if(last>=0&&i-last>1)for(let j=last+1;j<i;j++)a[j]=a[last]+Math.round((a[i]-a[last])*(j-last)/(i-last)/DAY52)*DAY52;
+    last=i;
+  }
+  const first=a.findIndex(x=>x!=null);
+  for(let j=first-1;j>=0;j--)a[j]=a[j+1]-7*DAY52;
+  for(let j=last+1;j<N;j++)a[j]=ld52Next(a[j-1]);
+  if(N>=R)return R<=1?a.slice(0,R):Array.from({length:R},(_,k)=>a[Math.round(k*(N-1)/(R-1))]);
+  const b=a.slice();while(b.length<R)b.push(ld52Next(b.at(-1)));return b;
+}
+function ld52Dates(g,year=state.year){
+  const R=ld52R(g),key=g+'|'+year+'|'+R;
+  let v=LD52C.get(key);if(v)return v;
+  let base;
+  if(promotionGroups.includes(g)){
+    const src=g===promotion2?second:third;
+    const end=Math.max(0,...src.map(s=>ld52Dates(s,LD52.epoca).at(-1)??0));
+    base=[];let t=end+4*DAY52;for(let i=0;i<R;i++){base.push(t);t+=(i%2?4:3)*DAY52;}
+  }else base=ld52Base(g,R);
+  const sh=ld52Shift(year);v=base.map(t=>t+sh);LD52C.set(key,v);return v;
+}
+function ld52Day(g,k,year=state.year){
+  const d=ld52Dates(g,year);
+  if(k<d.length)return d[k];
+  return (d.at(-1)??Date.UTC(year,10,7))+7*DAY52*(k-d.length+1);
+}
+function ld52End(year){
+  if(!state?.groups)return 0;
+  const key=year+'|'+state.groups.map(x=>x?.length??0).join(',');
+  if(LD52E.has(key))return LD52E.get(key);
+  let e=0;for(let g=0;g<leagues.length;g++){const d=ld52Dates(g,year);if(d.length)e=Math.max(e,d.at(-1));}
+  LD52E.set(key,e);return e;
+}
+function ld52Game(game,year=state.year){
+  if(!game||game.slot!==undefined||game.openingDay!==undefined||cups.includes(game.label))return null;
+  const g=leagues.indexOf(game.label);if(g<0||!Number.isInteger(game.round))return null;
+  return ld52Day(g,Math.max(0,game.round-1-(promotionGroups.includes(g)?regularLength:0)),year);
+}
+function ld52S(){
+  let L=state.ld52;
+  if(!L||L.y!==state.year){
+    const lr={};
+    if(state.round>0)for(let g=0;g<leagues.length;g++)lr[g]=promotionGroups.includes(g)?Math.max(0,state.round-regularLength):Math.min(state.round,ld52R(g));
+    L=state.ld52={y:state.year,lr,pay:(state.games??[]).length,prev:null};
+  }
+  L.lr??={};return L;
+}
+function ld52Played(g){return ld52S().lr[g]??0;}
+function ld52Round(g){return ld52Played(g)+1+(promotionGroups.includes(g)?regularLength:0);}
+function ld52Key(){const L=ld52S();return L.y+':'+Object.values(L.lr).join(',');}
+function ld52RegDone(g){return (g===promotion2?second:third).every(s=>ld52Played(s)>=ld52R(s));}
+function ld52Done(g){
+  if(promotionGroups.includes(g))return ld52RegDone(g)&&ld52Played(g)>=leagueSchedule(g).length;
+  return ld52Played(g)>=ld52R(g);
+}
+function ld52AllDone(){for(let g=0;g<leagues.length;g++)if(!ld52Done(g))return false;return true;}
+function ld52DueOn(g,day){
+  if(promotionGroups.includes(g)&&!ld52RegDone(g))return false;
+  if(ld52Done(g))return false;
+  return ld52Day(g,ld52Played(g))===day;
+}
+function ld52Me(){return (typeof unemp==='function'&&unemp())?null:state.team;}
+function ld52CatchUp(day){
+  const L=ld52S(),me=ld52Me();let n=0;
+  for(let g=0;g<leagues.length;g++){
+    const promo=promotionGroups.includes(g);
+    if(promo&&!ld52RegDone(g))continue;
+    if(!promo&&(L.lr[g]??0)>=ld52R(g))continue;
+    if(ld52Day(g,L.lr[g]??0)>day)continue;
+    const sch=leagueSchedule(g);
+    while((L.lr[g]??0)<sch.length){
+      const k=L.lr[g]??0;
+      if(ld52Day(g,k)>day)break;
+      const round=k+1+(promo?regularLength:0),pairs=sch[k];
+      if(me!=null&&pairs.some(p=>p.includes(me))&&!(state.playedMatches??[]).some(m=>m.label===leagues[g]&&m.round===round&&(m.home===me||m.away===me)))break;
+      for(const [home,away] of pairs){
+        const game=play(home,away,leagues[g],round,false);
+        state.games.push(game);
+        if(home===state.team||away===state.team)state.latest.push(game);
+      }
+      L.lr[g]=k+1;n++;
+    }
+  }
+  return n;
+}
+function ld52OwnLeague(){
+  const out=[];
+  if(typeof unemp==='function'&&unemp())return out;
+  for(const group of [teamGroup(),promotion2,promotion3]){
+    if(!Number.isInteger(group)||group<0)continue;
+    if(promotionGroups.includes(group)&&!ld52RegDone(group))continue;
+    const k=ld52Played(group),pair=(leagueSchedule(group)[k]??[]).find(p=>p.includes(state.team));
+    if(pair)out.push({home:pair[0],away:pair[1],label:leagues[group],round:ld52Round(group),knockout:false});
+  }
+  return out;
+}
+function ld52OwnSlot(){
+  if(state.round>=seasonLength||nationalPause(state)||(typeof unemp==='function'&&unemp()))return [];
+  const sl=[],round=europeanRounds.indexOf(state.round);
+  if(round>=0)state.cups.forEach((cup,i)=>{const f=cup.pairs.find(p=>p.includes(state.team));if(f)sl.push({home:f[0],away:f[1],label:cups[i],round,knockout:true});});
+  return sl.concat(clubCupGamesAt(state.round).filter(g=>[g.home,g.away].includes(state.team)));
+}
+function ld52Same(a,b){return a.home===b.home&&a.away===b.away&&a.label===b.label&&a.round===b.round;}
+function ld52SlotDue(){
+  if(state.openingDay||state.round>=seasonLength||nationalPause(state))return false;
+  const own=ld52OwnSlot();
+  if(own.length)return own.every(f=>(state.playedMatches??[]).some(m=>ld52Same(m,f)));
+  return roundDay(state.round+1)<=state.today;
+}
+function ld52LeagueFirst(){
+  const lg=ld52OwnLeague();if(!lg.length)return false;
+  const round=state.nationalBreaks[state.year]?.round??0;
+  const nd=seasonDate(state.year,9,1)+(baseRoundDay(nationalBreakRound,state.year)+6+round*daysPerRound)*calendarDay;
+  return Math.min(...lg.map(g=>fixtureDay(g)))<=nd;
+}
+function ld52LeagueOnly(){
+  return (state.playedMatches??[]).some(m=>leagues.includes(m.label)&&m.slot===undefined&&m.openingDay===undefined&&!cups.includes(m.label));
+}
+function ld52Idle(){
+  if(state.round<seasonLength)return roundDay(state.round+1);
+  let t=Infinity;
+  for(let g=0;g<leagues.length;g++)if(!ld52Done(g))t=Math.min(t,ld52Day(g,ld52Played(g)));
+  return Number.isFinite(t)?Math.max(t,state.today??t):(state.today??roundDay(seasonLength));
+}
+const LD52B=new Map();
+function ld52Busy(team,year){
+  const key=year+'|'+team+'|'+(state.ld52?.y??0);
+  let b=LD52B.get(key);if(b)return b;
+  b=new Set();
+  try{const g=membership(state.groups,team);if(g>=0)for(const t of ld52Dates(g,year))b.add(t);}catch{}
+  if(LD52B.size>4000)LD52B.clear();LD52B.set(key,b);return b;
+}
+function ld52Cup(game,year,t){
+  if(!state?.groups||!game||game.openingDay!==undefined||game.friendly)return t;
+  if(!game.slot&&game.slot!==0&&!cups.includes(game.label))return t;
+  const h=ld52Busy(game.home,year),a=ld52Busy(game.away,year);
+  for(const d of [0,1,-1,2,-2,3,-3,4]){const x=t+d*DAY52;if(!h.has(x)&&!a.has(x))return x;}
+  return t;
+}
+function ld52PayGames(){
+  const L=ld52S(),from=Math.min(L.pay??0,state.games.length);L.pay=state.games.length;
+  return state.games.slice(from).filter(g=>leagues.includes(g.label));
+}
+seasonOver=function(){return state.round===seasonLength&&!nationalPause(state)&&ld52AllDone();};
+startSeason=(prev=>function(s,...a){const r=prev(s,...a);s.ld52={y:s.year,lr:{},pay:0,prev:null};return r;})(startSeason);
+// «Outros jogos» ao vivo: só as ligas que jogam nesse dia
+othComps=function(live){
+  const out=new Map(),add=(label,args)=>{if(args[0]===live.home&&args[1]===live.away&&label===live.label)return;if(!out.has(label))out.set(label,[]);out.get(label).push(args);};
+  const day=fixtureDay(live);
+  for(let i=0;i<leagues.length;i++)if(ld52DueOn(i,day))for(const [h,a] of roundFixtures(i))add(leagues[i],[h,a,leagues[i],ld52Round(i),false]);
+  const slotNow=state.round<seasonLength&&(!isLeagueGame(live)||!ld52OwnSlot().length&&roundDay(state.round+1)<=day);
+  if(slotNow){
+    const er=europeanRounds.indexOf(state.round);
+    if(er!==-1)(state.cups??[]).forEach((c,i)=>{for(const [h,a] of c.pairs??[])add(cups[i],[h,a,cups[i],er,true]);});
+    for(const f of clubCupGamesAt(state.round))add(f.label,[f.home,f.away,f.label,f.round,f.knockout,f]);
+  }
+  return out;
+};
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
