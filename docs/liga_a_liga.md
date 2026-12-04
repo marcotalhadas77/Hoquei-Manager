@@ -14,13 +14,20 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Quando uma equipa tem Taça ou Europa no dia de um jogo do campeonato, esse jogo passa para o dia livre seguinte (jogo adiado).
   - As outras taças (Copa del Rey, Taça de França, Sul-Americano, Mundial de Clubes) continuam no calendário antigo, mas nunca no dia de Taça de Portugal ou Europa da mesma equipa.
 
+- **V5.54 — Supertaça de Espanha e play-off do Placard.**
+  - Supertaça de Espanha a 24 e 25/10 (data real), antes da Elite Cup; já não calha no dia da 1.ª jornada da OK Liga.
+  - Play-off do Placard com o formato oficial: os 8 primeiros da fase regular; quartos à melhor de 3 (1.º×8.º, 2.º×7.º, 3.º×6.º, 4.º×5.º); meias e final à melhor de 5; jogos 1, 3 e 5 em casa do mais bem classificado.
+  - Datas estimadas (o Excel não as tem): quartos 02, 05 e 08/06; meias 11, 14, 17, 20 e 23/06; final 26 e 29/06, 02, 05 e 08/07. Se aparecerem as datas reais, trocam-se.
+  - Campeão = vencedor do play-off. Na classificação final o campeão e o finalista ficam nos dois primeiros lugares; o resto fica como na fase regular (Europa, Elite Cup, Supertaça e descidas).
+  - O quadro do play-off aparece na página do Campeonato Placard (Ligas).
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.**
    - Na realidade há uma fase de liga, depois o «play-in» (08/04 e 22/04) e só depois a Final Eight.
    - No jogo são 4 grupos de 4, e os dois primeiros de cada grupo vão à Final Eight.
-2. **Play-off do Placard.** Ainda por decidir se queres o campeão decidido no play-off, como na realidade.
-3. **Supertaça de Espanha.** Na realidade é a 24–25/10; no jogo é a 31/10, o mesmo dia da 1.ª jornada da OK Liga (as 4 equipas da Supertaça jogam duas vezes nesse dia). Pôr na data real resolve isto.
+2. **Play-offs das outras ligas.** A OK Liga e a Serie A1 também têm play-off na realidade (o Excel tem as datas de Espanha: quartos a 1, 15 e 22/05, meias a 4, 6 e 8/06). Ainda não estão no jogo.
+3. **Datas reais do play-off do Placard**, se as encontrares (hoje são estimadas).
 4. **Copa del Rey.** Na realidade é a Final Eight de 04 a 07/03; no jogo ainda segue o calendário antigo.
 5. **Taça de França, Sul-Americano de Clubes e Mundial de Clubes.** O Excel não tem datas; ficam no calendário antigo.
 6. **Ligas com datas incompletas no Excel.**
