@@ -2698,6 +2698,10 @@ table.tn41-st td:first-child{width:30px;color:#ffd56e;font-weight:800}
 .nb-pl small.mud{color:#ffd56e}
 .nb-pl small.novo{color:#5fd38a}
 .nb-pl small.sub{color:#7fb2ff}
+
+body.lv51-wait .lv2 [data-lv="tactics"],body.lv51-wait .lv2 [data-act="live-timeout"]{outline:2px solid #ffd56e;outline-offset:2px;animation:lv51 1s ease-in-out infinite}
+body.lv51-wait .lv2 [data-lv="tactics"]::after{content:' · a acabar a jogada…';font-weight:600;color:#ffd56e}
+@keyframes lv51{50%{outline-color:transparent}}
 </style>
 </head>
 <body><main>
@@ -7389,7 +7393,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 5.50</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 5.51</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -22591,6 +22595,51 @@ ibCard=(prev=>function(n){
   try{if(n?.nb50)return nb50Html(n);if(n?.nb46==='new')return nb50New(n)+prev(n);}catch(e){console.error(e);}
   return prev(n);
 })(ibCard);
+
+// ===== V5.51 · A jogada acaba antes de abrir a Tática =====
+const LV51={sel:null,t0:0,timer:0,go:false};
+function lv51Busy(live){
+  try{
+    if(!live||live.so||live.et||!lvShowsPista())return false;
+    if(P2.lance&&!P2.lance.done)return true;
+    if(P2.queue?.length)return true;
+    return lvHoldIndex(live)<live.events.length;
+  }catch{return false;}
+}
+function lv51Done(){
+  clearInterval(LV51.timer);LV51.timer=0;document.body.classList.remove('lv51-wait');
+  const sel=LV51.sel;LV51.sel=null;if(!sel||!state?.match)return;
+  const b=document.querySelector(sel);if(!b||b.disabled)return;
+  LV51.go=true;try{b.click();}finally{LV51.go=false;}
+}
+window.addEventListener('click',e=>{
+  if(LV51.go||!state?.match)return;
+  const b=e.target.closest?.('[data-lv="tactics"],[data-act="live-timeout"]');if(!b||b.disabled)return;
+  if(LV51.sel){e.preventDefault();e.stopImmediatePropagation();return;}// já está à espera
+  const live=state.match;if(!lv51Busy(live))return;
+  e.preventDefault();e.stopImmediatePropagation();
+  LV.paused=true;clearTimeout(LV.timer);LV.timer=0;
+  LV51.sel=b.dataset.lv==='tactics'?'[data-lv="tactics"]':'[data-act="live-timeout"]';LV51.t0=performance.now();
+  document.body.classList.add('lv51-wait');
+  LV51.timer=setInterval(()=>{
+    if(!state?.match){clearInterval(LV51.timer);LV51.timer=0;LV51.sel=null;document.body.classList.remove('lv51-wait');return;}
+    if(!lv51Busy(state.match)||performance.now()-LV51.t0>15000)lv51Done();
+  },150);
+},true);
+// ===== V5.51 · Fichas dos jogos simulados voltam a ter as substituições (e a nota de quem entrou) =====
+// a rotação dos jogos simulados do V5.31 já não passava pelo registo do V5.21: as trocas aconteciam mas não ficavam na ficha
+rotateAI=(prev=>function(ids,five,live=null){
+  const C=GS.cur;
+  if(live||!C||!five?.length)return prev(ids,five,live);
+  const before=five.slice();
+  const r=prev(ids,five,live);
+  try{
+    const n=(GS21.get(five)??0)+1;GS21.set(five,n);
+    const t=state.players[before[0]]?.team,s=t===C.home?0:t===C.away?1:-1;
+    if(s>=0){C.subs??=[];for(let i=0;i<five.length;i++)if(five[i]!==before[i])C.subs.push([Math.max(1,Math.min(50,n*10-Math.floor(Math.random()*4))),s,before[i],five[i]]);}
+  }catch(e){console.error(e);}
+  return r;
+})(rotateAI);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
