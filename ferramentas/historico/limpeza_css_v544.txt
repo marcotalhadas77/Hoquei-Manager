@@ -1,0 +1,4 @@
+.sponsor-offers   (classe «sponsor-offers» não é usada)
+.sponsor-offers article   (classe «sponsor-offers» não é usada)
+.sponsor-identity   (classe «sponsor-identity» não é usada)
+.sp-cell   (classe «sp-cell» não é usada)
