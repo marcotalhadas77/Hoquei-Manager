@@ -21,18 +21,24 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Campeão = vencedor do play-off. Na classificação final o campeão e o finalista ficam nos dois primeiros lugares; o resto fica como na fase regular (Europa, Elite Cup, Supertaça e descidas).
   - O quadro do play-off aparece na página do Campeonato Placard (Ligas).
 
+- **V5.55 — Espanha completa.**
+  - OK Liga com as 26 jornadas reais (antes o jogo tinha 30 e as datas saíam erradas). Jornadas 16 a 19 estimadas a 06/02, 13/02, 17/02 (quarta-feira) e 20/02; a jornada 21 é a 13/03.
+  - Copa del Rey: Final Eight de 04 a 07/03 num só pavilhão (quartos 2 jogos a 04/03 e 2 a 05/03, meias 06/03, final 07/03). O sorteio faz-se logo a seguir à 13.ª jornada.
+  - Play-off da OK Liga com as regras espanholas: 8 primeiros; quartos à melhor de 3 (01, 15 e 22/05; jogos 1 e 3 em casa do mais bem classificado); meias à melhor de 5 (04, 06 e 08/06 reais, 11 e 13/06 estimadas; jogos 1, 2 e 5 em casa do mais bem classificado); final à melhor de 5 (18, 20, 22, 25 e 27/06, estimadas).
+  - Campeão de Espanha = vencedor do play-off; campeão e finalista ficam nos dois primeiros lugares da classificação final. O quadro aparece na página da OK Liga.
+  - Correção: a notícia do play-off do Placard já não diz que uma equipa de outro país «ficou fora dos oito primeiros».
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.**
    - Na realidade há uma fase de liga, depois o «play-in» (08/04 e 22/04) e só depois a Final Eight.
    - No jogo são 4 grupos de 4, e os dois primeiros de cada grupo vão à Final Eight.
-2. **Play-offs das outras ligas.** A OK Liga e a Serie A1 também têm play-off na realidade (o Excel tem as datas de Espanha: quartos a 1, 15 e 22/05, meias a 4, 6 e 8/06). Ainda não estão no jogo.
+2. **Play-off da Serie A1.** A Serie A1 também tem play-off na realidade. Ainda não está no jogo.
 3. **Datas reais do play-off do Placard**, se as encontrares (hoje são estimadas).
-4. **Copa del Rey.** Na realidade é a Final Eight de 04 a 07/03; no jogo ainda segue o calendário antigo.
+4. **Série 9.º × 10.º da OK Liga** (vaga europeia). Na realidade o 9.º e o 10.º jogam entre si por um lugar na Europa. Ainda não está no jogo.
 5. **Taça de França, Sul-Americano de Clubes e Mundial de Clubes.** O Excel não tem datas; ficam no calendário antigo.
 6. **Ligas com datas incompletas no Excel.**
    - Premier League: só há datas até 28/11.
-   - OK Liga: faltam as jornadas 16 a 19 e 27 a 30. O jogo preenche-as sozinho.
 7. **Países sem datas reais**: Argentina, Brasil, México, Estados Unidos, Colômbia, Japão, Angola, Chile e Suíça.
    - Decidido a 04/12/2026: jornadas ao sábado ao longo da época, não um torneio de uma semana como na realidade.
    - Podemos voltar a falar disto quando chegarmos a cada país.

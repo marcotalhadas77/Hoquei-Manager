@@ -18,11 +18,16 @@ LIGAS = {
     'POR_D1': (['Campeonato Placard'], 26),
     'POR_D2': (['2.ª Divisão · Norte', '2.ª Divisão · Sul'], 26),
     'POR_D3': (['3.ª Divisão · Norte A', '3.ª Divisão · Norte B', '3.ª Divisão · Sul A', '3.ª Divisão · Sul B'], 26),
-    'ESP_01': (['OK Liga'], 30),
+    'ESP_01': (['OK Liga'], 26),
     'FRA_01': (['Nationale 1 Élite'], 22),
     'ITA_01': (['Serie A1'], 30),
     'GER_01': (['1. Bundesliga'], 15),
     'ENG_01': (['Premier League'], 10),
+}
+
+# jornadas que o Excel não tem: datas estimadas, aprovadas pelo utilizador (V5.55)
+ESTIMADAS = {
+    'ESP_01': {16: '2027-02-06', 17: '2027-02-13', 18: '2027-02-17', 19: '2027-02-20'},
 }
 
 
@@ -67,7 +72,10 @@ def main(xlsx):
         comp = str(r.get('competition_id') or '')
         if comp not in ('ESP_01', 'FRA_01') or EPOCA not in str(r.get('edition_id') or '') or r.get('tipo_registo') != 'datas_base':
             continue
-        j = jornada(str(r.get('fase_ou_evento') or ''))
+        fase = str(r.get('fase_ou_evento') or '')
+        if '*' in fase:  # data alternativa (asterisco): fica a data normal da jornada
+            continue
+        j = jornada(fase)
         dia = iso(r.get('data_inicio'))
         if j and dia and not jogos[comp].get(j):
             jogos[comp][j][dia] += 1
@@ -79,6 +87,10 @@ def main(xlsx):
                 n += 1
             ult = d
             jogos[comp][n][dia] += 1
+    for comp, extra in ESTIMADAS.items():
+        for j, dia in extra.items():
+            if not jogos[comp].get(j):
+                jogos[comp][j][dia] += 1
     out = {'epoca': 2026, 'fonte': pathlib.Path(xlsx).name, 'ligas': {}}
     for comp, (nomes, total) in LIGAS.items():
         J = {}
