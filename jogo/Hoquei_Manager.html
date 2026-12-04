@@ -2683,6 +2683,9 @@ table.tn41-st td:first-child{width:30px;color:#ffd56e;font-weight:800}
 .pb-done{color:#8f9bb0;font-size:.9rem}
 @media (min-width:1000px){.fin-page .mk-budget:has(> div:nth-child(4)){grid-template-columns:repeat(4,minmax(0,1fr))}}
 .ib-wrap .ib-list,.ib-wrap .ib-read{max-height:calc(100vh - 300px)!important}
+.ib-wrap .ib-list,.ib-wrap .ib-read{height:calc(100vh - 275px)!important;max-height:none!important;min-height:300px}
+.ib-wrap .ib-read>.ib-body{flex:1 0 auto}
+.pb-row b .plink{padding:0;border:0;background:none;color:inherit;font-weight:800;cursor:pointer}
 </style>
 </head>
 <body><main>
@@ -7374,7 +7377,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 5.48</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 5.49</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -22435,6 +22438,7 @@ function pb47Day(day){
     if(!s.done&&f!=null&&day>=f)pb47Apply(s,'normal','normal',true);
     return;
   }
+  {const f0=firstOfficialDay();if(f0!=null&&day<f0-7*DAY)return;}
   const f=firstOfficialDay(),s=state.pb47={y:state.year,team:state.team,base:pb47Base(),lg:'normal',cp:'normal',done:false};
   if(f==null||day>=f){s.done=true;s.auto=true;s.late=true;return;}// chegou a meio da época: fica o normal, sem mensagem
   PB47D=null;
