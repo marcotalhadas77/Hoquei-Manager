@@ -7485,7 +7485,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 5.41</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 5.42</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -21883,7 +21883,7 @@ render=(prev=>function(...a){
       const nw=state.dailyNews.filter(x=>x.id>b&&x.mine&&!x.actions&&!x.ofLink&&!x.lnLink&&x.kind!=='sp7'&&x.ix==null);
       if(nw.length){R40.sel=nw[nw.length-1].id;R40.until=Date.now()+1500;}}
     // outras partes do jogo voltam às mensagens logo a seguir: a notícia nova fica escolhida
-    if(R40.sel!=null){if(Date.now()>R40.until)R40.sel=null;else if(tab===tabs[0]&&!playerPageId){ibSel='n'+R40.sel;ibUserPick=true;}}
+    if(R40.sel!=null){if(Date.now()>R40.until)R40.sel=null;else if(tab===tabs[0]&&!playerPageId){ibSel=null;ibUserPick=false;}}
   }}catch(e){console.error(e);}
   return prev.apply(this,a);
 })(render);
