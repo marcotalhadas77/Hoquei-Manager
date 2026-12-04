@@ -2682,6 +2682,7 @@ table.tn41-st td:first-child{width:30px;color:#ffd56e;font-weight:800}
 .pb-foot{display:flex;justify-content:flex-end;margin-top:6px}
 .pb-done{color:#8f9bb0;font-size:.9rem}
 @media (min-width:1000px){.fin-page .mk-budget:has(> div:nth-child(4)){grid-template-columns:repeat(4,minmax(0,1fr))}}
+.ib-wrap .ib-list,.ib-wrap .ib-read{max-height:calc(100vh - 300px)!important}
 </style>
 </head>
 <body><main>
@@ -6530,9 +6531,7 @@ function center(){
   const history=state.history.map(h=>'<div class="fixture"><strong>'+h.year+'/'+(h.year+1)+' · '+esc(club(h.team??state.coach.appointments[0].team))+' · '+h.place+
     '.º lugar · '+esc(h.competition??'')+(h.movement===1?' · Subida':h.movement===-1?' · Descida':'')+'</strong><br><small>'+
     [...h.champions,...(h.regionalChampions??[])].map((id,i)=>clubs[id]?([...cups,...regionalLabels][i])+' — '+esc(club(id)):'').filter(Boolean).join('<br>')+'</small></div>').join('');
-  return '<div class="office-top"><section class="panel hero office-next">'+officeNextBody(next,pause,finished,venue,pauseLabel)+
-    (state.coach.offers.length?' <button data-act="tab" data-id="'+tabs.indexOf('Treinador')+'">Convites de clubes ('+state.coach.offers.length+')</button>':'')+'</section>'+
-    '</div>'+dailyFeed()+
+  return (state.coach.offers.length?'<p><button data-act="tab" data-id="'+tabs.indexOf('Treinador')+'">Convites de clubes ('+state.coach.offers.length+')</button></p>':'')+dailyFeed()+
     (retirement.length?'<section class="panel"><h2>Fim de carreira</h2>'+retirement.map(name=>
       '<p><strong>'+esc(name)+'</strong> retirou-se e saiu da base de dados ativa do jogo.</p>').join('')+'</section>':'');
 }
@@ -7375,7 +7374,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 5.47</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 5.48</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
