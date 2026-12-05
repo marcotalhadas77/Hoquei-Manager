@@ -1,0 +1,298 @@
+{
+ "fonte": "Federação Angolana de Patinagem, Comunicados Oficiais n.º 45 (campeonato 2025/26), 49 (Taça de Angola) e 53 (época 2026/27); fapatinagem.co.ao",
+ "posicoes": {
+  "Sagrado Coração de Jesus": {
+   "Quim": "Defesa/Médio",
+   "Almirante Muanandengue": "Defesa/Médio",
+   "Pincha Gilberto": "Defesa/Médio",
+   "Samuel Eduardo": "Defesa/Médio",
+   "Nelson Adão": "Avançado",
+   "Júlio Baião": "Avançado"
+  }
+ },
+ "jogadores": [
+  {
+   "nome": "Joaquim Quiteque",
+   "clube": "Sagrado Coração de Jesus",
+   "posicao": "Avançado",
+   "nascimento": "2000-07-01",
+   "idade": 26,
+   "nacionalidade": "Angola",
+   "ca": 12.6,
+   "pa": 13.4,
+   "contrato_ate": "2028-06-30",
+   "salario": 750,
+   "valor": 32000,
+   "nota": "melhor marcador do campeonato 2025/26 (34 golos); data de nascimento estimada"
+  }
+ ],
+ "ordem_2025_26": [
+  "DV Sport",
+  "Petro de Luanda",
+  "Sagrado Coração de Jesus",
+  "GD Juventude de Viana",
+  "HC Lobito",
+  "Moçâmedes e Benfica"
+ ],
+ "campeoes": [
+  [
+   2026,
+   "DV Sport",
+   "Petro de Luanda"
+  ],
+  [
+   2025,
+   "DV Sport",
+   "Académica de Luanda"
+  ],
+  [
+   2024,
+   "Académica de Luanda",
+   "Petro de Luanda"
+  ],
+  [
+   2023,
+   "Académica de Luanda",
+   "Sagrado Coração de Jesus"
+  ],
+  [
+   2022,
+   "Académica de Luanda",
+   "Petro de Luanda"
+  ],
+  [
+   2021,
+   "Académica de Luanda",
+   "1.º de Agosto"
+  ],
+  [
+   2019,
+   "Académica de Luanda",
+   null
+  ],
+  [
+   2018,
+   "Académica de Luanda",
+   null
+  ],
+  [
+   2017,
+   "Académica de Luanda",
+   null
+  ],
+  [
+   2016,
+   "1.º de Agosto",
+   "Académica de Luanda"
+  ],
+  [
+   2015,
+   "1.º de Agosto",
+   "Académica de Luanda"
+  ],
+  [
+   2014,
+   "Académica de Luanda",
+   "1.º de Agosto"
+  ],
+  [
+   2013,
+   "Académica de Luanda",
+   "GD Juventude de Viana"
+  ],
+  [
+   2012,
+   "Académica de Luanda",
+   "GD Juventude de Viana"
+  ],
+  [
+   2011,
+   "GD Juventude de Viana",
+   "Petro de Luanda"
+  ],
+  [
+   2010,
+   "Académica de Luanda",
+   "GD Juventude de Viana"
+  ],
+  [
+   2009,
+   "Académica de Luanda",
+   "Petro de Luanda"
+  ],
+  [
+   2008,
+   "GD Juventude de Viana",
+   "Petro de Luanda"
+  ],
+  [
+   2007,
+   "GD Juventude de Viana",
+   "Petro de Luanda"
+  ],
+  [
+   2006,
+   "GD Juventude de Viana",
+   "Petro de Luanda"
+  ],
+  [
+   2005,
+   "Petro de Luanda",
+   "GD Juventude de Viana"
+  ],
+  [
+   2004,
+   "Petro de Luanda",
+   "GD Juventude de Viana"
+  ],
+  [
+   2003,
+   "Petro de Luanda",
+   "GD da Banca"
+  ],
+  [
+   2002,
+   "Petro de Luanda",
+   "GD da Banca"
+  ],
+  [
+   2001,
+   "Petro de Luanda",
+   "GD da Banca"
+  ],
+  [
+   2000,
+   "Petro de Luanda",
+   null
+  ],
+  [
+   1999,
+   "Petro de Luanda",
+   null
+  ],
+  [
+   1998,
+   "Petro de Luanda",
+   null
+  ],
+  [
+   1997,
+   "GD ENAMA de Viana",
+   null
+  ],
+  [
+   1996,
+   "GD ENAMA de Viana",
+   null
+  ],
+  [
+   1995,
+   "GD ENAMA de Viana",
+   null
+  ],
+  [
+   1994,
+   "Petro de Luanda",
+   null
+  ],
+  [
+   1993,
+   "FC Luanda",
+   null
+  ],
+  [
+   1992,
+   "GD ENAMA de Viana",
+   null
+  ],
+  [
+   1991,
+   "Leões de Luanda",
+   null
+  ],
+  [
+   1990,
+   "Leões de Luanda",
+   null
+  ],
+  [
+   1989,
+   "Leões de Luanda",
+   null
+  ],
+  [
+   1988,
+   "1.º de Agosto",
+   null
+  ],
+  [
+   1987,
+   "Sporting de Luanda",
+   null
+  ],
+  [
+   1986,
+   "Sporting de Luanda",
+   null
+  ],
+  [
+   1985,
+   "Sporting de Luanda",
+   null
+  ],
+  [
+   1984,
+   "Petro de Luanda",
+   null
+  ],
+  [
+   1983,
+   "Sporting de Luanda",
+   null
+  ],
+  [
+   1982,
+   "Sporting de Luanda",
+   null
+  ],
+  [
+   1981,
+   "Sporting de Luanda",
+   null
+  ],
+  [
+   1980,
+   "Petro de Luanda",
+   null
+  ],
+  [
+   1979,
+   "Cassenda",
+   null
+  ],
+  [
+   1978,
+   "Atlético de Luanda",
+   null
+  ]
+ ],
+ "taca_2025_26": [
+  "DV Sport",
+  "Petro de Luanda"
+ ],
+ "nacionalidade_angola": [
+  "Francisco Veludo",
+  "Gonçalo Neto",
+  "Filipe Flórido",
+  "Tomás Cardoso",
+  "Diogo Seixas",
+  "Rafael Lourenço",
+  "Afonso Sousa",
+  "Miguel Sardinha",
+  "Wilson Castro"
+ ],
+ "nascimento": {
+  "Py": "1998-06-04"
+ },
+ "nota_selecao": "Seleção do Mundial 2026 (worldskate.org, pt.wikipedia): todos já estão no jogo; Py = Adilson Diogo «Pi» (04/06/1998), Tino Boy = Argentino Agostinho (14/04/1994), Chiquinho = Francisco Gilberto (28/01/1993)."
+}

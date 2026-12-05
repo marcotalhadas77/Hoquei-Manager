@@ -78,6 +78,16 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Histórico da liga com uma linha por torneio («Clausura 2026», «Apertura 2027»); palmarés com o ano do torneio.
   - Fora: Campeonato Nacional de Clubes (o site não tem o formato).
 
+- **V5.64 — Angola completa (Liga Angolana, play-off, Taça de Angola, Supertaça «João Garcia»).**
+  - Dados da Federação Angolana de Patinagem (época 2025/26: 48.ª edição, DV Sport campeão). 6 clubes: Petro de Luanda, DV Sport, Sagrado Coração de Jesus, GD Juventude de Viana, HC Lobito, Moçâmedes e Benfica. Emblemas de 4 clubes novos.
+  - Fase regular: 2 voltas, 10 jornadas ao sábado de 27/03 a 29/05.
+  - Play-off do título (4 primeiros): meias 1.º×4.º e 2.º×3.º à melhor de 5 (18–24/06), final à melhor de 7 (26/06–04/07); jogo do 3.º lugar à melhor de 5. O campeão nacional é o vencedor da final.
+  - Taça de Angola: quartos a duas mãos 3.º×5.º e 4.º×6.º (05 e 08/06), meias a duas mãos com o 1.º e o 2.º (10 e 12/06), final em campo neutro a 10/07 (Pavilhão da Cidadela, Luanda). Lugares pela classificação da época anterior (2026: ordem real de 2025/26).
+  - Supertaça «João Garcia»: sempre uma semana antes do campeonato (20/03), campeão × vencedor da Taça (se for o mesmo, o finalista da Taça), na Cidadela.
+  - Seleção de Angola: todos os jogadores já estavam no jogo; corrigidas 8 nacionalidades e a data de nascimento do Py. Entra Joaquim Quiteque no Sagrado Coração de Jesus. O Sagrado tinha 8 guarda-redes: ficam 2 (Orivon António e Ricardo Agostinho), os outros 6 passam a jogadores de campo.
+  - Histórico da liga com a lista real de campeões 1978–2026.
+  - Correções: desde a V5.63 o histórico das ligas de todos os países deixava de ser gravado no fim da época; a carreira do treinador não contava os jogos nem os títulos das taças de Itália, França, Alemanha e Angola.
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.**
@@ -89,7 +99,7 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 5. **Sul-Americano de Clubes e Mundial de Clubes.** O Excel não tem datas; ficam no calendário antigo (a Taça de França passou às datas reais na V5.61).
 6. **Ligas com datas incompletas no Excel.**
    - Premier League: só há datas até 28/11.
-7. **Países sem datas reais**: Argentina, Brasil, México, Estados Unidos, Colômbia, Japão, Angola e Suíça (o Chile passou às datas reais na V5.63).
+7. **Países sem datas reais**: Argentina, Brasil, México, Estados Unidos, Colômbia, Japão e Suíça (o Chile passou às datas reais na V5.63, Angola na V5.64).
    - Decidido a 04/12/2026: jornadas ao sábado ao longo da época, não um torneio de uma semana como na realidade.
    - Podemos voltar a falar disto quando chegarmos a cada país.
 8. **Ligas novas** (divisões que o jogo ainda não tem). A 2.ª e a 3.ª de Espanha entraram na V5.56; a Serie A2 e a Serie B na V5.59; a Nationale 2 e a Nationale 3 na V5.61; a 2. Bundesliga e a Regionalliga West na V5.62; a Liga Regular do Chile na V5.63.
@@ -102,3 +112,4 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 12. **Itália — a Coppa Italia não afasta os jogos do campeonato** no dia da taça (em França e Portugal já afasta).
 13. **Alemanha — datas estimadas e emblemas em falta.** As datas do play-off da 1.ª e da Final Four da 2.ª são estimadas. Sem emblema: Germania Herringen, RHC Recklinghausen, ERSC Schwerte, SG Sächsische Löwen, SC Moskitos Wuppertal e SG Lichtstad/Calenberg (basta pôr a imagem em `base/emblemas/` com o nome do clube).
 14. **Chile — por decidir.** Se a principal descer para a Liga Regular onde está a sua equipa B, as duas ficam na Regular (não há divisão abaixo). Plantéis reais da Liga Regular, se o utilizador os mandar. Campeonato Nacional de Clubes fica de fora até se saber o formato.
+15. **Angola — datas estimadas.** As datas da fase regular, do play-off, da Taça e da Supertaça foram ajustadas para a época acabar a 10/07 (o real vai mais longe). Afonso Sousa: a Wikipédia põe-no no GD Juventude de Viana, no jogo continua no CD Paço de Arcos.

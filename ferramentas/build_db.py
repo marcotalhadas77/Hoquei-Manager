@@ -444,6 +444,50 @@ if CL_FILE.exists():
         rosters[gid].sort(key=lambda e: (e[1] != 'GR', players[e[2]][5]))
     print("chile:", len(cl_gid), "clubes,", sum(len(rosters.get(g, [])) for g in cl_gid.values()), "jogadores")
 
+# --- V5.64 · Angola (Comunicados da FAP; `base/angola/angola.json`, feito à mão) ---
+# Posições corrigidas (o Sagrado Coração tinha 8 guarda-redes na base v9) e jogadores reais que faltavam.
+AO_FILE = SRC.parent / 'angola' / 'angola.json'
+if AO_FILE.exists():
+    ao = json.loads(AO_FILE.read_text(encoding="utf-8"))
+    ao_gid = {c["nome"]: idmap[c["id"]] for c in d["clubes"] if c["pais"] == 'Angola'}
+    fixed = 0
+    for cname, moves in ao["posicoes"].items():
+        gid = ao_gid[cname]
+        for nome, pos in moves.items():
+            e = next((e for e in rosters.get(gid, []) if e[0] == nome), None)
+            if e is None: raise SystemExit("angola: jogador não encontrado: " + nome)
+            jj = {"id": "AO_" + nome, "ca": players[e[2]][0], "idade": players[e[2]][11] or 25, "posicao": pos,
+                  "atributos": {k: 10 for k in FP_KEYS}}
+            players[e[2]][9] = redistribute(jj, FP_KEYS)
+            e[1] = ROLE[pos]; fixed += 1
+    for n, j in enumerate(ao["jogadores"]):
+        gid = ao_gid[j["clube"]]
+        if any(e[0] == j["nome"] for e in rosters.get(gid, [])): raise SystemExit("jogador repetido: " + j["nome"])
+        jj = {"id": "AO" + str(n) + '_' + j["nome"], "ca": j["ca"], "idade": j["idade"], "posicao": j["posicao"],
+              "atributos": {k: 10 for k in FP_KEYS}}
+        used = {players[e[2]][5] for e in rosters.get(gid, [])}
+        num = next(x for x in range(2, 99) if x not in used and x not in (12, 13, 30, 33))
+        k = len(players)
+        players.append([j["ca"], j["pa"], j["nascimento"], j["nacionalidade"], int(j["contrato_ate"][:4]),
+                        num, 0, j["valor"], j["salario"], redistribute(jj, FP_KEYS), [], j["idade"]])
+        rosters.setdefault(gid, []).append([j["nome"], ROLE[j["posicao"]], k])
+    # jogadores da seleção (Mundial 2026) que estavam sem nacionalidade na base; datas de nascimento corrigidas
+    by_name = {}
+    for gid, r in rosters.items():
+        for e in r: by_name.setdefault(e[0], []).append(e[2])
+    nat = 0
+    for nome in ao.get("nacionalidade_angola", []):
+        ks = by_name.get(nome, [])
+        if len(ks) != 1: raise SystemExit("angola: nome ambíguo ou em falta: " + nome)
+        if players[ks[0]][3] != 'Angola': players[ks[0]][3] = 'Angola'; nat += 1
+    for nome, nasc in ao.get("nascimento", {}).items():
+        ks = [k for k in by_name.get(nome, []) if players[k][3] == 'Angola']
+        if len(ks) != 1: raise SystemExit("angola: nome ambíguo ou em falta: " + nome)
+        players[ks[0]][2] = nasc
+    for gid in ao_gid.values():
+        rosters.get(gid, []).sort(key=lambda e: (e[1] != 'GR', players[e[2]][5]))
+    print("angola:", fixed, "posições corrigidas,", len(ao["jogadores"]), "jogador(es) novo(s),", nat, "nacionalidades")
+
 missing = [c["name"] for c in gclubs if c["id"] not in rosters and c["id"] not in clubinfo]
 data = {"gk": GK_KEYS, "fp": FP_KEYS, "players": players,
         "rosters": {str(k): v for k, v in rosters.items()}, "renames": {str(k): v for k, v in renames.items()},
