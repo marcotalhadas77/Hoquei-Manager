@@ -47,6 +47,17 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Equipas B e C nunca ficam na divisão da equipa principal (nem acima). A2 dividida em norte/sul pela geografia em cada época; quem desce à Serie B vai para o grupo mais perto.
   - Gravações antigas recebem os clubes novos (o Giovinazzo fica na A1 delas). Coppa Italia A2, Coppa Italia B e Skate Italia Trophy ficaram de fora (decidido pelo utilizador).
 
+- **V5.60 — Coppa Italia e Supercoppa Italiana com página própria em Taças** (como nos outros países).
+
+- **V5.61 — França completa (Nationale 1 Élite, Nationale 2, Nationale 3, Coupe de France, Supercoupe).**
+  - Dados da federação francesa (Rolskanet), época 2026/27: 56 clubes novos (N2 com 12; N3 em 5 grupos regionais: Pays de la Loire, Bretagne, Sud-Est, Nouvelle-Aquitaine, HDF/Île-de-France), 600 jogadores reais, emblemas do site. Ficam os 18 árbitros franceses.
+  - N1 Élite: sem play-off — o 1.º é campeão de França; descem o 11.º e o 12.º.
+  - N2: 22 jornadas reais (03/10–22/05); sobem o 1.º e o 2.º; descem o 11.º e o 12.º para o grupo da N3 mais perto. Sem equipas B.
+  - N3: sábados estimados; fase final 27–30/05 (estimada) com 6 equipas em 2 poules de 3 (os representantes do norte e da região de Paris separados) e final. Sobem os 2 melhores que possam subir (equipas B e C nunca); se faltar, a melhor equipa principal da fase regular. Sem descidas.
+  - Coupe de France: 2026/27 com o sorteio real; nas épocas seguintes sorteio por proximidade, com os 7 primeiros da N1 a entrar nos oitavos e os outros 5 nos 16 avos. Oitavos e quartos a duas mãos; Final Four num pavilhão neutro (24–25/04).
+  - Supercoupe de France (nova): Final Four 21–22/11 com o campeão, o vencedor da Coupe e os seguintes da N1.
+  - Jogos do campeonato no dia de taça de uma equipa passam para o dia livre seguinte. Carreira nova: escolhe-se a divisão também em França. Gravações antigas recebem os clubes novos (a taça nova começa na época seguinte).
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.**
@@ -55,15 +66,17 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 2. **Itália — datas estimadas.** As datas do play-off, play-out, Final Six e Supercoppa vêm do regulamento (não há calendário publicado); trocam-se quando saírem as reais.
 3. **Datas reais do play-off do Placard**, se as encontrares (hoje são estimadas).
 4. **Série 9.º × 10.º da OK Liga** (vaga europeia). Na realidade o 9.º e o 10.º jogam entre si por um lugar na Europa. Ainda não está no jogo.
-5. **Taça de França, Sul-Americano de Clubes e Mundial de Clubes.** O Excel não tem datas; ficam no calendário antigo.
+5. **Sul-Americano de Clubes e Mundial de Clubes.** O Excel não tem datas; ficam no calendário antigo (a Taça de França passou às datas reais na V5.61).
 6. **Ligas com datas incompletas no Excel.**
    - Premier League: só há datas até 28/11.
 7. **Países sem datas reais**: Argentina, Brasil, México, Estados Unidos, Colômbia, Japão, Angola, Chile e Suíça.
    - Decidido a 04/12/2026: jornadas ao sábado ao longo da época, não um torneio de uma semana como na realidade.
    - Podemos voltar a falar disto quando chegarmos a cada país.
-8. **Ligas novas** (divisões que o jogo ainda não tem). A 2.ª e a 3.ª de Espanha entraram na V5.56; a Serie A2 e a Serie B na V5.59.
+8. **Ligas novas** (divisões que o jogo ainda não tem). A 2.ª e a 3.ª de Espanha entraram na V5.56; a Serie A2 e a Serie B na V5.59; a Nationale 2 e a Nationale 3 na V5.61.
    - Para cada uma é preciso decidir se os jogadores são reais (pesquisados) ou inventados.
 9. **Provas que o jogo não tem**: WSE Trophy e WSE Continental Cup.
 10. **Plata/Bronce — pormenores por decidir.**
    - Se uma equipa principal descer da Plata para a Bronce onde já está a sua equipa B, as duas ficam na Bronce (não há divisão abaixo).
    - Datas das eliminatórias de subida são estimadas; treinadores da Plata/Bronce ainda são inventados (o site tem os nomes).
+11. **França — datas estimadas.** Os sábados da N3 e a fase final da N3 (27–30/05) são estimados; os treinadores da N2/N3 são do Rolskanet quando há, senão inventados.
+12. **Itália — a Coppa Italia não afasta os jogos do campeonato** no dia da taça (em França e Portugal já afasta).

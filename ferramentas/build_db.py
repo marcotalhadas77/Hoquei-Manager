@@ -282,6 +282,65 @@ if IT_FILE.exists():
     print("itália:", len(it_gid), "clubes,", sum(len(rosters.get(g, [])) for g in it_gid.values()), "jogadores,", len(moved), "da base passam à equipa B/C,",
           len(it["arbitros"]), "árbitros")
 
+# --- V5.61 · França: Nationale 2 e Nationale 3 (Rolskanet 2026/27, `ferramentas/franca_dados.py`) ---
+# Grupos 35–40 = 'Nationale 2', 'Nationale 3 · Pays de la Loire/Bretagne/Sud-Est/Nouvelle-Aquitaine/HDF/Île-de-France'
+# (acrescentados à lista `leagues` pelo patch v561). A N1 Élite fica com os plantéis da base v9 + 1 jogador novo das fichas.
+FR_FILE = SRC.parent / 'franca' / 'franca.json'
+if FR_FILE.exists():
+    fr = json.loads(FR_FILE.read_text(encoding="utf-8"))
+    FR_GROUP = {('N2', '-'): 35, ('N3', 'PDL'): 36, ('N3', 'BRE'): 37, ('N3', 'SE'): 38, ('N3', 'NAO'): 39, ('N3', 'HDF'): 40}
+    gid_by_name = {x["name"]: x["id"] for x in gclubs}
+    for c in d["clubes"]: gid_by_name[c["nome"]] = idmap[c["id"]]
+    for i, e in enumerate(extra): gid_by_name[e["name"]] = len(gclubs) + i
+    fr_gid = {}
+    for c in fr["clubes"]:
+        if c["nome"] in gid_by_name: raise SystemExit("clube francês já existe: " + c["nome"])
+        gid = len(gclubs) + len(extra)
+        extra.append({"name": c["nome"], "country": 3, "group": FR_GROUP[(c["divisao"], c["grupo"])], "seed": 0, "geo": 5, "roster": []})
+        fr_gid[c["nome"]] = gid; gid_by_name[c["nome"]] = gid
+        clubinfo[gid] = [c["cidade"], c["pavilhao"] or None, c["lotacao"], None, c["pontos_ranking"], c["orcamento"]]
+        ranking[c["nome"]] = c["pontos_ranking"]
+    for c in fr["clubes"]:
+        if c["clube_mae"]:
+            if c["clube_mae"] not in gid_by_name: raise SystemExit("clube principal desconhecido: " + c["clube_mae"])
+            parents[fr_gid[c["nome"]]] = gid_by_name[c["clube_mae"]]
+    family = lambda gid: parents.get(gid, gid)
+    def fr_player(j, gid):
+        gk = j["posicao"] == 'Guarda-redes'
+        jj = {"id": "FR" + str(j.get("rk") or j["nome"]) + '_' + str(gid), "ca": j["ca"], "idade": j["idade"], "posicao": j["posicao"],
+              "atributos": {k: 10 for k in (GK_KEYS if gk else FP_KEYS)}}
+        attrs = redistribute(jj, GK_KEYS if gk else FP_KEYS)
+        left = 1 if hnoise('mao', jj["id"]) > .45 else 0
+        num = int(j["numero"]) if str(j.get("numero") or '').isdigit() else 0
+        k = len(players)
+        players.append([j["ca"], j["pa"], j["nascimento"], j["nacionalidade"], int(j["contrato_ate"][:4]),
+                        num, left, j["valor"], j["salario"], attrs, [], j["idade"]])
+        rosters.setdefault(gid, []).append([j["nome"], ROLE[j["posicao"]], k])
+    novos_n1 = 0
+    for j in fr["jogadores"]:
+        if j["clube"] not in gid_by_name: raise SystemExit("clube do jogador desconhecido: " + j["clube"])
+        gid = gid_by_name[j["clube"]]
+        if gid not in fr_gid.values(): novos_n1 += 1
+        fr_player(j, gid)
+    # números: únicos no clube inteiro (principal + B + C); 1 só para GR; os da base v9 (N1) mantêm-se
+    fams = {}
+    for g in list(fr_gid.values()) + [gid_by_name[c["nome"]] for c in fr["n1"]]:
+        fams.setdefault(family(g), set()).add(g)
+    for top, gids in fams.items():
+        gids.add(top); used = set()
+        ents = [(g, e) for g in sorted(gids, key=lambda g: (g != top, g)) for e in rosters.get(g, [])]
+        for g, e in ents:
+            n = players[e[2]][5]
+            if n and 1 <= n <= 99 and n not in used and (n != 1 or e[1] == 'GR'): used.add(n)
+            else: players[e[2]][5] = 0
+        for g, e in ents:
+            if players[e[2]][5]: continue
+            pool = [1, 12, 13, 30, 33, 99] if e[1] == 'GR' else [n for n in range(2, 99) if n not in (12, 13, 30, 33)]
+            n = next((n for n in pool if n not in used), next(n for n in range(2, 100) if n not in used))
+            players[e[2]][5] = n; used.add(n)
+        for g in gids: rosters.get(g, []).sort(key=lambda e: (e[1] != 'GR', players[e[2]][5]))
+    print("frança:", len(fr_gid), "clubes,", sum(len(rosters.get(g, [])) for g in fr_gid.values()), "jogadores,", novos_n1, "novos na N1")
+
 missing = [c["name"] for c in gclubs if c["id"] not in rosters and c["id"] not in clubinfo]
 data = {"gk": GK_KEYS, "fp": FP_KEYS, "players": players,
         "rosters": {str(k): v for k, v in rosters.items()}, "renames": {str(k): v for k, v in renames.items()},
