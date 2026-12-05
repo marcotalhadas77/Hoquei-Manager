@@ -1,4 +1,7 @@
 {
   "_LEIA-ME": "Cores dos clubes escolhidas à mão (R, G, B), quando a cor tirada da camisola não é a certa. O nome tem de ser igual ao do clube no jogo.",
-  "Igualada HC": [4, 36, 107]
+  "Igualada HC": [4, 36, 107],
+  "ADJ Vila Praia": [28, 120, 190],
+  "CH Carvalhos": [25, 70, 165],
+  "APAC Tojal": [22, 62, 150]
 }
