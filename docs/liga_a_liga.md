@@ -28,6 +28,13 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Campeão de Espanha = vencedor do play-off; campeão e finalista ficam nos dois primeiros lugares da classificação final. O quadro aparece na página da OK Liga.
   - Correção: a notícia do play-off do Placard já não diz que uma equipa de outro país «ficou fora dos oito primeiros».
 
+- **V5.56 — 2.ª e 3.ª divisões de Espanha (OK Liga Plata e OK Liga Bronce).**
+  - Clubes e jogadores reais da federação espanhola (RFEP), época 2026/27: Plata Norte 14 + Sul 14, Bronce Norte 13 + Sul 13 (54 clubes, 732 jogadores). Nível, salários e orçamentos estimados pelo rendimento real.
+  - Datas reais de cada jornada (26 jornadas em cada divisão). Emblemas tirados do site da federação.
+  - OK Liga: descem os 3 últimos à Plata. Plata: sobe o 1.º de cada zona; os 2.ºs jogam uma eliminatória a duas mãos (05 e 12/06, estimadas) pela 3.ª vaga; descem à Bronce os 2 últimos de cada zona. Bronce: sobem os 2 primeiros de cada zona (a eliminatória dos 2.ºs, 20 e 27/06, decide quem fica com a vaga catalã); não há descidas.
+  - Equipas B: só sobem se a equipa principal estiver numa divisão acima; se a principal descer para a divisão da B, a B desce.
+  - Zonas refeitas pela geografia em cada época. Carreira nova: escolhe-se a divisão também em Espanha. Gravações antigas recebem os clubes novos.
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.**
@@ -42,6 +49,9 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 7. **Países sem datas reais**: Argentina, Brasil, México, Estados Unidos, Colômbia, Japão, Angola, Chile e Suíça.
    - Decidido a 04/12/2026: jornadas ao sábado ao longo da época, não um torneio de uma semana como na realidade.
    - Podemos voltar a falar disto quando chegarmos a cada país.
-8. **Ligas novas** (divisões que o jogo ainda não tem, por exemplo a Serie A2 ou a 2.ª divisão espanhola).
+8. **Ligas novas** (divisões que o jogo ainda não tem, por exemplo a Serie A2). A 2.ª e a 3.ª de Espanha entraram na V5.56.
    - Para cada uma é preciso decidir se os jogadores são reais (pesquisados) ou inventados.
 9. **Provas que o jogo não tem**: WSE Trophy e WSE Continental Cup.
+10. **Plata/Bronce — pormenores por decidir.**
+   - Se uma equipa principal descer da Plata para a Bronce onde já está a sua equipa B, as duas ficam na Bronce (não há divisão abaixo).
+   - Datas das eliminatórias de subida são estimadas; treinadores da Plata/Bronce ainda são inventados (o site tem os nomes).

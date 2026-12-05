@@ -119,6 +119,61 @@ oldnames = {x["name"] for x in gclubs}
 for old, new in literal.items():
     if new in oldnames and new not in literal: raise SystemExit("colisão " + new)
 
+# --- V5.56 · OK Liga Plata e OK Liga Bronce (Espanha; RFEP 2026/27, `ferramentas/plata_dados.py`) ---
+# Grupos 23–26 = 'OK Liga Plata · Norte/Sul', 'OK Liga Bronce · Norte/Sul' (acrescentados à lista `leagues` pelo patch v556).
+PB_FILE = SRC.parent / 'plata' / 'plata_bronce.json'
+if PB_FILE.exists():
+    pb = json.loads(PB_FILE.read_text(encoding="utf-8"))
+    PB_GROUP = {'OK Liga Plata · Norte': 23, 'OK Liga Plata · Sul': 24, 'OK Liga Bronce · Norte': 25, 'OK Liga Bronce · Sul': 26}
+    gid_by_name = {x["name"]: x["id"] for x in gclubs}
+    for c in d["clubes"]: gid_by_name[c["nome"]] = idmap[c["id"]]
+    pb_gid = {}
+    for c in pb["clubes"]:
+        if c["nome"] in gid_by_name: raise SystemExit("clube da Plata/Bronce já existe: " + c["nome"])
+        gid = len(gclubs) + len(extra)
+        extra.append({"name": c["nome"], "country": 1, "group": PB_GROUP[c["liga"]], "seed": 0, "geo": 5, "roster": []})
+        pb_gid[c["nome"]] = gid; gid_by_name[c["nome"]] = gid
+        clubinfo[gid] = [c["cidade"] or None, c["pavilhao"] or None, c["lotacao"], c["fundacao"], c["pontos_ranking"], c["orcamento"]]
+        ranking[c["nome"]] = c["pontos_ranking"]
+    for c in pb["clubes"]:
+        if c["clube_mae"]:
+            if c["clube_mae"] not in gid_by_name: raise SystemExit("clube principal desconhecido: " + c["clube_mae"])
+            parents[pb_gid[c["nome"]]] = gid_by_name[c["clube_mae"]]
+    def pb_attrs(seed, pos):
+        return {k: 10 for k in (GK_KEYS if pos == 'Guarda-redes' else FP_KEYS)}
+    def pb_player(j, club):
+        gid = pb_gid[club]; gk = j["posicao"] == 'Guarda-redes'
+        jj = {"id": "PB" + str(j.get("rfep", j["nome"])), "ca": j["ca"], "idade": j["idade"], "posicao": j["posicao"],
+              "atributos": pb_attrs(j["nome"], j["posicao"])}
+        attrs = redistribute(jj, GK_KEYS if gk else FP_KEYS)
+        left = 1 if hnoise('mao', jj["id"]) > .45 else 0
+        k = len(players)
+        players.append([j["ca"], j["pa"], j["nascimento"], j["nacionalidade"], int(j["contrato_ate"][:4]),
+                        0, left, j["valor"], j["salario"], attrs, [], j["idade"]])
+        rosters.setdefault(gid, []).append([j["nome"], ROLE[j["posicao"]], k])
+    for j in pb["jogadores"]: pb_player(j, j["clube"])
+    # Equipas B com um só guarda-redes recebem um guarda-redes jovem gerado (decisão do utilizador, 05/12/2026).
+    NOMES = ['Pau','Marc','Pol','Àlex','Hugo','Iker','Martín','Adrián','Unai','Mateo','Nil','Biel','Lucas','Daniel','Javier']
+    APEL = ['García','Martínez','Fernández','López','Sánchez','Pérez','Gómez','Ruiz','Díaz','Moreno','Álvarez','Romero','Navarro','Torres','Vidal']
+    for c in pb["clubes"]:
+        gid = pb_gid[c["nome"]]; r = rosters.get(gid, [])
+        if sum(1 for e in r if e[1] == 'GR') >= 2: continue
+        cas = sorted(players[e[2]][0] for e in r) or [5.0]
+        h = int(hashlib.md5(c["nome"].encode()).hexdigest(), 16)
+        nome = NOMES[h % len(NOMES)] + ' ' + APEL[(h >> 8) % len(APEL)]
+        ca = round(max(2.0, cas[len(cas) // 2] - 1.5), 1); pa = round(ca + 3.5, 1)
+        pb_player({"rfep": 'G' + str(gid), "nome": nome, "posicao": 'Guarda-redes', "nascimento": '2008-03-15', "idade": 18,
+                   "nacionalidade": 'Espanha', "ca": ca, "pa": pa, "contrato_ate": '2028-06-30',
+                   "valor": int(35 * ((ca + pa) / 2) ** 2.4), "salario": max(10, int(min(players[e[2]][8] for e in r)) if r else 10)}, c["nome"])
+    # números das camisolas: GR 1, 12, 13…; jogadores de pista 2–11, 14…
+    for gid in pb_gid.values():
+        r = rosters.get(gid, [])
+        gks = iter([1, 12, 13, 30, 33, 99]); field = iter([n for n in range(2, 99) if n not in (12, 13, 30, 33)])
+        for e in sorted(r, key=lambda e: (e[1] != 'GR', -players[e[2]][0])):
+            players[e[2]][5] = next(gks) if e[1] == 'GR' else next(field)
+        r.sort(key=lambda e: (e[1] != 'GR', players[e[2]][5]))
+    print("plata/bronce:", len(pb_gid), "clubes,", sum(len(rosters.get(g, [])) for g in pb_gid.values()), "jogadores")
+
 missing = [c["name"] for c in gclubs if c["id"] not in rosters and c["id"] not in clubinfo]
 data = {"gk": GK_KEYS, "fp": FP_KEYS, "players": players,
         "rosters": {str(k): v for k, v in rosters.items()}, "renames": {str(k): v for k, v in renames.items()},
