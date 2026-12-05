@@ -7402,7 +7402,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 5.59</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 5.60</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -8772,7 +8772,7 @@ function nationalCups(){
   const country=nationalCupCountry,list=countryCups(country);
   if(!list.some(x=>x.rule.label===cupPick))cupPick=(list.find(x=>x.cup&&[...x.cup.schedule].some(g=>[g.home,g.away].includes(state.team)))??list[0]).rule.label;
   const pick=list.find(x=>x.rule.label===cupPick),{rule,cup,intro}=pick;
-  const controls='<select id="cupCountry" aria-label="País">'+[0,1,3].map(id=>option(id,countries[id],country)).join('')+'</select>'+
+  const controls='<select id="cupCountry" aria-label="País">'+[0,1,3,4].map(id=>option(id,countries[id],country)).join('')+'</select>'+
     '<select id="cupPick" aria-label="Competição">'+list.map(x=>option(x.rule.label,x.rule.label,cupPick)).join('')+'</select>';
   const season='Taças · '+countries[country]+' · Época '+state.year+'/'+String(state.year+1).slice(-2);
   if(!cup)return compHero(rule.label,season,controls)+'<section class="fx-month"><header><span>'+esc(rule.label)+'</span></header><p class="fx-empty">Esta competição entra no calendário no início da próxima época.</p></section>';
@@ -9450,7 +9450,7 @@ nationalCups=(prev=>function(){
   if(compView!=='hist')return compSwitch()+prev();
   const list=countryCups(nationalCupCountry);
   if(!list.some(x=>x.rule.label===cupPick))cupPick=list[0]?.rule.label;
-  const controls='<select id="cupCountry" aria-label="País">'+[0,1,3].map(id=>option(id,countries[id],nationalCupCountry)).join('')+'</select>'+
+  const controls='<select id="cupCountry" aria-label="País">'+[0,1,3,4].map(id=>option(id,countries[id],nationalCupCountry)).join('')+'</select>'+
     '<select id="cupPick" aria-label="Competição">'+list.map(x=>option(x.rule.label,x.rule.label,cupPick)).join('')+'</select>';
   return compSwitch()+compHero(cupPick,'Taças · '+countries[nationalCupCountry]+' · Histórico',controls)+compHistoryView(cupPick,'cup');
 })(nationalCups);
@@ -10145,7 +10145,7 @@ function navBack(){
 function headerNavHtml(){
   const blocks=countries.map((name,i)=>{
     const ls=leagues.map((l,j)=>[l,j]).filter(([,j])=>standingCountry(j)===i);
-    const cs=[0,1,3].includes(i)?countryCups(i).map(x=>x.rule.label):[];
+    const cs=[0,1,3,4].includes(i)?countryCups(i).map(x=>x.rule.label):[];
     if(!ls.length&&!cs.length)return '';
     return '<div class="cn-country"><h5>'+flagIcon(name)+' '+esc(name)+'</h5>'+ls.map(([l,j])=>'<button data-nav-league="'+j+'">'+esc(l)+'</button>').join('')+
       cs.map(l=>'<button class="cn-cup" data-nav-cup="'+esc(l)+'" data-country="'+i+'">🏆 '+esc(l)+'</button>').join('')+'</div>';
@@ -10476,7 +10476,7 @@ headerNavHtml=(prev=>function(){
   const html=prev();
   const rows=countries.map((name,i)=>{
     const ls=leagues.map((l,j)=>[l,j]).filter(([,j])=>standingCountry(j)===i);
-    const cs=[0,1,3].includes(i)?countryCups(i).map(x=>x.rule.label):[];
+    const cs=[0,1,3,4].includes(i)?countryCups(i).map(x=>x.rule.label):[];
     if(!ls.length&&!cs.length)return '';
     return '<div class="cc-row" tabindex="0"><span class="cc-arrow">‹</span>'+flagIcon(name)+'<span>'+esc(name)+'</span><div class="cc-sub">'+
       (ls.length?'<span class="cn-sub">Ligas</span>'+ls.map(([l,j])=>'<button data-nav-league="'+j+'">'+esc(l)+'</button>').join(''):'')+
@@ -11210,7 +11210,7 @@ function ixCompIndex(){
   const map=new Map();
   leagues.forEach((l,j)=>{if(l&&l.length>4)map.set(l,{league:j});});
   cups.forEach((c,i)=>map.set(c,{euro:i}));
-  for(const i of [own,0,1,3].filter((v,k,a)=>a.indexOf(v)===k)){
+  for(const i of [own,0,1,3,4].filter((v,k,a)=>a.indexOf(v)===k)){
     let list=[];try{list=countryCups(i).map(x=>x.rule.label);}catch{}
     for(const l of list)if(l&&l.length>4&&!map.has(l))map.set(l,{cup:l,country:i});
   }
@@ -24352,9 +24352,7 @@ standings=(prev=>function(){
     const dd=iso=>calendarFormat.format(it59D(iso)).slice(0,5);
     if(league===4)return out+
       it59BracketSection('a1po','Play-off do título','Pré-eliminatória a duas mãos 7.º×10.º e 8.º×9.º ('+dd('2027-04-21')+' e '+dd('2027-04-24')+'); quartos à melhor de 3; meias e final à melhor de 5. Jogos 1, 3 e 5 em casa do mais bem classificado.','Os 10 primeiros da fase regular jogam o play-off. O quadro fica definido no fim da fase regular.')+
-      it59MLSection('a1pt','Play-out','Do 11.º para baixo, com metade dos pontos da fase regular, duas voltas a partir de '+dd('2027-04-24')+'. '+it59RelTxt().replace(/^d/,'D')+'.','Fica definido no fim da fase regular.')+
-      it59BracketSection('ci','Coppa Italia','8 primeiros no fim da 1.ª volta. Quartos num só jogo em casa do mais bem classificado ('+dd('2027-01-19')+'–'+dd('2027-01-27')+'); Final Four em Lodi ('+dd('2027-03-06')+' e '+dd('2027-03-07')+').','Fica definida no fim da 1.ª volta.')+
-      it59BracketSection('sc','Supercoppa Italiana','Campeão contra o vencedor da Coppa Italia, a duas mãos ('+dd('2026-12-27')+' e '+dd('2027-01-03')+'). Agregado; se empatar, prolongamento e penáltis.','—');
+      it59MLSection('a1pt','Play-out','Do 11.º para baixo, com metade dos pontos da fase regular, duas voltas a partir de '+dd('2027-04-24')+'. '+it59RelTxt().replace(/^d/,'D')+'.','Fica definido no fim da fase regular.');
     if(league===27||league===28)return out+
       it59BracketSection('a2po','Play-off de subida','Quartos e meias à melhor de 3, final num só jogo ('+dd('2027-05-22')+'). Os dois finalistas sobem à Serie A1.','Fica definido no fim da fase regular.')+
       it59BracketSection('a2pt','Play-out','8.º A×9.º B e 8.º B×9.º A à melhor de 3; os vencidos jogam com os 10.ºs. Os 2 vencidos da 2.ª ronda descem à Serie B.','Fica definido no fim da fase regular.');
@@ -24384,6 +24382,33 @@ validate=(prev=>function(s,...a){
   try{it59Migrate(s);}catch(e){console.error(e);}
   return prev.call(this,s,...a);
 })(validate);
+
+// ===== V5.60 · Coppa Italia e Supercoppa com página própria em Taças =====
+const IT60={ci:'8 primeiros da Serie A1 no fim da 1.ª volta. Quartos num só jogo em casa do mais bem classificado; Final Four em Lodi.',
+  sc:'Campeão contra o vencedor da Coppa Italia (o finalista, se for o mesmo clube), a duas mãos; a 2.ª mão em casa do campeão. Agregado; se empatar, prolongamento e penáltis.'};
+countryCups=(prev=>function(country){
+  if(country!==4)return prev(country);
+  return ['ci','sc'].map(k=>({rule:{label:IT59_LBL[k],title:IT60[k],country:4},cup:null,intro:''}));
+})(countryCups);
+function it60Page(){
+  const list=countryCups(4);
+  if(!list.some(x=>x.rule.label===cupPick))cupPick=list[0].rule.label;
+  const k=IT59_K[cupPick];
+  const controls='<select id="cupCountry" aria-label="País">'+[0,1,3,4].map(id=>option(id,countries[id],4)).join('')+'</select>'+
+    '<select id="cupPick" aria-label="Competição">'+list.map(x=>option(x.rule.label,x.rule.label,cupPick)).join('')+'</select>';
+  const season='Taças · Itália · Época '+state.year+'/'+String(state.year+1).slice(-2);
+  const o=it59Get(k);
+  const champ=o&&o.champion!=null?'<div class="comp-champ">'+crestBadge(o.champion,26)+'<span>Campeão · <strong>'+esc(club(o.champion))+'</strong></span></div>':'';
+  const dd=iso=>calendarFormat.format(it59D(iso)).slice(0,5);
+  const sec=k==='ci'?
+    it59BracketSection('ci','Coppa Italia','Quartos '+dd('2027-01-19')+'–'+dd('2027-01-27')+' num só jogo em casa do mais bem classificado; Final Four em Lodi ('+dd('2027-03-06')+' e '+dd('2027-03-07')+').','Jogam os 8 primeiros da Serie A1 no fim da 1.ª volta. O quadro fica definido nessa altura.'):
+    it59BracketSection('sc','Supercoppa Italiana','1.ª mão '+dd('2026-12-27')+' em casa do vencedor da Coppa, 2.ª mão '+dd('2027-01-03')+' em casa do campeão. Agregado; se empatar, prolongamento e penáltis.','Joga-se entre o campeão de Itália e o vencedor da Coppa Italia.');
+  return compHero(cupPick,season,controls,champ)+'<p class="fx-empty">'+esc(IT60[k])+'</p>'+sec;
+}
+nationalCups=(prev=>function(){
+  if(nationalCupCountry!==4||compView==='hist')return prev();
+  try{return compSwitch()+it60Page();}catch(e){console.error(e);nationalCupCountry=0;return prev();}
+})(nationalCups);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
@@ -24805,12 +24830,12 @@ $('app').addEventListener('change',e=>{
       commit('Preço dos bilhetes atualizado.');
     }
   }
-  if(el.id==='cupCountry'&&[0,1,3].includes(Number(el.value))){nationalCupCountry=Number(el.value);cupPick=null;render();}
+  if(el.id==='cupCountry'&&[0,1,3,4].includes(Number(el.value))){nationalCupCountry=Number(el.value);cupPick=null;render();}
   if(el.id==='cupPick'){cupPick=el.value;render();}
   if(el.id==='calComp'){calComp=el.value;calRound=null;render();}
   if(el.id==='setupGroup'){setupGroup=Number(el.value);render();}
   if(el.id==='setupCountry'){setupCountry=Number(el.value);setupGroup=SU56[setupCountry]?.[0]??0;render();}
-  if(el.id==='nationalCupCountry'&&[0,1,3].includes(Number(el.value))){nationalCupCountry=Number(el.value);render();}
+  if(el.id==='nationalCupCountry'&&[0,1,3,4].includes(Number(el.value))){nationalCupCountry=Number(el.value);render();}
   if(el.id==='europeanCupSelection'&&[0,1].includes(Number(el.value))){europeanCupSelection=Number(el.value);render();}
   if(el.id==='standingCountry'){league=leagues.findIndex((_,i)=>standingCountry(i)===Number(el.value));render();}
   if(el.id==='league'){league=Number(el.value);render();}

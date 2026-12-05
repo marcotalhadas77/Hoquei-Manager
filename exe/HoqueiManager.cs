@@ -12,8 +12,8 @@ using Microsoft.Win32;
 [assembly: AssemblyTitle("Hoquei Manager 2026/27")]
 [assembly: AssemblyProduct("Hoquei Manager 2026/27")]
 [assembly: AssemblyCompany("Marco Talhadas")]
-[assembly: AssemblyVersion("5.59.0.0")]
-[assembly: AssemblyFileVersion("5.59.0.0")]
+[assembly: AssemblyVersion("5.60.0.0")]
+[assembly: AssemblyFileVersion("5.60.0.0")]
 
 static class HoqueiManager
 {
