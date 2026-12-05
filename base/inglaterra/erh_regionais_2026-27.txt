@@ -1,0 +1,61 @@
+Fonte: https://www.englandrollerhockey.org/competitions (lido a 05/12/2026). Ligas regionais séniores 2026/27, jogadas em dias de torneio.
+
+== Northern Counties Elites (NCRHA - SNR League One) · d0d51349-8a43-4c43-224a-08df06c904d4
+11/10/2026	Manchester RHC	10 - 1	Middlesbrough RHC
+11/10/2026	Grimsby RHC	3 - 4	Plymouth RHC
+11/10/2026	Middlesbrough RHC	4 - 4	Plymouth RHC
+11/10/2026	Manchester RHC	9 - 6	Grimsby RHC
+25/10/2026	Plymouth RHC	5 - 3	Manchester RHC
+25/10/2026	Middlesbrough RHC	6 - 5	Sheffield Wildcats RHC
+25/10/2026	Plymouth RHC	8 - 4	Middlesbrough RHC
+25/10/2026	Manchester RHC	7 - 3	Sheffield Wildcats RHC
+07/11/2026	Middlesbrough RHC	3 - 12	Manchester RHC
+07/11/2026	Sheffield Wildcats RHC	3 - 2	Grimsby RHC
+07/11/2026	Sheffield Wildcats RHC	4 - 7	Manchester RHC
+07/11/2026	Middlesbrough RHC	4 - 7	Grimsby RHC
+23/01/2027	Grimsby RHC	-	Sheffield Wildcats RHC
+23/01/2027	Manchester RHC	-	Plymouth RHC
+23/01/2027	Plymouth RHC	-	Sheffield Wildcats RHC
+23/01/2027	Grimsby RHC	-	Manchester RHC
+28/02/2027	Sheffield Wildcats RHC	-	Plymouth RHC
+28/02/2027	Grimsby RHC	-	Middlesbrough RHC
+28/02/2027	Plymouth RHC	-	Grimsby RHC
+28/02/2027	Sheffield Wildcats RHC	-	Middlesbrough RHC
+
+== Eastern Counties Senior 1 (ECRHA - SNR League One) · f75c778b-da06-4e1c-7e4d-08defb8bb2c3
+Equipas: Soham RHC, King's Lynn RHC, Letchworth RHC, ECU · 24 jogos · dias 11/10/2026, 13/12/2026, 14/03/2027, 09/05/2027
+11/10/2026	Soham RHC	5 - 11	King's Lynn RHC
+11/10/2026	Letchworth RHC	7 - 1	ECU
+11/10/2026	King's Lynn RHC	3 - 2	Letchworth RHC
+11/10/2026	ECU	3 - 4	Soham RHC
+11/10/2026	Letchworth RHC	7 - 8	King's Lynn RHC
+11/10/2026	Soham RHC	5 - 7	ECU
+
+== Eastern Counties Senior 2 (ECRHA - SNR League Two) · 03e8f25f-d67b-47f0-59df-08deed802a1c
+Equipas: Skaters RHC, Norwich City RHC, ECU, Cambridge & Cottenham RHC, Letchworth RHC, King's Lynn RHC · 30 jogos · dias 11/10, 15/11/2026, 17/01, 14/02, 14/03, 18/04/2027
+11/10/2026	Skaters RHC	4 - 5	Norwich City RHC
+11/10/2026	ECU	6 - 3	Norwich City RHC
+11/10/2026	Skaters RHC	5 - 0	Cambridge & Cottenham RHC
+11/10/2026	Cambridge & Cottenham RHC	1 - 6	Norwich City RHC
+11/10/2026	Skaters RHC	2 - 3	ECU
+15/11/2026	Cambridge & Cottenham RHC	1 - 2	ECU
+15/11/2026	Letchworth RHC	5 - 1	ECU
+15/11/2026	Cambridge & Cottenham RHC	3 - 3	King's Lynn RHC
+15/11/2026	King's Lynn RHC	0 - 4	ECU
+15/11/2026	Cambridge & Cottenham RHC	2 - 7	Letchworth RHC
+
+== Eastern Counties Senior 3 (ECRHA - SNR League Three) · e4c35d6d-31a5-4b08-922d-08dee74d0002
+Equipas: Letchworth RHC, King's Lynn RHC, Soham LB, Soham DB, Colchester RHC · 30 jogos · dias 13/12/2026, 14/02, 14/03, 18/04, 09/05/2027
+
+== South Eastern Counties Seniors (SECRHA - SNR League One) · 58b8da8c-ccf4-441f-3116-08df0ba2d251
+Equipas: Herne Bay RHC, RHC Invicta 2, RHC Invicta, Herne Bay United RH&SC, Maidstone RHC, Farnham RHC · 30 jogos · dias 11/10, 22/11/2026, 17/01, 14/02, 21/03, 02/05, 09/05/2027
+11/10/2026	Herne Bay RHC	1 - 5	RHC Invicta 2
+11/10/2026	RHC Invicta	6 - 6	Herne Bay United RH&SC
+11/10/2026	Herne Bay United RH&SC	13 - 7	RHC Invicta 2
+11/10/2026	Herne Bay RHC	2 - 4	RHC Invicta
+22/11/2026	RHC Invicta	9 - 4	Maidstone RHC
+22/11/2026	Herne Bay United RH&SC	7 - 5	Herne Bay RHC
+22/11/2026	RHC Invicta	11 - 5	Herne Bay RHC
+22/11/2026	Maidstone RHC	6 - 14	Herne Bay United RH&SC
+
+Época 2025/26 também teve taças regionais (Northern Counties Cup Elites, Eastern Counties Senior 1/2 KO Cups, South Eastern Counties Cup Final Seniors) e a Female Premier League.

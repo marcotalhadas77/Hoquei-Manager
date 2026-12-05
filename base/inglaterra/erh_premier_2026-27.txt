@@ -1,0 +1,123 @@
+Fonte: https://www.englandrollerhockey.org/competitions/cf60b194-68e4-4c3b-224b-08df06c904d4 (lido a 05/12/2026)
+Premier League (PL) · National - SNR League Premier · 90 jogos
+Date	Home	Score	Away
+19/09/2026, 18:30	Herne Bay United RH&SC	9 - 1	Middlesbrough RHC
+19/09/2026, 19:15	Soham RHC	7 - 11	Manchester RHC
+20/09/2026, 13:00	Farnham RHC	10 - 11	Manchester RHC
+20/09/2026, 15:15	Letchworth RHC	4 - 0	Middlesbrough RHC
+26/09/2026, 20:00	RHC Invicta	3 - 4	Farnham RHC
+03/10/2026, 18:15	King's Lynn RHC	8 - 2	Middlesbrough RHC
+03/10/2026, 18:30	Herne Bay United RH&SC	5 - 3	ECU
+03/10/2026, 20:00	Herne Bay RHC	4 - 8	Soham RHC
+17/10/2026, 14:30	Middlesbrough RHC	1 - 0	Herne Bay RHC
+17/10/2026, 18:15	King's Lynn RHC	9 - 3	Herne Bay United RH&SC
+17/10/2026, 20:00	RHC Invicta	1 - 5	Manchester RHC
+18/10/2026, 15:15	Letchworth RHC	6 - 5	Manchester RHC
+24/10/2026, 16:15	Middlesbrough RHC	5 - 4	ECU
+24/10/2026, 18:30	Herne Bay United RH&SC	5 - 3	Letchworth RHC
+24/10/2026, 20:00	RHC Invicta	2 - 5	King's Lynn RHC
+31/10/2026, 14:00	Farnham RHC	4 - 12	King's Lynn RHC
+01/11/2026, 13:00	Farnham RHC	5 - 6	Herne Bay United RH&SC
+07/11/2026, 16:15	Middlesbrough RHC	2 - 5	Manchester RHC
+07/11/2026, 18:15	Letchworth RHC	3 - 3	RHC Invicta
+07/11/2026, 19:15	Soham RHC	5 - 4	Herne Bay United RH&SC
+07/11/2026, 19:45	Herne Bay RHC	5 - 6	Farnham RHC
+08/11/2026, 13:00	Farnham RHC	6 - 3	ECU
+14/11/2026, 17:00	King's Lynn RHC	7 - 2	ECU
+14/11/2026, 19:15	Soham RHC	2 - 7	Letchworth RHC
+14/11/2026, 19:45	Herne Bay RHC	2 - 12	Manchester RHC
+15/11/2026, 16:30	Soham RHC	3 - 12	King's Lynn RHC
+21/11/2026, 18:15	Letchworth RHC	1 - 3	King's Lynn RHC
+21/11/2026, 18:30	Herne Bay United RH&SC	2 - 5	Manchester RHC
+21/11/2026, 20:00	Herne Bay RHC	3 - 7	Middlesbrough RHC
+22/11/2026, 13:15	ECU	4 - 8	Manchester RHC
+22/11/2026, 15:30	Soham RHC	3 - 3	Middlesbrough RHC
+28/11/2026, 19:15	ECU	4 - 3	Farnham RHC
+28/11/2026, 20:00	RHC Invicta	14 - 4	Soham RHC
+28/11/2026, 20:00	Manchester RHC	18 - 4	Herne Bay RHC
+05/12/2026, 18:30	Herne Bay United RH&SC	-	Herne Bay RHC
+12/12/2026, 12:00	Manchester RHC	-	Middlesbrough RHC
+12/12/2026, 19:15	ECU	-	RHC Invicta
+12/12/2026, 19:45	Herne Bay RHC	-	King's Lynn RHC
+19/12/2026, 18:30	Herne Bay United RH&SC	-	RHC Invicta
+09/01/2027, 18:15	Letchworth RHC	-	Farnham RHC
+09/01/2027, 19:15	Soham RHC	-	Herne Bay RHC
+09/01/2027, 21:00	ECU	-	Middlesbrough RHC
+16/01/2027, 18:15	Manchester RHC	-	Letchworth RHC
+23/01/2027, 17:00	King's Lynn RHC	-	Farnham RHC
+23/01/2027, 18:15	Letchworth RHC	-	Herne Bay United RH&SC
+23/01/2027, 19:15	ECU	-	Soham RHC
+23/01/2027, 20:00	RHC Invicta	-	Herne Bay RHC
+30/01/2027, 16:15	Middlesbrough RHC	-	Letchworth RHC
+30/01/2027, 19:15	Soham RHC	-	Farnham RHC
+30/01/2027, 19:45	Herne Bay RHC	-	RHC Invicta
+30/01/2027, 21:00	ECU	-	King's Lynn RHC
+06/02/2027, 18:15	Manchester RHC	-	Soham RHC
+06/02/2027, 19:15	ECU	-	Herne Bay RHC
+06/02/2027, 20:00	RHC Invicta	-	Middlesbrough RHC
+07/02/2027, 13:00	Farnham RHC	-	Middlesbrough RHC
+13/02/2027, 19:15	Soham RHC	-	ECU
+13/02/2027, 19:45	Herne Bay United RH&SC	-	Farnham RHC
+20/02/2027, 15:30	Middlesbrough RHC	-	Herne Bay United RH&SC
+20/02/2027, 18:15	Manchester RHC	-	King's Lynn RHC
+20/02/2027, 19:45	Herne Bay RHC	-	ECU
+20/02/2027, 21:00	RHC Invicta	-	Letchworth RHC
+27/02/2027, 16:15	Middlesbrough RHC	-	Farnham RHC
+27/02/2027, 18:15	King's Lynn RHC	-	RHC Invicta
+27/02/2027, 18:15	Letchworth RHC	-	ECU
+27/02/2027, 19:45	Herne Bay RHC	-	Herne Bay United RH&SC
+06/03/2027, 18:15	Manchester RHC	-	Herne Bay United RH&SC
+06/03/2027, 18:15	Letchworth RHC	-	Herne Bay RHC
+06/03/2027, 19:15	King's Lynn RHC	-	Soham RHC
+06/03/2027, 20:00	RHC Invicta	-	ECU
+07/03/2027, 13:00	Farnham RHC	-	Soham RHC
+13/03/2027, 18:15	Manchester RHC	-	Farnham RHC
+13/03/2027, 19:15	Soham RHC	-	RHC Invicta
+13/03/2027, 19:45	Herne Bay United RH&SC	-	King's Lynn RHC
+13/03/2027, 21:00	Herne Bay RHC	-	Letchworth RHC
+03/04/2027, 16:15	Middlesbrough RHC	-	RHC Invicta
+03/04/2027, 18:15	King's Lynn RHC	-	Herne Bay RHC
+03/04/2027, 19:45	Herne Bay United RH&SC	-	Soham RHC
+03/04/2027, 20:15	ECU	-	Letchworth RHC
+04/04/2027, 13:00	Farnham RHC	-	Letchworth RHC
+10/04/2027, 14:00	Farnham RHC	-	RHC Invicta
+10/04/2027, 18:15	King's Lynn RHC	-	Manchester RHC
+10/04/2027, 19:15	ECU	-	Herne Bay United RH&SC
+17/04/2027, 14:00	Farnham RHC	-	Herne Bay RHC
+24/04/2027, 20:00	RHC Invicta	-	Herne Bay United RH&SC
+03/10/2027, 00:00	Manchester RHC	-	RHC Invicta
+07/11/2027, 17:15	Middlesbrough RHC	-	King's Lynn RHC
+30/06/2030, 18:00	Manchester RHC	-	ECU
+-	Letchworth RHC	-	Soham RHC
+-	King's Lynn RHC	-	Letchworth RHC
+-	Middlesbrough RHC	-	Soham RHC
+
+Classificação a 05/12/2026
+Pos	Clube	J	V	E	D	GM	GS	DG	Pts
+1	Manchester RHC	9	8	0	1	80	38	42	24
+2	King's Lynn RHC	7	7	0	0	56	17	39	21
+3	Herne Bay United RH&SC	7	4	0	3	34	31	3	12
+4	Letchworth RHC	6	3	1	2	24	18	6	10
+5	Middlesbrough RHC	8	3	1	4	21	36	-15	10
+6	Farnham RHC	7	3	0	4	38	44	-6	9
+7	Soham RHC	7	2	1	4	32	55	-23	7
+8	RHC Invicta	5	1	1	3	23	21	2	4
+9	ECU	6	1	0	5	20	34	-14	3
+10	Herne Bay RHC	6	0	0	6	18	52	-34	0
+
+National Cup - Senior 2025/26 (https://www.englandrollerhockey.org/competitions/3db0624c-84f2-42ee-d93e-08de5c38e1dd)
+Round 1: Manchester RHC, Herne Bay United RH&SC, ECU, Letchworth RHC, Herne Bay RHC, Soham RHC isentos
+  11/04/2026 Sheffield Wildcats RHC 2-9 RHC Invicta
+  27/03/2026 King's Lynn RHC 24-4 Cambridge & Cottenham RHC
+Quarter Finals
+  02/05/2026 Manchester RHC 7-5 Herne Bay United RH&SC
+  11/04/2026 ECU 6-2 Letchworth RHC
+  14/03/2026 Herne Bay RHC 2-7 Soham RHC
+  02/05/2026 RHC Invicta 1-4 King's Lynn RHC
+Semi Finals
+  16/05/2026 Manchester RHC 9-5 ECU
+  20/05/2026 Soham RHC 5-11 King's Lynn RHC
+Final (Grand Finals Day)
+  30/05/2026 Manchester RHC 1-5 King's Lynn RHC
+
+Títulos da Premier League (página «About»): Herne Bay United 16, Southsea 12, King's Lynn 10 (dez seguidos, o último em 2025/26), Middlesbrough 5, Wolverhampton 3, Grimsby 2, Bury St Edmunds 1, Folkestone 1, Letchworth 1, Halifax 1. Liga desde 1930.

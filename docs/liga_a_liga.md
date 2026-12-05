@@ -88,6 +88,16 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Histórico da liga com a lista real de campeões 1978–2026.
   - Correções: desde a V5.63 o histórico das ligas de todos os países deixava de ser gravado no fim da época; a carreira do treinador não contava os jogos nem os títulos das taças de Itália, França, Alemanha e Angola.
 
+- **V5.66 — Inglaterra completa (Premier League nas datas reais, Taça Nacional, ligas regionais).**
+  - Dados da England Roller Hockey (englandrollerhockey.org), épocas 2025/26 e 2026/27; emblemas dos 10 clubes da Premier League (autorizados pelo utilizador).
+  - Premier League: os 90 jogos reais, cada um no seu dia e com a equipa da casa real (há fins de semana com jogo ao sábado e ao domingo), de 19/09/2026 a 24/04/2027. Os 6 jogos sem data certa passaram para 17/04 e 24/04/2027. Épocas seguintes: as mesmas datas um ano depois; quem sobe fica com os jogos de quem desceu.
+  - Ligas regionais como 2.ª divisão: Northern Counties (Grimsby, Plymouth, Sheffield Wildcats, Manchester B, Middlesbrough B), Eastern Counties (Skaters, Norwich City, Cambridge & Cottenham, Colchester e as B de King´s Lynn, Letchworth, Soham e Ely & Chesterton) e South Eastern Counties (Maidstone e as B de Invicta, Herne Bay United, Herne Bay RHC e Farnham). Dias de torneio reais, sábado e domingo.
+  - Jogadores das fichas dos jogos da federação; quem aparece só com iniciais (menores) recebe nome inventado; equipas com menos de 2 guarda-redes recebem um jovem. Premier League: ficam os jogadores da base v9 e entram os que jogaram a Premier League 2026/27 (até 16 por plantel); posições acertadas pelas fichas (o ECU tinha 8 GR e o Herne Bay United 6).
+  - Seleção da Grã-Bretanha (World Skate): Martin Walker no ECU, data de nascimento do Alex Mount, nível do Benjamin Oldroyd (7,5) e do Jack Thomas (6,0, GR do Invicta).
+  - Fim da época: o último da Premier League desce à sua região se o melhor campeão regional que não seja equipa B subir (melhor média de pontos por jogo).
+  - Taça Nacional: 1.ª eliminatória 27/03 (5.º–10.º da Premier League anterior + 2 melhores clubes regionais), quartos 01/05 (com os 4 primeiros), meias 15/05, final 29/05 no «Grand Finals Day» (Bay Sports Arena, campo neutro). Jogo único em casa do primeiro sorteado, sorteio em cada ronda; 2026 com a classificação real de 2025/26.
+  - Histórico da Premier League com os títulos antes do jogo (Herne Bay United 16, Southsea 12, King´s Lynn 10…).
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.**
@@ -97,12 +107,11 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 3. **Datas reais do play-off do Placard**, se as encontrares (hoje são estimadas).
 4. **Série 9.º × 10.º da OK Liga** (vaga europeia). Na realidade o 9.º e o 10.º jogam entre si por um lugar na Europa. Ainda não está no jogo.
 5. **Sul-Americano de Clubes e Mundial de Clubes.** O Excel não tem datas; ficam no calendário antigo (a Taça de França passou às datas reais na V5.61).
-6. **Ligas com datas incompletas no Excel.**
-   - Premier League: só há datas até 28/11.
+6. **Ligas com datas incompletas no Excel.** Nenhuma por agora (a Premier League passou às datas reais da federação na V5.66).
 7. **Países sem datas reais**: Argentina, Brasil, México, Estados Unidos, Colômbia, Japão e Suíça (o Chile passou às datas reais na V5.63, Angola na V5.64).
    - Decidido a 04/12/2026: jornadas ao sábado ao longo da época, não um torneio de uma semana como na realidade.
    - Podemos voltar a falar disto quando chegarmos a cada país.
-8. **Ligas novas** (divisões que o jogo ainda não tem). A 2.ª e a 3.ª de Espanha entraram na V5.56; a Serie A2 e a Serie B na V5.59; a Nationale 2 e a Nationale 3 na V5.61; a 2. Bundesliga e a Regionalliga West na V5.62; a Liga Regular do Chile na V5.63.
+8. **Ligas novas** (divisões que o jogo ainda não tem). A 2.ª e a 3.ª de Espanha entraram na V5.56; a Serie A2 e a Serie B na V5.59; a Nationale 2 e a Nationale 3 na V5.61; a 2. Bundesliga e a Regionalliga West na V5.62; a Liga Regular do Chile na V5.63; as ligas regionais de Inglaterra na V5.66.
    - Para cada uma é preciso decidir se os jogadores são reais (pesquisados) ou inventados.
 9. **Provas que o jogo não tem**: WSE Trophy e WSE Continental Cup.
 10. **Plata/Bronce — pormenores por decidir.**
@@ -113,3 +122,4 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 13. **Alemanha — datas estimadas e emblemas em falta.** As datas do play-off da 1.ª e da Final Four da 2.ª são estimadas. Sem emblema: Germania Herringen, RHC Recklinghausen, ERSC Schwerte, SG Sächsische Löwen, SC Moskitos Wuppertal e SG Lichtstad/Calenberg (basta pôr a imagem em `base/emblemas/` com o nome do clube).
 14. **Chile — por decidir.** Se a principal descer para a Liga Regular onde está a sua equipa B, as duas ficam na Regular (não há divisão abaixo). Plantéis reais da Liga Regular, se o utilizador os mandar. Campeonato Nacional de Clubes fica de fora até se saber o formato.
 15. **Angola — datas estimadas.** As datas da fase regular, do play-off, da Taça e da Supertaça foram ajustadas para a época acabar a 10/07 (o real vai mais longe). Afonso Sousa: a Wikipédia põe-no no GD Juventude de Viana, no jogo continua no CD Paço de Arcos.
+16. **Inglaterra — por decidir.** Se a principal descer para a região onde joga a sua equipa B, as duas ficam na mesma liga (não há divisão abaixo), como no Chile. Colchester e Peterborough só têm jogos de 2025/26 (o Peterborough ficou de fora). Os jogadores com nome escondido pela federação têm nomes inventados.
