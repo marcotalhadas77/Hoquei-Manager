@@ -1,0 +1,92 @@
+# Brasileiro Sênior Masculino 2026 (Santos, 27/04–02/05/2026) — súmulas dos jogos 17 a 24 (csb.esp.br, "Súmulas Sexta-feira (01) e Sábado (02)")
+# Transcritas à mão das imagens. Formato: clube no jogo | número | nome na súmula | G = guarda-redes | jogos (súmulas em que aparece)
+# Nome no jogo depois de «=» quando o jogador já existe na base v9; «+» = jogador novo (nome curto entre parênteses).
+Sertãozinho HC|1|MARCELO TOVA|G|19,24|=Marcelo Tova
+Sertãozinho HC|2|WILLAMYS JOHNH||19,24|=Willamys John
+Sertãozinho HC|4|MARCIO GOMES SANTANA JUNIOR||19,24|=Márcio Gomes
+Sertãozinho HC|5|RODRIGO FELIPE DOS SANTOS||19,24|=Rodrigo Santos
+Sertãozinho HC|6|KLEBER AMADEU GEMBRE||19,24|=Kléber Gembre
+Sertãozinho HC|7|EVERTON DE SOUZA PAULINO||19,24|=Everton Paulino
+Sertãozinho HC|77|JURANDYR DA SILVA||19,24|+Jurandyr da Silva
+Sertãozinho HC|8|KARAM FERES KARAM JUNIOR||19,24|=Karam Karam
+Sertãozinho HC|9|RUBENS ANDRÉ SANTOS DA COSTA||19,24|=Rubens Costa
+Sertãozinho HC|10|MATHEUS HENRIQUE CAMOLEZ||19,24|=Matheus Camolez
+Clube Português|1|Aurelio Paludo Rieger|G|20,24|=Aurélio Rieger
+Clube Português|2|Rafael Rufino Novaes||20,24|=Rafael Novaes
+Clube Português|9|Rivo Novaes||20,24|=Rivo Novaes
+Clube Português|11|Italo Nascimento||20,24|+Italo Nascimento
+Clube Português|5|Diego Santos Dias||20,24|=Diego Dias
+Clube Português|4|Jonas Ivandi||20,24|=Jonas Ivandi
+Clube Português|6|Derivaldo Brazilino Soares Neto||20,24|=Derivaldo Brazilino
+Clube Português|7|Rodrigo Gesteira||20,24|+Rodrigo Gesteira
+Clube Português|8|Osvaldo Guimaraes||20,24|+Osvaldo Guimarães
+Clube Português|15|Vankleber Silva|G|20,24|=Vankleber Silva
+Internacional de Regatas|12|Leonardo Dondon S. da Silva Sant Anna|G|19,23|=Leonardo Dondon
+Internacional de Regatas|3|Gabriel Malteze de Macedo||19,23|=Gabriel Malteze
+Internacional de Regatas|5|Sahmi Henrique C. Pacheco||19,23|=Shami Pacheco
+Internacional de Regatas|4|Pierri Santos Gil||19,23|=Pierri Santos
+Internacional de Regatas|55|João Victor Leme Costa||19,23|=João Victor
+Internacional de Regatas|8|Leandro Battisti Justo||19,23|+Leandro Battisti
+Internacional de Regatas|7|Gustavo M. Picca||19,23|=Gustavo Picca
+Internacional de Regatas|44|Luiz Fernando Pierri||19,23|+Luiz Fernando Pierri
+Internacional de Regatas|9|Ian Terra||19,23|+Ian Terra
+Internacional de Regatas|76|Marcelo Izoldi|G|19|+Marcelo Izoldi
+Internacional de Regatas|86|Armando Henrique|G|23|+Armando Henrique
+Mogiana HC|1|Alex Junior do Carmo|G|18,21|=Alex Junio do Carmo
+Mogiana HC|10|Bruno J da Silva|G|18,21|=Bruno Silva
+Mogiana HC|7|Tiago Ranzoni||18,21|+Tiago Ranzoni
+Mogiana HC|8|Nicola Feresin||18|+Nicola Feresin
+Mogiana HC|5|Vinicius Cavallaro||18,21|=Vinicius Cavallaro
+Mogiana HC|9|Pablo Henrique||18,21|=Pablo Henrrique
+Mogiana HC|2|Walter Baptista||18,21|=Walter Baptista
+Mogiana HC|4|Gustavo Justino da Silva||18,21|+Gustavo Justino
+Mogiana HC|6|Allan Karan||18,21|+Allan Karan
+Mogiana HC|13|Arthur Galloro||18|+Arthur Galloro
+Portuguesa|13|OSMAR DA CRUZ PINTO CORREA JR|G|17,22|=Osmar Corrêa Jr.
+Portuguesa|3|MARCIO LOURENÇO DE AGUIAR||17,22|=Márcio Lourenço
+Portuguesa|4|JOÃO PAULO SILVA COSTA||17,22|=João Paulo Costa
+Portuguesa|11|PETRUS CORREA DE TOLEDO||17,22|=Petrus Correa
+Portuguesa|8|SIDICLEI WILLIAN INACIO DE OLIVEIRA||17,22|+Sidiclei Oliveira
+Portuguesa|7|FELIPE NERY FRAGA||17,22|+Felipe Nery
+Portuguesa|6|THIAGO PEREIRA BRITO||17,22|=Thiago de Brito
+Portuguesa|5|MATHEUS BONIFFACIO||17,22|=Matheus Bonifacio
+Portuguesa|10|FERNANDO GERALDO MAIA|G|17,22|+Fernando Maia
+Santos|12|THIAGO ROSARIO|G|18,22|=Thiago Alves Rosário
+Santos|2|RAFAEL PEZZUTO||18,22|=Rafael Pezzuto
+Santos|3|DAVI GUERRA||18,22|+Davi Guerra
+Santos|4|ROBERTO PAES MOREIRA||18,22|=Roberto Moreira
+Santos|5|MARCEL DELGADO||18,22|=Marcell Delgado
+Santos|6|MIGUEL BIANCHI||18,22|=Miguel Bianchi
+Santos|7|GUSTAVO TORRES||18,22|+Gustavo Torres
+Santos|11|GUSTAVO HENRIQUE OLIVEIRA||18,22|=Gustavo Oliveira
+Santos|9|YURI SANTANA||18,22|+Yuri Santana
+Santos|1|FRANCISCO EUGENIO NETO|G|18|+Francisco Eugênio Neto
+Santos|10|ENZO GARCIA|G|22|+Enzo Garcia
+Sport|10|RODRIGO ALONSO CALDAS|G|20,23|=Rodrigo Caldas
+Sport|4|RIVALDO SEVERINO DIAS||20|+Rivaldo Dias
+Sport|9|OSCAR SEVERINO DIAS JUNIOR||20,23|+Oscar Dias Júnior
+Sport|5|WILLIANS YAGO DA SILVA DIAS||20,23|=Willians Yago
+Sport|3|ERICK COELHO RAMALHO OMAR||20,23|+Erick Omar
+Sport|6|MIGUEL FERMINIO DA SILVA||20,23|+Miguel Ferminio
+Sport|2|JOÃO PEDRO REGO SILVA MARANHÃO||20,23|+João Pedro Maranhão
+Sport|8|RYAN GABRIEL DIAS||20,23|+Ryan Dias
+Sport|7|JOSE DIAS NETO||20,23|+José Dias Neto
+Sport|1|FELIPE DA SILVA MARQUES PEREIRA|G|20,23|+Felipe Pereira
+Teresópolis HC|21|MURILO PORTUGAL||17|+Murilo Portugal
+Teresópolis HC|10|PIETRO PORTUGAL||17,21|=Pietro Portugal
+Teresópolis HC|7|FELIPE CHU||17,21|=Felipe Chu
+Teresópolis HC|12|GABRIEL ASCHAR|G|17,21|=Gabriel Aschar
+Teresópolis HC|1|LUIZ GUSTAVO CID|G|17,21|+Luiz Gustavo Cid
+Teresópolis HC|17|PEDRO VASCONCELLOS||17,21|=Pedro Vasconcelos
+Teresópolis HC|11|NICOLAS REZENDE||17,21|+Nicolas Rezende
+Teresópolis HC|4|MARCUS PESTANA||17,21|=Marcus Pestana
+Teresópolis HC|8|PIETRO POUBEL||17,21|+Pietro Poubel
+Teresópolis HC|5|CAUA GOMES||17,21|=Caua Gomes
+Teresópolis HC|3|BERNARDO CAVALCANTE||21|+Bernardo Cavalcante
+# Golos marcados nestas súmulas (para o nível dos novos): Jurandyr da Silva 4, Osvaldo Guimarães 1, Leandro Battisti 2, Ian Terra 0,
+# Davi Guerra 0, Gustavo Torres 0, Yuri Santana 0, Oscar Dias Júnior 1, Ryan Dias 1, José Dias Neto 1, Murilo Portugal 1, Rodrigo Gesteira 1.
+# Resultados: 17 Teresópolis 3–5 Portuguesa (5.º–8.º); 18 Santos 3–0 Mogiana (5.º–8.º); 19 Internacional 1–6 Sertãozinho (meia);
+# 20 Sport 3–5 Português (meia); 21 Mogiana 2–3 Teresópolis (7.º); 22 Santos 1–0 Portuguesa (5.º); 23 Internacional 5–3 Sport (3.º);
+# 24 Sertãozinho 7–6 Português (final).
+# Classificação final 2026: 1 Sertãozinho HC, 2 Clube Português, 3 Internacional de Regatas, 4 Sport, 5 Santos, 6 Portuguesa,
+# 7 Teresópolis HC, 8 Mogiana HC. 2025 (Recife): 1 Sport, 2 Mogiana HC, 3 Clube Português, 4 Internacional de Regatas, 5 Sertãozinho HC.

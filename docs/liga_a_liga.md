@@ -98,6 +98,14 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Taça Nacional: 1.ª eliminatória 27/03 (5.º–10.º da Premier League anterior + 2 melhores clubes regionais), quartos 01/05 (com os 4 primeiros), meias 15/05, final 29/05 no «Grand Finals Day» (Bay Sports Arena, campo neutro). Jogo único em casa do primeiro sorteado, sorteio em cada ronda; 2026 com a classificação real de 2025/26.
   - Histórico da Premier League com os títulos antes do jogo (Herne Bay United 16, Southsea 12, King´s Lynn 10…).
 
+- **V5.67 — Brasil (Campeonato Brasileiro com grupos e semana final).**
+  - Dados da Confederação Skate Brasil (csb.esp.br): regulamento, quadro e súmulas do Brasileiro 2026 (Santos); campeões 1972–2025 da Wikipédia.
+  - Fase de grupos ao longo da época (proposta, a confederação faz tudo numa semana): 2 grupos de 4 pela classificação final do ano anterior (A = 1.º, 4.º, 5.º e 8.º; B = 2.º, 3.º, 6.º e 7.º), 4 voltas, 12 sábados de 07/11 a 10/04.
+  - Semana final real numa cidade-sede que roda entre os clubes (2026/27: Sertãozinho): quartos cruzados a 29/04 (1.º A × 4.º B, 1.º B × 4.º A, 2.º A × 3.º B, 2.º B × 3.º A), meias e meias do 5.º–8.º a 30/04, final, 3.º, 5.º e 7.º lugar a 01/05. Empate: prolongamento e penáltis. A classificação final conta para os objetivos, provas sul-americanas e histórico.
+  - Plantéis completados pelas súmulas de 2026: 36 jogadores novos (ex.: Jurandyr da Silva no Sertãozinho; Italo Nascimento, Rodrigo Gesteira e Osvaldo Guimarães no Português), números reais, Matheus Camolez, Roberto Moreira e Miguel Bianchi passam a jogadores de campo; o Sertãozinho recebe um GR jovem (Gabriel Tavares).
+  - Emblemas de Sport, Santos, Portuguesa, Clube Português e Internacional de Regatas; cores da Portuguesa e do Sertãozinho (vermelho) escolhidas à mão; o Santos (preto e branco) fica com o tom neutro escuro.
+  - Histórico com os campeões do Brasil antes do jogo (Sertãozinho 23, Sport 7…).
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.**
@@ -108,7 +116,7 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 4. **Série 9.º × 10.º da OK Liga** (vaga europeia). Na realidade o 9.º e o 10.º jogam entre si por um lugar na Europa. Ainda não está no jogo.
 5. **Sul-Americano de Clubes e Mundial de Clubes.** O Excel não tem datas; ficam no calendário antigo (a Taça de França passou às datas reais na V5.61).
 6. **Ligas com datas incompletas no Excel.** Nenhuma por agora (a Premier League passou às datas reais da federação na V5.66).
-7. **Países sem datas reais**: Argentina, Brasil, México, Estados Unidos, Colômbia, Japão e Suíça (o Chile passou às datas reais na V5.63, Angola na V5.64).
+7. **Países sem datas reais**: Argentina, México, Estados Unidos, Colômbia, Japão e Suíça (o Chile passou às datas reais na V5.63, Angola na V5.64, o Brasil na V5.67).
    - Decidido a 04/12/2026: jornadas ao sábado ao longo da época, não um torneio de uma semana como na realidade.
    - Podemos voltar a falar disto quando chegarmos a cada país.
 8. **Ligas novas** (divisões que o jogo ainda não tem). A 2.ª e a 3.ª de Espanha entraram na V5.56; a Serie A2 e a Serie B na V5.59; a Nationale 2 e a Nationale 3 na V5.61; a 2. Bundesliga e a Regionalliga West na V5.62; a Liga Regular do Chile na V5.63; as ligas regionais de Inglaterra na V5.66.
@@ -123,3 +131,4 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 14. **Chile — por decidir.** Se a principal descer para a Liga Regular onde está a sua equipa B, as duas ficam na Regular (não há divisão abaixo). Plantéis reais da Liga Regular, se o utilizador os mandar. Campeonato Nacional de Clubes fica de fora até se saber o formato.
 15. **Angola — datas estimadas.** As datas da fase regular, do play-off, da Taça e da Supertaça foram ajustadas para a época acabar a 10/07 (o real vai mais longe). Afonso Sousa: a Wikipédia põe-no no GD Juventude de Viana, no jogo continua no CD Paço de Arcos.
 16. **Inglaterra — por decidir.** Se a principal descer para a região onde joga a sua equipa B, as duas ficam na mesma liga (não há divisão abaixo), como no Chile. Colchester e Peterborough só têm jogos de 2025/26 (o Peterborough ficou de fora). Os jogadores com nome escondido pela federação têm nomes inventados.
+17. **Brasil — por decidir.** Emblemas em falta: Sertãozinho HC, Mogiana HC e Teresópolis HC (pôr a imagem em `base/emblemas/` com o nome do clube); cores de Mogiana e Teresópolis por confirmar. Sede da semana final real de cada ano e a Copa do Brasil (fica de fora até haver formato publicado).

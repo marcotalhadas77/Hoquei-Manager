@@ -576,6 +576,53 @@ if EN_FILE.exists():
             rosters.get(g, []).sort(key=lambda e: (e[1] != 'GR', players[e[2]][5]))
     print("inglaterra:", len(en_gid), "clubes novos,", len(en["jogadores"]), "jogadores novos,", fixed, "posições corrigidas")
 
+# --- V5.67 · Brasil: plantéis acertados pelas súmulas do Brasileiro 2026 (CSB; `ferramentas/brasil_dados.py`) ---
+BR_FILE = SRC.parent / 'brasil' / 'brasil.json'
+if BR_FILE.exists():
+    br = json.loads(BR_FILE.read_text(encoding="utf-8"))
+    br_gid = {c["nome"]: idmap[c["id"]] for c in d["clubes"] if c["pais"] == 'Brasil'}
+    fixed = 0
+    for m in br["posicoes"]:
+        gid = br_gid[m["clube"]]
+        e = next((e for e in rosters.get(gid, []) if e[0] == m["nome"]), None)
+        if e is None: raise SystemExit("brasil: jogador não encontrado: " + m["nome"])
+        gk = m["posicao"] == 'Guarda-redes'
+        jj = {"id": "BR_" + m["nome"], "ca": players[e[2]][0], "idade": players[e[2]][11] or 25, "posicao": m["posicao"],
+              "atributos": {k: 10 for k in (GK_KEYS if gk else FP_KEYS)}}
+        players[e[2]][9] = redistribute(jj, GK_KEYS if gk else FP_KEYS)
+        e[1] = ROLE[m["posicao"]]; fixed += 1
+    for cname, nums in br["numeros"].items():
+        gid = br_gid[cname]
+        for nome, n in nums.items():
+            e = next((e for e in rosters.get(gid, []) if e[0] == nome), None)
+            if e is None: raise SystemExit("brasil: jogador não encontrado: " + nome)
+            players[e[2]][5] = n
+    for n, j in enumerate(br["jogadores"]):
+        gid = br_gid[j["clube"]]
+        if any(e[0] == j["nome"] for e in rosters.get(gid, [])): raise SystemExit("jogador repetido: " + j["nome"])
+        gk = j["posicao"] == 'Guarda-redes'
+        jj = {"id": "BR" + str(n) + '_' + j["nome"], "ca": j["ca"], "idade": j["idade"], "posicao": j["posicao"],
+              "atributos": {k: 10 for k in (GK_KEYS if gk else FP_KEYS)}}
+        left = 1 if hnoise('mao', jj["id"]) > .5 else 0
+        k = len(players)
+        players.append([j["ca"], j["pa"], j["nascimento"], j["nacionalidade"], int(j["contrato_ate"][:4]),
+                        j["numero"], left, j["valor"], j["salario"], redistribute(jj, GK_KEYS if gk else FP_KEYS), [], j["idade"]])
+        rosters.setdefault(gid, []).append([j["nome"], ROLE[j["posicao"]], k])
+    # números únicos no clube: os reais das súmulas mandam; os jovens que chocam passam a um número livre
+    real = {(br_gid[c], nm) for c, nums in br["numeros"].items() for nm in nums} | {(br_gid[j["clube"]], j["nome"]) for j in br["jogadores"] if j["numero"]}
+    for gid in br_gid.values():
+        r = rosters.get(gid, [])
+        used = {players[e[2]][5] for e in r if (gid, e[0]) in real}
+        for e in r:
+            if (gid, e[0]) in real: continue
+            n = players[e[2]][5]
+            if n and n not in used and (n != 1 or e[1] == 'GR'): used.add(n); continue
+            pool = [1, 12, 13, 30, 33, 99] if e[1] == 'GR' else [n for n in range(2, 99) if n not in (12, 13, 30, 33)]
+            n = next((n for n in pool if n not in used), next(n for n in range(2, 100) if n not in used))
+            players[e[2]][5] = n; used.add(n)
+        r.sort(key=lambda e: (e[1] != 'GR', players[e[2]][5]))
+    print("brasil:", fixed, "posições corrigidas,", len(br["jogadores"]), "jogadores novos")
+
 missing = [c["name"] for c in gclubs if c["id"] not in rosters and c["id"] not in clubinfo]
 data = {"gk": GK_KEYS, "fp": FP_KEYS, "players": players,
         "rosters": {str(k): v for k, v in rosters.items()}, "renames": {str(k): v for k, v in renames.items()},
