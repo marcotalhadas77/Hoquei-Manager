@@ -35,12 +35,24 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Equipas B: só sobem se a equipa principal estiver numa divisão acima; se a principal descer para a divisão da B, a B desce.
   - Zonas refeitas pela geografia em cada época. Carreira nova: escolhe-se a divisão também em Espanha. Gravações antigas recebem os clubes novos.
 
+- **V5.59 — Itália completa (Serie A1, Serie A2 e Serie B).**
+  - Dados da federação italiana (FISR, hockeypista.fisr.it), época 2026/27: 57 clubes novos (A2 2 grupos de 10; Serie B 6 grupos regionais de 3 a 9 equipas), ≈ 780 jogadores reais (das listas da liga e das taças), 61 árbitros reais, emblemas do site. Nomes curtos sem patrocinadores. Treinadores da A2/B: o primeiro inscrito com o curso mais alto (só nas equipas principais).
+  - Serie A1 com 13 equipas (o Giovinazzo passa à Serie B, como na realidade) e as 26 jornadas nas datas reais. A2 (18 jornadas) e Serie B (cada grupo com as suas datas; o Grupo F, de 3 equipas, joga 4 voltas) também.
+  - Play-off do título: 1.º–10.º; pré-eliminatória a duas mãos 7.º×10.º e 8.º×9.º (21 e 24/04); quartos à melhor de 3 (28/04, 01 e 05/05); meias e final à melhor de 5 (08–22/05 e 29/05–12/06). Campeão = vencedor da final.
+  - Play-out da A1: do 11.º para baixo, com metade dos pontos, duas voltas a partir de 24/04; o 11.º fica de fora se tiver mais de 6 pontos de avanço; desce o último (2 quando a A1 tiver 14).
+  - Coppa Italia: 8 primeiros no fim da 1.ª volta; quartos num só jogo (19, 20, 26 e 27/01); Final Four em Lodi (06 e 07/03).
+  - Supercoppa: campeão × vencedor da Coppa (o finalista se for o mesmo clube), 27/12 e 03/01; agregado, prolongamento e penáltis. 2026/27: Bassano × Trissino.
+  - A2: os 4 primeiros de cada grupo (sem equipas B) jogam o play-off de subida — os dois finalistas sobem à A1; 8.º, 9.º e 10.º jogam o play-out — descem 2.
+  - Serie B: Final Six em maio (12–16/05) com o 1.º de cada grupo; sobem as equipas precisas para a A2 ficar com 20 (3 em 2026/27). Não há descidas.
+  - Equipas B e C nunca ficam na divisão da equipa principal (nem acima). A2 dividida em norte/sul pela geografia em cada época; quem desce à Serie B vai para o grupo mais perto.
+  - Gravações antigas recebem os clubes novos (o Giovinazzo fica na A1 delas). Coppa Italia A2, Coppa Italia B e Skate Italia Trophy ficaram de fora (decidido pelo utilizador).
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.**
    - Na realidade há uma fase de liga, depois o «play-in» (08/04 e 22/04) e só depois a Final Eight.
    - No jogo são 4 grupos de 4, e os dois primeiros de cada grupo vão à Final Eight.
-2. **Play-off da Serie A1.** A Serie A1 também tem play-off na realidade. Ainda não está no jogo.
+2. **Itália — datas estimadas.** As datas do play-off, play-out, Final Six e Supercoppa vêm do regulamento (não há calendário publicado); trocam-se quando saírem as reais.
 3. **Datas reais do play-off do Placard**, se as encontrares (hoje são estimadas).
 4. **Série 9.º × 10.º da OK Liga** (vaga europeia). Na realidade o 9.º e o 10.º jogam entre si por um lugar na Europa. Ainda não está no jogo.
 5. **Taça de França, Sul-Americano de Clubes e Mundial de Clubes.** O Excel não tem datas; ficam no calendário antigo.
@@ -49,7 +61,7 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 7. **Países sem datas reais**: Argentina, Brasil, México, Estados Unidos, Colômbia, Japão, Angola, Chile e Suíça.
    - Decidido a 04/12/2026: jornadas ao sábado ao longo da época, não um torneio de uma semana como na realidade.
    - Podemos voltar a falar disto quando chegarmos a cada país.
-8. **Ligas novas** (divisões que o jogo ainda não tem, por exemplo a Serie A2). A 2.ª e a 3.ª de Espanha entraram na V5.56.
+8. **Ligas novas** (divisões que o jogo ainda não tem). A 2.ª e a 3.ª de Espanha entraram na V5.56; a Serie A2 e a Serie B na V5.59.
    - Para cada uma é preciso decidir se os jogadores são reais (pesquisados) ou inventados.
 9. **Provas que o jogo não tem**: WSE Trophy e WSE Continental Cup.
 10. **Plata/Bronce — pormenores por decidir.**

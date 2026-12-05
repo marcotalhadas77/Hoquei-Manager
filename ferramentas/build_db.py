@@ -174,6 +174,114 @@ if PB_FILE.exists():
         r.sort(key=lambda e: (e[1] != 'GR', players[e[2]][5]))
     print("plata/bronce:", len(pb_gid), "clubes,", sum(len(rosters.get(g, [])) for g in pb_gid.values()), "jogadores")
 
+# --- V5.59 · Itália: Serie A1 acertada com a federação, Serie A2 e Serie B (FISR 2026/27, `ferramentas/italia_dados.py`) ---
+# Grupos 27–34 = 'Serie A2 · Girone A/B', 'Serie B · Girone A…F' (acrescentados à lista `leagues` pelo patch v559).
+IT_FILE = SRC.parent / 'italia' / 'italia.json'
+if IT_FILE.exists():
+    it = json.loads(IT_FILE.read_text(encoding="utf-8"))
+    IT_GROUP = {('A2', 'A'): 27, ('A2', 'B'): 28, **{('B', g): 29 + i for i, g in enumerate('ABCDEF')}}
+    gid_by_name = {x["name"]: x["id"] for x in gclubs}
+    for c in d["clubes"]: gid_by_name[c["nome"]] = idmap[c["id"]]
+    v9id = {j["id"]: k for k, j in enumerate(d["jogadores"])}       # id da base v9 → índice em `players`
+    def it_tok(s):
+        import unicodedata
+        s = s.replace('´', "'").replace("'", ' ').replace('-', ' ')
+        return set(unicodedata.normalize('NFD', s).encode('ascii', 'ignore').decode().upper().split())
+    # Giovinazzo sai da Serie A1 e passa à Serie B (Grupo F)
+    gio = gid_by_name['AFP Giovinazzo']
+    for e in extra:
+        if e["name"] == 'AFP Giovinazzo': e["group"] = IT_GROUP[('B', 'F')]
+    it_gid = {}
+    for c in it["clubes"]:
+        if c["nome"] == 'AFP Giovinazzo': it_gid[c["nome"]] = gio; continue
+        if c["nome"] in gid_by_name: raise SystemExit("clube italiano já existe: " + c["nome"])
+        gid = len(gclubs) + len(extra)
+        extra.append({"name": c["nome"], "country": 4, "group": IT_GROUP[(c["divisao"], c["grupo"])], "seed": 0, "geo": 5, "roster": []})
+        it_gid[c["nome"]] = gid; gid_by_name[c["nome"]] = gid
+        clubinfo[gid] = [c["cidade"], c["pavilhao"] or None, c["lotacao"], None, c["pontos_ranking"], c["orcamento"]]
+        ranking[c["nome"]] = c["pontos_ranking"]
+    for c in it["clubes"]:
+        if c["clube_mae"]:
+            if c["clube_mae"] not in gid_by_name: raise SystemExit("clube principal desconhecido: " + c["clube_mae"])
+            parents[it_gid[c["nome"]]] = gid_by_name[c["clube_mae"]]
+    # jogadores da base v9 que saem da A1: ficam disponíveis para a equipa B/C do mesmo clube (com os dados da base)
+    family = lambda gid: parents.get(gid, gid)
+    leaving = {}                                     # tokens → (índice, gid de origem)
+    for a in it["a1"]:
+        src = gid_by_name[a["nome"]]
+        for n in a.get("saem", []):
+            j = next((j for j in d["jogadores"] if j["nome"] == n and idmap[j["clube"]] == src), None)
+            if j: leaving[v9id[j["id"]]] = (it_tok(j["nome"]), src, j.get("gerado", False))
+    moved = set()
+    def take(gid, e):
+        rosters.setdefault(gid, []).append(e)
+    def it_player(j, gid):
+        gk = j["posicao"] == 'Guarda-redes'
+        jj = {"id": "IT" + str(j.get("fisr", j["nome"])), "ca": j["ca"], "idade": j["idade"], "posicao": j["posicao"],
+              "atributos": {k: 10 for k in (GK_KEYS if gk else FP_KEYS)}}
+        attrs = redistribute(jj, GK_KEYS if gk else FP_KEYS)
+        left = 1 if hnoise('mao', jj["id"]) > .45 else 0
+        num = int(j["numero"]) if str(j.get("numero", '')).isdigit() else 0
+        k = len(players)
+        players.append([j["ca"], j["pa"], j["nascimento"], j["nacionalidade"], int(j["contrato_ate"][:4]),
+                        num, left, j["valor"], j["salario"], attrs, [], j["idade"]])
+        take(gid, [j["nome"], ROLE[j["posicao"]], k])
+    for j in it["jogadores"]:
+        gid = gid_by_name[j["clube"]]
+        tj = it_tok(j["nome"])
+        hit = next((k for k, (tv, src, _) in leaving.items() if k not in moved and family(src) == family(gid) and (tv <= tj or tj <= tv)), None)
+        if hit is not None:                           # jogador da base que passa à equipa B: leva os seus dados
+            src = leaving[hit][1]
+            e = next(e for e in rosters[src] if e[2] == hit)
+            rosters[src].remove(e); take(gid, e); moved.add(hit)
+            if j["posicao"] == 'Guarda-redes': e[1] = 'GR'
+            continue
+        it_player(j, gid)
+    # Giovinazzo: saem os jogadores gerados da base que não estão na federação
+    for k, (tv, src, gen) in leaving.items():
+        if src == gio and gen and k not in moved:
+            rosters[src] = [e for e in rosters[src] if e[2] != k]
+    # equipas com poucos jogadores no site: jovens gerados até 10, com 2 guarda-redes
+    NOMES = ['Matteo','Lorenzo','Andrea','Francesco','Alessandro','Leonardo','Riccardo','Tommaso','Gabriele','Edoardo','Pietro','Filippo','Nicolò','Samuele','Davide']
+    APEL = ['Rossi','Bianchi','Ferrari','Colombo','Ricci','Marino','Greco','Bruno','Gallo','Conti','Costa','Mancini','Lombardi','Moretti','Barbieri','Fontana','Santoro','Rinaldi']
+    for c in it["clubes"]:
+        gid = it_gid[c["nome"]]; r = rosters.setdefault(gid, [])
+        cas = sorted(players[e[2]][0] for e in r) or [5.0]
+        names = {e[0] for e in r}
+        i = 0
+        while sum(1 for e in r if e[1] == 'GR') < 2 or len(r) < 10:
+            needgk = sum(1 for e in r if e[1] == 'GR') < 2
+            h = int(hashlib.md5((c["nome"] + str(i)).encode()).hexdigest(), 16); i += 1
+            nome = NOMES[h % len(NOMES)] + ' ' + APEL[(h >> 8) % len(APEL)]
+            if nome in names: continue
+            names.add(nome)
+            ca = round(max(2.0, cas[len(cas) // 2] - 1.5), 1); pa = round(ca + 3.5, 1)
+            it_player({"fisr": 'G' + str(gid) + '_' + str(i), "nome": nome, "posicao": 'Guarda-redes' if needgk else ('Avançado' if i % 2 else 'Defesa/Médio'),
+                       "nascimento": '2009-0' + str(1 + h % 9) + '-15', "idade": 17, "nacionalidade": 'Itália', "ca": ca, "pa": pa,
+                       "contrato_ate": '2028-06-30', "valor": int(35 * ((ca + pa) / 2) ** 2.4), "salario": 20, "numero": ''}, gid)
+    # números: únicos no clube inteiro (equipa principal + B + C); 1 só para GR; os da base mantêm-se
+    fams = {}
+    for c in it["a1"] + it["clubes"]:
+        g = gid_by_name[c["nome"]]; fams.setdefault(family(g), []).append(g)
+    for top, gids in fams.items():
+        used = set()
+        ents = [(g, e) for g in sorted(gids, key=lambda g: g != top) for e in rosters.get(g, [])]
+        for g, e in ents:                              # primeiro os que já têm número válido
+            n = players[e[2]][5]
+            if n and 1 <= n <= 99 and n not in used and (n != 1 or e[1] == 'GR'): used.add(n)
+            else: players[e[2]][5] = 0
+        for g, e in ents:
+            if players[e[2]][5]: continue
+            pool = [1, 12, 13, 30, 33, 99] if e[1] == 'GR' else [n for n in range(2, 99) if n not in (12, 13, 30, 33)]
+            n = next((n for n in pool if n not in used), next(n for n in range(2, 100) if n not in used))
+            players[e[2]][5] = n; used.add(n)
+        for g in gids: rosters.get(g, []).sort(key=lambda e: (e[1] != 'GR', players[e[2]][5]))
+    # árbitros italianos: os reais da federação
+    d["arbitros"] = [a for a in d["arbitros"] if a["pais"] != 'Itália'] + \
+        [{"pais": 'Itália', "nome": (a["nome"].split(', ', 1)[1] + ' ' + a["nome"].split(', ', 1)[0]) if ', ' in a["nome"] else a["nome"]} for a in it["arbitros"]]
+    print("itália:", len(it_gid), "clubes,", sum(len(rosters.get(g, [])) for g in it_gid.values()), "jogadores,", len(moved), "da base passam à equipa B/C,",
+          len(it["arbitros"]), "árbitros")
+
 missing = [c["name"] for c in gclubs if c["id"] not in rosters and c["id"] not in clubinfo]
 data = {"gk": GK_KEYS, "fp": FP_KEYS, "players": players,
         "rosters": {str(k): v for k, v in rosters.items()}, "renames": {str(k): v for k, v in renames.items()},
