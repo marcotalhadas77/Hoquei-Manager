@@ -69,6 +69,15 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Jogos do campeonato no dia de taça passam para o dia livre seguinte. Carreira nova: escolhe-se a divisão também na Alemanha. Gravações antigas recebem os clubes novos (a Pokal e a Supercup começam na época seguinte).
   - Fora (decidido pelo utilizador): Regionalliga Süd/Südpokal e Friends League.
 
+- **V5.63 — Chile completo (Liga de Honor e Liga Regular, Clausura e Apertura).**
+  - Dados da federação chilena (mashockey.cl): calendários e resultados de 2026, emblemas dos 12 clubes. O site não tem plantéis.
+  - Cada época do jogo = Clausura (jornadas 1–14, de 18/09 a 18/12, às sextas; o real começa a 30/07, antes da época do jogo) + Apertura (jornadas 15–28, datas reais de 2026 passadas para 2027, de 19/03 a 02/07; as 2 últimas estimadas). Cada torneio tem o seu campeão («Clausura da Liga de Honor», «Apertura da Liga de Honor»).
+  - Tabela do ano (os dois somados) decide quem desce, sobe e vai às provas sul-americanas. Desce o último da Honor; sobe o 1.º da Liga Regular que não seja equipa B. Sem descidas da Regular.
+  - Liga Regular (2.ª no jogo, 7 equipas, ao sábado): Palestino, Kellun (Concón), HC San Jorge (La Cisterna), Rhinos PAC e as equipas B de León Prado, Red Star e Thomas Bata. Jogadores inventados.
+  - Seleção do Chile (Mundial 2026): 8 dos 12 já estavam no jogo; entram Diego García (Thomas Bata), Benjamín Osorio (Independiente La Florida), Alfredo Barbano e Raimundo Campos (HC San Jorge).
+  - Histórico da liga com uma linha por torneio («Clausura 2026», «Apertura 2027»); palmarés com o ano do torneio.
+  - Fora: Campeonato Nacional de Clubes (o site não tem o formato).
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.**
@@ -80,10 +89,10 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 5. **Sul-Americano de Clubes e Mundial de Clubes.** O Excel não tem datas; ficam no calendário antigo (a Taça de França passou às datas reais na V5.61).
 6. **Ligas com datas incompletas no Excel.**
    - Premier League: só há datas até 28/11.
-7. **Países sem datas reais**: Argentina, Brasil, México, Estados Unidos, Colômbia, Japão, Angola, Chile e Suíça.
+7. **Países sem datas reais**: Argentina, Brasil, México, Estados Unidos, Colômbia, Japão, Angola e Suíça (o Chile passou às datas reais na V5.63).
    - Decidido a 04/12/2026: jornadas ao sábado ao longo da época, não um torneio de uma semana como na realidade.
    - Podemos voltar a falar disto quando chegarmos a cada país.
-8. **Ligas novas** (divisões que o jogo ainda não tem). A 2.ª e a 3.ª de Espanha entraram na V5.56; a Serie A2 e a Serie B na V5.59; a Nationale 2 e a Nationale 3 na V5.61; a 2. Bundesliga e a Regionalliga West na V5.62.
+8. **Ligas novas** (divisões que o jogo ainda não tem). A 2.ª e a 3.ª de Espanha entraram na V5.56; a Serie A2 e a Serie B na V5.59; a Nationale 2 e a Nationale 3 na V5.61; a 2. Bundesliga e a Regionalliga West na V5.62; a Liga Regular do Chile na V5.63.
    - Para cada uma é preciso decidir se os jogadores são reais (pesquisados) ou inventados.
 9. **Provas que o jogo não tem**: WSE Trophy e WSE Continental Cup.
 10. **Plata/Bronce — pormenores por decidir.**
@@ -92,3 +101,4 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 11. **França — datas estimadas.** Os sábados da N3 e a fase final da N3 (27–30/05) são estimados; os treinadores da N2/N3 são do Rolskanet quando há, senão inventados.
 12. **Itália — a Coppa Italia não afasta os jogos do campeonato** no dia da taça (em França e Portugal já afasta).
 13. **Alemanha — datas estimadas e emblemas em falta.** As datas do play-off da 1.ª e da Final Four da 2.ª são estimadas. Sem emblema: Germania Herringen, RHC Recklinghausen, ERSC Schwerte, SG Sächsische Löwen, SC Moskitos Wuppertal e SG Lichtstad/Calenberg (basta pôr a imagem em `base/emblemas/` com o nome do clube).
+14. **Chile — por decidir.** Se a principal descer para a Liga Regular onde está a sua equipa B, as duas ficam na Regular (não há divisão abaixo). Plantéis reais da Liga Regular, se o utilizador os mandar. Campeonato Nacional de Clubes fica de fora até se saber o formato.

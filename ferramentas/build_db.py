@@ -398,6 +398,52 @@ if DE_FILE.exists():
         for g in gids: rosters.get(g, []).sort(key=lambda e: (e[1] != 'GR', players[e[2]][5]))
     print("alemanha:", len(de_gid), "clubes,", sum(len(rosters.get(g, [])) for g in de_gid.values()), "jogadores,", novos_1, "novos na 1.ª")
 
+# --- V5.63 · Chile: Liga Regular (mashockey.cl, `ferramentas/chile_dados.py`) ---
+# Grupo 43 = 'Liga Regular' (acrescentado à lista `leagues` pelo patch v563). A Liga de Honor fica com os plantéis da base v9.
+CL_FILE = SRC.parent / 'chile' / 'chile.json'
+if CL_FILE.exists():
+    cl = json.loads(CL_FILE.read_text(encoding="utf-8"))
+    gid_by_name = {x["name"]: x["id"] for x in gclubs}
+    for c in d["clubes"]: gid_by_name[c["nome"]] = idmap[c["id"]]
+    for i, e in enumerate(extra): gid_by_name[e["name"]] = len(gclubs) + i
+    cl_gid = {}
+    for c in cl["clubes"]:
+        if c["nome"] in gid_by_name: raise SystemExit("clube chileno já existe: " + c["nome"])
+        gid = len(gclubs) + len(extra)
+        extra.append({"name": c["nome"], "country": 8, "group": 43, "seed": 0, "geo": 5, "roster": []})
+        cl_gid[c["nome"]] = gid; gid_by_name[c["nome"]] = gid
+        clubinfo[gid] = [c["cidade"], c["pavilhao"] or None, c["lotacao"], None, c["pontos_ranking"], c["orcamento"]]
+        ranking[c["nome"]] = c["pontos_ranking"]
+        if c["clube_mae"]:
+            if c["clube_mae"] not in gid_by_name: raise SystemExit("clube principal desconhecido: " + c["clube_mae"])
+            parents[gid] = gid_by_name[c["clube_mae"]]
+    touched = set(cl_gid.values())
+    for n, j in enumerate(cl["jogadores"]):
+        if j["clube"] not in gid_by_name: raise SystemExit("clube do jogador desconhecido: " + j["clube"])
+        gid = gid_by_name[j["clube"]]; touched.add(gid)
+        if any(e[0] == j["nome"] for e in rosters.get(gid, [])): raise SystemExit("jogador repetido: " + j["nome"])
+        gk = j["posicao"] == 'Guarda-redes'
+        jj = {"id": "CL" + str(n) + '_' + str(gid), "ca": j["ca"], "idade": j["idade"], "posicao": j["posicao"],
+              "atributos": {k: 10 for k in (GK_KEYS if gk else FP_KEYS)}}
+        attrs = redistribute(jj, GK_KEYS if gk else FP_KEYS)
+        left = 1 if hnoise('mao', jj["id"]) > .45 else 0
+        k = len(players)
+        players.append([j["ca"], j["pa"], j["nascimento"], j["nacionalidade"], int(j["contrato_ate"][:4]),
+                        0, left, j["valor"], j["salario"], attrs, [], j["idade"]])
+        rosters.setdefault(gid, []).append([j["nome"], ROLE[j["posicao"]], k])
+    # números: únicos no clube inteiro (principal + B); 1 só para GR; os da base v9 mantêm-se
+    for gid in sorted(touched, key=lambda g: g in parents):
+        top = parents.get(gid, gid)
+        gids = [top] + [g for g, pp in parents.items() if pp == top]
+        used = {players[e[2]][5] for g in gids for e in rosters.get(g, []) if players[e[2]][5]}
+        for e in rosters.get(gid, []):
+            if players[e[2]][5]: continue
+            pool = [1, 12, 13, 30, 33, 99] if e[1] == 'GR' else [n for n in range(2, 99) if n not in (12, 13, 30, 33)]
+            n = next((n for n in pool if n not in used), next(n for n in range(2, 100) if n not in used))
+            players[e[2]][5] = n; used.add(n)
+        rosters[gid].sort(key=lambda e: (e[1] != 'GR', players[e[2]][5]))
+    print("chile:", len(cl_gid), "clubes,", sum(len(rosters.get(g, [])) for g in cl_gid.values()), "jogadores")
+
 missing = [c["name"] for c in gclubs if c["id"] not in rosters and c["id"] not in clubinfo]
 data = {"gk": GK_KEYS, "fp": FP_KEYS, "players": players,
         "rosters": {str(k): v for k, v in rosters.items()}, "renames": {str(k): v for k, v in renames.items()},
