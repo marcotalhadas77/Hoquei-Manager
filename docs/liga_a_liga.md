@@ -58,6 +58,17 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Supercoupe de France (nova): Final Four 21–22/11 com o campeão, o vencedor da Coupe e os seguintes da N1.
   - Jogos do campeonato no dia de taça de uma equipa passam para o dia livre seguinte. Carreira nova: escolhe-se a divisão também em França. Gravações antigas recebem os clubes novos (a taça nova começa na época seguinte).
 
+- **V5.62 — Alemanha completa (1. Bundesliga, 2. Bundesliga, Regionalliga West, DRIV-Pokal, Supercup).**
+  - Dados da federação alemã (DRIV, plataforma spielplan.rollhockey.de), época 2026/27: 15 clubes novos (2. Bundesliga com 4; Regionalliga West com 11, 7 delas equipas B), 189 jogadores reais tirados das fichas dos jogos (13 deles entram nos plantéis da 1.ª), treinadores reais, 13 emblemas. Ficam os 13 árbitros alemães.
+  - 1. Bundesliga: 6 equipas, 3 voltas (15 jornadas nas datas reais, 03/10–24/04). Sem empates: prolongamento e penáltis; vitória 3 pontos, vitória no prolongamento ou nos penáltis 2, derrota no prolongamento ou nos penáltis 1.
+  - Play-off do título: 1.º e 2.º diretos às meias; quartos 3.º×6.º e 4.º×5.º; tudo à melhor de 3, o 1.º jogo em casa do pior classificado. Datas estimadas: quartos 01, 08 e 09/05; meias 15, 22 e 23/05; final 29/05, 05 e 06/06. O 6.º desce.
+  - 2. Bundesliga: 4 equipas, 3 voltas (9 jornadas reais, 10/10–08/05), mesmos pontos. Final Four (estimada 15–16/05) em casa do 1.º, meias 1.º×4.º e 2.º×3.º e final (sem jogo do 3.º lugar). O vencedor sobe (se for equipa B, sobe a melhor equipa principal); o 4.º da fase regular desce.
+  - Regionalliga West: 11 equipas, 2 voltas, com empates; 22 jornadas nos fins de semana reais (12/09–05/06). Sobe a melhor equipa que possa subir (uma equipa B só se a principal estiver na 1.ª). Sem descidas.
+  - DRIV-Pokal: 2026/27 com o sorteio real (14/11, 05/12; meias a duas mãos 13 e 14/03; final a duas mãos 10 e 11/04). Épocas seguintes: as 6 da 1.ª + 2 primeiras da 2.ª + 2 primeiras da Regionalliga; as 4 mais fracas jogam a 1.ª eliminatória; jogo único em casa da divisão mais baixa.
+  - DRIV-Supercup: Final Four em novembro. 2026/27 real em Walsum (06, 07 e 08/11). Depois: campeão e finalista do play-off + finalistas da Pokal, no pavilhão de um dos participantes.
+  - Jogos do campeonato no dia de taça passam para o dia livre seguinte. Carreira nova: escolhe-se a divisão também na Alemanha. Gravações antigas recebem os clubes novos (a Pokal e a Supercup começam na época seguinte).
+  - Fora (decidido pelo utilizador): Regionalliga Süd/Südpokal e Friends League.
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.**
@@ -72,7 +83,7 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 7. **Países sem datas reais**: Argentina, Brasil, México, Estados Unidos, Colômbia, Japão, Angola, Chile e Suíça.
    - Decidido a 04/12/2026: jornadas ao sábado ao longo da época, não um torneio de uma semana como na realidade.
    - Podemos voltar a falar disto quando chegarmos a cada país.
-8. **Ligas novas** (divisões que o jogo ainda não tem). A 2.ª e a 3.ª de Espanha entraram na V5.56; a Serie A2 e a Serie B na V5.59; a Nationale 2 e a Nationale 3 na V5.61.
+8. **Ligas novas** (divisões que o jogo ainda não tem). A 2.ª e a 3.ª de Espanha entraram na V5.56; a Serie A2 e a Serie B na V5.59; a Nationale 2 e a Nationale 3 na V5.61; a 2. Bundesliga e a Regionalliga West na V5.62.
    - Para cada uma é preciso decidir se os jogadores são reais (pesquisados) ou inventados.
 9. **Provas que o jogo não tem**: WSE Trophy e WSE Continental Cup.
 10. **Plata/Bronce — pormenores por decidir.**
@@ -80,3 +91,4 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
    - Datas das eliminatórias de subida são estimadas; treinadores da Plata/Bronce ainda são inventados (o site tem os nomes).
 11. **França — datas estimadas.** Os sábados da N3 e a fase final da N3 (27–30/05) são estimados; os treinadores da N2/N3 são do Rolskanet quando há, senão inventados.
 12. **Itália — a Coppa Italia não afasta os jogos do campeonato** no dia da taça (em França e Portugal já afasta).
+13. **Alemanha — datas estimadas e emblemas em falta.** As datas do play-off da 1.ª e da Final Four da 2.ª são estimadas. Sem emblema: Germania Herringen, RHC Recklinghausen, ERSC Schwerte, SG Sächsische Löwen, SC Moskitos Wuppertal e SG Lichtstad/Calenberg (basta pôr a imagem em `base/emblemas/` com o nome do clube).
