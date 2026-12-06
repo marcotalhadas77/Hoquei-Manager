@@ -779,7 +779,7 @@ if CO_FILE.exists():
     print("colômbia:", len(co_gid), "clubes novos,", len(co["jogadores"]), "jogadores novos,", len(co["trocas"]), "trocas")
 
 # --- V5.72 · México: Cuervos entra na Liga Mexicana (grupo 20, 8 clubes, patch v572); Andrik González de Rosas no Pee Wees;
-# idades e nacionalidade dos jogadores da seleção (`ferramentas/mexico_dados.py`) ---
+# idades e nacionalidade dos jogadores da seleção; nível mais alto do Pee Wees (`ferramentas/mexico_dados.py`) ---
 MX_FILE = SRC.parent / 'mexico' / 'mexico.json'
 if MX_FILE.exists():
     mx = json.loads(MX_FILE.read_text(encoding="utf-8"))
@@ -798,8 +798,13 @@ if MX_FILE.exists():
         e = next((e for e in rosters.get(gid_by_name[a["clube"]], []) if e[0] == a["nome"]), None)
         if e is None: raise SystemExit("méxico: jogador não encontrado: " + a["nome"])
         p = players[e[2]]
-        p[3] = a["nacionalidade"]
-        if "idade" in a: p[1], p[2], p[7], p[11] = a["pa"], a["nascimento"], a["valor"], a["idade"]
+        if "nacionalidade" in a: p[3] = a["nacionalidade"]
+        if "idade" in a: p[2], p[11] = a["nascimento"], a["idade"]
+        if "pa" in a: p[1], p[7] = a["pa"], a["valor"]
+        if "ca" in a:   # nível novo: atributos refeitos a partir dos da base (mesmo perfil)
+            j = next(j for j in d["jogadores"] if j["nome"] == a["nome"] and idmap[j["clube"]] == gid_by_name[a["clube"]])
+            p[0], p[8] = a["ca"], a["salario"]
+            p[9] = redistribute(dict(j, ca=a["ca"], idade=p[11]), GK_KEYS if e[1] == 'GR' else FP_KEYS)
     touched = set(mx_gid.values())
     for n, j in enumerate(mx["jogadores"]):
         gid = gid_by_name[j["clube"]]; touched.add(gid)

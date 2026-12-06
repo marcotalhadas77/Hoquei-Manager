@@ -24,8 +24,12 @@ SELECAO = ['París González De Rosas', 'Bogdan González De Rosas', 'Eliel Mén
            'Rogelio Telésforo Tovar', 'Charbel Salmón', 'Diego González Vázquez', 'Leonardo Leyva Camizao', 'Ángel Trejo Padilla']
 # acertos de idade (artigo do Mundial B: 16 anos) — o nível atual fica, o potencial sobe
 IDADE = {'Eliel Méndez Vázquez': (16, 11.5), 'Diego González Vázquez': (16, 11.0)}
+# nível novo do Pee Wees (o potencial fica pelo menos igual)
+NIVEL = {'Charbel Salmón': 11.0, 'Francisco Méndez Vázquez': 10.6, 'París González De Rosas': 10.6, 'Leonardo Leyva Camizao': 10.8,
+         'Bogdan González De Rosas': 9.2, 'Eliel Méndez Vázquez': 8.4, 'Ángel Pérez': 6.0, 'Ángel Morales': 6.2,
+         'Emiliano Morales': 5.8, 'Santiago Gómez': 5.0}
 # jogadores reais novos: clube, nome, posição, idade, nível, potencial
-NOVOS = [('Pee Wees', 'Andrik González de Rosas', 'Avançado', 16, 4.6, 11.0),
+NOVOS = [('Pee Wees', 'Andrik González de Rosas', 'Avançado', 16, 7.2, 12.0),
          ('Cuervos', 'Ethan Meneses Zárate', 'Avançado', 22, 6.4, 8.0)]
 SURN = ['Hernández', 'García', 'Martínez', 'López', 'González', 'Pérez', 'Rodríguez', 'Sánchez', 'Ramírez', 'Cruz', 'Flores',
         'Gómez', 'Morales', 'Vázquez', 'Reyes', 'Jiménez', 'Torres', 'Díaz', 'Gutiérrez', 'Ruiz', 'Mendoza', 'Aguilar', 'Ortiz', 'Castillo']
@@ -60,13 +64,20 @@ def main():
     base = {p['nome']: p for p in v9['jogadores'] if p['clube'] in mx}
     used = {p['nome'] for p in v9['jogadores']}
     acertos = []
-    for n in SELECAO:
-        p = base.get(n)
-        if not p or p['gerado']: raise SystemExit('jogador da seleção não encontrado: ' + n)
-        a = dict(nome=n, clube=mx[p['clube']], nacionalidade='México')
+    pw = {p['nome']: p for p in v9['jogadores'] if mx.get(p['clube']) == 'Pee Wees'}
+    for n in dict.fromkeys(SELECAO + list(NIVEL)):
+        p = base.get(n) if n in SELECAO else pw.get(n)
+        if not p or (n in SELECAO and p['gerado']): raise SystemExit('jogador não encontrado: ' + n)
+        a = dict(nome=n, clube=mx[p['clube']])
+        if n in SELECAO: a['nacionalidade'] = 'México'
+        ca, pa = p['ca'], p['pa']
         if n in IDADE:
             age, pa = IDADE[n]
-            a.update(idade=age, nascimento=birth(n, age), pa=pa, valor=money(p['ca'], pa))
+            a.update(idade=age, nascimento=birth(n, age))
+        if n in NIVEL:
+            ca = NIVEL[n]; pa = max(pa, ca)
+            a.update(ca=ca, salario=max(p['salario'], wage(ca)))
+        if n in IDADE or n in NIVEL: a.update(pa=pa, valor=money(ca, pa))
         acertos.append(a)
     players = []
     for club, nome, pos, age, ca, pa in NOVOS:

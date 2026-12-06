@@ -20,12 +20,12 @@
    "nome": "Andrik González de Rosas",
    "posicao": "Avançado",
    "idade": 16,
-   "ca": 4.6,
-   "pa": 11.0,
+   "ca": 7.2,
+   "pa": 12.0,
    "nascimento": "2009-02-14",
    "nacionalidade": "México",
-   "salario": 10,
-   "valor": 4000,
+   "salario": 80,
+   "valor": 7000,
    "contrato_ate": "2028-06-30",
    "gerado": false
   },
@@ -174,12 +174,20 @@
   {
    "nome": "París González De Rosas",
    "clube": "Pee Wees",
-   "nacionalidade": "México"
+   "nacionalidade": "México",
+   "ca": 10.6,
+   "salario": 160,
+   "pa": 10.6,
+   "valor": 8500
   },
   {
    "nome": "Bogdan González De Rosas",
    "clube": "Pee Wees",
-   "nacionalidade": "México"
+   "nacionalidade": "México",
+   "ca": 9.2,
+   "salario": 130,
+   "pa": 9.2,
+   "valor": 6000
   },
   {
    "nome": "Eliel Méndez Vázquez",
@@ -187,13 +195,19 @@
    "nacionalidade": "México",
    "idade": 16,
    "nascimento": "2009-03-04",
+   "ca": 8.4,
+   "salario": 110,
    "pa": 11.5,
-   "valor": 5000
+   "valor": 7500
   },
   {
    "nome": "Francisco Méndez Vázquez",
    "clube": "Pee Wees",
-   "nacionalidade": "México"
+   "nacionalidade": "México",
+   "ca": 10.6,
+   "salario": 160,
+   "pa": 10.7,
+   "valor": 9000
   },
   {
    "nome": "Rogelio Telésforo Tovar",
@@ -203,7 +217,11 @@
   {
    "nome": "Charbel Salmón",
    "clube": "Pee Wees",
-   "nacionalidade": "México"
+   "nacionalidade": "México",
+   "ca": 11.0,
+   "salario": 180,
+   "pa": 11.0,
+   "valor": 9500
   },
   {
    "nome": "Diego González Vázquez",
@@ -217,12 +235,48 @@
   {
    "nome": "Leonardo Leyva Camizao",
    "clube": "Pee Wees",
-   "nacionalidade": "México"
+   "nacionalidade": "México",
+   "ca": 10.8,
+   "salario": 170,
+   "pa": 10.8,
+   "valor": 9000
   },
   {
    "nome": "Ángel Trejo Padilla",
    "clube": "Black Dragons",
    "nacionalidade": "México"
+  },
+  {
+   "nome": "Ángel Pérez",
+   "clube": "Pee Wees",
+   "ca": 6.0,
+   "salario": 50,
+   "pa": 8.5,
+   "valor": 3500
+  },
+  {
+   "nome": "Ángel Morales",
+   "clube": "Pee Wees",
+   "ca": 6.2,
+   "salario": 60,
+   "pa": 10.0,
+   "valor": 4500
+  },
+  {
+   "nome": "Emiliano Morales",
+   "clube": "Pee Wees",
+   "ca": 5.8,
+   "salario": 40,
+   "pa": 8.4,
+   "valor": 3500
+  },
+  {
+   "nome": "Santiago Gómez",
+   "clube": "Pee Wees",
+   "ca": 5.0,
+   "salario": 20,
+   "pa": 8.5,
+   "valor": 3000
   }
  ],
  "ordem_2026": [

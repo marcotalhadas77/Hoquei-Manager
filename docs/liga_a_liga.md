@@ -139,6 +139,7 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Nacional Mexicano (Taças › México) a 10–11/07/2027 (real: 22–23/08) no Deportivo Margarita Maza de Juárez, Cidade do México: as 8 da liga + Colorado Stallions (convidado dos EUA, vencedor em 2026; opção «A» do utilizador). Grupos A (5) e B (4) em serpentina pela liga dessa época (o convidado entra pela força); domingo meias-finais (1.º A × 2.º B, 1.º B × 2.º A) e final, num só jogo.
   - Jogadores: Andrik González de Rosas (16 anos, Mundial B) novo no Pee Wees; Ethan Meneses Zárate (seleção) no Cuervos com 9 inventados; Eliel Méndez Vázquez e Diego González Vázquez passam a 16 anos; os 9 da seleção que já estavam no jogo ficam com nacionalidade México.
   - Histórico antes do jogo: Liga 2026 Pee Wees; Nacional 2026 Colorado Stallions (1–0 ao Pee Wees).
+  - Nível do Pee Wees subido (em 2026 ganhou os 6 jogos da liga, 41–2): medido 80% de vitórias, ≈ 70% contra Club Metro e Colorado Stallions.
   - Fonte: rinkhockeypro.com/mexico (todos os resultados de 2026; não tem marcadores). Sem emblemas.
   - Gravações antigas: o Cuervos e os jogadores novos entram já; a liga antiga de 7 acaba a época como estava e o formato novo começa na época seguinte.
 
