@@ -215,6 +215,10 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Jogos do campeonato e de outras provas desses clubes nesses dias passam para o dia livre seguinte (a Superliga Argentina de 04/10 passou para 05/10).
   - Título vale como a Liga dos Campeões (reputação do treinador e ranking de clubes). Página Mundo com grupos, quadros, classificação final 1.º–8.º e histórico «antes do jogo» (Mundiais 2006, 2008, 2025 e Taça Intercontinental 1983–2024).
   - Só em épocas começadas com esta versão; gravações antigas acabam a época como estão.
+- **V5.83 — Equilíbrio dos favoritos (prévia `versoes/previa_favoritos.html`; utilizador: «Sim, opção C»).**
+  - A qualidade das equipas passa a pesar nas oportunidades como na realidade (`PLK.rateExp` 0,2 → 1, ainda limitado a 0,5–1,6 pelo `plRate`); finalização dos jogos simulados `PL_GOAL` .61 → .585 para os golos não subirem.
+  - Medido (30 épocas simuladas de Placard, OK Liga e Serie A1): campeão 87% dos pontos (real 87%), média dos 4 primeiros 76% (real 75%), último 16% (real 10%), ≈ 7,3–7,4 golos por jogo, 9–10% de empates; FC Barcelona campeão em 8 de 10 OK Ligas. Ligas pequenas: N1 Élite 66 → 78%, Liga de Honor 75 → 83%.
+  - Equipas parecidas continuam equilibradas (Benfica–FC Porto em 400 jogos: 44% · 13% · 43%). Vale também ao vivo; não precisa de carreira nova.
 
 ## Por fazer
 
@@ -242,4 +246,4 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 17. **Brasil — por decidir.** Emblema em falta: Teresópolis HC (o utilizador mandou-o anexado, mas a imagem não chegou como ficheiro; pôr em `base/emblemas/Teresópolis HC.png`) e a cor dele. Sertãozinho e Mogiana entraram na V5.68 (Mogiana preto e branco → tom neutro). Sede da semana final real de cada ano e a Copa do Brasil (fica de fora até haver formato publicado).
 18. **Argentina — por decidir.** Datas estimadas (as federações publicam jornada a jornada). Sem emblema: B. Rivadavia, Murialdo, San Martín, Impsa, Casa de Italia, Maipú-Giol, Banco Mendoza, Petroleros e Ciudad (basta pôr a imagem em `base/emblemas/` com o nome do clube). Plantéis de Buenos Aires inventados (pôr os reais se o utilizador os mandar). Pavilhão e lotação de alguns clubes antigos «por confirmar».
 19. **Japão — por decidir.** Data do Campeonato do Japão 2027 estimada (22–25/04; trocar quando sair). Sem emblema: Toyo University, St. Paul, Nishikaze, Hanna, KFC e JACKS (basta pôr a imagem em `base/emblemas/` com o nome do clube); cores do Toyo e do St. Paul por decidir. Plantéis inventados à exceção dos premiados (pôr os reais se o utilizador os mandar). Liga do Oeste é inventada (aprovada).
-20. **Equilíbrio dos favoritos.** Nos jogos simulados os favoritos ganham menos do que na realidade (12 fases regulares: FC Barcelona 58 de 78 pontos, 1.º em 5 de 12; FC Porto nunca 1.º; real 2024/25 do Barça: 23 vitórias em 26). Mexe em todos os resultados: só com prévia e aprovação.
+20. ~~**Equilíbrio dos favoritos.**~~ Feito na V5.83 (opção C). Nos jogos simulados os favoritos ganham menos do que na realidade (12 fases regulares: FC Barcelona 58 de 78 pontos, 1.º em 5 de 12; FC Porto nunca 1.º; real 2024/25 do Barça: 23 vitórias em 26). Mexe em todos os resultados: só com prévia e aprovação.

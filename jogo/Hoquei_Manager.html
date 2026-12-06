@@ -7329,7 +7329,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 5.82</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 5.83</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -30118,6 +30118,10 @@ world=function(){
   try{body=mw82Page();}catch(e){console.error(e);body=mw82Note('Não foi possível mostrar o Mundial de Clubes.');}
   return compSwitch()+body;
 };
+
+// ===== V5.83 · Equilíbrio dos favoritos: a qualidade das equipas pesa nas oportunidades como na realidade =====
+PLK.rateExp=1;
+PL_GOAL=.585;
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
