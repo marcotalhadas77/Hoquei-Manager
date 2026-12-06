@@ -201,6 +201,12 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Só em épocas começadas com esta versão; gravações antigas passam ao formato novo na época seguinte.
   - Medido (A. Talleres, 2 épocas até à mudança para 2028/29): Copa do Brasil 2027 e 2028, Pan-Americano 2027 (campeão B. Rivadavia) e Sul-Americano 2028 (campeão UVT) nas datas certas; campeão e vice do Pan no Mundial seguinte; gravação válida, sem erros. Não testado: abrir uma gravação da V5.79.
 
+- **V5.81 — Correções da análise ao jogo todo (utilizador: «Sim, corrige os 3»).**
+  - Página da Harvest National League (Suíça) cortava-se a meio depois do play-out; agora mostra tudo e diz «Desce à NLB».
+  - Eliminatórias a um só jogo (Pan-Americano, Coppa Italia, Coupe de France, Continental Cup, Final Eight e Final Four europeias, jogos dos play-offs, Supertaça de Espanha, Elite Cup…): empate → prolongamento e só depois penáltis, ao vivo e nos jogos simulados.
+  - Fases de grupos das provas num só sítio: «Grupo B · Jornada 1» em vez de «Grupo B · Grupo B · J1».
+  - Testado antes (V5.80): 164 páginas de todos os países no início, a meio e no fim da época; jogos ao vivo de quase todos os formatos (falta jogar ao vivo a Taça de Angola, México, EUA, semana final do Brasileiro e um particular).
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.** Feito na V5.79 (fase de liga, play-in e Final Eight).
@@ -227,3 +233,4 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 17. **Brasil — por decidir.** Emblema em falta: Teresópolis HC (o utilizador mandou-o anexado, mas a imagem não chegou como ficheiro; pôr em `base/emblemas/Teresópolis HC.png`) e a cor dele. Sertãozinho e Mogiana entraram na V5.68 (Mogiana preto e branco → tom neutro). Sede da semana final real de cada ano e a Copa do Brasil (fica de fora até haver formato publicado).
 18. **Argentina — por decidir.** Datas estimadas (as federações publicam jornada a jornada). Sem emblema: B. Rivadavia, Murialdo, San Martín, Impsa, Casa de Italia, Maipú-Giol, Banco Mendoza, Petroleros e Ciudad (basta pôr a imagem em `base/emblemas/` com o nome do clube). Plantéis de Buenos Aires inventados (pôr os reais se o utilizador os mandar). Pavilhão e lotação de alguns clubes antigos «por confirmar».
 19. **Japão — por decidir.** Data do Campeonato do Japão 2027 estimada (22–25/04; trocar quando sair). Sem emblema: Toyo University, St. Paul, Nishikaze, Hanna, KFC e JACKS (basta pôr a imagem em `base/emblemas/` com o nome do clube); cores do Toyo e do St. Paul por decidir. Plantéis inventados à exceção dos premiados (pôr os reais se o utilizador os mandar). Liga do Oeste é inventada (aprovada).
+20. **Equilíbrio dos favoritos.** Nos jogos simulados os favoritos ganham menos do que na realidade (12 fases regulares: FC Barcelona 58 de 78 pontos, 1.º em 5 de 12; FC Porto nunca 1.º; real 2024/25 do Barça: 23 vitórias em 26). Mexe em todos os resultados: só com prévia e aprovação.

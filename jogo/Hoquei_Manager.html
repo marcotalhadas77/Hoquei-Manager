@@ -7329,7 +7329,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 5.80</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 5.81</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -24115,7 +24115,7 @@ function it59BracketSection(k,title,info,empty){
   const S=IT59_S[k];
   const cols=S.map((sp,st)=>'<div class="po54-col"><h4>'+esc(sp.name)+'</h4>'+(o.st[st]?o.st[st].map(s=>it59Box(o,s)).join(''):'<p class="fx-empty">—</p>')+'</div>').join('');
   const champ=o.champion!=null&&k!=='a2pt'?'<div class="comp-champ">'+crestBadge(o.champion,26)+'<span>'+(k==='a2po'?'Vence o play-off':'Vencedor')+' · <strong>'+esc(club(o.champion))+'</strong></span></div>':
-    o.down?'<div class="comp-champ"><span>Descem à Serie B · <strong>'+esc(o.down.map(id=>club(id)).join(' e '))+'</strong></span></div>':'';
+    o.down!=null?(()=>{const L=[].concat(o.down);return '<div class="comp-champ"><span>'+(L.length>1?'Descem':'Desce')+' à '+(k==='hpt'?'NLB':'Serie B')+' · <strong>'+esc(L.map(id=>club(id)).join(' e '))+'</strong></span></div>';})():'';
   const entries=o.st.map((ser,st)=>({label:S[st].name,played:o.games.some(g=>Math.floor(g.round/10)===st+1),
     games:[...o.games.filter(g=>Math.floor(g.round/10)===st+1),...ser.map(s=>it59Next(k,s)).filter(Boolean)].sort((a,b)=>a.round-b.round)}));
   return '<section class="fx-month po54">'+head+champ+'<div class="po54-grid">'+cols+'</div>'+resultTabs('it59-'+k,entries)+'</section>';
@@ -29782,6 +29782,44 @@ america=function(){
   try{body=i===0?am80PanPage():am80SmallPage(i);}catch(e){console.error(e);body=am80Note('Não foi possível mostrar esta prova.');}
   return compSwitch()+am80Sel(i)+body;
 };
+
+// ===== V5.81 · prolongamento nas eliminatórias a um jogo; play-out da Suíça; nomes das fases de grupos =====
+// --- 2) eliminatória a um só jogo empatada: prolongamento antes dos penáltis ---
+tieRules=(prev=>function(live){
+  const r=prev(live);
+  if(r&&r.pens&&!r.extra&&!r.first)return {...r,extra:true};
+  return r;
+})(tieRules);
+applyShootout=(prev=>function(game,live){
+  try{
+    if(game&&!game.aggregate&&!game.extraTime&&!game.penaltyScore&&game.a===game.b&&(!live||live.et)){
+      const e=live?[live.et.a??0,live.et.b??0]:[poisson(.6),poisson(.6)];
+      game.extraTime=e;
+      if(e[0]!==e[1]){game.penalties=false;game.winner=e[0]>e[1]?game.home:game.away;return;}
+    }
+  }catch(e){console.error(e);}
+  return prev(game,live);
+})(applyShootout);
+// --- 3) fases de grupos: sem o grupo repetido no nome da fase ---
+function x81Stage(label,stage,r){
+  if(typeof label!=='string'||typeof stage!=='string')return stage;
+  const last=label.split(' · ').pop(),m=stage.match(/^(.+?) · J(\d+)$/);
+  if(m&&m[1]===last)return 'Jornada '+(r??Number(m[2]));
+  return stage;
+}
+it59MLFix=(prev=>function(k,o,r){
+  const out=prev(k,o,r);
+  for(const f of out)f.stage=x81Stage(f.label??IT59_LBL[k],f.stage,r+1);
+  return out;
+})(it59MLFix);
+function x81Fix(s){
+  for(const o of Object.values(s?.it59??{}))for(const g of o?.games??[])if(g&&g.stage)g.stage=x81Stage(g.label,g.stage);
+  for(const g of s?.playedMatches??[])if(g&&g.stage)g.stage=x81Stage(g.label,g.stage);
+}
+validate=(prev=>function(s,...a){
+  try{x81Fix(s);}catch(e){console.error(e);}
+  return prev.call(this,s,...a);
+})(validate);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
