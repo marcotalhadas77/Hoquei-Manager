@@ -7329,7 +7329,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 5.83</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 5.84</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -30122,6 +30122,26 @@ world=function(){
 // ===== V5.83 · Equilíbrio dos favoritos: a qualidade das equipas pesa nas oportunidades como na realidade =====
 PLK.rateExp=1;
 PL_GOAL=.585;
+
+// ===== V5.84 · Itália: dias da Coppa Italia e da Supercoppa afastam os jogos do campeonato =====
+const IT84_K=new Set(['ci','sc']);
+const IT84T={st:null,key:'',m:new Map()};
+function it84TeamDays(team){
+  const key=state.year+'|'+[...IT84_K].map(k=>{const o=it59Get(k);return o?(o.games?.length??0)+'.'+(o.st?.length??0):'-';}).join(',');
+  if(IT84T.st!==state||IT84T.key!==key){
+    IT84T.st=state;IT84T.key=key;IT84T.m=new Map();
+    const add=(id,d)=>{if(d==null||id==null)return;if(!IT84T.m.has(id))IT84T.m.set(id,new Set());IT84T.m.get(id).add(d);};
+    for(const k of IT84_K){const o=it59Get(k);if(!o||o.none)continue;for(const g of o.games??[]){const d=it59FixDay(g);add(g.home,d);add(g.away,d);}}
+    for(const f of it59Pending())if(IT84_K.has(IT59_K[f.label])){const d=it59FixDay(f);add(f.home,d);add(f.away,d);}
+  }
+  return IT84T.m.get(team)??null;
+}
+ld53TeamDays=(prev=>function(team){
+  const s=prev(team);
+  let x=null;try{x=team==null||!state?null:it84TeamDays(team);}catch(e){console.error(e);}
+  if(!x||!x.size)return s;
+  return new Set([...s,...x]);
+})(ld53TeamDays);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];

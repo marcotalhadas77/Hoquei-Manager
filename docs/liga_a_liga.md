@@ -220,12 +220,18 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Medido (30 épocas simuladas de Placard, OK Liga e Serie A1): campeão 87% dos pontos (real 87%), média dos 4 primeiros 76% (real 75%), último 16% (real 10%), ≈ 7,3–7,4 golos por jogo, 9–10% de empates; FC Barcelona campeão em 8 de 10 OK Ligas. Ligas pequenas: N1 Élite 66 → 78%, Liga de Honor 75 → 83%.
   - Equipas parecidas continuam equilibradas (Benfica–FC Porto em 400 jogos: 44% · 13% · 43%). Vale também ao vivo; não precisa de carreira nova.
 
+- **V5.84 — Itália: a Coppa Italia e a Supercoppa afastam os jogos do campeonato (pedido do utilizador «faz a 1, 2, 3»).**
+  - Os dias da Coppa Italia e da Supercoppa entram nos dias ocupados de cada equipa (`it84TeamDays` no `ld53TeamDays`), como já acontecia em Portugal, França e Alemanha: um jogo do campeonato nesse dia passa para o dia livre seguinte.
+  - Em 2026/27 o calendário real já deixava esses dias livres (medido com o Trissino: 0 dias com 2 jogos); a correção protege as épocas seguintes.
+  - Testada também a mudança de época com a V5.83/V5.84 (Trissino 2026/27 → 2027/28, gravação válida, sem erros).
+  - Prévia da série 9.º × 10.º da OK Liga em `versoes/previa_okliga_9_10.html` (regulamento RFEP 2026/27), à espera de resposta.
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.** Feito na V5.79 (fase de liga, play-in e Final Eight).
 2. **Itália — datas estimadas.** As datas do play-off, play-out, Final Six e Supercoppa vêm do regulamento (não há calendário publicado); trocam-se quando saírem as reais.
 3. **Datas reais do play-off do Placard**, se as encontrares (hoje são estimadas).
-4. **Série 9.º × 10.º da OK Liga** (vaga europeia). Na realidade o 9.º e o 10.º jogam entre si por um lugar na Europa. Ainda não está no jogo.
+4. **Série 9.º × 10.º da OK Liga** (vaga europeia; prévia `versoes/previa_okliga_9_10.html` à espera de resposta, regulamento RFEP 2026/27: à melhor de 3, casa do 9.º, 01/05, 15/05 e 05/06). Na realidade o 9.º e o 10.º jogam entre si por um lugar na Europa. Ainda não está no jogo.
 5. **Mundial de Clubes.** Feito na V5.82 (1.ª semana de outubro, sede sorteada entre os países dos clubes). Datas de 2026 estimadas (30/09–04/10); trocar quando saírem as reais. As taças americanas passaram às datas próprias na V5.80 (datas do Sul-Americano e da Copa do Brasil propostas; trocar quando saírem as reais).
 6. **Ligas com datas incompletas no Excel.** Nenhuma por agora (a Premier League passou às datas reais da federação na V5.66).
 7. **Países sem datas reais**: nenhum (o Chile passou às datas reais na V5.63, Angola na V5.64, o Brasil na V5.67, a Argentina na V5.69, o Japão na V5.70, a Colômbia na V5.71, o México na V5.72, os Estados Unidos na V5.73, a Suíça na V5.74).
@@ -238,7 +244,7 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
    - Se uma equipa principal descer da Plata para a Bronce onde já está a sua equipa B, as duas ficam na Bronce (não há divisão abaixo).
    - Datas das eliminatórias de subida são estimadas; treinadores da Plata/Bronce ainda são inventados (o site tem os nomes).
 11. **França — datas estimadas.** Os sábados da N3 e a fase final da N3 (27–30/05) são estimados; os treinadores da N2/N3 são do Rolskanet quando há, senão inventados.
-12. **Itália — a Coppa Italia não afasta os jogos do campeonato** no dia da taça (em França e Portugal já afasta).
+12. ~~**Itália — a Coppa Italia não afasta os jogos do campeonato.**~~ Feito na V5.84.
 13. **Alemanha — datas estimadas e emblemas em falta.** As datas do play-off da 1.ª e da Final Four da 2.ª são estimadas. Sem emblema: Germania Herringen, RHC Recklinghausen, ERSC Schwerte, SG Sächsische Löwen, SC Moskitos Wuppertal e SG Lichtstad/Calenberg (basta pôr a imagem em `base/emblemas/` com o nome do clube).
 14. **Chile — por decidir.** Se a principal descer para a Liga Regular onde está a sua equipa B, as duas ficam na Regular (não há divisão abaixo). Plantéis reais da Liga Regular, se o utilizador os mandar. Campeonato Nacional de Clubes fica de fora até se saber o formato.
 15. **Angola — datas estimadas.** As datas da fase regular, do play-off, da Taça e da Supertaça foram ajustadas para a época acabar a 10/07 (o real vai mais longe). Afonso Sousa: a Wikipédia põe-no no GD Juventude de Viana, no jogo continua no CD Paço de Arcos.
