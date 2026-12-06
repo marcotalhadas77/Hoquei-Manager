@@ -116,6 +116,14 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Histórico com títulos antes do jogo (Superliga 2024 e 2025, Argentino 2026, Apertura de Mendoza 2026).
   - Correção: o teu jogo do campeonato antes da fase de abertura (ex.: 11/09 na Serie A1, 18/09 na Clausura do Chile) dava descanso negativo e a energia de todos os jogadores ia abaixo de zero.
 
+- **V5.70 — Japão (como na realidade).**
+  - Japan League (o antigo «Campeonato do Japão», agora com 7 clubes: entra o St. Paul, vencedor do Leste 2026): uma volta, toda jogada em 4 dias no Tsukuba Roller Stadium (Koga) — 13/02 (2 jornadas), 14/02 (2), 20/02 (2) e 21/02 (1). Há dias com 2 jogos da mesma equipa, como na realidade. O 1.º é campeão do Japão.
+  - Liga do Oeste (nova, ideia aprovada pelo utilizador; não existe na realidade): Nishikaze, Hanna, KFC e JACKS, 2 voltas aos sábados de 08/05 a 12/06 em Itami.
+  - Taças (eliminatórias num só jogo, campo neutro): Campeonato do Leste do Japão (clubes da Japan League; 05, 12 e 13/09, Koga), Torneio do Oeste do Japão (clubes da Liga do Oeste; 31/10 e 01/11, Itami) e Campeonato do Japão (todos; 22–25/04, datas estimadas; os 4 primeiros da Japan League e o vencedor do Oeste entram nos quartos; anos ímpares em Koga, pares em Itami).
+  - Jogadores reais dos prémios da federação (ex.: Nishijima Sohei e o GR Shintani Naoya no St. Paul, Makita Shohei e Uchiyama Hikaru no Oriental, o GR Murofushi Keishi e Okada Satoshi no Infinity, Omasa Mitsuhiro no Nishikaze); «Arata Yukihiro» passa a Arata Kodai. Os outros são inventados (a federação não publica plantéis).
+  - Emblemas de GF Club, Infinity, Oriental Classic, Rikkyo e Senshu (da classificação publicada pela federação). Cores: GF Club azul, Infinity azul-escuro, Oriental vermelho, Rikkyo roxo, Senshu verde.
+  - Histórico antes do jogo: Japan League 2023–2026, Leste, Oeste e Campeonato do Japão desde 1960.
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.**
@@ -126,10 +134,10 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 4. **Série 9.º × 10.º da OK Liga** (vaga europeia). Na realidade o 9.º e o 10.º jogam entre si por um lugar na Europa. Ainda não está no jogo.
 5. **Sul-Americano de Clubes e Mundial de Clubes.** O Excel não tem datas; ficam no calendário antigo (a Taça de França passou às datas reais na V5.61).
 6. **Ligas com datas incompletas no Excel.** Nenhuma por agora (a Premier League passou às datas reais da federação na V5.66).
-7. **Países sem datas reais**: México, Estados Unidos, Colômbia, Japão e Suíça (o Chile passou às datas reais na V5.63, Angola na V5.64, o Brasil na V5.67, a Argentina na V5.69).
+7. **Países sem datas reais**: México, Estados Unidos, Colômbia e Suíça (o Chile passou às datas reais na V5.63, Angola na V5.64, o Brasil na V5.67, a Argentina na V5.69, o Japão na V5.70).
    - Decidido a 04/12/2026: jornadas ao sábado ao longo da época, não um torneio de uma semana como na realidade.
    - Podemos voltar a falar disto quando chegarmos a cada país.
-8. **Ligas novas** (divisões que o jogo ainda não tem). A 2.ª e a 3.ª de Espanha entraram na V5.56; a Serie A2 e a Serie B na V5.59; a Nationale 2 e a Nationale 3 na V5.61; a 2. Bundesliga e a Regionalliga West na V5.62; a Liga Regular do Chile na V5.63; as ligas regionais de Inglaterra na V5.66; a Serie A2 de San Juan e as ligas de Mendoza e Buenos Aires na V5.69.
+8. **Ligas novas** (divisões que o jogo ainda não tem). A 2.ª e a 3.ª de Espanha entraram na V5.56; a Serie A2 e a Serie B na V5.59; a Nationale 2 e a Nationale 3 na V5.61; a 2. Bundesliga e a Regionalliga West na V5.62; a Liga Regular do Chile na V5.63; as ligas regionais de Inglaterra na V5.66; a Serie A2 de San Juan e as ligas de Mendoza e Buenos Aires na V5.69; a Liga do Oeste do Japão na V5.70.
    - Para cada uma é preciso decidir se os jogadores são reais (pesquisados) ou inventados.
 9. **Provas que o jogo não tem**: WSE Trophy e WSE Continental Cup.
 10. **Plata/Bronce — pormenores por decidir.**
@@ -143,3 +151,4 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 16. **Inglaterra — por decidir.** Se a principal descer para a região onde joga a sua equipa B, as duas ficam na mesma liga (não há divisão abaixo), como no Chile. Colchester e Peterborough só têm jogos de 2025/26 (o Peterborough ficou de fora). Os jogadores com nome escondido pela federação têm nomes inventados.
 17. **Brasil — por decidir.** Emblema em falta: Teresópolis HC (o utilizador mandou-o anexado, mas a imagem não chegou como ficheiro; pôr em `base/emblemas/Teresópolis HC.png`) e a cor dele. Sertãozinho e Mogiana entraram na V5.68 (Mogiana preto e branco → tom neutro). Sede da semana final real de cada ano e a Copa do Brasil (fica de fora até haver formato publicado).
 18. **Argentina — por decidir.** Datas estimadas (as federações publicam jornada a jornada). Sem emblema: B. Rivadavia, Murialdo, San Martín, Impsa, Casa de Italia, Maipú-Giol, Banco Mendoza, Petroleros e Ciudad (basta pôr a imagem em `base/emblemas/` com o nome do clube). Plantéis de Buenos Aires inventados (pôr os reais se o utilizador os mandar). Pavilhão e lotação de alguns clubes antigos «por confirmar».
+19. **Japão — por decidir.** Data do Campeonato do Japão 2027 estimada (22–25/04; trocar quando sair). Sem emblema: Toyo University, St. Paul, Nishikaze, Hanna, KFC e JACKS (basta pôr a imagem em `base/emblemas/` com o nome do clube); cores do Toyo e do St. Paul por decidir. Plantéis inventados à exceção dos premiados (pôr os reais se o utilizador os mandar). Liga do Oeste é inventada (aprovada).
