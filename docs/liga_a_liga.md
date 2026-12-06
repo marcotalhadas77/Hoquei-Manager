@@ -106,6 +106,16 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Emblemas de Sport, Santos, Portuguesa, Clube Português e Internacional de Regatas; cores da Portuguesa e do Sertãozinho (vermelho) escolhidas à mão; o Santos (preto e branco) fica com o tom neutro escuro.
   - Histórico com os campeões do Brasil antes do jogo (Sertãozinho 23, Sport 7…).
 
+- **V5.69 — Argentina (San Juan, Mendoza e Buenos Aires).**
+  - Ligas: Serie A1 de San Juan (12), Serie A2 de San Juan (10, com a UVT Sub-23), Liga de Mendoza (10) e Liga de Buenos Aires (8). Entram 20 clubes novos; os 20 que já existiam mudam para a liga certa.
+  - Cada época = Clausura (setembro a novembro) + Apertura (fevereiro/março a junho), uma volta cada, com meias-finais e final dos 4 primeiros (jogo único em casa do mais bem classificado). Serie A1 e A2 à sexta, Mendoza e Buenos Aires ao sábado. Classificação com separadores Clausura · Apertura · Tabela do ano; a tabela do ano conta para objetivos, descidas (2 últimos da A1 ↔ 2 primeiros da A2; equipas B não sobem à divisão da principal) e provas sul-americanas.
+  - Superliga Argentina: 8 primeiros da A1 + 4 primeiros de Mendoza da época anterior (2026: ordem real), 3 zonas de 4 a duas voltas aos domingos (13/09–18/10), fase final de 8 numa sede (19–21/10), meias a 22/10 e final à melhor de 3 (01, 04 e 08/11).
+  - Campeonato Argentino: 10 de San Juan, 5 de Mendoza e 5 de Buenos Aires, 5 zonas de 4 (05–07/07), quartos, meias e final (08–10/07) numa sede.
+  - Jogadores: nomes reais tirados das listas de goleadores e crónicas de 2026 (sobrepatines.com.ar, Los Andes, Diario Uno, Mendoza Post) — 89 dos 200; os clubes não publicam idades, números nem guarda-redes (estimados/inventados). Buenos Aires sem listas públicas: inventados.
+  - Emblemas: Federación Sanjuanina de Patín e Wikipédia (31). Cores revistas: UVT grená, Argentinos Juniors vermelho, San Lorenzo azul.
+  - Histórico com títulos antes do jogo (Superliga 2024 e 2025, Argentino 2026, Apertura de Mendoza 2026).
+  - Correção: o teu jogo do campeonato antes da fase de abertura (ex.: 11/09 na Serie A1, 18/09 na Clausura do Chile) dava descanso negativo e a energia de todos os jogadores ia abaixo de zero.
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.**
@@ -116,10 +126,10 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 4. **Série 9.º × 10.º da OK Liga** (vaga europeia). Na realidade o 9.º e o 10.º jogam entre si por um lugar na Europa. Ainda não está no jogo.
 5. **Sul-Americano de Clubes e Mundial de Clubes.** O Excel não tem datas; ficam no calendário antigo (a Taça de França passou às datas reais na V5.61).
 6. **Ligas com datas incompletas no Excel.** Nenhuma por agora (a Premier League passou às datas reais da federação na V5.66).
-7. **Países sem datas reais**: Argentina, México, Estados Unidos, Colômbia, Japão e Suíça (o Chile passou às datas reais na V5.63, Angola na V5.64, o Brasil na V5.67).
+7. **Países sem datas reais**: México, Estados Unidos, Colômbia, Japão e Suíça (o Chile passou às datas reais na V5.63, Angola na V5.64, o Brasil na V5.67, a Argentina na V5.69).
    - Decidido a 04/12/2026: jornadas ao sábado ao longo da época, não um torneio de uma semana como na realidade.
    - Podemos voltar a falar disto quando chegarmos a cada país.
-8. **Ligas novas** (divisões que o jogo ainda não tem). A 2.ª e a 3.ª de Espanha entraram na V5.56; a Serie A2 e a Serie B na V5.59; a Nationale 2 e a Nationale 3 na V5.61; a 2. Bundesliga e a Regionalliga West na V5.62; a Liga Regular do Chile na V5.63; as ligas regionais de Inglaterra na V5.66.
+8. **Ligas novas** (divisões que o jogo ainda não tem). A 2.ª e a 3.ª de Espanha entraram na V5.56; a Serie A2 e a Serie B na V5.59; a Nationale 2 e a Nationale 3 na V5.61; a 2. Bundesliga e a Regionalliga West na V5.62; a Liga Regular do Chile na V5.63; as ligas regionais de Inglaterra na V5.66; a Serie A2 de San Juan e as ligas de Mendoza e Buenos Aires na V5.69.
    - Para cada uma é preciso decidir se os jogadores são reais (pesquisados) ou inventados.
 9. **Provas que o jogo não tem**: WSE Trophy e WSE Continental Cup.
 10. **Plata/Bronce — pormenores por decidir.**
@@ -132,3 +142,4 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 15. **Angola — datas estimadas.** As datas da fase regular, do play-off, da Taça e da Supertaça foram ajustadas para a época acabar a 10/07 (o real vai mais longe). Afonso Sousa: a Wikipédia põe-no no GD Juventude de Viana, no jogo continua no CD Paço de Arcos.
 16. **Inglaterra — por decidir.** Se a principal descer para a região onde joga a sua equipa B, as duas ficam na mesma liga (não há divisão abaixo), como no Chile. Colchester e Peterborough só têm jogos de 2025/26 (o Peterborough ficou de fora). Os jogadores com nome escondido pela federação têm nomes inventados.
 17. **Brasil — por decidir.** Emblema em falta: Teresópolis HC (o utilizador mandou-o anexado, mas a imagem não chegou como ficheiro; pôr em `base/emblemas/Teresópolis HC.png`) e a cor dele. Sertãozinho e Mogiana entraram na V5.68 (Mogiana preto e branco → tom neutro). Sede da semana final real de cada ano e a Copa do Brasil (fica de fora até haver formato publicado).
+18. **Argentina — por decidir.** Datas estimadas (as federações publicam jornada a jornada). Sem emblema: B. Rivadavia, Murialdo, San Martín, Impsa, Casa de Italia, Maipú-Giol, Banco Mendoza, Petroleros e Ciudad (basta pôr a imagem em `base/emblemas/` com o nome do clube). Plantéis de Buenos Aires inventados (pôr os reais se o utilizador os mandar). Pavilhão e lotação de alguns clubes antigos «por confirmar».

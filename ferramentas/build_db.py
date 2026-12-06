@@ -623,10 +623,64 @@ if BR_FILE.exists():
         r.sort(key=lambda e: (e[1] != 'GR', players[e[2]][5]))
     print("brasil:", fixed, "posições corrigidas,", len(br["jogadores"]), "jogadores novos")
 
+# --- V5.69 · Argentina: Serie A1 e A2 de San Juan, Liga de Mendoza e Liga de Buenos Aires (`ferramentas/argentina_dados.py`) ---
+# Grupos: 2 = 'Serie A1 de San Juan' (o antigo «Campeonato Argentino»), 47 = Serie A2 de San Juan, 48 = Liga de Mendoza,
+# 49 = Liga de Buenos Aires (acrescentados pelo patch v569). Os 20 clubes da base v9 mudam de grupo por `regroup`
+# (aplicado pelo jogo antes de fazer os grupos iniciais); os 20 novos entram no fim da lista.
+regroup = {}
+AR_FILE = SRC.parent / 'argentina' / 'argentina.json'
+if AR_FILE.exists():
+    ar = json.loads(AR_FILE.read_text(encoding="utf-8"))
+    AR_G = {'A1': 2, 'A2': 47, 'MZ': 48, 'BA': 49}
+    AR_OLD = {'Social': 'A2', 'A. Talleres': 'MZ', 'San Martín': 'MZ', 'Impsa': 'MZ', 'Casa de Italia': 'MZ', 'Murialdo': 'MZ',
+              'B. Rivadavia': 'MZ', 'River Plate': 'BA', 'Geba Bs As': 'BA', 'Arg. Juniors': 'BA', 'Huracan': 'BA'}
+    gid_by_name = {x["name"]: x["id"] for x in gclubs if x["id"] not in renames and x["name"] not in literal}   # «Palmira» era o nome antigo do B. Rivadavia
+    for c in d["clubes"]: gid_by_name[c["nome"]] = idmap[c["id"]]
+    for i, e in enumerate(extra): gid_by_name[e["name"]] = len(gclubs) + i
+    for c in d["clubes"]:
+        if c["pais"] != 'Argentina': continue
+        lg = AR_OLD.get(c["nome"], 'A1')
+        if AR_G[lg] != 2: regroup[idmap[c["id"]]] = AR_G[lg]
+    ar_gid = {}
+    for c in ar["clubes"]:
+        if c["nome"] in gid_by_name: raise SystemExit("clube argentino já existe: " + c["nome"])
+        gid = len(gclubs) + len(extra)
+        extra.append({"name": c["nome"], "country": 2, "group": AR_G[c["liga"]], "seed": 0, "geo": 5, "roster": []})
+        ar_gid[c["nome"]] = gid; gid_by_name[c["nome"]] = gid
+        clubinfo[gid] = [c["cidade"], c["pavilhao"] or None, c["lotacao"], None, c["pontos_ranking"], c["orcamento"]]
+        ranking[c["nome"]] = c["pontos_ranking"]
+        if c["clube_mae"]:
+            if c["clube_mae"] not in gid_by_name: raise SystemExit("clube principal desconhecido: " + c["clube_mae"])
+            parents[gid] = gid_by_name[c["clube_mae"]]
+    touched = set(ar_gid.values())
+    for n, j in enumerate(ar["jogadores"]):
+        gid = gid_by_name[j["clube"]]; touched.add(gid)
+        if any(e[0] == j["nome"] for e in rosters.get(gid, [])): raise SystemExit("jogador repetido: " + j["nome"])
+        gk = j["posicao"] == 'Guarda-redes'
+        jj = {"id": "AR" + str(n) + '_' + str(gid), "ca": j["ca"], "idade": j["idade"], "posicao": j["posicao"],
+              "atributos": {k: 10 for k in (GK_KEYS if gk else FP_KEYS)}}
+        left = 1 if hnoise('mao', jj["id"]) > .45 else 0
+        k = len(players)
+        players.append([j["ca"], j["pa"], j["nascimento"], j["nacionalidade"], int(j["contrato_ate"][:4]),
+                        0, left, j["valor"], j["salario"], redistribute(jj, GK_KEYS if gk else FP_KEYS), [], j["idade"]])
+        rosters.setdefault(gid, []).append([j["nome"], ROLE[j["posicao"]], k])
+    # números únicos no clube inteiro (UVT + UVT Sub-23); 1 só para GR
+    for gid in sorted(touched, key=lambda g: g in parents):
+        top = parents.get(gid, gid)
+        gids = [top] + [g for g, pp in parents.items() if pp == top]
+        used = {players[e[2]][5] for g in gids for e in rosters.get(g, []) if players[e[2]][5]}
+        for e in rosters.get(gid, []):
+            if players[e[2]][5]: continue
+            pool = [1, 12, 13, 30, 33, 99] if e[1] == 'GR' else [n for n in range(2, 99) if n not in (12, 13, 30, 33)]
+            n = next((n for n in pool if n not in used), next(n for n in range(2, 100) if n not in used))
+            players[e[2]][5] = n; used.add(n)
+        rosters[gid].sort(key=lambda e: (e[1] != 'GR', players[e[2]][5]))
+    print("argentina:", len(ar_gid), "clubes novos,", len(regroup), "mudam de grupo,", len(ar["jogadores"]), "jogadores")
+
 missing = [c["name"] for c in gclubs if c["id"] not in rosters and c["id"] not in clubinfo]
 data = {"gk": GK_KEYS, "fp": FP_KEYS, "players": players,
         "rosters": {str(k): v for k, v in rosters.items()}, "renames": {str(k): v for k, v in renames.items()},
-        "extra": extra, "info": {str(k): v for k, v in clubinfo.items()}, "ranking": ranking, "literal": literal, "parents": {str(k): v for k, v in parents.items()},
+        "extra": extra, "info": {str(k): v for k, v in clubinfo.items()}, "ranking": ranking, "literal": literal, "regroup": {str(k): v for k, v in regroup.items()}, "parents": {str(k): v for k, v in parents.items()},
         "referees": [[a["pais"], a["nome"]] for a in d["arbitros"]], "version": d["versao"]}
 OUT.write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':')), encoding="utf-8")
 print("ok clubs", len(idmap), "players", len(players), "game clubs sem dados:", missing, "bytes", OUT.stat().st_size)
