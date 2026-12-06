@@ -182,11 +182,19 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Medido na mudança de época 2031→2032: jogadores sem clube 9 534 → 6 122. A gravação não encolhe (≈ 30 MB): quem sai continua guardado.
   - Limpeza: saiu código antigo sem uso (lista antiga de nacionalidades, filtro antigo do calendário, rotinas antigas das taças, 15 estilos). Nada muda no que se vê.
 
+- **V5.79 — Provas europeias de clubes como na realidade (prévia `versoes/previa_europa.html`).**
+  - Vagas por país pelo ranking da World Skate Europe (pontos dos clubes nas 4 épocas anteriores; 2026/27 = vagas oficiais): Liga dos Campeões 12, WSE Cup 16, WSE Trophy 16, distribuídas pela ordem das ligas; Suíça e Áustria juntas; sem equipas B; vagas não usadas passam ao seguinte.
+  - WSE Champions League: fase de liga de 12 clubes em 6 jornadas (2026/27 com os jogos reais; depois 3 potes de 4), play-in a duas mãos (5.º–12.º, 08/04 e 22/04) e Final Eight 26–30/05 num pavilhão grande escolhido antes do play-in, rodando os países.
+  - WSE Cup: oitavos reais em 2026/27; depois sorteio com 2 potes (sem clubes do mesmo país nos oitavos quando dá); Final Four 08–09/05 em casa de um dos 4, meias sorteadas.
+  - WSE Trophy (nova): 11 equipas reais em 2026/27, os mais bem colocados isentos; depois até 16 clubes, Final Four neutra em abril.
+  - Continental Cup (nova): Final Four em novembro com campeão e finalista da Liga dos Campeões e da WSE Cup da época anterior; 2026 = FC Porto, FC Barcelona, CE Lleida e CP Calafell em Calafell, 14–15/11.
+  - Menu Europa com as 4 provas e «Ranking WSE» (países nas 4 épocas e vagas da época seguinte, 40 melhores clubes); histórico com os vencedores reais.
+  - Gravações antigas acabam a época no formato antigo e passam ao novo na época seguinte.
+  - Medido (SC Tomar, época inteira até à mudança de época): todas as provas nas datas certas, 2.ª mão ao vivo com prolongamento, gravação válida.
+
 ## Por fazer
 
-1. **WSE Champions League — formato real.**
-   - Na realidade há uma fase de liga, depois o «play-in» (08/04 e 22/04) e só depois a Final Eight.
-   - No jogo são 4 grupos de 4, e os dois primeiros de cada grupo vão à Final Eight.
+1. **WSE Champions League — formato real.** Feito na V5.79 (fase de liga, play-in e Final Eight).
 2. **Itália — datas estimadas.** As datas do play-off, play-out, Final Six e Supercoppa vêm do regulamento (não há calendário publicado); trocam-se quando saírem as reais.
 3. **Datas reais do play-off do Placard**, se as encontrares (hoje são estimadas).
 4. **Série 9.º × 10.º da OK Liga** (vaga europeia). Na realidade o 9.º e o 10.º jogam entre si por um lugar na Europa. Ainda não está no jogo.
@@ -197,7 +205,7 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
    - Podemos voltar a falar disto quando chegarmos a cada país.
 8. **Ligas novas** (divisões que o jogo ainda não tem). A 2.ª e a 3.ª de Espanha entraram na V5.56; a Serie A2 e a Serie B na V5.59; a Nationale 2 e a Nationale 3 na V5.61; a 2. Bundesliga e a Regionalliga West na V5.62; a Liga Regular do Chile na V5.63; as ligas regionais de Inglaterra na V5.66; a Serie A2 de San Juan e as ligas de Mendoza e Buenos Aires na V5.69; a Liga do Oeste do Japão na V5.70; a NLB da Suíça na V5.74.
    - Para cada uma é preciso decidir se os jogadores são reais (pesquisados) ou inventados.
-9. **Provas que o jogo não tem**: WSE Trophy e WSE Continental Cup.
+9. **Provas que o jogo não tem**: WSE Trophy e Continental Cup entraram na V5.79. Falta a América (Sul-Americano/Pan-Americano) e o Mundial de Clubes, com prévia própria.
 10. **Plata/Bronce — pormenores por decidir.**
    - Se uma equipa principal descer da Plata para a Bronce onde já está a sua equipa B, as duas ficam na Bronce (não há divisão abaixo).
    - Datas das eliminatórias de subida são estimadas; treinadores da Plata/Bronce ainda são inventados (o site tem os nomes).
