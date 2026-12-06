@@ -143,6 +143,15 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Fonte: rinkhockeypro.com/mexico (todos os resultados de 2026; não tem marcadores). Sem emblemas.
   - Gravações antigas: o Cuervos e os jogadores novos entram já; a liga antiga de 7 acaba a época como estava e o formato novo começa na época seguinte.
 
+- **V5.73 — Estados Unidos (três torneios em vez da liga).**
+  - A liga «Colorado Cup · Gold» passa a «Nacional USARS» e entra o Bedford Bandits (Bedford, Pensilvânia): 5 clubes (Crusaders, Boyertown Phantoms, Colorado Stallions, Lubbock Phoenix, Bedford Bandits).
+  - Colorado Cup (Taças › Estados Unidos), 13–14/02/2027 no Pepsi Roller Sports Arena (Colorado Springs): os 5 dos EUA + Pee Wees, todos contra todos (3 jornadas no sábado, 2 no domingo) e final entre o 1.º e o 2.º no domingo. Real 2026: Crusaders campeão (5-0, 29–2), final Crusaders–Boyertown.
+  - Tom Osborne Invitational (Taças › Estados Unidos), 30/05–02/06/2027 no mesmo pavilhão: os 5 dos EUA + Pee Wees, Súper Patín e Élite Cundinamarca; 2 grupos de 4 em serpentina, quartos (1.º A × 4.º B…), meias, final e 3.º lugar. Real 2026: Colorado Stallions campeão (3–2 ao Súper Patín).
+  - Nacional USARS = a liga: uma volta em 13–15/07/2027 (2, 2 e 1 jornadas) e final entre os 2 primeiros a 16/07, tudo no pavilhão do Bedford (real 2026: 11–14/07 em Bedford; opção «B» do utilizador: depois do Nacional Mexicano de 10–11/07, para o Colorado Stallions poder jogar os dois). O campeão é o vencedor da final.
+  - Vários jogos no mesmo dia: entre jogos a energia recupera (+24, até 90%). Em qualquer país, jogos seguidos no mesmo pavilhão (mesmo dia ou dia seguinte) contam uma só viagem (mais uma noite de hotel por dia); antes cada jogo contava uma viagem nova e os clubes americanos ficavam com saldo negativo. Correção: o teu jogo ao vivo em campo neutro já não conta as receitas e a viagem como se fosse em casa do adversário.
+  - Jogadores reais (sport80 da USARS): Mark Reed (Stallions), James Felts e Jack Callahan (Lubbock), Treven James (Bedford, 16 anos); Bedford com 9 inventados; nível do Crusaders e do Boyertown subido (os mais fortes de 2026). Histórico «antes do jogo»: campeões nacionais 1961–2025 e os torneios de 2026.
+  - Gravações antigas: o Bedford e os jogadores novos entram já; a liga antiga acaba a época como estava e os torneios começam na época seguinte.
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.**
@@ -153,7 +162,7 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 4. **Série 9.º × 10.º da OK Liga** (vaga europeia). Na realidade o 9.º e o 10.º jogam entre si por um lugar na Europa. Ainda não está no jogo.
 5. **Sul-Americano de Clubes e Mundial de Clubes.** O Excel não tem datas; ficam no calendário antigo (a Taça de França passou às datas reais na V5.61).
 6. **Ligas com datas incompletas no Excel.** Nenhuma por agora (a Premier League passou às datas reais da federação na V5.66).
-7. **Países sem datas reais**: Estados Unidos e Suíça (o Chile passou às datas reais na V5.63, Angola na V5.64, o Brasil na V5.67, a Argentina na V5.69, o Japão na V5.70, a Colômbia na V5.71, o México na V5.72).
+7. **Países sem datas reais**: Suíça (o Chile passou às datas reais na V5.63, Angola na V5.64, o Brasil na V5.67, a Argentina na V5.69, o Japão na V5.70, a Colômbia na V5.71, o México na V5.72, os Estados Unidos na V5.73).
    - Decidido a 04/12/2026: jornadas ao sábado ao longo da época, não um torneio de uma semana como na realidade.
    - Podemos voltar a falar disto quando chegarmos a cada país.
 8. **Ligas novas** (divisões que o jogo ainda não tem). A 2.ª e a 3.ª de Espanha entraram na V5.56; a Serie A2 e a Serie B na V5.59; a Nationale 2 e a Nationale 3 na V5.61; a 2. Bundesliga e a Regionalliga West na V5.62; a Liga Regular do Chile na V5.63; as ligas regionais de Inglaterra na V5.66; a Serie A2 de San Juan e as ligas de Mendoza e Buenos Aires na V5.69; a Liga do Oeste do Japão na V5.70.

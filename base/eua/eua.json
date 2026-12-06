@@ -1,0 +1,706 @@
+{
+ "fonte": "rinkhockeypro.com/usa, skatecitysports.com, usarollersports.org (calendário e lista pública de atletas) e Wikipédia, recolhido 06/12/2026",
+ "clubes": [
+  {
+   "nome": "Bedford Bandits",
+   "grupo": 21,
+   "cidade": "Bedford",
+   "lat": 40.019,
+   "lng": -78.504,
+   "pavilhao": null,
+   "lotacao": 250,
+   "orcamento": 3000,
+   "pontos_ranking": 1300,
+   "clube_mae": null
+  }
+ ],
+ "cidades": {
+  "Boyertown Phantoms": [
+   "Boyertown",
+   40.333,
+   -75.637
+  ],
+  "Colorado Stallions": [
+   "Colorado Springs",
+   38.834,
+   -104.821
+  ],
+  "Crusaders": [
+   "Olympia",
+   47.037,
+   -122.9
+  ],
+  "Lubbock Phoenix": [
+   "Lubbock",
+   33.578,
+   -101.855
+  ]
+ },
+ "jogadores": [
+  {
+   "clube": "Colorado Stallions",
+   "nome": "Mark Reed",
+   "posicao": "Defesa/Médio",
+   "idade": 30,
+   "ca": 6.8,
+   "pa": 7.0,
+   "nascimento": "1995-01-14",
+   "nacionalidade": "Estados Unidos",
+   "salario": 70,
+   "valor": 3000,
+   "contrato_ate": "2028-06-30",
+   "gerado": false
+  },
+  {
+   "clube": "Lubbock Phoenix",
+   "nome": "James Felts",
+   "posicao": "Avançado",
+   "idade": 26,
+   "ca": 5.6,
+   "pa": 6.0,
+   "nascimento": "1999-12-17",
+   "nacionalidade": "Estados Unidos",
+   "salario": 40,
+   "valor": 2000,
+   "contrato_ate": "2028-06-30",
+   "gerado": false
+  },
+  {
+   "clube": "Lubbock Phoenix",
+   "nome": "Jack Callahan",
+   "posicao": "Avançado",
+   "idade": 16,
+   "ca": 3.6,
+   "pa": 9.5,
+   "nascimento": "2009-11-22",
+   "nacionalidade": "Estados Unidos",
+   "salario": 0,
+   "valor": 2500,
+   "contrato_ate": "2028-06-30",
+   "gerado": false
+  },
+  {
+   "clube": "Bedford Bandits",
+   "nome": "Treven James",
+   "posicao": "Avançado",
+   "idade": 16,
+   "ca": 3.8,
+   "pa": 10.0,
+   "nascimento": "2009-04-01",
+   "nacionalidade": "Estados Unidos",
+   "salario": 0,
+   "valor": 3000,
+   "contrato_ate": "2028-06-30",
+   "gerado": false
+  },
+  {
+   "clube": "Bedford Bandits",
+   "nome": "Cody Reed",
+   "posicao": "Guarda-redes",
+   "idade": 29,
+   "ca": 3.8,
+   "pa": 4.4,
+   "nascimento": "1996-09-21",
+   "nacionalidade": "Estados Unidos",
+   "salario": 0,
+   "valor": 1000,
+   "contrato_ate": "2027-06-30",
+   "gerado": true
+  },
+  {
+   "clube": "Bedford Bandits",
+   "nome": "Dylan Evans",
+   "posicao": "Guarda-redes",
+   "idade": 16,
+   "ca": 3.1,
+   "pa": 7.7,
+   "nascimento": "2009-12-18",
+   "nacionalidade": "Estados Unidos",
+   "salario": 0,
+   "valor": 1500,
+   "contrato_ate": "2027-06-30",
+   "gerado": true
+  },
+  {
+   "clube": "Bedford Bandits",
+   "nome": "Gavin Morris",
+   "posicao": "Avançado",
+   "idade": 27,
+   "ca": 4.2,
+   "pa": 5.1,
+   "nascimento": "1998-08-18",
+   "nacionalidade": "Estados Unidos",
+   "salario": 10,
+   "valor": 1000,
+   "contrato_ate": "2028-06-30",
+   "gerado": true
+  },
+  {
+   "clube": "Bedford Bandits",
+   "nome": "Ethan Hill",
+   "posicao": "Defesa/Médio",
+   "idade": 34,
+   "ca": 5.1,
+   "pa": 6.1,
+   "nascimento": "1991-08-17",
+   "nacionalidade": "Estados Unidos",
+   "salario": 30,
+   "valor": 2000,
+   "contrato_ate": "2027-06-30",
+   "gerado": true
+  },
+  {
+   "clube": "Bedford Bandits",
+   "nome": "Justin Morris",
+   "posicao": "Avançado",
+   "idade": 15,
+   "ca": 2.0,
+   "pa": 9.2,
+   "nascimento": "2010-07-12",
+   "nacionalidade": "Estados Unidos",
+   "salario": 0,
+   "valor": 2000,
+   "contrato_ate": "2027-06-30",
+   "gerado": true
+  },
+  {
+   "clube": "Bedford Bandits",
+   "nome": "Caleb Hill",
+   "posicao": "Defesa/Médio",
+   "idade": 21,
+   "ca": 3.8,
+   "pa": 4.5,
+   "nascimento": "2004-07-03",
+   "nacionalidade": "Estados Unidos",
+   "salario": 0,
+   "valor": 1000,
+   "contrato_ate": "2028-06-30",
+   "gerado": true
+  },
+  {
+   "clube": "Bedford Bandits",
+   "nome": "Caleb Reed",
+   "posicao": "Avançado",
+   "idade": 15,
+   "ca": 2.8,
+   "pa": 9.7,
+   "nascimento": "2010-08-05",
+   "nacionalidade": "Estados Unidos",
+   "salario": 0,
+   "valor": 2500,
+   "contrato_ate": "2027-06-30",
+   "gerado": true
+  },
+  {
+   "clube": "Bedford Bandits",
+   "nome": "Evan Smith",
+   "posicao": "Defesa/Médio",
+   "idade": 15,
+   "ca": 2.1,
+   "pa": 6.9,
+   "nascimento": "2010-11-07",
+   "nacionalidade": "Estados Unidos",
+   "salario": 0,
+   "valor": 1000,
+   "contrato_ate": "2027-06-30",
+   "gerado": true
+  },
+  {
+   "clube": "Bedford Bandits",
+   "nome": "Brandon Miller",
+   "posicao": "Avançado",
+   "idade": 17,
+   "ca": 3.0,
+   "pa": 9.9,
+   "nascimento": "2008-03-04",
+   "nacionalidade": "Estados Unidos",
+   "salario": 0,
+   "valor": 2500,
+   "contrato_ate": "2028-06-30",
+   "gerado": true
+  }
+ ],
+ "acertos": [
+  {
+   "nome": "Lucas Taylor",
+   "clube": "Crusaders",
+   "idade": 29,
+   "nascimento": "1996-08-13",
+   "ca": 10.2,
+   "pa": 13.9,
+   "salario": 150,
+   "valor": 12000
+  },
+  {
+   "nome": "Noah White",
+   "clube": "Crusaders",
+   "idade": 24,
+   "nascimento": "2001-10-05",
+   "ca": 6.6,
+   "pa": 7.9,
+   "salario": 60,
+   "valor": 3500
+  },
+  {
+   "nome": "Aiden Taylor",
+   "clube": "Crusaders",
+   "idade": 31,
+   "nascimento": "1994-11-19",
+   "ca": 10.8,
+   "pa": 13.0,
+   "salario": 170,
+   "valor": 11500
+  },
+  {
+   "nome": "Lucas Brown",
+   "clube": "Crusaders",
+   "idade": 27,
+   "nascimento": "1998-05-13",
+   "ca": 10.4,
+   "pa": 11.3,
+   "salario": 160,
+   "valor": 9000
+  },
+  {
+   "nome": "Carter Martin",
+   "clube": "Crusaders",
+   "idade": 25,
+   "nascimento": "2000-11-22",
+   "ca": 9.4,
+   "pa": 11.2,
+   "salario": 140,
+   "valor": 8000
+  },
+  {
+   "nome": "Mason Thompson",
+   "clube": "Crusaders",
+   "idade": 19,
+   "nascimento": "2006-12-06",
+   "ca": 6.4,
+   "pa": 9.0,
+   "salario": 60,
+   "valor": 4000
+  },
+  {
+   "nome": "Noah Taylor",
+   "clube": "Crusaders",
+   "idade": 28,
+   "nascimento": "1997-08-25",
+   "ca": 11.2,
+   "pa": 13.0,
+   "salario": 180,
+   "valor": 12000
+  },
+  {
+   "nome": "Ethan Johnson",
+   "clube": "Crusaders",
+   "idade": 23,
+   "nascimento": "2002-03-07",
+   "ca": 10.6,
+   "pa": 14.6,
+   "salario": 160,
+   "valor": 13000
+  },
+  {
+   "nome": "Aiden Garcia",
+   "clube": "Crusaders",
+   "idade": 33,
+   "nascimento": "1992-03-02",
+   "ca": 9.2,
+   "pa": 13.2,
+   "salario": 130,
+   "valor": 10000
+  },
+  {
+   "nome": "Liam Taylor",
+   "clube": "Crusaders",
+   "idade": 18,
+   "nascimento": "2007-01-09",
+   "ca": 5.8,
+   "pa": 10.2,
+   "salario": 40,
+   "valor": 4500
+  },
+  {
+   "nome": "Jackson White",
+   "clube": "Boyertown Phantoms",
+   "idade": 30,
+   "nascimento": "1995-06-21",
+   "ca": 8.6,
+   "pa": 10.3,
+   "salario": 110,
+   "valor": 6500
+  },
+  {
+   "nome": "Liam Garcia",
+   "clube": "Boyertown Phantoms",
+   "idade": 19,
+   "nascimento": "2006-01-06",
+   "ca": 5.2,
+   "pa": 12.4,
+   "salario": 30,
+   "valor": 5500
+  },
+  {
+   "nome": "Jackson Taylor",
+   "clube": "Boyertown Phantoms",
+   "idade": 27,
+   "nascimento": "1998-08-23",
+   "ca": 9.2,
+   "pa": 13.0,
+   "salario": 130,
+   "valor": 9500
+  },
+  {
+   "nome": "Lucas Moore",
+   "clube": "Boyertown Phantoms",
+   "idade": 32,
+   "nascimento": "1993-11-06",
+   "ca": 8.0,
+   "pa": 8.4,
+   "salario": 100,
+   "valor": 4500
+  },
+  {
+   "nome": "Mason Davis",
+   "clube": "Boyertown Phantoms",
+   "idade": 24,
+   "nascimento": "2001-12-28",
+   "ca": 7.2,
+   "pa": 9.6,
+   "salario": 80,
+   "valor": 5000
+  },
+  {
+   "nome": "Wyatt Martin",
+   "clube": "Boyertown Phantoms",
+   "idade": 20,
+   "nascimento": "2005-06-08",
+   "ca": 6.0,
+   "pa": 9.8,
+   "salario": 50,
+   "valor": 4500
+  },
+  {
+   "nome": "Lucas Williams",
+   "clube": "Boyertown Phantoms",
+   "idade": 29,
+   "nascimento": "1996-02-17",
+   "ca": 9.0,
+   "pa": 9.4,
+   "salario": 120,
+   "valor": 6000
+  },
+  {
+   "nome": "Logan Martin",
+   "clube": "Boyertown Phantoms",
+   "idade": 22,
+   "nascimento": "2003-05-23",
+   "ca": 8.4,
+   "pa": 11.3,
+   "salario": 110,
+   "valor": 7500
+  },
+  {
+   "nome": "Logan Moore",
+   "clube": "Boyertown Phantoms",
+   "idade": 17,
+   "nascimento": "2008-06-18",
+   "ca": 5.6,
+   "pa": 9.7,
+   "salario": 40,
+   "valor": 4000
+  },
+  {
+   "nome": "Liam Davis",
+   "clube": "Boyertown Phantoms",
+   "idade": 18,
+   "nascimento": "2007-01-08",
+   "ca": 4.4,
+   "pa": 6.9,
+   "salario": 10,
+   "valor": 2000
+  }
+ ],
+ "ordem_2026": [
+  "Crusaders",
+  "Boyertown Phantoms",
+  "Colorado Stallions",
+  "Lubbock Phoenix",
+  "Bedford Bandits"
+ ],
+ "campeoes": [
+  [
+   2025,
+   "Olympia Warriors"
+  ],
+  [
+   2024,
+   "Washington Crusaders"
+  ],
+  [
+   2023,
+   "Boyertown Phantoms"
+  ],
+  [
+   2022,
+   "Lubbock Phoenix"
+  ],
+  [
+   2021,
+   "Washington Crusaders"
+  ],
+  [
+   2019,
+   "Bremerton Hurricanes"
+  ],
+  [
+   2018,
+   "Bedford Bandits"
+  ],
+  [
+   2017,
+   "Boyertown Phantoms"
+  ],
+  [
+   2016,
+   "Olympia Warriors"
+  ],
+  [
+   2015,
+   "Burlington Spartans"
+  ],
+  [
+   2014,
+   "Olympia Warriors"
+  ],
+  [
+   2013,
+   "Burlington Spartans"
+  ],
+  [
+   2012,
+   "Olympia Warriors"
+  ],
+  [
+   2011,
+   "Olympia Warriors"
+  ],
+  [
+   2010,
+   "Olympia Warriors"
+  ],
+  [
+   2009,
+   "Olympia Warriors"
+  ],
+  [
+   2008,
+   "Olympia Warriors"
+  ],
+  [
+   2007,
+   "Merced Knights"
+  ],
+  [
+   2006,
+   "Cumberland Raiders"
+  ],
+  [
+   2005,
+   "Cumberland Raiders"
+  ],
+  [
+   2004,
+   "Olympia Warriors"
+  ],
+  [
+   2003,
+   "Boyertown Phantoms"
+  ],
+  [
+   2002,
+   "Olympia Warriors"
+  ],
+  [
+   2001,
+   "Olympia Warriors"
+  ],
+  [
+   2000,
+   "Olympia Warriors"
+  ],
+  [
+   1999,
+   "Olympia Warriors"
+  ],
+  [
+   1998,
+   "Olympia Warriors"
+  ],
+  [
+   1997,
+   "Cumberland Raiders"
+  ],
+  [
+   1996,
+   "Bremerton Hurricanes"
+  ],
+  [
+   1995,
+   "Bremerton Hurricanes"
+  ],
+  [
+   1994,
+   "Boyertown Phantoms"
+  ],
+  [
+   1993,
+   "Port Neches"
+  ],
+  [
+   1992,
+   "Port Neches"
+  ],
+  [
+   1991,
+   "Port Neches"
+  ],
+  [
+   1990,
+   "Port Neches"
+  ],
+  [
+   1989,
+   "Port Neches"
+  ],
+  [
+   1988,
+   "Glendora Hustlers"
+  ],
+  [
+   1987,
+   "Port Neches"
+  ],
+  [
+   1986,
+   "Glendora Hustlers"
+  ],
+  [
+   1985,
+   "Sacramento"
+  ],
+  [
+   1984,
+   "Cumberland Raiders"
+  ],
+  [
+   1983,
+   "Cumberland Raiders"
+  ],
+  [
+   1982,
+   "Cumberland Raiders"
+  ],
+  [
+   1981,
+   "Lubbock Ghosts"
+  ],
+  [
+   1980,
+   "Cumberland Raiders"
+  ],
+  [
+   1979,
+   "Lubbock Ghosts"
+  ],
+  [
+   1978,
+   "Boyertown Phantoms"
+  ],
+  [
+   1977,
+   "Lubbock Ghosts"
+  ],
+  [
+   1976,
+   "Lubbock Ghosts"
+  ],
+  [
+   1975,
+   "Cumberland Raiders"
+  ],
+  [
+   1974,
+   "Glendora Hustlers"
+  ],
+  [
+   1973,
+   "Cumberland Raiders"
+  ],
+  [
+   1972,
+   "Lubbock Ghosts"
+  ],
+  [
+   1971,
+   "Lubbock Ghosts"
+  ],
+  [
+   1970,
+   "Lubbock Ghosts"
+  ],
+  [
+   1969,
+   "Port Neches"
+  ],
+  [
+   1968,
+   "Port Neches"
+  ],
+  [
+   1967,
+   "Port Neches"
+  ],
+  [
+   1966,
+   "Port Neches"
+  ],
+  [
+   1965,
+   "Angels"
+  ],
+  [
+   1964,
+   "Lubbock Ghosts"
+  ],
+  [
+   1963,
+   "Lubbock Ghosts"
+  ],
+  [
+   1962,
+   "Lubbock Ghosts"
+  ],
+  [
+   1961,
+   "Lubbock Ghosts"
+  ]
+ ],
+ "historico": {
+  "colorado": [
+   [
+    2026,
+    "Crusaders",
+    "Boyertown Phantoms"
+   ]
+  ],
+  "osborne": [
+   [
+    2026,
+    "Colorado Stallions",
+    "Súper Patín"
+   ]
+  ]
+ }
+}

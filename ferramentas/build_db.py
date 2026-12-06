@@ -827,6 +827,59 @@ if MX_FILE.exists():
         rosters[gid].sort(key=lambda e: (e[1] != 'GR', players[e[2]][5]))
     print("méxico:", len(mx_gid), "clube novo,", len(mx["jogadores"]), "jogadores novos,", len(mx["acertos"]), "acertos")
 
+# --- V5.73 · Estados Unidos: Bedford Bandits entra no grupo 21 (Nacional USARS, patch v573); jogadores reais da lista pública
+# da federação; idade e nível novos do Crusaders e do Boyertown Phantoms; cidades dos clubes (`ferramentas/eua_dados.py`) ---
+US_FILE = SRC.parent / 'eua' / 'eua.json'
+if US_FILE.exists():
+    mx = json.loads(US_FILE.read_text(encoding="utf-8"))
+    gid_by_name = {x["name"]: x["id"] for x in gclubs if x["id"] not in renames and x["name"] not in literal}
+    for c in d["clubes"]: gid_by_name[c["nome"]] = idmap[c["id"]]
+    for i, e in enumerate(extra): gid_by_name[e["name"]] = len(gclubs) + i
+    mx_gid = {}
+    for c in mx["clubes"]:
+        if c["nome"] in gid_by_name: raise SystemExit("clube dos EUA já existe: " + c["nome"])
+        gid = len(gclubs) + len(extra)
+        extra.append({"name": c["nome"], "country": 13, "group": c["grupo"], "seed": 0, "geo": 5, "roster": []})
+        mx_gid[c["nome"]] = gid; gid_by_name[c["nome"]] = gid
+        clubinfo[gid] = [c["cidade"], c["pavilhao"] or None, c["lotacao"], None, c["pontos_ranking"], c["orcamento"]]
+        ranking[c["nome"]] = c["pontos_ranking"]
+    for nome, (cid, _lat, _lng) in mx["cidades"].items():
+        gid = gid_by_name[nome]
+        if gid in clubinfo: clubinfo[gid][0] = clubinfo[gid][0] or cid
+        else: clubinfo[gid] = [cid, None, None, None, ranking.get(nome), None]
+    for a in mx["acertos"]:
+        e = next((e for e in rosters.get(gid_by_name[a["clube"]], []) if e[0] == a["nome"]), None)
+        if e is None: raise SystemExit("eua: jogador não encontrado: " + a["nome"])
+        p = players[e[2]]
+        if "nacionalidade" in a: p[3] = a["nacionalidade"]
+        if "idade" in a: p[2], p[11] = a["nascimento"], a["idade"]
+        if "pa" in a: p[1], p[7] = a["pa"], a["valor"]
+        if "ca" in a:   # nível novo: atributos refeitos a partir dos da base (mesmo perfil)
+            j = next(j for j in d["jogadores"] if j["nome"] == a["nome"] and idmap[j["clube"]] == gid_by_name[a["clube"]])
+            p[0], p[8] = a["ca"], a["salario"]
+            p[9] = redistribute(dict(j, ca=a["ca"], idade=p[11]), GK_KEYS if e[1] == 'GR' else FP_KEYS)
+    touched = set(mx_gid.values())
+    for n, j in enumerate(mx["jogadores"]):
+        gid = gid_by_name[j["clube"]]; touched.add(gid)
+        if any(e[0] == j["nome"] for e in rosters.get(gid, [])): raise SystemExit("jogador repetido: " + j["nome"])
+        gk = j["posicao"] == 'Guarda-redes'
+        jj = {"id": "US" + str(n) + '_' + str(gid), "ca": j["ca"], "idade": j["idade"], "posicao": j["posicao"],
+              "atributos": {k: 10 for k in (GK_KEYS if gk else FP_KEYS)}}
+        left = 1 if hnoise('mao', jj["id"]) > .45 else 0
+        k = len(players)
+        players.append([j["ca"], j["pa"], j["nascimento"], j["nacionalidade"], int(j["contrato_ate"][:4]),
+                        0, left, j["valor"], j["salario"], redistribute(jj, GK_KEYS if gk else FP_KEYS), [], j["idade"]])
+        rosters.setdefault(gid, []).append([j["nome"], ROLE[j["posicao"]], k])
+    for gid in touched:
+        used = {players[e[2]][5] for e in rosters.get(gid, []) if players[e[2]][5]}
+        for e in rosters.get(gid, []):
+            if players[e[2]][5]: continue
+            pool = [1, 12, 13, 30, 33, 99] if e[1] == 'GR' else [n for n in range(2, 99) if n not in (12, 13, 30, 33)]
+            n = next((n for n in pool if n not in used), next(n for n in range(2, 100) if n not in used))
+            players[e[2]][5] = n; used.add(n)
+        rosters[gid].sort(key=lambda e: (e[1] != 'GR', players[e[2]][5]))
+    print("eua:", len(mx_gid), "clube novo,", len(mx["jogadores"]), "jogadores novos,", len(mx["acertos"]), "acertos")
+
 missing = [c["name"] for c in gclubs if c["id"] not in rosters and c["id"] not in clubinfo]
 data = {"gk": GK_KEYS, "fp": FP_KEYS, "players": players,
         "rosters": {str(k): v for k, v in rosters.items()}, "renames": {str(k): v for k, v in renames.items()},
