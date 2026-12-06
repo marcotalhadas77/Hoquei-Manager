@@ -726,6 +726,58 @@ if JP_FILE.exists():
         rosters[gid].sort(key=lambda e: (e[1] != 'GR', players[e[2]][5]))
     print("japão:", len(jp_gid), "clubes novos,", len(jp["jogadores"]), "jogadores novos,", len(jp["trocas"]), "trocas")
 
+# --- V5.71 · Colômbia: Huracanes e Manizales HC (grupo 19, Nacional Interclubes por paradas, patch v571); marcadores reais
+# das estatísticas da federação (2025) no lugar de jogadores inventados e cidades dos 8 clubes da base (`ferramentas/colombia_dados.py`) ---
+CO_FILE = SRC.parent / 'colombia' / 'colombia.json'
+if CO_FILE.exists():
+    co = json.loads(CO_FILE.read_text(encoding="utf-8"))
+    gid_by_name = {x["name"]: x["id"] for x in gclubs if x["id"] not in renames and x["name"] not in literal}
+    for c in d["clubes"]: gid_by_name[c["nome"]] = idmap[c["id"]]
+    for i, e in enumerate(extra): gid_by_name[e["name"]] = len(gclubs) + i
+    co_gid = {}
+    for c in co["clubes"]:
+        if c["nome"] in gid_by_name: raise SystemExit("clube colombiano já existe: " + c["nome"])
+        gid = len(gclubs) + len(extra)
+        extra.append({"name": c["nome"], "country": 11, "group": c["grupo"], "seed": 0, "geo": 5, "roster": []})
+        co_gid[c["nome"]] = gid; gid_by_name[c["nome"]] = gid
+        clubinfo[gid] = [c["cidade"], c["pavilhao"] or None, c["lotacao"], None, c["pontos_ranking"], c["orcamento"]]
+        ranking[c["nome"]] = c["pontos_ranking"]
+    for n, (city, _, _) in co["cidades"].items():
+        gid = gid_by_name[n]
+        if gid in clubinfo and not clubinfo[gid][0]: clubinfo[gid][0] = city
+    touched = set(co_gid.values())
+    for t in co["trocas"]:
+        gid = gid_by_name[t["clube"]]; touched.add(gid)
+        e = next((e for e in rosters.get(gid, []) if e[0] == t["de"]), None)
+        if e is None: raise SystemExit("colômbia: jogador não encontrado: " + t["de"])
+        gk = t["posicao"] == 'Guarda-redes'
+        jj = {"id": "COT_" + t["nome"], "ca": t["ca"], "idade": t["idade"], "posicao": t["posicao"],
+              "atributos": {k: 10 for k in (GK_KEYS if gk else FP_KEYS)}}
+        p = players[e[2]]
+        p[0], p[1], p[2], p[3], p[7], p[8], p[11] = t["ca"], t["pa"], t["nascimento"], t["nacionalidade"], t["valor"], t["salario"], t["idade"]
+        p[9] = redistribute(jj, GK_KEYS if gk else FP_KEYS)
+        e[0] = t["nome"]; e[1] = ROLE[t["posicao"]]
+    for n, j in enumerate(co["jogadores"]):
+        gid = gid_by_name[j["clube"]]; touched.add(gid)
+        if any(e[0] == j["nome"] for e in rosters.get(gid, [])): raise SystemExit("jogador repetido: " + j["nome"])
+        gk = j["posicao"] == 'Guarda-redes'
+        jj = {"id": "CO" + str(n) + '_' + str(gid), "ca": j["ca"], "idade": j["idade"], "posicao": j["posicao"],
+              "atributos": {k: 10 for k in (GK_KEYS if gk else FP_KEYS)}}
+        left = 1 if hnoise('mao', jj["id"]) > .45 else 0
+        k = len(players)
+        players.append([j["ca"], j["pa"], j["nascimento"], j["nacionalidade"], int(j["contrato_ate"][:4]),
+                        0, left, j["valor"], j["salario"], redistribute(jj, GK_KEYS if gk else FP_KEYS), [], j["idade"]])
+        rosters.setdefault(gid, []).append([j["nome"], ROLE[j["posicao"]], k])
+    for gid in touched:
+        used = {players[e[2]][5] for e in rosters.get(gid, []) if players[e[2]][5]}
+        for e in rosters.get(gid, []):
+            if players[e[2]][5]: continue
+            pool = [1, 12, 13, 30, 33, 99] if e[1] == 'GR' else [n for n in range(2, 99) if n not in (12, 13, 30, 33)]
+            n = next((n for n in pool if n not in used), next(n for n in range(2, 100) if n not in used))
+            players[e[2]][5] = n; used.add(n)
+        rosters[gid].sort(key=lambda e: (e[1] != 'GR', players[e[2]][5]))
+    print("colômbia:", len(co_gid), "clubes novos,", len(co["jogadores"]), "jogadores novos,", len(co["trocas"]), "trocas")
+
 missing = [c["name"] for c in gclubs if c["id"] not in rosters and c["id"] not in clubinfo]
 data = {"gk": GK_KEYS, "fp": FP_KEYS, "players": players,
         "rosters": {str(k): v for k, v in rosters.items()}, "renames": {str(k): v for k, v in renames.items()},

@@ -124,6 +124,16 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Emblemas de GF Club, Infinity, Oriental Classic, Rikkyo e Senshu (da classificação publicada pela federação). Cores: GF Club azul, Infinity azul-escuro, Oriental vermelho, Rikkyo roxo, Senshu verde.
   - Histórico antes do jogo: Japan League 2023–2026, Leste, Oeste e Campeonato do Japão desde 1960.
 
+- **V5.71 — Colômbia (Temporada Nacional Interclubes por paradas).**
+  - Como na realidade: sem jornadas. A época são 4 paradas de quinta a domingo, cada uma numa cidade: Copa Invitacional em Bogotá (26–29/11/2026, data real), Buga (18–21/03), Medellín (10–13/06) e Manizales (01–04/07/2027) — as 3 últimas com datas propostas (na realidade a última é em agosto, depois do fim da época do jogo).
+  - 10 clubes: entram Huracanes (Cali) e Manizales HC (2.º na 4.ª parada de 2025).
+  - Cada parada: 2 grupos de 5 em serpentina (quinta 2 jornadas, sexta 2, sábado 1; empate vale 1 ponto); sábado meias-finais (1.º A × 2.º B, 1.º B × 2.º A) e jogos do 7.º e 9.º lugar; domingo final, 3.º e 5.º lugar (num só jogo; empate → prolongamento e penáltis). Grupos da 1.ª parada pelo ranking da época anterior (2026: ordem real), os outros pela parada anterior.
+  - Ranking Nacional (a classificação da liga): em cada parada média de pontos por jogo + 1 + bónus 1,2/1,0/0,7/0,5 para os 4 primeiros. Campeão nacional = 1.º depois da 4.ª parada. Sem subidas nem descidas.
+  - Jogadores reais: 29 inventados trocados e 26 novos, das estatísticas oficiais de 2025 (marcadores e guarda-redes). Idade e posição estimadas.
+  - Histórico com os vencedores das paradas (os do jogo e os reais de 2025–2026).
+  - Sem emblemas (não os encontrei na internet; se os enviares, entram como os outros).
+  - Gravações antigas: Huracanes e Manizales HC entram já, mas a liga antiga de 8 acaba a época como estava; as paradas começam na época seguinte.
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.**
@@ -134,7 +144,7 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 4. **Série 9.º × 10.º da OK Liga** (vaga europeia). Na realidade o 9.º e o 10.º jogam entre si por um lugar na Europa. Ainda não está no jogo.
 5. **Sul-Americano de Clubes e Mundial de Clubes.** O Excel não tem datas; ficam no calendário antigo (a Taça de França passou às datas reais na V5.61).
 6. **Ligas com datas incompletas no Excel.** Nenhuma por agora (a Premier League passou às datas reais da federação na V5.66).
-7. **Países sem datas reais**: México, Estados Unidos, Colômbia e Suíça (o Chile passou às datas reais na V5.63, Angola na V5.64, o Brasil na V5.67, a Argentina na V5.69, o Japão na V5.70).
+7. **Países sem datas reais**: México, Estados Unidos e Suíça (o Chile passou às datas reais na V5.63, Angola na V5.64, o Brasil na V5.67, a Argentina na V5.69, o Japão na V5.70, a Colômbia na V5.71).
    - Decidido a 04/12/2026: jornadas ao sábado ao longo da época, não um torneio de uma semana como na realidade.
    - Podemos voltar a falar disto quando chegarmos a cada país.
 8. **Ligas novas** (divisões que o jogo ainda não tem). A 2.ª e a 3.ª de Espanha entraram na V5.56; a Serie A2 e a Serie B na V5.59; a Nationale 2 e a Nationale 3 na V5.61; a 2. Bundesliga e a Regionalliga West na V5.62; a Liga Regular do Chile na V5.63; as ligas regionais de Inglaterra na V5.66; a Serie A2 de San Juan e as ligas de Mendoza e Buenos Aires na V5.69; a Liga do Oeste do Japão na V5.70.
