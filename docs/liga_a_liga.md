@@ -207,20 +207,29 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Fases de grupos das provas num só sítio: «Grupo B · Jornada 1» em vez de «Grupo B · Grupo B · J1».
   - Testado antes (V5.80): 164 páginas de todos os países no início, a meio e no fim da época; jogos ao vivo de quase todos os formatos (falta jogar ao vivo a Taça de Angola, México, EUA, semana final do Brasileiro e um particular).
 
+- **V5.82 — Mundial de Clubes como na realidade (prévia `versoes/previa_mundial.html`; utilizador: «Tudo como propões, mas a cidade é sempre aleatória pelos países dos clubes que competem»).**
+  - Todos os anos na 1.ª semana de outubro, de quarta a domingo (2026 = 30/09–04/10), numa só cidade: grupos (quarta–sexta), meias pelo título e pelo 5.º–8.º (sábado), finais do 1.º, 3.º, 5.º e 7.º lugar (domingo), empate nas eliminatórias → prolongamento e penáltis.
+  - 8 clubes: campeão e finalista da Liga dos Campeões, campeão e finalista do último Pan-Americano, campeão do Japão, campeão do mundo e 2 clubes do país da sede (os melhores da época anterior). Repetidos dão o lugar a mais um clube local; equipas B não entram; o teu clube, se for campeão de Angola, recebe o convite de África.
+  - Sede sorteada entre os países dos 6 apurados diretos (cada país com a mesma probabilidade); joga-se no maior pavilhão dos clubes desse país que participam. 2026 numa carreira de teste: Argentina (Estadio Salvador Bonano, Godoy Cruz); noutra: Japão.
+  - Sorteio 12 dias antes: europeus, pan-americanos e locais em grupos diferentes.
+  - Jogos do campeonato e de outras provas desses clubes nesses dias passam para o dia livre seguinte (a Superliga Argentina de 04/10 passou para 05/10).
+  - Título vale como a Liga dos Campeões (reputação do treinador e ranking de clubes). Página Mundo com grupos, quadros, classificação final 1.º–8.º e histórico «antes do jogo» (Mundiais 2006, 2008, 2025 e Taça Intercontinental 1983–2024).
+  - Só em épocas começadas com esta versão; gravações antigas acabam a época como estão.
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.** Feito na V5.79 (fase de liga, play-in e Final Eight).
 2. **Itália — datas estimadas.** As datas do play-off, play-out, Final Six e Supercoppa vêm do regulamento (não há calendário publicado); trocam-se quando saírem as reais.
 3. **Datas reais do play-off do Placard**, se as encontrares (hoje são estimadas).
 4. **Série 9.º × 10.º da OK Liga** (vaga europeia). Na realidade o 9.º e o 10.º jogam entre si por um lugar na Europa. Ainda não está no jogo.
-5. **Mundial de Clubes.** Ainda no calendário antigo, com prévia própria. As taças americanas passaram às datas próprias na V5.80 (datas do Sul-Americano e da Copa do Brasil propostas; trocar quando saírem as reais).
+5. **Mundial de Clubes.** Feito na V5.82 (1.ª semana de outubro, sede sorteada entre os países dos clubes). Datas de 2026 estimadas (30/09–04/10); trocar quando saírem as reais. As taças americanas passaram às datas próprias na V5.80 (datas do Sul-Americano e da Copa do Brasil propostas; trocar quando saírem as reais).
 6. **Ligas com datas incompletas no Excel.** Nenhuma por agora (a Premier League passou às datas reais da federação na V5.66).
 7. **Países sem datas reais**: nenhum (o Chile passou às datas reais na V5.63, Angola na V5.64, o Brasil na V5.67, a Argentina na V5.69, o Japão na V5.70, a Colômbia na V5.71, o México na V5.72, os Estados Unidos na V5.73, a Suíça na V5.74).
    - Decidido a 04/12/2026: jornadas ao sábado ao longo da época, não um torneio de uma semana como na realidade.
    - Podemos voltar a falar disto quando chegarmos a cada país.
 8. **Ligas novas** (divisões que o jogo ainda não tem). A 2.ª e a 3.ª de Espanha entraram na V5.56; a Serie A2 e a Serie B na V5.59; a Nationale 2 e a Nationale 3 na V5.61; a 2. Bundesliga e a Regionalliga West na V5.62; a Liga Regular do Chile na V5.63; as ligas regionais de Inglaterra na V5.66; a Serie A2 de San Juan e as ligas de Mendoza e Buenos Aires na V5.69; a Liga do Oeste do Japão na V5.70; a NLB da Suíça na V5.74.
    - Para cada uma é preciso decidir se os jogadores são reais (pesquisados) ou inventados.
-9. **Provas que o jogo não tem**: WSE Trophy e Continental Cup entraram na V5.79. A América (Pan-Americano, Sul-Americano, Copa do Brasil Internacional) entrou na V5.80. Falta o Mundial de Clubes, com prévia própria.
+9. **Provas que o jogo não tem**: WSE Trophy e Continental Cup entraram na V5.79. A América (Pan-Americano, Sul-Americano, Copa do Brasil Internacional) entrou na V5.80. O Mundial de Clubes entrou na V5.82. Já não falta nenhuma prova de clubes.
 10. **Plata/Bronce — pormenores por decidir.**
    - Se uma equipa principal descer da Plata para a Bronce onde já está a sua equipa B, as duas ficam na Bronce (não há divisão abaixo).
    - Datas das eliminatórias de subida são estimadas; treinadores da Plata/Bronce ainda são inventados (o site tem os nomes).
