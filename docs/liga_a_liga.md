@@ -169,6 +169,13 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Supertaça de Espanha: nos anos em que 27/10 calha a um sábado (2029, 2035…) a final e a Elite Cup ficavam por jogar e a gravação deixava de abrir; passa para o fim de semana anterior. Gravações já apanhadas são reparadas ao abrir.
   - Grupos regionais (Serie B, Nationale 3, regionais de Inglaterra) com menos de 4 clubes juntam-se ao grupo mais próximo e voltam quando a região tiver outra vez 4 clubes.
 
+- **V5.77 — Teste aos ecrãs de cada país e a um jogo ao vivo de cada formato.**
+  - Copa del Rey: os quartos jogam-se em dois dias; se a tua equipa jogava no 1.º dia, o resultado perdia-se e o mesmo jogo repetia-se sem fim (a carreira ficava presa). Agora cada jogo da Taça de Portugal, Europa e Copa del Rey é gravado no seu dia.
+  - Fichas dos jogos das provas novas (Coupe de France, Taça da Suíça, Superliga Argentina, provas do Japão, Colômbia, play-offs…) voltam a abrir.
+  - Nas épocas seguintes nenhum jogo a 24, 25, 26 ou 31/12 nem a 01/01 (passa para 27/12 ou 02/01).
+  - Notícia da conferência de antevisão com o artigo certo («a ACD…»); palestra depois de um jogo de taça sem frases sobre pontos.
+  - Por decidir (utilizador): jogadores sem clube continuam a subir (≈ 1 900 por época; gravação com 28,8 MB na 6.ª época).
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.**
