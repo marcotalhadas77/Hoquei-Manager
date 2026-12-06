@@ -165,6 +165,10 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Play-offs, play-outs e taças com o formato novo (Itália, França, Alemanha, Angola, Inglaterra, Argentina, Suíça…) nunca no mesmo dia de um jogo europeu da mesma equipa: o jogo passa para o dia seguinte. Antes, 08/05 (Final Four da WSE Cup) e 29/05 (Final Eight da Liga dos Campeões) calhavam em jogos dos play-offs, e 12/12 nos quartos da Taça da Suíça.
   - Taça da Suíça: joga em casa o clube da divisão mais baixa (como a federação faz); a Final Four só vai para pavilhões de clubes suíços (o Wolfurt e o Dornbirn são austríacos).
 
+- **V5.76 — Análise do jogo todo.**
+  - Supertaça de Espanha: nos anos em que 27/10 calha a um sábado (2029, 2035…) a final e a Elite Cup ficavam por jogar e a gravação deixava de abrir; passa para o fim de semana anterior. Gravações já apanhadas são reparadas ao abrir.
+  - Grupos regionais (Serie B, Nationale 3, regionais de Inglaterra) com menos de 4 clubes juntam-se ao grupo mais próximo e voltam quando a região tiver outra vez 4 clubes.
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.**
