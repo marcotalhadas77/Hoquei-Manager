@@ -75,7 +75,9 @@ for(let k=0;k<sig.length;k++){
 }
 // referências por nome (fora de acessos .nome), com posição e se é de topo
 const refs=new Map();const strRefs=new Map();
-for(let k=0;k<sig.length;k++){const t=sig[k];if(t.t==='id'&&sig[k-1]?.v!=='.'){let a=refs.get(t.v);if(!a)refs.set(t.v,a=[]);a.push(k);}}
+// «...nome» (espalhar) é uso do nome, não acesso a propriedade (V5.78: o co71Days foi tirado por engano)
+const isProp=k=>sig[k-1]?.v==='.'&&sig[k-2]?.v!=='.';
+for(let k=0;k<sig.length;k++){const t=sig[k];if(t.t==='id'&&!isProp(k)){let a=refs.get(t.v);if(!a)refs.set(t.v,a=[]);a.push(k);}}
 const strText=sig.filter(t=>t.t==='str'||t.t==='re').map(t=>t.v).join('\n');
 const inStrings=name=>new RegExp('(^|[^\\w$])'+name.replace(/\$/g,'\\$')+'([^\\w$]|$)').test(strText);
 // ---------- 1) substituídas por completo + declarações repetidas ----------

@@ -71,6 +71,6 @@ nunca usada: sponsorIdentity
 nunca usada: initSponsors
 nunca usada: signSponsor
 nunca usada: paySponsor
-nunca usada: sponsorOffers
 nunca usada: sponsorOfferAmount
+nunca usada: sponsorOffers
 nunca usada: sponsorContract

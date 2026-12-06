@@ -176,6 +176,12 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Notícia da conferência de antevisão com o artigo certo («a ACD…»); palestra depois de um jogo de taça sem frases sobre pontos.
   - Por decidir (utilizador): jogadores sem clube continuam a subir (≈ 1 900 por época; gravação com 28,8 MB na 6.ª época).
 
+- **V5.78 — Jogadores sem clube (regras do utilizador) e limpeza do código antigo.**
+  - Jovens da formação dispensados deixam o hóquei ao fim de 2 épocas sem clube; qualquer jogador sai ao fim de 4; com 30 anos ou mais continua a bastar 3.
+  - Só fica sem clube quem tem nível para a 2.ª divisão (≈ 49–50).
+  - Medido na mudança de época 2031→2032: jogadores sem clube 9 534 → 6 122. A gravação não encolhe (≈ 30 MB): quem sai continua guardado.
+  - Limpeza: saiu código antigo sem uso (lista antiga de nacionalidades, filtro antigo do calendário, rotinas antigas das taças, 15 estilos). Nada muda no que se vê.
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.**
