@@ -191,6 +191,15 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Menu Europa com as 4 provas e «Ranking WSE» (países nas 4 épocas e vagas da época seguinte, 40 melhores clubes); histórico com os vencedores reais.
   - Gravações antigas acabam a época no formato antigo e passam ao novo na época seguinte.
   - Medido (SC Tomar, época inteira até à mudança de época): todas as provas nas datas certas, 2.ª mão ao vivo com prolongamento, gravação válida.
+- **V5.80 — Taças americanas de clubes como na realidade (prévia `versoes/previa_america.html`; utilizador: «2027»).**
+  - A antiga «South American Club Championship» (16 clubes, inventada, de novembro a janeiro) sai; entram 3 provas, cada uma jogada numa só cidade.
+  - Pan-Americano de Clubes: todos os anos em novembro, a partir de 2027 (em 2026 não houve; 2027 = 08–13/11, depois da final da Superliga). 24 clubes: detentor + Chile 4 + Colômbia 2 + Argentina o resto; o país da sede recebe mais 2. Brasil, EUA e México só com o teu clube, se se apurar. Sede roda: Colômbia, San Juan, Chile, Mendoza (2027 = Mendoza), no maior pavilhão da região. 6 grupos de 4 sorteados por potes 12 dias antes; Copa de Oro (6 primeiros + 2 melhores segundos), Copa de Plata e Copa de Bronce; 3.º lugar da Oro. Campeão e vice da Copa de Oro vão ao Mundial de Clubes.
+  - Sul-Americano de Clubes: em julho dos anos pares (1.º em julho de 2028). 8 clubes: Argentina 3, Brasil 2, Chile 1, Colômbia 1 e +1 para o país da sede (Argentina, Chile, Brasil, à vez). 2 grupos de 4, meias, 3.º lugar e final. Não dá vaga no Mundial.
+  - Copa do Brasil Internacional: todos os anos em julho, em Sertãozinho. 6 primeiros do Brasileiro + 1.º da Colômbia + campeão argentino (anos ímpares) ou chileno (anos pares). 2 grupos de 4, meias e final.
+  - Apuramento pela última classificação acabada da prova principal de cada país (a Superliga que conta para o Pan é a da época anterior, porque a deste ano acaba na véspera).
+  - Menu América com as 3 provas; histórico com os vencedores reais antes do jogo (Pan 2024–2025, Sul-Americano 1982–2022, Copa do Brasil 2024–2025).
+  - Só em épocas começadas com esta versão; gravações antigas passam ao formato novo na época seguinte.
+  - Medido (A. Talleres, 2 épocas até à mudança para 2028/29): Copa do Brasil 2027 e 2028, Pan-Americano 2027 (campeão B. Rivadavia) e Sul-Americano 2028 (campeão UVT) nas datas certas; campeão e vice do Pan no Mundial seguinte; gravação válida, sem erros. Não testado: abrir uma gravação da V5.79.
 
 ## Por fazer
 
@@ -198,14 +207,14 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 2. **Itália — datas estimadas.** As datas do play-off, play-out, Final Six e Supercoppa vêm do regulamento (não há calendário publicado); trocam-se quando saírem as reais.
 3. **Datas reais do play-off do Placard**, se as encontrares (hoje são estimadas).
 4. **Série 9.º × 10.º da OK Liga** (vaga europeia). Na realidade o 9.º e o 10.º jogam entre si por um lugar na Europa. Ainda não está no jogo.
-5. **Sul-Americano de Clubes e Mundial de Clubes.** O Excel não tem datas; ficam no calendário antigo (a Taça de França passou às datas reais na V5.61).
+5. **Mundial de Clubes.** Ainda no calendário antigo, com prévia própria. As taças americanas passaram às datas próprias na V5.80 (datas do Sul-Americano e da Copa do Brasil propostas; trocar quando saírem as reais).
 6. **Ligas com datas incompletas no Excel.** Nenhuma por agora (a Premier League passou às datas reais da federação na V5.66).
 7. **Países sem datas reais**: nenhum (o Chile passou às datas reais na V5.63, Angola na V5.64, o Brasil na V5.67, a Argentina na V5.69, o Japão na V5.70, a Colômbia na V5.71, o México na V5.72, os Estados Unidos na V5.73, a Suíça na V5.74).
    - Decidido a 04/12/2026: jornadas ao sábado ao longo da época, não um torneio de uma semana como na realidade.
    - Podemos voltar a falar disto quando chegarmos a cada país.
 8. **Ligas novas** (divisões que o jogo ainda não tem). A 2.ª e a 3.ª de Espanha entraram na V5.56; a Serie A2 e a Serie B na V5.59; a Nationale 2 e a Nationale 3 na V5.61; a 2. Bundesliga e a Regionalliga West na V5.62; a Liga Regular do Chile na V5.63; as ligas regionais de Inglaterra na V5.66; a Serie A2 de San Juan e as ligas de Mendoza e Buenos Aires na V5.69; a Liga do Oeste do Japão na V5.70; a NLB da Suíça na V5.74.
    - Para cada uma é preciso decidir se os jogadores são reais (pesquisados) ou inventados.
-9. **Provas que o jogo não tem**: WSE Trophy e Continental Cup entraram na V5.79. Falta a América (Sul-Americano/Pan-Americano) e o Mundial de Clubes, com prévia própria.
+9. **Provas que o jogo não tem**: WSE Trophy e Continental Cup entraram na V5.79. A América (Pan-Americano, Sul-Americano, Copa do Brasil Internacional) entrou na V5.80. Falta o Mundial de Clubes, com prévia própria.
 10. **Plata/Bronce — pormenores por decidir.**
    - Se uma equipa principal descer da Plata para a Bronce onde já está a sua equipa B, as duas ficam na Bronce (não há divisão abaixo).
    - Datas das eliminatórias de subida são estimadas; treinadores da Plata/Bronce ainda são inventados (o site tem os nomes).
