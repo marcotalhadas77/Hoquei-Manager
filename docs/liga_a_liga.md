@@ -152,6 +152,15 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Jogadores reais (sport80 da USARS): Mark Reed (Stallions), James Felts e Jack Callahan (Lubbock), Treven James (Bedford, 16 anos); Bedford com 9 inventados; nível do Crusaders e do Boyertown subido (os mais fortes de 2026). Histórico «antes do jogo»: campeões nacionais 1961–2025 e os torneios de 2026.
   - Gravações antigas: o Bedford e os jogadores novos entram já; a liga antiga acaba a época como estava e os torneios começam na época seguinte.
 
+- **V5.74 — Suíça (Harvest National League, NLB e Taça).**
+  - Dados da federação (rollhockey.ch › Meisterschaft): calendário 2026/27 de cada jogo e plantéis tirados das fichas dos jogos (`base/suica/`, `python ferramentas/suica_dados.py`).
+  - Harvest National League (8 clubes) com os 56 jogos no dia real (17/09/2026 a 20/03/2027); sem empates: prolongamento e penáltis, 3 pontos por vitória, 2 no prolongamento/penáltis, 1 pela derrota no prolongamento/penáltis.
+  - Play-off do título (4 primeiros, meias e final à melhor de 5, sábados 10/04–12/06, jogos 1, 3 e 5 em casa do mais bem classificado); play-out (5.º×8.º e 6.º×7.º, vencidos jogam outra série; quem a perde desce). Campeão = vencedor da final.
+  - NLB nova (2.ª divisão, 8 clubes: RHC Dornbirn e RHC Wolfurt B da Áustria, Genève RHC, Vordemwald, Uri, Gipf-Oberfrick, White Sox, Münsingen) com os jogos no dia real e play-off dos 4 primeiros; sobe o vencedor (ou o finalista, se o vencedor for uma equipa B).
+  - Taça da Suíça com os 16 clubes: 1.ª eliminatória e quartos de 2026/27 como na realidade (datas reais), Final Four 27–28/03/2027 em Biel; nas épocas seguintes sorteio e Final Four em casa de um clube da HNL. Taças › Suíça.
+  - Treinadores reais de 13 clubes; histórico com os campeões 1925–2026 e as Taças de 2025 e 2026; emblemas da federação.
+  - Gravações antigas: a NLB entra na época seguinte; a liga antiga acaba a época como estava.
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.**
@@ -162,10 +171,10 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 4. **Série 9.º × 10.º da OK Liga** (vaga europeia). Na realidade o 9.º e o 10.º jogam entre si por um lugar na Europa. Ainda não está no jogo.
 5. **Sul-Americano de Clubes e Mundial de Clubes.** O Excel não tem datas; ficam no calendário antigo (a Taça de França passou às datas reais na V5.61).
 6. **Ligas com datas incompletas no Excel.** Nenhuma por agora (a Premier League passou às datas reais da federação na V5.66).
-7. **Países sem datas reais**: Suíça (o Chile passou às datas reais na V5.63, Angola na V5.64, o Brasil na V5.67, a Argentina na V5.69, o Japão na V5.70, a Colômbia na V5.71, o México na V5.72, os Estados Unidos na V5.73).
+7. **Países sem datas reais**: nenhum (o Chile passou às datas reais na V5.63, Angola na V5.64, o Brasil na V5.67, a Argentina na V5.69, o Japão na V5.70, a Colômbia na V5.71, o México na V5.72, os Estados Unidos na V5.73, a Suíça na V5.74).
    - Decidido a 04/12/2026: jornadas ao sábado ao longo da época, não um torneio de uma semana como na realidade.
    - Podemos voltar a falar disto quando chegarmos a cada país.
-8. **Ligas novas** (divisões que o jogo ainda não tem). A 2.ª e a 3.ª de Espanha entraram na V5.56; a Serie A2 e a Serie B na V5.59; a Nationale 2 e a Nationale 3 na V5.61; a 2. Bundesliga e a Regionalliga West na V5.62; a Liga Regular do Chile na V5.63; as ligas regionais de Inglaterra na V5.66; a Serie A2 de San Juan e as ligas de Mendoza e Buenos Aires na V5.69; a Liga do Oeste do Japão na V5.70.
+8. **Ligas novas** (divisões que o jogo ainda não tem). A 2.ª e a 3.ª de Espanha entraram na V5.56; a Serie A2 e a Serie B na V5.59; a Nationale 2 e a Nationale 3 na V5.61; a 2. Bundesliga e a Regionalliga West na V5.62; a Liga Regular do Chile na V5.63; as ligas regionais de Inglaterra na V5.66; a Serie A2 de San Juan e as ligas de Mendoza e Buenos Aires na V5.69; a Liga do Oeste do Japão na V5.70; a NLB da Suíça na V5.74.
    - Para cada uma é preciso decidir se os jogadores são reais (pesquisados) ou inventados.
 9. **Provas que o jogo não tem**: WSE Trophy e WSE Continental Cup.
 10. **Plata/Bronce — pormenores por decidir.**

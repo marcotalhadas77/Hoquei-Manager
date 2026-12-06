@@ -880,6 +880,60 @@ if US_FILE.exists():
         rosters[gid].sort(key=lambda e: (e[1] != 'GR', players[e[2]][5]))
     print("eua:", len(mx_gid), "clube novo,", len(mx["jogadores"]), "jogadores novos,", len(mx["acertos"]), "acertos")
 
+# --- V5.74 · Suíça: NLB (grupo 51, patch v574) com os jogadores reais das fichas da federação; acentos e cidade
+# acertados na liga principal (`ferramentas/suica_dados.py`) ---
+SW_FILE = SRC.parent / 'suica' / 'suica.json'
+if SW_FILE.exists():
+    sw = json.loads(SW_FILE.read_text(encoding="utf-8"))
+    gid_by_name = {x["name"]: x["id"] for x in gclubs if x["id"] not in renames and x["name"] not in literal}
+    for c in d["clubes"]: gid_by_name[c["nome"]] = idmap[c["id"]]
+    for i, e in enumerate(extra): gid_by_name[e["name"]] = len(gclubs) + i
+    sw_gid = {}
+    for c in sw["clubes"]:
+        if c["nome"] in gid_by_name: raise SystemExit("clube suíço já existe: " + c["nome"])
+        gid = len(gclubs) + len(extra)
+        extra.append({"name": c["nome"], "country": 5, "group": c["grupo"], "seed": 0, "geo": 5, "roster": []})
+        sw_gid[c["nome"]] = gid; gid_by_name[c["nome"]] = gid
+        clubinfo[gid] = [c["cidade"], c["pavilhao"] or None, c["lotacao"], None, c["pontos_ranking"], c["orcamento"]]
+        ranking[c["nome"]] = c["pontos_ranking"]
+    for c in sw["clubes"]:
+        if c["clube_mae"]: parents[sw_gid[c["nome"]]] = gid_by_name[c["clube_mae"]]
+    for nome, cid in sw["cidades"].items():
+        gid = gid_by_name[nome]
+        if gid in clubinfo: clubinfo[gid][0] = cid
+        else: clubinfo[gid] = [cid, None, None, None, ranking.get(nome), None]
+    for club, old, new in sw["renomear"]:
+        e = next((e for e in rosters.get(gid_by_name[club], []) if e[0] == old), None)
+        if e is None: raise SystemExit("suíça: jogador não encontrado: " + old)
+        e[0] = new
+    for n, j in enumerate(sw["jogadores"]):
+        gid = sw_gid[j["clube"]]
+        gk = j["posicao"] == 'Guarda-redes'
+        jj = {"id": "SW" + str(n) + '_' + str(gid), "ca": j["ca"], "idade": j["idade"], "posicao": j["posicao"],
+              "atributos": {k: 10 for k in (GK_KEYS if gk else FP_KEYS)}}
+        left = 1 if hnoise('mao', jj["id"]) > .45 else 0
+        k = len(players)
+        players.append([j["ca"], j["pa"], j["nascimento"], j["nacionalidade"], int(j["contrato_ate"][:4]),
+                        j["numero"], left, j["valor"], j["salario"], redistribute(jj, GK_KEYS if gk else FP_KEYS), [], j["idade"]])
+        rosters.setdefault(gid, []).append([j["nome"], ROLE[j["posicao"]], k])
+    # números únicos no clube inteiro (Wolfurt + Wolfurt B); os da liga principal mantêm-se
+    for gid in sw_gid.values():
+        top = parents.get(gid, gid); gids = [top] + [g for g in sw_gid.values() if parents.get(g, g) == top and g != top]
+        if gid != gids[-1]: continue
+        used = set()
+        ents = [(g, e) for g in gids for e in rosters.get(g, [])]
+        for g, e in ents:
+            n = players[e[2]][5]
+            if n and 1 <= n <= 99 and n not in used and (n != 1 or e[1] == 'GR'): used.add(n)
+            else: players[e[2]][5] = 0
+        for g, e in ents:
+            if players[e[2]][5]: continue
+            pool = [1, 12, 13, 30, 33, 99] if e[1] == 'GR' else [n for n in range(2, 99) if n not in (12, 13, 30, 33)]
+            n = next((n for n in pool if n not in used), next(n for n in range(2, 100) if n not in used))
+            players[e[2]][5] = n; used.add(n)
+        for g in gids: rosters.get(g, []).sort(key=lambda e: (e[1] != 'GR', players[e[2]][5]))
+    print("suíça:", len(sw_gid), "clubes novos,", len(sw["jogadores"]), "jogadores novos,", len(sw["renomear"]), "nomes acertados")
+
 missing = [c["name"] for c in gclubs if c["id"] not in rosters and c["id"] not in clubinfo]
 data = {"gk": GK_KEYS, "fp": FP_KEYS, "players": players,
         "rosters": {str(k): v for k, v in rosters.items()}, "renames": {str(k): v for k, v in renames.items()},

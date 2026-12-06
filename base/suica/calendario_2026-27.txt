@@ -1,0 +1,136 @@
+# Calendário 2026/27 da federação suíça (rollhockey.ch › Meisterschaft), recolhido 06/12/2026.
+# data · casa · fora · resultado (n.V. = prolongamento, n.P. = penáltis; vazio = por jogar)
+[HNL]
+19.09.2026;RHC Wimmis;SC Thunerstern;4:0
+19.09.2026;Pully RHC;RC Biasca;5:4 n.P.
+19.09.2026;RHC Diessbach;Montreux HC;5:2
+19.09.2026;RHC Wolfurt;RSC Uttigen;5:4
+26.09.2026;Montreux HC;Pully RHC;4:5 n.V.
+26.09.2026;SC Thunerstern;RSC Uttigen;1:2
+26.09.2026;RHC Diessbach;RHC Wolfurt;3:1
+26.09.2026;RC Biasca;RHC Wimmis;0:3
+24.10.2026;RSC Uttigen;RC Biasca;3:4
+24.10.2026;Montreux HC;RHC Wimmis;1:2
+24.10.2026;RHC Wolfurt;SC Thunerstern;6:3
+24.10.2026;RHC Diessbach;Pully RHC;6:2
+07.11.2026;Pully RHC;RHC Wolfurt;3:2
+07.11.2026;RHC Diessbach;RC Biasca;2:4
+14.11.2026;Pully RHC;RHC Wimmis;2:1
+14.11.2026;Montreux HC;RSC Uttigen;5:2
+14.11.2026;RC Biasca;RHC Wolfurt;4:5 n.V.
+21.11.2026;RSC Uttigen;Pully RHC;3:4 n.P.
+21.11.2026;RHC Wolfurt;Montreux HC;2:1
+21.11.2026;RHC Wimmis;RHC Diessbach;7:4 n.V.
+21.11.2026;SC Thunerstern;RC Biasca;3:8
+28.11.2026;Montreux HC;SC Thunerstern;6:3 n.V.
+05.12.2026;RSC Uttigen;RHC Diessbach;2:3
+05.12.2026;SC Thunerstern;Pully RHC;2:3
+05.12.2026;RHC Wolfurt;RHC Wimmis;1:6
+05.12.2026;RC Biasca;Montreux HC;3:0
+19.12.2026;RHC Wimmis;RSC Uttigen;
+19.12.2026;RC Biasca;SC Thunerstern;
+16.01.2027;Montreux HC;RHC Diessbach;
+16.01.2027;SC Thunerstern;RHC Wimmis;
+16.01.2027;RSC Uttigen;RHC Wolfurt;
+16.01.2027;RC Biasca;Pully RHC;
+23.01.2027;RSC Uttigen;SC Thunerstern;
+23.01.2027;RHC Wolfurt;RHC Diessbach;
+23.01.2027;Pully RHC;Montreux HC;
+30.01.2027;Pully RHC;RHC Diessbach;
+30.01.2027;RHC Wimmis;Montreux HC;
+30.01.2027;RC Biasca;RSC Uttigen;
+31.01.2027;SC Thunerstern;RHC Wolfurt;
+06.02.2027;RSC Uttigen;Montreux HC;
+06.02.2027;RHC Wimmis;Pully RHC;
+06.02.2027;SC Thunerstern;RHC Diessbach;
+13.02.2027;Montreux HC;RHC Wolfurt;
+13.02.2027;RHC Diessbach;RHC Wimmis;
+20.02.2027;RHC Wimmis;RC Biasca;
+21.02.2027;RHC Diessbach;SC Thunerstern;
+27.02.2027;RSC Uttigen;RHC Wimmis;
+27.02.2027;RHC Wolfurt;Pully RHC;
+27.02.2027;RC Biasca;RHC Diessbach;
+27.02.2027;SC Thunerstern;Montreux HC;
+06.03.2027;RHC Wolfurt;RC Biasca;
+13.03.2027;RHC Wimmis;RHC Wolfurt;
+13.03.2027;RHC Diessbach;RSC Uttigen;
+13.03.2027;Pully RHC;SC Thunerstern;
+13.03.2027;Montreux HC;RC Biasca;
+20.03.2027;Pully RHC;RSC Uttigen;
+[NLB]
+17.09.2026;HC Münsingen Wölfe;RCV White Sox;1:2
+19.09.2026;RHC Wolfurt NLB;RHC Dornbirn;0:7
+26.09.2026;HC Münsingen Wölfe;RHC Vordemwald;1:2
+26.09.2026;Genève RHC;RHC Wolfurt NLB;5:2
+26.09.2026;RCV White Sox;RHC Dornbirn;1:4
+11.10.2026;RHC Gipf-Oberfrick;Genève RHC;2:4
+17.10.2026;HC Münsingen Wölfe;RHC Uri;4:3
+24.10.2026;RHC Wolfurt NLB;RCV White Sox;4:5
+24.10.2026;RHC Dornbirn;RHC Vordemwald;7:2
+24.10.2026;Genève RHC;RHC Uri;5:3
+24.10.2026;RHC Gipf-Oberfrick;HC Münsingen Wölfe;1:2
+07.11.2026;RHC Vordemwald;HC Münsingen Wölfe;8:1
+14.11.2026;RHC Uri;HC Münsingen Wölfe;4:3 n.V.
+14.11.2026;RHC Vordemwald;RHC Wolfurt NLB;5:1
+14.11.2026;RHC Gipf-Oberfrick;RHC Dornbirn;2:8
+14.11.2026;Genève RHC;RCV White Sox;6:2
+21.11.2026;RHC Dornbirn;RHC Uri;7:1
+21.11.2026;Genève RHC;HC Münsingen Wölfe;7:4
+22.11.2026;RHC Wolfurt NLB;RHC Gipf-Oberfrick;5:6 n.V.
+28.11.2026;RHC Vordemwald;Genève RHC;3:2
+28.11.2026;HC Münsingen Wölfe;RHC Dornbirn;2:8
+28.11.2026;RHC Gipf-Oberfrick;RCV White Sox;4:0
+28.11.2026;RHC Wolfurt NLB;RHC Uri;5:4 n.P.
+05.12.2026;RHC Dornbirn;Genève RHC;7:3
+05.12.2026;RHC Vordemwald;RHC Gipf-Oberfrick;5:2
+05.12.2026;RCV White Sox;RHC Uri;1:3
+06.12.2026;RHC Wolfurt NLB;Genève RHC;3:8
+19.12.2026;RHC Uri;RHC Gipf-Oberfrick;
+19.12.2026;RHC Wolfurt NLB;RHC Vordemwald;
+19.12.2026;HC Münsingen Wölfe;Genève RHC;
+09.01.2027;RHC Vordemwald;RHC Dornbirn;
+16.01.2027;RHC Dornbirn;RHC Wolfurt NLB;
+16.01.2027;RHC Vordemwald;RHC Uri;
+16.01.2027;Genève RHC;RHC Gipf-Oberfrick;
+16.01.2027;RCV White Sox;HC Münsingen Wölfe;
+17.01.2027;RHC Uri;RHC Wolfurt NLB;
+22.01.2027;RHC Uri;RHC Vordemwald;
+23.01.2027;RHC Dornbirn;RCV White Sox;
+30.01.2027;RCV White Sox;RHC Wolfurt NLB;
+30.01.2027;RHC Uri;Genève RHC;
+30.01.2027;HC Münsingen Wölfe;RHC Gipf-Oberfrick;
+06.02.2027;RCV White Sox;Genève RHC;
+13.02.2027;RHC Vordemwald;RCV White Sox;
+13.02.2027;RHC Uri;RHC Dornbirn;
+13.02.2027;RHC Gipf-Oberfrick;RHC Wolfurt NLB;
+20.02.2027;RHC Dornbirn;RHC Gipf-Oberfrick;
+27.02.2027;RCV White Sox;RHC Gipf-Oberfrick;
+27.02.2027;RHC Dornbirn;HC Münsingen Wölfe;
+27.02.2027;Genève RHC;RHC Vordemwald;
+28.02.2027;RHC Wolfurt NLB;HC Münsingen Wölfe;
+06.03.2027;RCV White Sox;RHC Vordemwald;
+07.03.2027;RHC Gipf-Oberfrick;RHC Uri;
+13.03.2027;RHC Gipf-Oberfrick;RHC Vordemwald;
+13.03.2027;RHC Uri;RCV White Sox;
+13.03.2027;Genève RHC;RHC Dornbirn;
+13.03.2027;HC Münsingen Wölfe;RHC Wolfurt NLB;
+[TAÇA]
+31.10.2026;RHC Gipf-Oberfrick;Montreux HC;3:8
+31.10.2026;Pully RHC;RC Biasca;4:3
+31.10.2026;HC Münsingen Wölfe;RHC Diessbach;1:5
+31.10.2026;SC Thunerstern;RHC Wolfurt;8:5
+31.10.2026;RHC Dornbirn;RHC Wimmis;2:5
+31.10.2026;RHC Vordemwald;RHC Uri;3:4 n.P.
+01.11.2026;RHC Wolfurt NLB;RCV White Sox;6:3
+07.11.2026;Genève RHC;RSC Uttigen;5:4
+12.12.2026;RHC Uri;Pully RHC;
+12.12.2026;Montreux HC;RHC Wimmis;
+24.01.2027;RHC Wolfurt NLB;RHC Diessbach;
+13.02.2027;Genève RHC;SC Thunerstern;
+[2025/26]
+# Fase regular: 1 Diessbach 32 · 2 Uttigen 29 · 3 Biasca 26 · 4 Wimmis 24 · 5 Thunerstern 18 · 6 Pully 15 · 7 Wolfurt 14 · 8 Genève 10
+# Play-off (melhor de 5, sábados 11/04–06/06/2026): Diessbach 3–0 Wimmis, Biasca 3–1 Uttigen; final Biasca 3–1 Diessbach
+# Play-out: Thunerstern 3–0 Genève, Pully 3–1 Wolfurt; vencidos: Wolfurt 3–0 Genève (Genève desce)
+# NLB: play-off Montreux 3–0 Münsingen, Vordemwald 3–1 Dornbirn; final Montreux 3–0 Vordemwald (sobe)
+# Taça: Final Four em Biel 28–29/03/2026: Biasca 3–0 Diessbach, Wimmis 9–0 Dornbirn; final Biasca 3–1 Wimmis
+# Taça 2024/25: Final Four em Genebra 29–30/03/2025; final Diessbach 6–3 Dornbirn

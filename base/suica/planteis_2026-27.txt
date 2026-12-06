@@ -1,0 +1,237 @@
+# Plantéis da Suíça 2026/27 tirados das fichas dos jogos (Spielbericht) de rollhockey.ch, recolhido 06/12/2026.
+# Colunas: número · nome (apelido nome, como na federação; # = estrangeiro) · GR · jogos · golos (liga + Taça)
+## RSC Uttigen HNL | treinador: Frey Sascha
+95	Zaugg Janis Luca	GR	7	0
+92	Kiener Fabrice	GR	4	0
+11	Matti Nick		7	6
+9	Rubi Simon		6	4
+19	Waridel Fabien		5	1
+57	Schaffer Robin		7	3
+66	Scheer Jonathan		7	1
+5	Walther Yves		7	4
+10	Salvatierra Mayugo # Xaina		3	0
+55	Scheidegger Pavel Mirko		5	1
+8	Scheer Leonard		4	0
+30	Hostettler Andy	GR	4	0
+4	Rubi Sven		2	0
+35	Della Rocca Mattia		2	0
+## RHC Diessbach HNL | treinador: Schneider Christine
+58	Costa Silva Manuel Antonio	GR	6	0
+99	Schneider Kilian	GR	4	0
+20	Dysli Cyan		7	4
+2	Wyss Nino		6	3
+22	Dysli Yanic		7	5
+23	Kissling ® Pascal		7	5
+3	Krauss Liron		7	3
+26	Schmocker Noé		7	1
+4	Oliveira Faria Rui Miguel		3	0
+66	Pahud Lucas		6	3
+28	Wyssbrod Nathanael	GR	4	0
+21	Dysli Maël		5	4
+## SC Thunerstern HNL | treinador: Ferreira de Sousa ® Tiago Manuel
+1	Panagopoulos Simos	GR	6	0
+23	Tommasi Nicola	GR	6	0
+7	Rettenmund Gian		7	10
+19	Rettenmund Raphael		7	2
+77	Gempeler Gian		7	2
+10	Schenk Sven		8	2
+8	Tommasi Fabio		7	2
+18	Dubacher Marco		7	1
+4	Wagner Cedrik		7	0
+25	Schädeli Jonas		4	1
+3	Wagner Yannik		2	0
+58	Zurbuchen Nico	GR	2	0
+6	Frei Aron		1	0
+## Pully RHC HNL | treinador: De Ramon Vilella Mateo
+10	Oberson Guillaume	GR	8	0
+32	Duflon Maxime	GR	8	0
+3	Loye Jérémie		8	8
+4	Da Costa Vieira Paulo Fernando		8	1
+5	Lopes Rodrigues Moura ## Ricardo		3	0
+8	Castaño Zapata # Andrés		8	11
+9	Garcia Campos David		8	3
+17	Duflon Guillaume		8	0
+19	Duflon Louis		7	0
+66	Coll Atienza # Marc		7	3
+7	Alves Franco Pedro Isaque		3	0
+15	Pintado Almiral Ricard		5	2
+## RHC Wolfurt HNL | treinador: Gallego Gutiérrez Héctor
+64	Rohner Elias	GR	6	0
+23	Manzanero Cherta ® Oriol	GR	8	0
+8	Biedma Planas # Enrique		8	10
+19	Laritz Kilian		8	2
+3	Zehrer Aurel		8	1
+5	Puig Aragon # Ferran		8	4
+6	David Alvin		2	0
+67	Kirchberger Tobias		8	3
+14	Mark Elias		8	4
+78	Hehle Jonah		4	1
+77	Voyer Emil		4	0
+22	Prutsch Alexander	GR	1	0
+89	Klammer Anna	GR	1	0
+17	Zehrer Daniel		3	2
+## RHC Wimmis HNL | treinador: Lourenço Ribeiro Rui Miguel
+17	Iseli Joel	GR	7	0
+68	Pinheiro da Costa Pedro Filipe	GR	7	0
+47	Brand Jonathan		7	7
+4	Graf Keita		6	2
+16	Meier Ramon		7	10
+19	Meier Sandro		7	4
+31	Sahli Nino		5	0
+74	Schober Jan		7	2
+78	Wittwer Patrick		6	1
+83	Thönen Loris		5	0
+72	Pfähler Jonathan		4	1
+9	Bühler Dario		2	0
+## RC Biasca HNL | treinador: Chacim Beja Da Graca Silva Sergio Alberto
+71	Raveggi # Jacopo	GR	8	0
+10	Lehnherr Fabian	GR	8	0
+73	Boll Camillo		8	1
+33	Bigiotti Mattia		8	4
+83	Boll Gregorio		8	14
+9	Devittori Timoty		6	1
+20	Guarisco Elia		8	0
+29	Lopreiato # Leonardo		7	0
+3	Ruggiero Ivan		8	0
+22	Scanavin Giacomo		8	7
+46	Pastore Silva ## Matteo		3	0
+## Montreux HC HNL | treinador:
+10	Cruz Enrique	GR	7	0
+1	Shaw Thomas	GR	1	0
+4	Ricaille # Ronan		6	1
+5	Colaco Pinto # Marcos Antonio		8	7
+2	Rinsoz Rémi		3	0
+9	Vaucher Yannick		5	1
+19	Biruk Dagmawi		8	3
+37	Niclass Alexandre		8	10
+22	Rinsoz Ivan		7	2
+2	Khan Radit		2	0
+11	Siegenthaler Kibo	GR	7	0
+67	Almeida Mesquita Angelo		5	0
+78	Duvoisin Maxime		6	2
+28	Garcia Mendez Federico		5	1
+7	Laborde Hugo		1	0
+## RHC Dornbirn NLB | treinador: De Casa Antón # Enrique
+61	Gomes Da Silva L Abraao	GR	8	0
+63	Sohm Aron	GR	7	0
+57	Fässler Jonas		7	7
+52	Hagspiel Kilian		8	18
+45	Winsauer Tobias		7	1
+54	Lechleitner Florian		8	4
+17	Mostögl Sebastian		2	1
+9	Perpinyà Picazo # Biel		9	6
+7	Wally Victor-Manuel		5	6
+77	Sahler Michael		4	2
+68	Jochum Kilian Josef		6	5
+18	Lechleitner Tobias	GR	1	0
+5	Calvin Luis		1	0
+4	Sahler Stefan		1	0
+21	Levay-Theurer Jean Carlos		2	0
+26	Molet Izquierdo Pau		1	0
+## Genève RHC NLB | treinador:
+10	Schweizer Cyrille	GR	7	0
+15	Pahud Yann	GR	5	0
+77	Gorgojo Pelayo Ramos		4	3
+21	Brenas Maé Yann Louis		7	8
+5	Jimenez Gaël		7	11
+13	Martinez Bosch Alex		7	6
+96	Born Damien		6	0
+5	Besson Noam		4	1
+11	Besson Dorian		6	2
+11	Creuzet Mateo		2	0
+96	Brenas # Titouan		4	0
+6	Morgado Salvador Luca		3	1
+19	Julien Thomas		6	3
+3	De Oliveira Arias Emerson		5	2
+5	Jaeggi Hugo		3	0
+25	Bagattini Mael	GR	4	0
+## RHC Vordemwald NLB | treinador: Mühlheim Patrick
+13	Palacin # Joel	GR	6	0
+47	Klöti Josua	GR	6	0
+8	Hasler Lukas		5	0
+4	Gerth Jérémie		6	1
+78	Kaeslin Ryan		7	7
+2	Werner Marc		7	2
+92	Moor Patrick		7	7
+3	Pfister Laurin		3	0
+7	Meier Andrin		6	0
+6	Kunz Sven		5	4
+67	Aeschlimann Liam		3	3
+3	Moor Marco		4	1
+98	Lindt Robin	GR	1	0
+47	Mühlheim Patrick	GR	1	0
+## RHC Gipf-Oberfrick NLB | treinador: Pinto Gaspar da Silva ® Carlos Humberto
+1	Consoni Tobias	GR	7	0
+4	Näf Simon		6	3
+96	Casabella # Carles		7	6
+20	Näf Janik		7	2
+24	Frigeri Leon		7	2
+8	Consoni Raffael		6	2
+3	Dornbierer Mike		5	3
+24	Frigeri Jacinto		6	1
+27	Schraner Raphael		6	0
+10	Deutscher Florian	GR	3	0
+10	Schmid Laurin	GR	2	0
+9	Baia # Tomas		5	1
+11	Consoni Flavia	GR	1	0
+18	Schmid Brandon		1	0
+## RCV White Sox NLB | treinador: Müller Levin
+47	Teixeira de Almeida # Manuel Antonio	GR	7	0
+98	Lindt Robin	GR	6	0
+2	Maurer Florian		6	3
+4	Pfister Laurin		5	0
+6	Leuenberger Luan		3	0
+7	Schröder David		7	0
+12	Kühne Mattia		7	5
+13	Schaller Tim		8	1
+17	Müller Mattia		6	4
+55	Wiederkehr Jan		6	1
+5	Altenbach Joel		6	0
+10	Thalmann Andreas	GR	1	0
+29	Moor Leandro		2	0
+73	Rüegger Noelia		1	0
+## RHC Uri NLB | treinador: Miguel Esteves Figueiredo Ricardo
+69	Schuler Ramon	GR	7	0
+10	Gisler Fabian	GR	1	0
+5	Aschwanden Tim		6	5
+9	Briker Adrian		6	2
+19	Schuler André		7	5
+77	Gisler Ryan Cedric		7	7
+7	Bissig Nicola		7	1
+30	Gisler Malik		6	1
+8	Gisler Lyan		7	0
+13	Arnold Darren		1	0
+24	Arnold Nick		6	0
+23	Pires Costa # Diogo Alexandre	GR	5	0
+4	Arnold Ryan		2	0
+47	Gisler Andreas		1	1
+## HC Münsingen Wölfe NLB | treinador: Pereira Ferreira Monteiro # João
+10	Rubin ® Lukas	GR	9	0
+43	Eggimann Dominic	GR	6	0
+32	Gottwald Philip		9	2
+7	Gaspar Joel		8	0
+2	Cebulla ® Tobias		6	2
+93	Peter Tim		10	2
+44	Nyffeler Maik		9	4
+9	Mohr Nico		8	4
+99	Sieber Gilberto	GR	3	0
+6	Tedesco # Dario		1	0
+77	Da Silva Monteiro # Gabriel		5	1
+74	Silva Monteiro # Josue		7	4
+## RHC Wolfurt NLB | treinador:
+98	Hinteregger Raphael	GR	7	0
+22	Prutsch Alexander	GR	3	1
+16	Eberle Jonathan		5	2
+21	Erath Alexander		7	5
+23	Erath Maximilian		7	1
+87	Gallego Gutiérrez Héctor		2	2
+31	Hilbe Noel		4	4
+2	Marik Leon		6	1
+27	Purin Oskar		4	0
+29	Wolf Robin		7	2
+6	David Alvin		2	2
+13	Karu Dieter		6	3
+7	Winter ® Benedikt		4	0
+9	Westreicher Laurin		1	0
+25	Miñarro Camarero # Jon	GR	3	0
+62	Schmöller Wieland		2	0
