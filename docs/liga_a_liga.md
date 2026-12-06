@@ -232,6 +232,11 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Quadro «Série 9.º × 10.º» na página da OK Liga, nota na classificação e notícias. Só em épocas começadas com esta versão (`state.ok85s`).
   - Medido (CH Caldes, época inteira até 2027/28): PAS Alcoi × Rivas Las Lagunas 2–0; PAS Alcoi na WSE Cup e Rivas no WSE Trophy de 2027/28; datas do play-off certas; gravação válida, sem erros. Não testado: a série jogada ao vivo pela tua equipa.
 
+- **V5.86 — Equipa B e jogadores sem clube (prévia `versoes/previa_equipa_b.html`; utilizador: «A, recomendado»).** Não é liga a liga, mas fica registado aqui.
+  - Jovens das equipas B (até 22 anos a 31/12, regra do Comunicado 13/2020 da FPP) contam para o mínimo da equipa A (2 GR + 8 de campo) ao mandar alguém para a B; podem ser chamados na Tática («Chamar à A» / «Devolver à B») e voltam à B depois do jogo da A; se faltar gente no dia do teu jogo, o jogo chama-os sozinho (notícia); os outros clubes fazem o mesmo nos jogos simulados.
+  - Jogadores sem clube podem ser contratados com o mercado fechado (só na 2.ª época em diante: na 1.ª não há nenhum).
+  - Medido (save do HC Turquel do utilizador, cópia): 4 enviados à B, chamadas manual e automática, minutos e golos contam na A, voltam à B; carreira nova do FC Porto até 03/02/2027 sem erros e gravação válida.
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.** Feito na V5.79 (fase de liga, play-in e Final Eight).
