@@ -161,6 +161,10 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Treinadores reais de 13 clubes; histórico com os campeões 1925–2026 e as Taças de 2025 e 2026; emblemas da federação.
   - Gravações antigas: a NLB entra na época seguinte; a liga antiga acaba a época como estava.
 
+- **V5.75 — Correções da análise da Suíça.**
+  - Play-offs, play-outs e taças com o formato novo (Itália, França, Alemanha, Angola, Inglaterra, Argentina, Suíça…) nunca no mesmo dia de um jogo europeu da mesma equipa: o jogo passa para o dia seguinte. Antes, 08/05 (Final Four da WSE Cup) e 29/05 (Final Eight da Liga dos Campeões) calhavam em jogos dos play-offs, e 12/12 nos quartos da Taça da Suíça.
+  - Taça da Suíça: joga em casa o clube da divisão mais baixa (como a federação faz); a Final Four só vai para pavilhões de clubes suíços (o Wolfurt e o Dornbirn são austríacos).
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.**

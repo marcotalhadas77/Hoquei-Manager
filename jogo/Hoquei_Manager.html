@@ -7410,7 +7410,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 5.74</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 5.75</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -28624,7 +28624,7 @@ compHistoryView=(prev=>function(label,kind){
   return out;
 })(compHistoryView);
 // --- Taças › Suíça ---
-const SW74_TXT='Os 8 clubes da Harvest National League e os 8 da NLB, sempre num só jogo (empate: prolongamento e penáltis). 1.ª eliminatória e quartos de final em casa do primeiro sorteado; meias-finais e final numa Final Four, num só fim de semana, em campo neutro.';
+const SW74_TXT='Os 8 clubes da Harvest National League e os 8 da NLB, sempre num só jogo (empate: prolongamento e penáltis). 1.ª eliminatória e quartos de final em casa do clube da divisão mais baixa (entre clubes da mesma divisão, do primeiro sorteado); meias-finais e final numa Final Four, num só fim de semana, em campo neutro.';
 countryCups=(prev=>function(country){
   if(country!==5)return prev(country);
   return [{rule:{label:IT59_LBL.stc,title:SW74_TXT,country:5},cup:null,intro:''}];
@@ -28669,6 +28669,49 @@ function sw74Migrate(s){
   if(Array.isArray(s.sponsorships))while(s.sponsorships.length<clubs.length)s.sponsorships.push({});
   s.sw74mig=year;
 }
+
+// ===== V5.75 · Eliminatórias fora dos dias europeus; Taça da Suíça: casa da divisão mais baixa e Final Four só na Suíça =====
+const EU75={st:null,sig:'',m:new Map()},EU75_E=new Set(),EU75_K=new Set(['cl','wc']);
+function eu75Days(team){
+  if(team==null||!state)return EU75_E;
+  const L=LD53.filter(c=>EU75_K.has(c.k));
+  const sig=state.year+'|'+L.map(c=>c.cup()?.schedule?.length??0).join(',');
+  if(EU75.st!==state||EU75.sig!==sig){
+    EU75.st=state;EU75.sig=sig;EU75.m=new Map();
+    for(const c of L)for(const g of c.cup()?.schedule??[]){
+      const d=ld53Day(g);if(d==null)continue;
+      for(const id of [g.home,g.away]){if(id==null)continue;if(!EU75.m.has(id))EU75.m.set(id,new Set());EU75.m.get(id).add(d);}
+    }
+  }
+  return EU75.m.get(team)??EU75_E;
+}
+it59FixDay=(prev=>function(f,year){
+  const d=prev.apply(this,arguments);
+  try{
+    if(d==null||!f||(year!==undefined&&year!==state?.year))return d;
+    const k=IT59_K[f.label];if(!k||IT59_ML[k])return d;
+    const A=eu75Days(f.home),B=eu75Days(f.away);
+    if(!A.size&&!B.size)return d;
+    let x=d;
+    for(let i=0;i<7&&(A.has(x)||B.has(x));i++)x+=DAY52;
+    return x;
+  }catch(e){console.error(e);return d;}
+})(it59FixDay);
+// Final Four da Taça da Suíça: só pavilhões de clubes suíços (o RHC Wolfurt e o RHC Dornbirn são da Áustria)
+const SW75_AUT=new Set(['RHC Wolfurt','RHC Wolfurt B','RHC Dornbirn']);
+sw74Host=function(){
+  if(state.year<=2026)return null;
+  const L=[...state.groups[SW74_HNL]].filter(id=>travelLocations.has(id)&&!SW75_AUT.has(clubs[id]?.name)).sort((a,b)=>a-b);
+  return L.length?L[(state.year-2027)%L.length]:null;
+};
+// Taça da Suíça: em casa o clube da divisão mais baixa; mesma divisão → o primeiro sorteado
+function sw75Div(id){return state.groups[SW74_NLB]?.includes(id)?2:1;}
+sw74Draw=function(list,tag){
+  const d=calendarDraw(state,'stc-'+state.year+'-'+tag,list);
+  const out=[];
+  for(let i=0;i+1<d.length;i+=2){const a=d[i],b=d[i+1];out.push(sw75Div(b)>sw75Div(a)?[b,a]:[a,b]);}
+  return out;
+};
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
