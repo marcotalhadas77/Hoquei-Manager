@@ -226,12 +226,18 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Testada também a mudança de época com a V5.83/V5.84 (Trissino 2026/27 → 2027/28, gravação válida, sem erros).
   - Prévia da série 9.º × 10.º da OK Liga em `versoes/previa_okliga_9_10.html` (regulamento RFEP 2026/27), à espera de resposta.
 
+- **V5.85 — OK Liga: série 9.º × 10.º e datas reais do play-off do título (prévia `versoes/previa_okliga_9_10.html`; utilizador: «A, série + datas»).**
+  - Regulamento RFEP 2026/27: o 9.º e o 10.º jogam à melhor de 3 pelo 9.º lugar (jogos 1 e 3 em casa do 9.º; 01/05, 15/05 e 05/06), só quando os dois lugares dão provas europeias diferentes. No jogo: chave `ok9` do motor IT59, prova pelas vagas de Espanha da época (`w79Quotas`: hoje 9.º = WSE Cup, 10.º = WSE Trophy); se o 10.º ganhar troca com o 9.º na classificação final (`table(1)`), que dá as vagas da época seguinte.
+  - Play-off do título com as datas reais: meias 04, 06, 08, 13 e 15/06; final 18, 20, 25, 27 e 29/06 (quartos já estavam certos).
+  - Quadro «Série 9.º × 10.º» na página da OK Liga, nota na classificação e notícias. Só em épocas começadas com esta versão (`state.ok85s`).
+  - Medido (CH Caldes, época inteira até 2027/28): PAS Alcoi × Rivas Las Lagunas 2–0; PAS Alcoi na WSE Cup e Rivas no WSE Trophy de 2027/28; datas do play-off certas; gravação válida, sem erros. Não testado: a série jogada ao vivo pela tua equipa.
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.** Feito na V5.79 (fase de liga, play-in e Final Eight).
 2. **Itália — datas estimadas.** As datas do play-off, play-out, Final Six e Supercoppa vêm do regulamento (não há calendário publicado); trocam-se quando saírem as reais.
-3. **Datas reais do play-off do Placard**, se as encontrares (hoje são estimadas).
-4. **Série 9.º × 10.º da OK Liga** (vaga europeia; prévia `versoes/previa_okliga_9_10.html` à espera de resposta, regulamento RFEP 2026/27: à melhor de 3, casa do 9.º, 01/05, 15/05 e 05/06). Na realidade o 9.º e o 10.º jogam entre si por um lugar na Europa. Ainda não está no jogo.
+3. **Datas reais do play-off do Placard** (as da OK Liga passaram às reais na V5.85), se as encontrares (hoje são estimadas).
+4. ~~**Série 9.º × 10.º da OK Liga.**~~ Feito na V5.85 (com as datas reais do play-off do título).
 5. **Mundial de Clubes.** Feito na V5.82 (1.ª semana de outubro, sede sorteada entre os países dos clubes). Datas de 2026 estimadas (30/09–04/10); trocar quando saírem as reais. As taças americanas passaram às datas próprias na V5.80 (datas do Sul-Americano e da Copa do Brasil propostas; trocar quando saírem as reais).
 6. **Ligas com datas incompletas no Excel.** Nenhuma por agora (a Premier League passou às datas reais da federação na V5.66).
 7. **Países sem datas reais**: nenhum (o Chile passou às datas reais na V5.63, Angola na V5.64, o Brasil na V5.67, a Argentina na V5.69, o Japão na V5.70, a Colômbia na V5.71, o México na V5.72, os Estados Unidos na V5.73, a Suíça na V5.74).
