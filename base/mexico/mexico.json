@@ -1,0 +1,246 @@
+{
+ "fonte": "rinkhockeypro.com (Liga Mexicana e Nacional Mexicano 2026) e diariohuarpe.com, recolhido 06/12/2026",
+ "clubes": [
+  {
+   "nome": "Cuervos",
+   "grupo": 20,
+   "cidade": "Cidade do México",
+   "lat": 19.48,
+   "lng": -99.11,
+   "pavilhao": null,
+   "lotacao": 200,
+   "orcamento": 3000,
+   "pontos_ranking": 1180,
+   "clube_mae": null
+  }
+ ],
+ "jogadores": [
+  {
+   "clube": "Pee Wees",
+   "nome": "Andrik González de Rosas",
+   "posicao": "Avançado",
+   "idade": 16,
+   "ca": 4.6,
+   "pa": 11.0,
+   "nascimento": "2009-02-14",
+   "nacionalidade": "México",
+   "salario": 10,
+   "valor": 4000,
+   "contrato_ate": "2028-06-30",
+   "gerado": false
+  },
+  {
+   "clube": "Cuervos",
+   "nome": "Ethan Meneses Zárate",
+   "posicao": "Avançado",
+   "idade": 22,
+   "ca": 6.4,
+   "pa": 8.0,
+   "nascimento": "2003-12-18",
+   "nacionalidade": "México",
+   "salario": 60,
+   "valor": 3500,
+   "contrato_ate": "2028-06-30",
+   "gerado": false
+  },
+  {
+   "clube": "Cuervos",
+   "nome": "Luis Torres",
+   "posicao": "Guarda-redes",
+   "idade": 24,
+   "ca": 5.3,
+   "pa": 5.9,
+   "nascimento": "2001-09-07",
+   "nacionalidade": "México",
+   "salario": 30,
+   "valor": 2000,
+   "contrato_ate": "2027-06-30",
+   "gerado": true
+  },
+  {
+   "clube": "Cuervos",
+   "nome": "Emilio Jiménez",
+   "posicao": "Guarda-redes",
+   "idade": 17,
+   "ca": 1.7,
+   "pa": 5.9,
+   "nascimento": "2008-01-03",
+   "nacionalidade": "México",
+   "salario": 0,
+   "valor": 500,
+   "contrato_ate": "2028-06-30",
+   "gerado": true
+  },
+  {
+   "clube": "Cuervos",
+   "nome": "Luis Cruz",
+   "posicao": "Avançado",
+   "idade": 33,
+   "ca": 6.9,
+   "pa": 7.6,
+   "nascimento": "1992-03-25",
+   "nacionalidade": "México",
+   "salario": 70,
+   "valor": 3500,
+   "contrato_ate": "2027-06-30",
+   "gerado": true
+  },
+  {
+   "clube": "Cuervos",
+   "nome": "Emilio Mendoza",
+   "posicao": "Defesa/Médio",
+   "idade": 28,
+   "ca": 5.3,
+   "pa": 5.9,
+   "nascimento": "1997-02-23",
+   "nacionalidade": "México",
+   "salario": 30,
+   "valor": 2000,
+   "contrato_ate": "2028-06-30",
+   "gerado": true
+  },
+  {
+   "clube": "Cuervos",
+   "nome": "Iker Flores",
+   "posicao": "Avançado",
+   "idade": 19,
+   "ca": 2.3,
+   "pa": 6.1,
+   "nascimento": "2006-11-18",
+   "nacionalidade": "México",
+   "salario": 0,
+   "valor": 1000,
+   "contrato_ate": "2028-06-30",
+   "gerado": true
+  },
+  {
+   "clube": "Cuervos",
+   "nome": "Mateo Ramírez",
+   "posicao": "Defesa/Médio",
+   "idade": 15,
+   "ca": 2.9,
+   "pa": 6.7,
+   "nascimento": "2010-06-10",
+   "nacionalidade": "México",
+   "salario": 0,
+   "valor": 1500,
+   "contrato_ate": "2027-06-30",
+   "gerado": true
+  },
+  {
+   "clube": "Cuervos",
+   "nome": "Ricardo López",
+   "posicao": "Avançado",
+   "idade": 15,
+   "ca": 1.5,
+   "pa": 7.9,
+   "nascimento": "2010-06-13",
+   "nacionalidade": "México",
+   "salario": 0,
+   "valor": 1000,
+   "contrato_ate": "2027-06-30",
+   "gerado": true
+  },
+  {
+   "clube": "Cuervos",
+   "nome": "Rodrigo García",
+   "posicao": "Defesa/Médio",
+   "idade": 19,
+   "ca": 2.4,
+   "pa": 7.2,
+   "nascimento": "2006-04-24",
+   "nacionalidade": "México",
+   "salario": 0,
+   "valor": 1500,
+   "contrato_ate": "2028-06-30",
+   "gerado": true
+  },
+  {
+   "clube": "Cuervos",
+   "nome": "Javier Cruz",
+   "posicao": "Avançado",
+   "idade": 18,
+   "ca": 2.3,
+   "pa": 6.5,
+   "nascimento": "2007-10-01",
+   "nacionalidade": "México",
+   "salario": 0,
+   "valor": 1000,
+   "contrato_ate": "2027-06-30",
+   "gerado": true
+  }
+ ],
+ "acertos": [
+  {
+   "nome": "París González De Rosas",
+   "clube": "Pee Wees",
+   "nacionalidade": "México"
+  },
+  {
+   "nome": "Bogdan González De Rosas",
+   "clube": "Pee Wees",
+   "nacionalidade": "México"
+  },
+  {
+   "nome": "Eliel Méndez Vázquez",
+   "clube": "Pee Wees",
+   "nacionalidade": "México",
+   "idade": 16,
+   "nascimento": "2009-03-04",
+   "pa": 11.5,
+   "valor": 5000
+  },
+  {
+   "nome": "Francisco Méndez Vázquez",
+   "clube": "Pee Wees",
+   "nacionalidade": "México"
+  },
+  {
+   "nome": "Rogelio Telésforo Tovar",
+   "clube": "Black Dragons",
+   "nacionalidade": "México"
+  },
+  {
+   "nome": "Charbel Salmón",
+   "clube": "Pee Wees",
+   "nacionalidade": "México"
+  },
+  {
+   "nome": "Diego González Vázquez",
+   "clube": "Club Metro",
+   "nacionalidade": "México",
+   "idade": 16,
+   "nascimento": "2009-07-08",
+   "pa": 11.0,
+   "valor": 5000
+  },
+  {
+   "nome": "Leonardo Leyva Camizao",
+   "clube": "Pee Wees",
+   "nacionalidade": "México"
+  },
+  {
+   "nome": "Ángel Trejo Padilla",
+   "clube": "Black Dragons",
+   "nacionalidade": "México"
+  }
+ ],
+ "ordem_2026": [
+  "Pee Wees",
+  "Pee Wees B",
+  "RH Pájaros",
+  "Club Metro",
+  "RH Guadiana",
+  "Black Dragons",
+  "Pee Wees C",
+  "Cuervos"
+ ],
+ "historico": [
+  [
+   2026,
+   "Pee Wees",
+   "Colorado Stallions",
+   "Pee Wees"
+  ]
+ ]
+}

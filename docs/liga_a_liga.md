@@ -134,6 +134,14 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Sem emblemas (não os encontrei na internet; se os enviares, entram como os outros).
   - Gravações antigas: Huracanes e Manizales HC entram já, mas a liga antiga de 8 acaba a época como estava; as paradas começam na época seguinte.
 
+- **V5.72 — México (Liga Mexicana em 4 domingos e Nacional Mexicano).**
+  - Liga Mexicana com 8 clubes (entra o Cuervos, da Cidade do México; decisão do utilizador «Joga a liga» — na realidade só joga o Nacional): uma volta, 7 jornadas em 4 domingos — 18/04 (2), 16/05 (2), 20/06 (2) e 04/07/2027 (1). Na realidade 2026: 19/04, 17/05, 21/06 e 08/08 (o último passa a julho porque em agosto a época do jogo já acabou). Há dias com 2 jogos da mesma equipa. Campeão = 1.º. Sem descidas.
+  - Nacional Mexicano (Taças › México) a 10–11/07/2027 (real: 22–23/08) no Deportivo Margarita Maza de Juárez, Cidade do México: as 8 da liga + Colorado Stallions (convidado dos EUA, vencedor em 2026; opção «A» do utilizador). Grupos A (5) e B (4) em serpentina pela liga dessa época (o convidado entra pela força); domingo meias-finais (1.º A × 2.º B, 1.º B × 2.º A) e final, num só jogo.
+  - Jogadores: Andrik González de Rosas (16 anos, Mundial B) novo no Pee Wees; Ethan Meneses Zárate (seleção) no Cuervos com 9 inventados; Eliel Méndez Vázquez e Diego González Vázquez passam a 16 anos; os 9 da seleção que já estavam no jogo ficam com nacionalidade México.
+  - Histórico antes do jogo: Liga 2026 Pee Wees; Nacional 2026 Colorado Stallions (1–0 ao Pee Wees).
+  - Fonte: rinkhockeypro.com/mexico (todos os resultados de 2026; não tem marcadores). Sem emblemas.
+  - Gravações antigas: o Cuervos e os jogadores novos entram já; a liga antiga de 7 acaba a época como estava e o formato novo começa na época seguinte.
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.**
@@ -144,7 +152,7 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 4. **Série 9.º × 10.º da OK Liga** (vaga europeia). Na realidade o 9.º e o 10.º jogam entre si por um lugar na Europa. Ainda não está no jogo.
 5. **Sul-Americano de Clubes e Mundial de Clubes.** O Excel não tem datas; ficam no calendário antigo (a Taça de França passou às datas reais na V5.61).
 6. **Ligas com datas incompletas no Excel.** Nenhuma por agora (a Premier League passou às datas reais da federação na V5.66).
-7. **Países sem datas reais**: México, Estados Unidos e Suíça (o Chile passou às datas reais na V5.63, Angola na V5.64, o Brasil na V5.67, a Argentina na V5.69, o Japão na V5.70, a Colômbia na V5.71).
+7. **Países sem datas reais**: Estados Unidos e Suíça (o Chile passou às datas reais na V5.63, Angola na V5.64, o Brasil na V5.67, a Argentina na V5.69, o Japão na V5.70, a Colômbia na V5.71, o México na V5.72).
    - Decidido a 04/12/2026: jornadas ao sábado ao longo da época, não um torneio de uma semana como na realidade.
    - Podemos voltar a falar disto quando chegarmos a cada país.
 8. **Ligas novas** (divisões que o jogo ainda não tem). A 2.ª e a 3.ª de Espanha entraram na V5.56; a Serie A2 e a Serie B na V5.59; a Nationale 2 e a Nationale 3 na V5.61; a 2. Bundesliga e a Regionalliga West na V5.62; a Liga Regular do Chile na V5.63; as ligas regionais de Inglaterra na V5.66; a Serie A2 de San Juan e as ligas de Mendoza e Buenos Aires na V5.69; a Liga do Oeste do Japão na V5.70.

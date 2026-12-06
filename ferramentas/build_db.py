@@ -778,6 +778,50 @@ if CO_FILE.exists():
         rosters[gid].sort(key=lambda e: (e[1] != 'GR', players[e[2]][5]))
     print("colômbia:", len(co_gid), "clubes novos,", len(co["jogadores"]), "jogadores novos,", len(co["trocas"]), "trocas")
 
+# --- V5.72 · México: Cuervos entra na Liga Mexicana (grupo 20, 8 clubes, patch v572); Andrik González de Rosas no Pee Wees;
+# idades e nacionalidade dos jogadores da seleção (`ferramentas/mexico_dados.py`) ---
+MX_FILE = SRC.parent / 'mexico' / 'mexico.json'
+if MX_FILE.exists():
+    mx = json.loads(MX_FILE.read_text(encoding="utf-8"))
+    gid_by_name = {x["name"]: x["id"] for x in gclubs if x["id"] not in renames and x["name"] not in literal}
+    for c in d["clubes"]: gid_by_name[c["nome"]] = idmap[c["id"]]
+    for i, e in enumerate(extra): gid_by_name[e["name"]] = len(gclubs) + i
+    mx_gid = {}
+    for c in mx["clubes"]:
+        if c["nome"] in gid_by_name: raise SystemExit("clube mexicano já existe: " + c["nome"])
+        gid = len(gclubs) + len(extra)
+        extra.append({"name": c["nome"], "country": 12, "group": c["grupo"], "seed": 0, "geo": 5, "roster": []})
+        mx_gid[c["nome"]] = gid; gid_by_name[c["nome"]] = gid
+        clubinfo[gid] = [c["cidade"], c["pavilhao"] or None, c["lotacao"], None, c["pontos_ranking"], c["orcamento"]]
+        ranking[c["nome"]] = c["pontos_ranking"]
+    for a in mx["acertos"]:
+        e = next((e for e in rosters.get(gid_by_name[a["clube"]], []) if e[0] == a["nome"]), None)
+        if e is None: raise SystemExit("méxico: jogador não encontrado: " + a["nome"])
+        p = players[e[2]]
+        p[3] = a["nacionalidade"]
+        if "idade" in a: p[1], p[2], p[7], p[11] = a["pa"], a["nascimento"], a["valor"], a["idade"]
+    touched = set(mx_gid.values())
+    for n, j in enumerate(mx["jogadores"]):
+        gid = gid_by_name[j["clube"]]; touched.add(gid)
+        if any(e[0] == j["nome"] for e in rosters.get(gid, [])): raise SystemExit("jogador repetido: " + j["nome"])
+        gk = j["posicao"] == 'Guarda-redes'
+        jj = {"id": "MX" + str(n) + '_' + str(gid), "ca": j["ca"], "idade": j["idade"], "posicao": j["posicao"],
+              "atributos": {k: 10 for k in (GK_KEYS if gk else FP_KEYS)}}
+        left = 1 if hnoise('mao', jj["id"]) > .45 else 0
+        k = len(players)
+        players.append([j["ca"], j["pa"], j["nascimento"], j["nacionalidade"], int(j["contrato_ate"][:4]),
+                        0, left, j["valor"], j["salario"], redistribute(jj, GK_KEYS if gk else FP_KEYS), [], j["idade"]])
+        rosters.setdefault(gid, []).append([j["nome"], ROLE[j["posicao"]], k])
+    for gid in touched:
+        used = {players[e[2]][5] for e in rosters.get(gid, []) if players[e[2]][5]}
+        for e in rosters.get(gid, []):
+            if players[e[2]][5]: continue
+            pool = [1, 12, 13, 30, 33, 99] if e[1] == 'GR' else [n for n in range(2, 99) if n not in (12, 13, 30, 33)]
+            n = next((n for n in pool if n not in used), next(n for n in range(2, 100) if n not in used))
+            players[e[2]][5] = n; used.add(n)
+        rosters[gid].sort(key=lambda e: (e[1] != 'GR', players[e[2]][5]))
+    print("méxico:", len(mx_gid), "clube novo,", len(mx["jogadores"]), "jogadores novos,", len(mx["acertos"]), "acertos")
+
 missing = [c["name"] for c in gclubs if c["id"] not in rosters and c["id"] not in clubinfo]
 data = {"gk": GK_KEYS, "fp": FP_KEYS, "players": players,
         "rosters": {str(k): v for k, v in rosters.items()}, "renames": {str(k): v for k, v in renames.items()},
