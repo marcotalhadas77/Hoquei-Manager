@@ -261,6 +261,15 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Medido: carreira antiga — janela de inverno 2029/30 com ≈ 300 livres contratados (Rafa → Reus, Mena → HC Liceo, G. Alves → AD Valongo), verão de 2030 com 84 compras e 194 livres; carreira nova — 1.ª época com 44 compras e 97 livres (antes 14 e 5), grandes com os seus 8 melhores, plantéis 14–19, nenhum clube com saldo negativo, gravação válida.
   - Visto e por decidir: carreiras antigas já ficaram com grandes clubes curtos (ex.: UD Oliveirense e HC Liceo com 4 jogadores de nível e juniores) e não há jogadores livres suficientes para os encher; recuperam devagar pelas compras.
 
+- **V5.91 — Seleções, 1.º passo: cada bandeira abre a página da seleção (prévia `versoes/previa_selecoes.html`, «Sim faz como disseste» = 1A e 2A).** Funciona nas carreiras que já existem.
+  - CM4 lido (textos do programa e dos ecrãs): país clicável com página própria, convocatórias com notícia e jogadores ausentes do clube, internacionalizações e golos, expectativas e avaliação da federação, selecionador nomeado/despedido, imprensa; só ideias.
+  - Bandeiras clicáveis em todos os ecrãs (e o nome do país ao lado), menos no jogo ao vivo/resumo, na carreira nova e dentro de botões/linhas que já fazem outra coisa (ex.: lista de países do menu). Menu Seleções com a grelha das 25 bandeiras.
+  - Página da seleção: Visão geral (próxima prova + expectativa da federação, últimos jogos, palmarés, convocatória), Convocados (convocatória, lista do selecionador hoje, em observação), Jogos e resultados (com marcadores), Competições, Recordes (mais internacionalizações e melhores marcadores), Histórico.
+  - Selecionadores reais: Portugal Reinaldo Ventura, Itália Alessandro Bertolucci, Argentina José Luis Páez, França Nuno Lopes, Angola João Pinto «Mustang», Alemanha Sven Steup (Wikipédia, sem data). Os outros inventados. Espanha não encontrado.
+  - Internacionalizações e golos a contar desde o início da carreira (1A); estreia só aparece para jogadores até 23 anos. Notícias: convocatória com jogadores teus, estreias deles. Andorra: os nomes «Guarda-redes convocado 1 · Andorra» passam a nomes do país.
+  - Medido (carreira nova do FC Porto até 09/03/2027): Mundial jogado na pausa de fevereiro com 80 jogadores com jogos, marcadores em todos os jogos, 4 notícias de convocatória, gravação válida, sem erros.
+  - **Próximo passo — competições reais das seleções (prévia própria).** Visto na pesquisa: o Mundial 2026 (World Skate Games) foi em Assunção, Paraguai, em outubro de 2026 (Portugal 5–1 Angola nos quartos; final Argentina–França); hoje o jogo tem um Mundial e um Europeu inventados na pausa da jornada 14 (fevereiro). Falta: datas e formatos reais (Mundial, Europeu, Taça das Nações de Montreux, provas americanas e africanas), pausas no calendário dos clubes e jogadores ausentes, selecionador de Espanha. Mais tarde: tu como selecionador, avaliação da federação, seleções jovens (com os juniores).
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.** Feito na V5.79 (fase de liga, play-in e Final Eight).
