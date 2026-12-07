@@ -248,6 +248,12 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Novo «Apuramento de Campeão»: os 1.ºs elegíveis das zonas jogam a duas voltas pelo título (2.ª: Norte × Sul, 2 jornadas, 26–29/05; 3.ª: 4 campeões de zona, 6 jornadas, 03–20/06; mesmas datas do apuramento de subida). O vencedor é «Campeão Nacional da 2.ª/3.ª Divisão»: troféu, notícias (sorteio e campeão), carreira do treinador e histórico (por baixo do histórico de cada zona). Equipas B ficam de fora.
   - Medido (carreira do FC Porto, época inteira até à mudança para 2027/28 e mais 2 meses): 2.ª — GRF Murches campeão (ADJ Vila Praia 2.º); 3.ª — HC Marco campeão; páginas de zona, legendas, «Fases e regras» e histórico certos; gravação válida, sem erros.
 
+- **V5.89 — Fases das taças como nos campeonatos (imagens do FM24: Taça de Portugal e Liga dos Campeões; utilizador: «quero o mesmo modelo que fizeste para os campeonatos para as taças»).** Só muda o que se vê; sem carreira nova.
+  - Em todas as taças (de cada país, Europa, América e Mundo) a lista «Fases» tem cada ronda como opção (1.ª eliminatória… quartos, meias-finais, final; Fase de liga, Play-in, Final Eight…), também as que ainda não se jogaram (com a data e «Ainda sem jogos»). Escolher uma ronda mostra só os jogos dela (o quadro com as rondas todas deixou de aparecer, pedido do utilizador para o ecrã não ficar tão grande); a lista acompanha as setas ‹ › dos jogos.
+  - Fases de grupos ou zonas com submenu: cada grupo e «Todos os grupos» (por omissão); só aparecem as tabelas escolhidas. Provas com várias fases (Pan-Americano, Mundial, Superliga, Tom Osborne…) têm cada fase com as suas rondas por baixo.
+  - Legenda das taças: «Passa à fase seguinte». As ligas ficam como na V5.87.
+  - Medido (carreira do FC Porto em 20/05/2028): as 31 taças com cliques na lista, setas e caixas de «Fases e regras»; sem erros.
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.** Feito na V5.79 (fase de liga, play-in e Final Eight).
