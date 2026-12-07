@@ -243,6 +243,11 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - «Fases e regras»: desenho das fases com setas (fase atual a dourado, jogadas apagadas; clicar numa caixa abre essa fase), datas de início e fim de cada fase e da prova, e o painel de regras (estrutura, datas, pontos, número de equipas, jogos, critérios de desempate, vagas europeias, apuramento para outras provas, eliminatórias, subidas e descidas, regras de jogo). As notas pequenas que estavam ao lado dos títulos passaram para este painel.
   - Medido (carreira nova do FC Porto até 12/12/2026): as 52 ligas, as taças de todos os países, Europa, América e Mundo, cliques verdadeiros nos separadores, na lista e nas caixas; gravação válida, sem erros. Não testado: os quadros dos play-offs já criados (abril–junho) e a mudança de época.
 
+- **V5.88 — 2.ª e 3.ª Divisão como na realidade (Comunicado FPP n.º 20/2025; utilizador: «Como na realidade»).** Não precisa de carreira nova (o apuramento de campeão começa no fim da fase regular de cada época).
+  - O apuramento de subida já era igual ao real (liguilha a duas voltas): os 2.ºs elegíveis da 2.ª Norte e Sul jogam o «Apuramento para a 1.ª Divisão» (sobe o 1.º); os 2.ºs elegíveis das 4 zonas da 3.ª jogam o «Apuramento para a 2.ª Divisão» (sobem 2). Passa a aparecer em cada página de zona como fase (lista «Fases», «Fases e regras» com as datas, classificação e jogos), com cores e legenda: 1.º elegível sobe, 2.º elegível vai ao apuramento, 3 últimos da 2.ª descem.
+  - Novo «Apuramento de Campeão»: os 1.ºs elegíveis das zonas jogam a duas voltas pelo título (2.ª: Norte × Sul, 2 jornadas, 26–29/05; 3.ª: 4 campeões de zona, 6 jornadas, 03–20/06; mesmas datas do apuramento de subida). O vencedor é «Campeão Nacional da 2.ª/3.ª Divisão»: troféu, notícias (sorteio e campeão), carreira do treinador e histórico (por baixo do histórico de cada zona). Equipas B ficam de fora.
+  - Medido (carreira do FC Porto, época inteira até à mudança para 2027/28 e mais 2 meses): 2.ª — GRF Murches campeão (ADJ Vila Praia 2.º); 3.ª — HC Marco campeão; páginas de zona, legendas, «Fases e regras» e histórico certos; gravação válida, sem erros.
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.** Feito na V5.79 (fase de liga, play-in e Final Eight).
