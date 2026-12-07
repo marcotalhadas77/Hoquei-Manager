@@ -237,6 +237,12 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Jogadores sem clube podem ser contratados com o mercado fechado (só na 2.ª época em diante: na 1.ª não há nenhum).
   - Medido (save do HC Turquel do utilizador, cópia): 4 enviados à B, chamadas manual e automática, minutos e golos contam na A, voltam à B; carreira nova do FC Porto até 03/02/2027 sem erros e gravação válida.
 
+- **V5.87 — Fases e regras em todas as competições (prévia `versoes/previa_fases_regras.html`; utilizador: «B, recomendado»).** Não muda nenhuma regra do jogo nem precisa de carreira nova.
+  - Cada competição (ligas, taças de cada país, Europa, América e Mundo) tem separadores ao jeito do FM24: Classificação (ligas) ou Jogos e resultados (taças) · Fases e regras · Histórico. A classificação continua a abrir primeiro.
+  - Na Classificação, uma lista «Fases» mostra uma fase de cada vez (fase regular, play-off, play-out, grupos, final four…); por baixo das tabelas fica só a legenda das cores.
+  - «Fases e regras»: desenho das fases com setas (fase atual a dourado, jogadas apagadas; clicar numa caixa abre essa fase), datas de início e fim de cada fase e da prova, e o painel de regras (estrutura, datas, pontos, número de equipas, jogos, critérios de desempate, vagas europeias, apuramento para outras provas, eliminatórias, subidas e descidas, regras de jogo). As notas pequenas que estavam ao lado dos títulos passaram para este painel.
+  - Medido (carreira nova do FC Porto até 12/12/2026): as 52 ligas, as taças de todos os países, Europa, América e Mundo, cliques verdadeiros nos separadores, na lista e nas caixas; gravação válida, sem erros. Não testado: os quadros dos play-offs já criados (abril–junho) e a mudança de época.
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.** Feito na V5.79 (fase de liga, play-in e Final Eight).
@@ -264,3 +270,4 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 18. **Argentina — por decidir.** Datas estimadas (as federações publicam jornada a jornada). Sem emblema: B. Rivadavia, Murialdo, San Martín, Impsa, Casa de Italia, Maipú-Giol, Banco Mendoza, Petroleros e Ciudad (basta pôr a imagem em `base/emblemas/` com o nome do clube). Plantéis de Buenos Aires inventados (pôr os reais se o utilizador os mandar). Pavilhão e lotação de alguns clubes antigos «por confirmar».
 19. **Japão — por decidir.** Data do Campeonato do Japão 2027 estimada (22–25/04; trocar quando sair). Sem emblema: Toyo University, St. Paul, Nishikaze, Hanna, KFC e JACKS (basta pôr a imagem em `base/emblemas/` com o nome do clube); cores do Toyo e do St. Paul por decidir. Plantéis inventados à exceção dos premiados (pôr os reais se o utilizador os mandar). Liga do Oeste é inventada (aprovada).
 20. ~~**Equilíbrio dos favoritos.**~~ Feito na V5.83 (opção C). Nos jogos simulados os favoritos ganham menos do que na realidade (12 fases regulares: FC Barcelona 58 de 78 pontos, 1.º em 5 de 12; FC Porto nunca 1.º; real 2024/25 do Barça: 23 vitórias em 26). Mexe em todos os resultados: só com prévia e aprovação.
+21. **Desempate por confronto direto — por decidir.** Hoje o desempate é pontos, diferença de golos e golos marcados; na realidade muitas ligas usam primeiro o confronto direto. Decidir com prévia.
