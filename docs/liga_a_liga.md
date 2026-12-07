@@ -285,6 +285,7 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Sem clube: a caixa «Sem clube» deixou de aparecer como fase na lista «Fases».
   - Perfil › Histórico partia nos jogadores contratados sem clube (cada vez mais desde a V5.90): agora «Sem clube».
   - Limpeza: versões antigas das funções das seleções (V5.91) e restos sem uso.
+- **V5.94 — Menu de cima ao jeito do FM24** (prévia `versoes/previa_menu_competicoes.html`): Países · Mundo · Europa · América · África, cada continente com Internacional (seleções) e Clube; saem «Internacional» e «Seleções»; data ao lado do «Avançar dia». Quando houver provas de clubes em África (ou provas na Ásia/Oceânia) juntam-se aqui.
 
 ## Por fazer
 
