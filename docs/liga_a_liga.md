@@ -254,6 +254,13 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
   - Legenda das taças: «Passa à fase seguinte». As ligas ficam como na V5.87.
   - Medido (carreira do FC Porto em 20/05/2028): as 31 taças com cliques na lista, setas e caixas de «Fases e regras»; sem erros.
 
+- **V5.90 — Mercado dos outros clubes com vida (2.ª análise ao jogo todo, «Sim, corrige»).** Funciona nas carreiras que já existem.
+  - Análise (carreira do FC Porto de 2026 a 11/2029): 54 formatos de prova jogados ao vivo e 503 páginas/fases de todos os países sem erros; mudança de época e gravação certas.
+  - Problema encontrado: a partir da 2.ª época os outros clubes quase deixavam de contratar (64 transferências em 2026, 19, 9, 1 no verão de 2029): só compravam com menos de 14 jogadores e todos passam dos 14 com os jovens da formação; a renovação automática só segurava nível 74+, e ≈ 2 400 jogadores por verão ficavam sem clube para sempre (Rafa, Gonçalo Alves, Ezequiel Mena, nível 84).
+  - Agora: compram até ao limite do plantel (19); cada clube renova os 2 melhores GR e os 6 melhores de campo (até 35 anos); com o mercado aberto, os clubes a quem falta qualidade numa posição contratam o melhor jogador sem clube que sirva (os maiores escolhem primeiro; máx. 2 por janela; jogadores abaixo de 72 só no seu país ou no do último clube); notícias destas só do teu país ou de jogadores 70+. Dias de mercado mais rápidos (plantéis e dia do próximo jogo calculados uma vez por dia; o negócio entre clubes demorava 1–4 s por dia).
+  - Medido: carreira antiga — janela de inverno 2029/30 com ≈ 300 livres contratados (Rafa → Reus, Mena → HC Liceo, G. Alves → AD Valongo), verão de 2030 com 84 compras e 194 livres; carreira nova — 1.ª época com 44 compras e 97 livres (antes 14 e 5), grandes com os seus 8 melhores, plantéis 14–19, nenhum clube com saldo negativo, gravação válida.
+  - Visto e por decidir: carreiras antigas já ficaram com grandes clubes curtos (ex.: UD Oliveirense e HC Liceo com 4 jogadores de nível e juniores) e não há jogadores livres suficientes para os encher; recuperam devagar pelas compras.
+
 ## Por fazer
 
 1. **WSE Champions League — formato real.** Feito na V5.79 (fase de liga, play-in e Final Eight).

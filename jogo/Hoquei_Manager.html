@@ -6096,7 +6096,7 @@ function closeContracts(s){
     const expired=players.filter(p=>p.contractEnd<s.year).sort((a,b)=>b.rating-a.rating);
     for(const p of expired){
       const necessary=active.filter(q=>(q.role==='GR')===(p.role==='GR')).length<(p.role==='GR'?maxMatchKeepers:maxMatchSkaters);
-      const renewAI=owningClub(id)!==owningClub(s.team)&&(active.length<9||p.rating>=74);
+      const renewAI=owningClub(id)!==owningClub(s.team)&&(active.length<9||p.rating>=74||ai90Keep(p,players));
       if(necessary||renewAI||!isTransferable(p)){
         if(id===s.team&&necessary&&isTransferable(p))retained++;
         p.contractEnd=s.year;
@@ -7329,7 +7329,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 5.89</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 5.90</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -14475,7 +14475,7 @@ trAiOfferForUser=function(){
 rmSuitors=(prev=>function(p,fee){const ok=new Set(interestedClubs(p,fee).map(x=>x.c.id));return prev(p,fee).filter(c=>ok.has(c.id));})(rmSuitors);
 // negócios entre clubes da IA: compram para a posição que lhes falta
 trAiOneDeal=function(deadline){
-  const buyers=clubs.filter(c=>c.id!==state.team&&!parentOf.has(c.id)&&owningClub(c.id)!==owningClub(state.team)&&trBal(c.id)>0&&squad(c.id).filter(p=>!p.retired).length<14);
+  const buyers=clubs.filter(c=>c.id!==state.team&&!parentOf.has(c.id)&&owningClub(c.id)!==owningClub(state.team)&&trBal(c.id)>0&&squad(c.id).filter(p=>!p.retired).length<SQUAD_MAX);
   if(!buyers.length)return;
   const withNeeds=[];for(let i=0;i<12&&buyers.length;i++){const b=buyers[Math.floor(Math.random()*buyers.length)];const n=clubNeeds(b.id);if(n.length){withNeeds.push({b,n});if(withNeeds.length>=3)break;}}
   if(!withNeeds.length)return;
@@ -30989,6 +30989,100 @@ document.addEventListener('change',e=>{
     render();
   }catch(err){console.error(err);}
 },true);
+
+// ===== V5.90 · Mercado dos outros clubes com vida (renovações pelo clube, jogadores sem clube contratados) =====
+const FA90={max:2,full:18,gap:18,prob:[0,.07,.14],last:.35,abroad:72};
+function ai90Keep(p,players){
+  try{
+    if(!p||p.retired||(p.age??30)>35||!isTransferable(p))return false;
+    const gk=p.role==='GR',same=players.filter(q=>q&&!q.retired&&(q.role==='GR')===gk).sort((a,b)=>b.rating-a.rating);
+    const r=same.indexOf(p);return r>=0&&r<(gk?2:6);
+  }catch{return false;}
+}
+function fa90Day(day){
+  const w=marketWindowOn(day);if(!w||!state?.players||!clubs[state.team])return;
+  const S=state.fa90??={},key=state.year+'-'+w;if(S.k!==key){S.k=key;S.n={};}
+  const d=new Date(day),last=(d.getUTCMonth()===9||d.getUTCMonth()===0)&&d.getUTCDate()===15;
+  const me=owningClub(state.team);
+  const buyers=clubs.filter(c=>!parentOf.has(c.id)&&owningClub(c.id)!==me&&(S.n[c.id]??0)<FA90.max&&Math.random()<(last?FA90.last:FA90.prob[w]));
+  if(!buyers.length)return;
+  // jogadores livres por posição, do melhor para o pior
+  const pool={};
+  for(const p of state.players){
+    if(p.team!==freeAgent||p.retired||!isTransferable(p)||(p.age??30)>37||p.rating<35||p.preAgreed!=null)continue;
+    (pool[p.role]??=[]).push(p);
+  }
+  for(const l of Object.values(pool))l.sort((a,b)=>b.rating-a.rating);
+  const lastTeam=new Map();for(const x of state.clubDepartures??[])if(x&&clubs[x.team])lastTeam.set(x.player,x.team);
+  const fits=(p,c)=>p.rating>=FA90.abroad||p.nationality===countries[c.country]||clubs[lastTeam.get(p.id)]?.country===c.country;
+  buyers.sort((a,b)=>clubBase(b)-clubBase(a));
+  for(const c of buyers){
+    try{
+      const sq=squad(c.id).filter(p=>!p.retired);if(sq.length>=FA90.full||trBal(c.id)<=0)continue;
+      const needs=clubNeeds(c.id);if(!needs.length)continue;
+      const lvl=teamLevel(c.id);let best=null;
+      for(const n of needs){
+        for(const p of pool[n.role]??[]){
+          if(p.team!==freeAgent)continue;
+          if(p.rating<Math.max(n.bar,lvl-FA90.gap))break;
+          if(p.rating>lvl+14||!fits(p,c))continue;
+          const sc=p.rating+(n.kind==='falta'?3:0)-Math.max(0,(p.age??25)-32)*1.5;
+          if(!best||sc>best.sc)best={p,sc};
+          break;
+        }
+      }
+      if(!best)continue;
+      const p=best.p;let f=0;try{f=clubFairWage(p,c.id,trExpectedRole(p,c.id));}catch{}
+      if(f&&trBal(c.id)<f*4)continue;
+      const years=(p.age??25)>=33?1:p.rating>=75?2:1+Math.round(Math.random());
+      const quiet=!(c.country===clubs[state.team]?.country||p.rating>=70);
+      completeTransfer(p,c.id,0,years);
+      const t=state.transfers?.at(-1);if(t&&t.player===p.id&&quiet)t.q90=1;
+      try{routeProdigy(p,c.id);}catch{}
+      S.n[c.id]=(S.n[c.id]??0)+1;
+    }catch(e){console.error(e);}
+  }
+}
+aiMarketDay=(prev=>function(day){
+  prev(day);
+  try{fa90Day(day);}catch(e){console.error(e);}
+})(aiMarketDay);
+// rapidez: durante o dia de mercado os plantéis contam-se uma só vez (antes cada candidato contava o plantel todo outra vez)
+const SQ90={on:0,map:null,hd:undefined};
+squad=(prev=>function(team=state.team){
+  if(!SQ90.on)return prev(team);
+  if(!SQ90.map){SQ90.map=new Map();for(const p of state.players){let a=SQ90.map.get(p.team);if(!a)SQ90.map.set(p.team,a=[]);a.push(p);}}
+  return (SQ90.map.get(team)??[]).filter(p=>p.team===team);
+})(squad);
+completeTransfer=(prev=>function(...a){try{return prev(...a);}finally{SQ90.map=null;}})(completeTransfer);
+routeProdigy=(prev=>function(...a){try{return prev(...a);}finally{SQ90.map=null;}})(routeProdigy);
+// o dia do próximo jogo (usado para ver quem está apto) também só se calcula uma vez
+healthDay=(prev=>function(){
+  if(!SQ90.on)return prev();
+  return SQ90.hd??=prev();
+})(healthDay);
+aiMarketDay=(prev=>function(day){
+  SQ90.on++;SQ90.map=null;SQ90.hd=undefined;
+  try{return prev(day);}finally{SQ90.on--;SQ90.map=null;SQ90.hd=undefined;}
+})(aiMarketDay);
+// notícias: contratações caladas (clube de outro país e jogador abaixo de 70) não aparecem
+const Q90={on:false,keys:new Set()};
+dayNews=(prev=>function(day){
+  try{
+    const tr=state.transfers??[];let c=state.newsCursor;
+    if(Number.isInteger(c)){while(c<tr.length&&tr[c]?.q90)c++;state.newsCursor=c;}
+    Q90.keys=new Set(tr.slice(state.newsCursor??tr.length).filter(t=>t?.q90).map(t=>t.buyer+'|'+(state.players[t.player]?.name??'')));
+    Q90.on=Q90.keys.size>0;
+  }catch(e){console.error(e);Q90.on=false;}
+  try{return prev(day);}finally{Q90.on=false;}
+})(dayNews);
+pushNews=(prev=>function(item){
+  if(Q90.on&&item?.kind==='transfer'&&typeof item.text==='string'&&item.text.startsWith('Oficial: ')&&item.text.endsWith('(estava livre).')){
+    const i=item.text.indexOf(' assina pelo ');
+    if(i>0&&Q90.keys.has(item.team+'|'+item.text.slice(9,i)))return null;
+  }
+  return prev(item);
+})(pushNews);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
