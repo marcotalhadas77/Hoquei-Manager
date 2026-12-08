@@ -7368,7 +7368,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 6.11</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 6.12</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -9587,7 +9587,7 @@ fixNav=function(){if(navFixed)return;navFixed=true;navGroups.splice(0,navGroups.
   ['Equipa',['Plantel','Calendário','Tática','Treino']],
   ['Próximo jogo',['Adversário']],
   ['Gestão',['Finanças','Mercado']],
-  ['Carreira',['Treinador','Ranking Clubes']]);};
+  ['Carreira',['Treinador']]);};
 // --- Visão do clube sem "Histórico da carreira" ---
 
 // --- treino semanal: valida-se à segunda-feira ---
@@ -29380,7 +29380,8 @@ function w79RankPage(){
   const t2='<section class="fx-month"><header><span>Ranking dos clubes</span><small>Pontos das últimas 4 épocas · decide os potes dos sorteios</small></header><div class="scroll"><table class="fx-table"><thead><tr><th>#</th><th>Clube</th><th>País</th><th>'+yy(Y)+'</th><th>Total</th></tr></thead><tbody>'+
     rows.map(([id,v],i)=>'<tr'+(id===state.team?' class="mine"':'')+'><td><span class="pos">'+(i+1)+'</span></td><td><span class="fx-club">'+crestBadge(id,22)+esc(club(id))+'</span></td><td>'+esc(W79_CN[w79Ctry(id)]??'')+'</td><td>'+fmt(last.get(id)??0)+'</td><td><b>'+fmt(v)+'</b></td></tr>').join('')+'</tbody></table></div>'+
     '<p class="fx-empty">Pontos: Liga dos Campeões 100 (campeão), 85, 75, 60, play-in 50/40 · WSE Cup 40, 15, 10, 5, 3 · Trophy 30, 25, 15, 10, 5 · Continental Cup 15, 10, 5.</p></section>';
-  return compHero('Ranking WSE','Europa · Época '+state.year+'/'+String(state.year+1).slice(-2))+t1+t2;
+  const sw='<div class="fx-switch comp-switch w612">'+[['p','Países'],['c','Clubes']].map(([k,v])=>'<button data-w612="'+k+'"'+(W612.t===k?' class="on" aria-pressed="true"':'')+'>'+v+'</button>').join('')+'</div>';
+  return compHero('Ranking WSE','Europa · Época '+state.year+'/'+String(state.year+1).slice(-2))+sw+(W612.t==='c'?t2:t1);
 }
 europa=function(){
   const i=Math.max(0,Math.min(4,Number(europeanCupSelection)||0));
@@ -32754,6 +32755,14 @@ function nt610Rec(c,games){
       ['Recorde de golos numa prova',tour?'<b>'+tour.n+'</b> · '+who(tour)+' · '+esc(tour.T.cname)+' '+esc(String(tour.T.y)):none],
       ['Recorde de golos num encontro',match?'<b>'+match.n+'</b> · '+who(match)+' · frente a '+vs(match.G.opp)+' · '+where(match.G):none]])+'</section></div>';
 }
+
+// ===== V6.12 · Ranking WSE em separadores (Países · Clubes) =====
+const W612={t:'p'};
+window.addEventListener('click',e=>{
+  const b=e.target.closest?.('[data-w612]');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  W612.t=b.dataset.w612==='c'?'c':'p';render();
+},true);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];

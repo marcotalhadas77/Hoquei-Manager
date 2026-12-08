@@ -303,6 +303,7 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 - **V6.09 — Visão geral das seleções ao jeito do FM**: Perfil do país e equipamento à esquerda; próximo jogo, maiores clubes, jogadores de topo e competições à direita, tudo com clique.
 - **V6.10 — Seleções: Competições juntas, Recordes como nos clubes, Histórico só com o Palmarés; recorde de golos no clube e na seleção.**
 - **V6.11 — Competições das seleções: «—» em vez de 0 quando não há títulos nem pódios.**
+- **V6.12 — Ranking WSE em separadores Países · Clubes; «Ranking Clubes» sai do menu lateral (fica no menu Mundo).**
 
 ## Por fazer
 
