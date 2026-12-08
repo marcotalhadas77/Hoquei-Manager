@@ -300,6 +300,7 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 - **V6.06 — Títulos reais no teu clube e nas seleções**: o cabeçalho da Ficha do teu clube passa a somar os títulos reais; a página de cada seleção tem Palmarés (Vencedor/Vice/3.º por prova) e «Títulos» com os títulos reais de antes do jogo e os da carreira.
 - **V6.07 — Página da seleção arrumada**: Visão geral com a camisola principal (imagem do utilizador ou desenhada com as cores da seleção) e a lista do selecionador; Palmarés passa para o Histórico, numa só página com as provas da carreira (que passam a mostrar os jogos certos).
 - **V6.08 — Camisolas das seleções**: Portugal, Espanha, França, Itália, Suíça, Angola, Moçambique, Argentina, Brasil e Colômbia com a camisola enviada pelo utilizador; as outras continuam desenhadas.
+- **V6.09 — Visão geral das seleções ao jeito do FM**: Perfil do país e equipamento à esquerda; próximo jogo, maiores clubes, jogadores de topo e competições à direita, tudo com clique.
 
 ## Por fazer
 
