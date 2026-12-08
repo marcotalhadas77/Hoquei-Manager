@@ -306,6 +306,7 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 - **V6.12 — Ranking WSE em separadores Países · Clubes; «Ranking Clubes» sai do menu lateral (fica no menu Mundo).**
 - **V6.13 — Finanças ao jeito do FM: Resumo com gráficos do saldo e do lucro, Receitas e Despesas mês a mês, Salários de todo o plantel, Bilhetes, Projeção a 3 épocas e extrato com datas.**
 - **V6.14 — Final do Nacional dos EUA no dia certo (16/07; antes passava sempre para 23/07).**
+- **V6.15 — Grupos e zonas lado a lado e «Fases e regras» em colunas (cabem no ecrã); particulares dos outros clubes perto (até 800 km, 4 a 6, estágios para quem está longe); Projeção das Finanças com renovações e a última época completa.**
 
 ## Por fazer
 
