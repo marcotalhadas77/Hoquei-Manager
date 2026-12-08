@@ -309,6 +309,7 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 - **V6.15 — Grupos e zonas lado a lado e «Fases e regras» em colunas (cabem no ecrã); particulares dos outros clubes perto (até 800 km, 4 a 6, estágios para quem está longe); Projeção das Finanças com renovações e a última época completa.**
 - **V6.16 — restos de ecrã:** «Fases e regras» do Pan-Americano e do Brasileiro sem descer (arrumação que cabe), uma só legenda por baixo dos grupos, paradas da Colômbia com separadores Grupos · Fase final.
 - **V6.17 — desempate por confronto direto:** com pontos iguais decide primeiro o resultado entre as empatadas, pelas regras de cada país (Portugal, Espanha, Brasil, Argentina; os outros e as provas internacionais pela World Skate), só quando já jogaram todos os jogos entre si; etiqueta «CD» na classificação; critérios em «Fases e regras».
+- **V6.18 — etiqueta «CD» certa depois dos play-offs** (não aparece quando o play-off põe acima uma equipa que essa tinha passado no desempate).
 
 ## Por fazer
 
