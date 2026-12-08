@@ -1,0 +1,214 @@
+<!-- schweizbezogen -->
+Der '''Schweizer Cup''' im [[Rollhockey]] ist der nationale Pokalwettbewerb für Männermannschaften in der [[Schweiz]]. Er wird seit 1958 vom [[Schweizerischer Rollhockey-Verband|Schweizerischen Rollhockey-Verband]] (SRHV) ausgetragen und ist nach der [[Schweizer Rollhockeymeisterschaft|Meisterschaft]] der zweitwichtigste nationale Titel. Rekordsieger ist der [[Montreux Hockey Club|Montreux HC]] mit 16 Titeln vor dem [[Genève Rink Hockey Club|Genève RHC]] mit 15. Teilnahmeberechtigt sind auch die ausländischen Vereine aus Deutschland und Österreich, die am Schweizer Spielbetrieb teilnehmen.
+
+== Modus ==
+Der Cup wird im K.-o.-System ausgetragen. Teams aller Ligen treten in den ersten Runden gegeneinander an; Halbfinals und Final werden seit den 2020er-Jahren an einem gemeinsamen Final-Four-Wochenende gespielt, an dem auch die Cupfinals der Frauen und des Ligacups ausgetragen werden.<ref name="ff23" /><ref name="h26" />
+
+== Geschichte ==
+{{Hauptartikel|Rollhockey in der Schweiz}}
+Der erste Cupfinal wurde 1958 in Hin- und Rückspiel zwischen dem Montreux HC und dem [[Roller Club Zürich|RC Zürich]] ausgetragen. In den ersten zwei Jahrzehnten teilten sich Montreux und [[Rollsport Zürich]] die meisten Titel; ab den späten 1980er-Jahren dominierten der Genève RHC und der [[SC Thunerstern]]. Im Jahr 2000 wurde der Wettbewerb nicht ausgetragen; seither erstreckt er sich jeweils über eine Saison. Mit dem RSV Weil (2009) und dem [[RHC Dornbirn]] (2017) gewannen auch zwei ausländische Vereine den Cup.
+
+Wegen der [[COVID-19-Pandemie]] fand zwischen 2020 und 2022 kein Cupfinal statt; erst 2023 wurde wieder ein Cupsieger ermittelt.<ref name="ff23" /> Der [[RHC Diessbach]] gewann den Cup danach dreimal in Folge (2023–2025), ehe 2026 der [[Roller Club Biasca|RC Biasca]] mit einem 3:1 gegen den [[Rollhockey Club Wimmis|RHC Wimmis]] seinen ersten Cupsieg feierte.<ref name="h26" />
+
+== Finals ==
+Angegeben ist jeweils das Jahr des Finals; seit 2001 entspricht dies dem Ende der Saison.
+{| class="wikitable"
+! Jahr !! Cupsieger !! Finalgegner !! Resultat !! Ort
+|-
+| 1958 || '''[[Montreux Hockey Club|Montreux HC]]''' || [[Roller Club Zürich|RC Zürich]] || 2:2 / 6:4 || [[Zürich]] / [[Montreux]]
+|-
+| 1959 || '''[[Rollsport Zürich|RS Zürich]]''' || Lausanne HC || 6:4 || [[Zürich]]
+|-
+| 1960 || '''Montreux HC''' || Lausanne Roller Club || 4:2 || [[Luzern]]
+|-
+| 1961 || '''Montreux HC''' || RS Zürich || 8:5 || [[Montreux]]
+|-
+| 1962 || '''[[Genève Rink Hockey Club|Genève RHC]]''' || Lausanne HC || 6:1 || [[Genf]]
+|-
+| 1963 || '''Montreux HC''' || RS Zürich || 9:5 || [[Montreux]]
+|-
+| 1964 || '''Montreux HC''' || RS Zürich || 6:3 || [[Wetzikon ZH|Wetzikon]]
+|-
+| 1965 || '''Montreux HC''' || Lausanne Roller Club || 12:6 || [[Genf]]
+|-
+| 1966 || '''RS Zürich''' || Lausanne HC || 9:2 || [[Zürich]]
+|-
+| 1967 || '''RS Zürich''' || [[Rollsport Basel|RS Basel]] || 11:3 || [[Zürich]]
+|-
+| 1968 || '''RS Zürich''' || Genève RHC || 7:2 || [[Basel]]
+|-
+| 1969 || '''Montreux HC''' || RS Zürich || 6:1 || [[Genf]]
+|-
+| 1970 || '''Montreux HC''' || RS Basel || 7:4 || [[Pully]]
+|-
+| 1971 || '''Montreux HC''' || Lausanne HC || 9:2 || [[Montreux]]
+|-
+| 1972 || '''Montreux HC''' || RS Zürich || 12:5 || [[Basel]]
+|-
+| 1973 || '''RS Zürich''' || Montreux HC || 14:5 || [[Basel]]
+|-
+| 1974 || '''RS Zürich''' || Montreux HC || 9:5 || [[Montreux]]
+|-
+| 1975 || '''Montreux HC''' || Genève RHC || 13:4 || [[Rennaz]]
+|-
+| 1976 || '''RS Basel''' || RC Zürich || 5:5, 1:0 n.&nbsp;P. || [[Montreux]]
+|-
+| 1977 || '''RS Basel''' || [[SC Thunerstern]] || 4:2 n.&nbsp;V. || [[Rennaz]]
+|-
+| 1978 || '''Montreux HC''' || [[Vevey Hockey Club|Vevey HC]] || 2:2, 3:1 n.&nbsp;P. || [[Rennaz]]
+|-
+| 1979 || '''RS Basel''' || Vevey HC || 6:5 || [[Basel]]
+|-
+| 1980 || '''Montreux HC''' || Vevey HC || 8:7 || [[Rennaz]]
+|-
+| 1981 || '''Montreux HC''' || RS Basel || 7:7, 2:0 n.&nbsp;P. || [[Montreux]]
+|-
+| 1982 || '''Vevey HC''' || RC Zürich || 10:3 || [[Vevey]]
+|-
+| 1983 || '''Villeneuve HC''' || SC Thunerstern || 2:1 n.&nbsp;V. || [[Thun]]
+|-
+| 1984 || '''Montreux HC''' || SC Thunerstern || 7:3 || [[Genf]]
+|-
+| 1985 || '''Genève RHC''' || Villeneuve HC || 4:1 || [[Genf]]
+|-
+| 1986 || '''SC Thunerstern''' || Montreux HC || 7:4 n.&nbsp;V. || [[Genf]]
+|-
+| 1987 || '''RS Basel''' || Montreux HC || 4:3 || [[Basel]]
+|-
+| 1988 || '''[[Rollhockey Club Wimmis|RHC Wimmis]]''' || SC Thunerstern || 3:1 || [[Villeneuve VD|Villeneuve]]
+|-
+| 1989 || '''SC Thunerstern''' || [[RHC Gipf-Oberfrick]] || 13:0 || [[Villeneuve VD|Villeneuve]]
+|-
+| 1990 || '''Genève RHC''' || SC Thunerstern || 3:1 || [[Villeneuve VD|Villeneuve]]
+|-
+| 1991 || '''Genève RHC''' || Montreux HC || 4:3 || [[Genf]]
+|-
+| 1992 || '''Genève RHC''' || SC Thunerstern || 4:3 n.&nbsp;V. || [[Genf]]
+|-
+| 1993 || '''Genève RHC''' || RHC Wimmis || 3:1 || [[Genf]]
+|-
+| 1994 || '''SC Thunerstern''' || Genève RHC || 3:2 || [[Villeneuve VD|Villeneuve]]
+|-
+| 1995 || '''Genève RHC''' || [[Rollhockeyclub Uttigen|RSC Uttigen]] || 4:1 || [[Villeneuve VD|Villeneuve]]
+|-
+| 1996 || '''RHC Wimmis''' || RSC Uttigen || 3:3, 2:1 n.&nbsp;P. || [[Bern]]
+|-
+| 1997 || '''SC Thunerstern''' || Genève RHC || 3:1 || [[Villeneuve VD|Villeneuve]]
+|-
+| 1998 || '''SC Thunerstern''' || RSC Uttigen || 4:3 || [[Thun]]
+|-
+| 1999 || '''Genève RHC''' || RHC Wimmis || 3:2 || [[Genf]]
+|-
+| 2000 || colspan="4" | ''nicht ausgetragen''
+|-
+| 2001 || '''SC Thunerstern''' || RSC Uttigen || 4:2 || [[Uttigen]]
+|-
+| 2002 || '''Genève RHC''' || RHC Wimmis || 6:1 || [[Genf]]
+|-
+| 2003 || '''Genève RHC''' || RSC Uttigen || 3:2 || [[Uttigen]]
+|-
+| 2004 || '''[[RHC Diessbach]]''' || RSC Uttigen || 3:2 || [[Seedorf UR|Seedorf]]
+|-
+| 2005 || '''RHC Wimmis''' || RSC Uttigen || 5:4 || [[Wimmis]]
+|-
+| 2006 || '''SC Thunerstern''' || [[Roller Club Biasca|RC Biasca]] || 1:0 || [[Thun]]
+|-
+| 2007 || '''Genève RHC''' || SC Thunerstern || 4:1 || [[Genf]]
+|-
+| 2008 || '''Genève RHC''' || SC Thunerstern || 4:3 || [[Diessbach bei Büren|Diessbach]]
+|-
+| 2009 || '''RSV Weil am Rhein (D)''' || RSC Uttigen || 4:1 || [[Thun]]
+|-
+| 2010 || '''RHC Diessbach''' || RSV Weil am Rhein (D) || 5:4 || [[Weil am Rhein]]
+|-
+| 2011 || '''RHC Diessbach''' || RSC Uttigen || 6:3 || [[Diessbach bei Büren|Diessbach]]
+|-
+| 2012 || '''Genève RHC''' || RHC Diessbach || 8:4 || [[Genf]]
+|-
+| 2013 || '''Genève RHC''' || RSC Uttigen || 2:1 || [[Montreux]]
+|-
+| 2014 || '''Genève RHC''' || RSV Weil am Rhein (D) || 2:1 || [[Genf]]
+|-
+| 2015 || '''Montreux HC''' || Genève RHC || 6:3 || [[Biasca]]
+|-
+| 2016 || '''RHC Diessbach''' || Genève RHC || 3:2 || [[Diessbach bei Büren|Diessbach]]
+|-
+| 2017 || '''[[RHC Dornbirn]] (A)''' || Genève RHC || 6:5 n.&nbsp;V. || [[Seedorf UR|Seedorf]]
+|-
+| 2018 || '''RHC Diessbach''' || Montreux HC || 5:1 || [[Wolfurt]]
+|-
+| 2019 || '''RHC Diessbach''' || Genève RHC || 5:2 || [[Thun]]
+|-
+| 2020 || colspan="4" | ''abgesagt'' ([[COVID-19-Pandemie]])<ref name="wse20">{{Internetquelle |url=https://www.wseurope-rinkhockey.org/cancellation-of-european-competitions/ |titel=Cancellation of European competitions |hrsg=World Skate Europe |sprache=en |abruf=2026-10-31}}</ref>
+|-
+| 2021 || colspan="4" | ''nicht ausgetragen'' (COVID-19-Pandemie)<ref name="ff23">{{Internetquelle |url=https://www.rollhockey.ch/news/artikel/final-four-in-uttigen-12-teams-und-3-titel/ |titel=Final Four in Uttigen – 12 Teams und 3 Titel! |hrsg=Schweizerischer Rollhockey-Verband |datum=2023-03-24 |abruf=2026-10-31}}</ref>
+|-
+| 2022 || colspan="4" | ''nicht ausgetragen'' (COVID-19-Pandemie)<ref name="ff23" />
+|-
+| 2023 || '''RHC Diessbach'''<ref name="h23">{{Internetquelle |url=https://www.rollhockey.ch/news/artikel/der-rhc-diessbach-ist-cupsieger-2022-23/ |titel=Der RHC Diessbach ist Cupsieger 2022/23 |hrsg=Schweizerischer Rollhockey-Verband |datum=2023-03-26 |abruf=2026-10-31}}</ref> || RC Biasca || 2:0 || [[Uttigen]]
+|-
+| 2024 || '''RHC Diessbach'''<ref name="h24">{{Internetquelle |url=https://www.rollhockey.ch/news/artikel/default-02b90b570d/ |titel=Der RHC Diessbach ist Cupsieger 2024 |hrsg=Schweizerischer Rollhockey-Verband |datum=2024-03-25 |abruf=2026-10-31}}</ref> || RHC Dornbirn (A) || 7:4 || [[Dornbirn]]
+|-
+| 2025 || '''RHC Diessbach'''<ref name="h25">{{Internetquelle |url=https://www.rollhockey.ch/news/artikel/der-rhc-diessbach-ist-cupsieger-2025/ |titel=Der RHC Diessbach ist Cupsieger 2025! |hrsg=Schweizerischer Rollhockey-Verband |datum=2025-03-30 |abruf=2026-10-31}}</ref> || RHC Dornbirn (A) || 6:3 || [[Genf]]
+|-
+| 2026 || '''RC Biasca'''<ref name="h26">{{Internetquelle |url=https://www.rollhockey.ch/news/artikel/1-cupsieg-der-geschichte-fuer-den-rc-biasca/ |titel=1. Cupsieg der Geschichte für den RC Biasca |hrsg=Schweizerischer Rollhockey-Verband |datum=2026-03-29 |abruf=2026-10-31}}</ref> || RHC Wimmis || 3:1 || [[Biel/Bienne|Biel]]
+|}
+
+== Titel nach Vereinen ==
+{| class="wikitable sortable"
+! Verein !! Siege !! Finalniederlagen !! class="unsortable" | Siegesjahre
+|-
+| Montreux HC || 16 || 6 || 1958, 1960, 1961, 1963–1965, 1969–1972, 1975, 1978, 1980, 1981, 1984, 2015
+|-
+| Genève RHC || 15 || 8 || 1962, 1985, 1990–1993, 1995, 1999, 2002, 2003, 2007, 2008, 2012–2014
+|-
+| RHC Diessbach || 9 || 1 || 2004, 2010, 2011, 2016, 2018, 2019, 2023–2025
+|-
+| SC Thunerstern || 7 || 8 || 1986, 1989, 1994, 1997, 1998, 2001, 2006
+|-
+| RS Zürich || 6 || 5 || 1959, 1966–1968, 1973, 1974
+|-
+| [[Rollsport Basel|RS Basel]] || 4 || 3 || 1976, 1977, 1979, 1987
+|-
+| RHC Wimmis || 3 || 4 || 1988, 1996, 2005
+|-
+| [[Vevey Hockey Club|Vevey HC]] || 1 || 3 || 1982
+|-
+| RC Biasca || 1 || 2 || 2026
+|-
+| RHC Dornbirn (A) || 1 || 2 || 2017
+|-
+| RSV Weil am Rhein (D) || 1 || 2 || 2009
+|-
+| Villeneuve HC || 1 || 1 || 1983
+|-
+| RSC Uttigen || 0 || 9 || 
+|-
+| Lausanne HC || 0 || 4 || 
+|-
+| RC Zürich || 0 || 3 || 
+|-
+| Lausanne Roller Club || 0 || 2 || 
+|-
+| RHC Friedlingen (D) || 0 || 1 || 
+|-
+| RHC Gipf-Oberfrick || 0 || 1 || 
+|}
+Die Titelstatistik des Verbands (Stand um 2022) weist teilweise abweichende Zahlen aus, etwa 15 Cupsiege für den Montreux HC und zwei für den Vevey HC.<ref name="gesch">{{Internetquelle |url=https://www.rollhockey.ch/verband/geschichte/ |titel=Geschichte |hrsg=Schweizerischer Rollhockey-Verband |abruf=2026-10-31}}</ref>
+
+== Siehe auch ==
+* [[Rollhockey in der Schweiz]]
+* [[Schweizer Rollhockeymeisterschaft]]
+* [[Schweizer Cup (Rollhockey, Frauen)]]
+* [[Schweizer Rollhockeymeisterschaft der Frauen]]
+
+== Weblinks ==
+* [https://www.rollhockey.ch/ Website des Schweizerischen Rollhockey-Verbands]
+* [https://rh-news.net/news/schweizer-cup-herren/schweiz Schweizer Cup Herren] auf ''rh-news.net''
+
+== Einzelnachweise ==
+<references />
+
+[[Kategorie:Rollhockey (Schweiz)]]
+[[Kategorie:Rollhockeywettbewerb]]
+[[Kategorie:Erstveranstaltung 1958]]

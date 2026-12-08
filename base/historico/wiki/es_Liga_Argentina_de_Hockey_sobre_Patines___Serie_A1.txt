@@ -1,0 +1,762 @@
+{{referencias|t=20110531}}
+La '''Liga Nacional A-1 o Super Liga Nacional''' es la más grande competición de clubes de [[Hockey sobre patines]] de [[Argentina]]. Esta competición otorga dos plazas (campeón y el subcampeón) para disputar el Campeonato Sudamericano o Panamericano de Clubes del año siguiente al de la edición jugada.
+
+== Historia ==
+Comenzó a disputarse hace 23 años en 1994. Para disputar la Liga Nacional originalmente se otorgaban 14 plazas de la siguiente manera: 1 (una) al campeón de la Liga A1 edición anterior, 1 (una) al campeón de la Liga A2 edición año anterior, 3 (tres) a los clubes de la Federación Porteña de Patín (FPP), 4 (cuatro) a los clubes de la Federación Sanjuanina de Patín, 4 (cuatro) a los clubes de la Asociación Mendocina de Patín, 1 (una) por revalida.
+
+En una primera instancia se dividían en dos grupos de siete clubes cada uno. En la edición 2012, comienza una Liga Nacional A1 fiscalizada por un organismo nuevo, la '''Federación Argentina de Hockey sobre Patines (FAHP)'''<ref>{{Cita web |url=http://www.diariouno.com.ar/deportes/Nacio-la-Federacion-Argentina-de-hockey-sobre-patines-20120511-0079.html |título=Copia archivada |fechaacceso=26 de septiembre de 2014 |fechaarchivo=22 de mayo de 2013 |urlarchivo=https://web.archive.org/web/20130522093848/http://www.diariouno.com.ar/deportes/Nacio-la-Federacion-Argentina-de-hockey-sobre-patines-20120511-0079.html |deadurl=yes }}</ref> en un intento de San Juan y Mendoza por separarse de la '''Confederación Argentina de Patín (CAP)''', en esta edición solo jugaron equipos sanjuaninos y mendocinos afiliados a la FAHP. A partir de la edición 2013, superadas las diferencias entre FAHP y CAP volvieron a participar los clubes del centro oeste del país asociados a la CAP y se clasifican 15 clubes que se dividen en 3 zonas de 5 equipos cada una. En la edición 2015 se volvió al viejo formato de 14 plazas divididas en 2 zonas. En la última edición, la del 2016, se introdujo un nuevo formato que fue bien recibido por los clubes y aficionados, en esta temporada se dividió al país en dos zonas: Este (Entre Ríos y Buenos Aires) y Oeste (Mendoza y San Juan) en la primera zona participaron 3 clubes de los cuales 2 clasificaban a la siguiente fase, en tanto que en la zona oeste participaron 14 escuadras divididas en 2 grupos, de los cuales clasificaban a la siguiente fase los 3 primeros de cada grupo.
+
+== Formato ==
+=== Fase de grupos ===
+En esta fase cada equipo jugará un partido en condición de local y un partido en condición de visitante contra cada uno de los otros equipos del mismo grupo. En las ediciones de 2013 y 2014 (3 zonas de 5), los equipos posicionados primero y segundo de cada grupo y los 2 mejores terceros se clasificarán para los cuartos de final. En las ediciones de 2 zonas los clasificados a cuartos de final son los primeros 4 de cada grupo. En la edición 2016 clasificaron los dos primeros de la zona este y los tres primeros de cada grupo de la zona oeste.
+
+=== Cuartos de final ===
+Los ocho mejores equipos clasificados en la fase de grupos, jugaban los cuartos de final. Hasta la edición 2015, se forman 4 llaves de dos equipos cada uno, quienes disputaban 3 partidos entre sí y pasaba a la siguiente etapa el club que ganara 2 de los 3 juegos. A fin de determinar los rivales de cada llave se realizaban una tabla general de posiciones con los resultados obtenidos en la fase de grupos, de esa forma quedaba determinado un orden del 1 al 8, siendo el 1 el de mayor puntaje. Los equipos del 1 al 4 obtenían una ventaja deportiva y definían, en caso de un tercer partido, como locales.
+
+El sistema de formación de llaves era el siguiente:
+* Equipo 1 vs. Equipo 8 (A)
+* Equipo 2 vs. Equipo 7 (B)
+* Equipo 3 vs. Equipo 6 (C)
+* Equipo 4 vs. Equipo 5 (D)
+
+En el 2016, el principal cambio implementado estuvo dado en el desarrollo de esta etapa, donde se dejó de lado el sistema de play off por llaves y se procedió a confeccionar dos zonas de cuatro equipos cada una. Luego, en cada zona, se jugó con un sistema de round-robin (todos contra todos), en un solo recinto neutral y en tres jornadas consecutivas (viernes, sábado y domingo), donde los dos primeros de cada zona clasificaban a la siguiente fase (Semifinales).
+
+=== Semifinales ===
+Los cuatro mejores equipos en cuartos de final jugarán las semifinales al mejor de 3 partidos, formándose dos llaves de dos equipos cada uno, quienes disputarán 3 partidos y pasará a la siguiente etapa el club que gane 2 de los 3 juegos.
+
+Las Semifinales se disputarán de acuerdo al siguiente orden:
+
+Hasta el 2015:
+* Llave A vs. Llave D (F 1)
+* Llave B vs. Llave C (F 2)
+
+Desde 2016:
+* 1.ª Zona A vs 2.ª Zona B (F1)
+* 1.ª Zona B vs 2.ª Zona A (F2)
+
+=== Finales ===
+Los dos clubes ganadores en las semifinales jugarán entre sí 5 partidos, el club que gane 3 de los 5 juegos será consagZona Estpeón de la Liga Nacional A1.
+
+== Edición 2019 ==
+[[Archivo:Concepción Patín Club 2016.jpg|alt=Campeón 2016|miniaturadeimagen|Campeón Liga Nacional A1 2016.]]
+
+=== Zona Este ===
+{| class="wikitable sortable"
+|-
+!
+! Ciudad
+! Provincia
+|-
+|[[Club Atlético Huracán (Hockey sobre patines)|Club Atlético Huracán]]
+|[[Parque Patricios (Buenos Aires)|Parque Patricios]]
+|[[Club Atlético Huracán|C.A.B.A.]]
+|-
+|[[Club Atlético Estudiantil Porteño|Estudiantil Porteño]]
+|[[Buenos Aires]]
+|[[Buenos Aires|C.A.B.A.]]
+|-
+|[[Club Atlético San Lorenzo de Almagro|San Lorenzo]] 
+|[[Buenos Aires]]
+|[[Buenos Aires|C.A.B.A.]]
+|}
+
+=== Zona Oeste ===
+==== Grupo A ====
+{| class="wikitable sortable"
+|-
+! Club
+! Ciudad
+! Provincia
+|-
+|[[Concepción Patín Club|Concepción]]
+|[[Ciudad de San Juan|San Juan]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Valenciano]]
+|[[Ciudad de San Juan|San Juan]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Murialdo Mendoza|Murialdo]]
+|[[Departamento Godoy Cruz|Godoy Cruz]]
+|[[Provincia de Mendoza|Mendoza]]
+|-
+|[[Club Atlético Huracán|Huracán]]
+|[[Buenos Aires]]
+|[[Buenos Aires]]
+|-
+|[[Club Ciudad de Buenos Aires|Ciudad Bs. As.]]
+|[[Buenos Aires]]
+|[[Buenos Aires]]
+|}
+
+==== Grupo B ====
+{| class="wikitable sortable"
+|-
+! Club
+! Ciudad
+! Provincia
+|-
+|[[Sindicato Empleados de Comercio de San Juan|S.E.C.]]
+|[[Ciudad de San Juan|San Juan]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Richet y Zapata]]
+|[[Santa Lucia|Santa Lucía]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Unión Vecinal de Trinidad|U.V.T.]]
+|[[Trinidad (San Juan)|Trinidad]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Club del Personal del Banco Mendoza|Banco Mendoza]]
+|[[Chacras de Coria]]
+|[[Provincia de Mendoza|Mendoza]]
+|-
+|[[Maipú-Giol]]
+|[[Maipú (Mendoza)|Maipú]]
+|[[Provincia de Mendoza|Mendoza]]
+|-
+|[[Club Leonardo Murialdo|Murialdo]]
+|[[Guaymallén]]
+|[[Provincia de Mendoza|Mendoza]]
+|-
+|[[Club Social San Juan]]
+|[[Ciudad de San Juan|San Juan]]
+|[[Provincia de San Juan|San Juan]]
+|}
+
+== <ref name="Liga1">{{Cita web|url=http://www.cajadecodigo.com/cajas/mnc8.php?id_noticia=13489&idu=761&nom=noticias&inf=000000&fot=|título=http://www.cajadecodigo.com/cajas/mnc8.php?id_noticia=13489&idu=761&nom=noticias&inf=000000&fot=|fechaacceso=12 de enero de 2017|sitioweb=www.cajadecodigo.com|urlarchivo=https://web.archive.org/web/20160304141212/http://www.cajadecodigo.com/cajas/mnc8.php?id_noticia=13489&idu=761&nom=noticias&inf=000000&fot=|fechaarchivo=4 de marzo de 2016}}</ref> ==
+[[Archivo:Richet y Zapata 2015 (Adrian Carrizo).jpg|alt=Campeón 2015|miniaturadeimagen|Campeón Liga Nacional A1 2015.]]
+
+=== Zona A ===
+{| class="wikitable sortable"
+|-
+! Club
+! Ciudad
+! Provincia
+|-
+|[[Centro Valenciano]]
+|[[Departamento Rawson (San Juan)|Rawson]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Club Atlético Huracán (Hockey sobre patines)|Club Atlético Huracán]]
+|[[Parque Patricios (Buenos Aires)|Parque Patricios]]
+|[[Club Atlético Huracán|C.A.B.A.]]
+|-
+|[[Concepción Patín Club|Concepción P.C.]]
+|[[Ciudad de San Juan|San Juan]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[IMPSA]]
+|[[Departamento Godoy Cruz|Godoy Cruz]]
+|[[Provincia de Mendoza|Mendoza]]
+|-
+|[[Maipú-Giol]]
+|[[Maipú (Mendoza)|Maipú]]
+|[[Provincia de Mendoza|Mendoza]]
+|-
+|[[Club Leonardo Murialdo|Murialdo]]
+|[[Guaymallén]]
+|[[Provincia de Mendoza|Mendoza]]
+|-
+|[[Club Social San Juan]]
+|[[Ciudad de San Juan|San Juan]]
+|[[Provincia de San Juan|San Juan]]
+|}
+
+=== Zona B ===
+{| class="wikitable sortable"
+|-
+! Club
+! Ciudad
+! Provincia
+|-
+|[[Sindicato Empleados de Comercio de San Juan|S.E.C.]]
+|[[Ciudad de San Juan|San Juan]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Richet y Zapata]]
+|[[Santa Lucia|Santa Lucía]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[G.E.B.A.]]
+|[[Palermo (Buenos Aires)|Palermo]]
+|[[Buenos Aires|C.A.B.A.]]
+|-
+|[[Club Banco Hispano|Banco Hispano]]
+|[[Ciudad de San Juan|San Juan]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Andes Talleres Sport Club|Andes Talleres]]
+|[[Departamento Godoy Cruz|Godoy Cruz]]
+|[[Provincia de Mendoza|Mendoza]]
+|-
+|[[Casa de Italia]]
+|[[San Martín (Mendoza)|San Martín]]
+|[[Provincia de Mendoza|Mendoza]]
+|-
+|[[Club Unión]]
+|[[Ciudad de San Juan|San Juan]]
+|[[Provincia de San Juan|San Juan]]
+|}
+
+== <ref>https://web.archive.org/web/20140803014334/http://rh-news.com/index.php/es/argentina/liga-nacional-a1/tabla-de-posiciones</ref> ==
+[[Archivo:C U Richet Zapata 2014.jpg|alt=Campeón 2014|miniaturadeimagen|Campeón Liga Nacional A1 2014.]]
+
+=== Zona A ===
+{| class="wikitable sortable"
+|-
+! Club
+! Localidad
+! Provincia
+|-
+|[[Club Atlético Huracán (Hockey sobre patines)|Club Atlético Huracán]]
+|[[Parque Patricios (Buenos Aires)|Parque Patricios]]
+|[[Club Atlético Huracán|C.A.B.A.]]
+|-
+|[[Richet y Zapata]]
+|[[Santa Lucia|Santa Lucía]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Petroleros-YPF]]
+|[[Departamento Godoy Cruz|Godoy Cruz]]
+|[[Provincia de Mendoza|Mendoza]]
+|-
+|[[Deportivo Aberastain]]
+|[[Villa Aberastain|V. Aberastain]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[IMPSA]]
+|[[Departamento Godoy Cruz|Godoy Cruz]]
+|[[Provincia de Mendoza|Mendoza]]
+|}
+
+=== Zona B ===
+{| class="wikitable sortable"
+|-
+! Club
+! Localidad
+! Provincia
+|-
+|[[Club del Personal del Banco Mendoza|Banco Mendoza]]
+|[[Chacras de Coria]]
+|[[Provincia de Mendoza|Mendoza]]
+|-
+|[[Unión Vecinal de Trinidad|U.V.T.]]
+|[[Trinidad (San Juan)|Trinidad]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Maipú-Giol]]
+|[[Maipú (Mendoza)|Maipú]]
+|[[Provincia de Mendoza|Mendoza]]
+|-
+|[[U.D. Bancaria]]
+|[[Caucete]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[G.E.B.A.]]
+|[[Palermo (Buenos Aires)|Palermo]]
+|[[Buenos Aires|C.A.B.A.]]
+|}
+
+=== Zona C ===
+{| class="wikitable sortable"
+|-
+! Club
+! Localidad
+! Provincia
+|-
+|[[Casa de Italia]]
+|[[San Martín (Mendoza)|San Martín]]
+|[[Provincia de Mendoza|Mendoza]]
+|-
+|[[Andes Talleres Sport Club|Andes Talleres]]
+|[[Departamento Godoy Cruz|Godoy Cruz]]
+|[[Provincia de Mendoza|Mendoza]]
+|-
+|[[Club Ciudad de Buenos Aires|Ciudad Bs. As.]]
+|[[Palermo (Buenos Aires)|Palermo]]
+|[[Buenos Aires|C.A.B.A.]]
+|-
+|[[Centro Valenciano]]
+|[[Ciudad de San Juan|San Juan]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Sindicato Empleados de Comercio de San Juan|S.E.C.]]
+|[[Ciudad de San Juan|San Juan]]
+|[[Provincia de San Juan|San Juan]]
+|}
+
+== <ref>http://www.radiopatinando.com.ar/liga-a1</ref> ==
+[[Archivo:Petroleros YPF 2013 (San Juan 8).jpg|alt=Campeón 2013|miniaturadeimagen|Campeón Liga Nacional A1 2013.]]
+En esta edición clasificaron 15 clubes a la fase de grupos.
+
+=== Zona A ===
+{| class="wikitable sortable"
+|-
+! Club
+! Localidad
+! Provincia
+|-
+|[[Sindicato Empleados de Comercio de San Juan|S.E.C.]]
+|[[Ciudad de San Juan|San Juan]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Unión Vecinal de Trinidad|U.V.T.]]
+|[[Trinidad (San Juan)|Trinidad]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Concepción Patín Club|Concepción P.C.]]
+|[[San Juan (Argentina)|San Juan]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Club Leonardo Murialdo|Murialdo]]
+|[[Guaymallén]]
+|[[Provincia de Mendoza|Mendoza]]
+|-
+|[[IMPSA]]
+|[[Departamento Godoy Cruz|Godoy Cruz]]
+|[[Provincia de Mendoza|Mendoza]]
+|}
+
+=== Zona B ===
+{| class="wikitable sortable"
+|-
+! Club
+! Localidad
+! Provincia
+|-
+|[[Olimpia Patín Club Trinidad|Olimpia]] Patín Club
+|[[Trinidad (San Juan)|Trinidad]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Centro Valenciano]]
+|[[Ciudad de San Juan|San Juan]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Maipú-Giol]]
+|[[Maipú (Mendoza)|Maipú]]
+|[[Provincia de Mendoza|Mendoza]]
+|-
+|[[Club del Personal del Banco Mendoza|Banco Mendoza]]
+|[[Chacras de Coria]]
+|[[Provincia de Mendoza|Mendoza]]
+|-
+|[[Club Banco Hispano|Banco Hispano]]
+|[[Ciudad de San Juan|San Juan]]
+|[[Provincia de San Juan|San Juan]]
+|}
+
+=== Zona C ===
+{| class="wikitable sortable"
+|-
+! Club
+! Localidad
+! Provincia
+|-
+|[[Casa de Italia]]
+|[[San Martín (Mendoza)|San Martín]]
+|[[Provincia de Mendoza|Mendoza]]
+|-
+|[[Andes Talleres Sport Club|Andes Talleres]]
+|[[Departamento Godoy Cruz|Godoy Cruz]]
+|[[Provincia de Mendoza|Mendoza]]
+|-
+|[[Petroleros-YPF]]
+|[[Departamento Godoy Cruz|Godoy Cruz]]
+|[[Provincia de Mendoza|Mendoza]]
+|-
+|[[Deportivo Unión Estudiantil|Estudiantil]]
+|[[Ciudad de San Juan|San Juan]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Club Sarmiento-Albardon|Club Sarmiento]]
+|[[Departamento Albardón|Albardón]]
+|[[Provincia de San Juan|San Juan]]
+|}
+
+== <ref name="Liga2">{{Cita web |url=http://www.cajadecodigo.com/cajas/mnc8.php?id_noticia=13489&idu=761&nom=noticias&inf=000000&fot= |título=Copia archivada |fechaacceso=26 de septiembre de 2014 |urlarchivo=https://web.archive.org/web/20160304141212/http://www.cajadecodigo.com/cajas/mnc8.php?id_noticia=13489&idu=761&nom=noticias&inf=000000&fot= |fechaarchivo=4 de marzo de 2016 }}</ref> ==
+[[Archivo:Talleres 2012 (Los Andes).jpg|alt=Campeón 2012|miniaturadeimagen|Campeón Liga Nacional A1 2012.]]
+
+=== Zona A ===
+{| class="wikitable sortable"
+|-
+! Club
+! Ciudad
+! Provincia
+|-
+|[[Centro Valenciano]]
+|[[Departamento Rawson (San Juan)|Rawson]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Club Unión]]
+|[[Ciudad de San Juan|San Juan]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Olímpia Patín Club Trinidad|Olímpia]]
+|[[Ciudad de San Juan|Trinidad-San Juan]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Club Sarmiento-Albardon|Sarmiento]]
+|[[Departamento Albardón|Albardón]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Casa de Italia]]
+|[[San Martín (Mendoza)|San Martín]]
+|[[Provincia de Mendoza|Mendoza]]
+|-
+|[[Club del Personal del Banco Mendoza|Banco Mendoza]]
+|[[Chacras de Coria]]
+|[[Provincia de Mendoza|Mendoza]]
+|-
+|[[Atlético Club San Martín|San Martín]]
+|[[San Martín (Mendoza)|San Martín]]
+|[[Provincia de Mendoza|Mendoza]]
+|}
+
+=== Zona B ===
+{| class="wikitable sortable"
+|-
+! Club
+! Ciudad
+! Provincia
+|-
+|[[Sindicato Empleados de Comercio de San Juan|S.E.C.]]
+|[[Ciudad de San Juan|San Juan]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Deportivo Unión Estudiantil|Estudiantil]]
+|[[Ciudad de San Juan|San Juan]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Unión Vecinal de Trinidad|U.V.T.]]
+|[[Trinidad (San Juan)|Trinidad]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Club Social San Juan]]
+|[[Ciudad de San Juan|San Juan]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Andes Talleres Sport Club|Andes Talleres]]
+|[[Departamento Godoy Cruz|Godoy Cruz]]
+|[[Provincia de Mendoza|Mendoza]]
+|-
+|[[Club Leonardo Murialdo|Murialdo]]
+|[[Guaymallén]]
+|[[Provincia de Mendoza|Mendoza]]
+|-
+|[[Palmira Sport Club|Palmira]]
+|[[San Martín (Mendoza)|San Martín]]
+|[[Provincia de Mendoza|Mendoza]]
+|}
+
+== Edición 2011<ref name="Liga3">http://190.3.127.37/deportes/Arranca-la-Liga-Nacional-A1-de-hockey-sobre-patines-20110520-0002.html</ref> ==
+=== Zona A ===
+{| class="wikitable sortable"
+|-
+! Club
+! Ciudad
+! Provincia
+|-
+|[[Club Atlético Estudiantil Porteño|Estudiantil Porteño]]
+|[[Buenos Aires]]
+||[[Buenos Aires|C.A.B.A.]]
+|-
+|[[G.E.B.A.]]
+|[[Palermo (Buenos Aires)|Palermo]]
+|[[Buenos Aires|C.A.B.A.]]
+|-
+|[[Unión Vecinal de Trinidad|UVT]]
+|[[Ciudad de San Juan|Trinidad-San Juan]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Olímpia Patín Club Trinidad|Olímpia]]
+|[[Ciudad de San Juan|Trinidad-San Juan]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Club Deportivo Unión Estudiantil|Estudantil]]
+|[[Ciudad de San Juan|San Juan]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Club Leonardo Murialdo|Murialdo]]
+|[[Guaymallén]]
+|[[Provincia de Mendoza|Mendoza]]
+|-
+|[[Club del Personal del Banco Mendoza|Banco Mendoza]]
+|[[Chacras de Coria]]
+|[[Provincia de Mendoza|Mendoza]]
+|}
+
+=== Zona B ===
+{| class="wikitable sortable"
+|-
+! Club
+! Ciudad
+! Provincia
+|-
+|[[Club Atlético Huracán (Hockey sobre patines)|Club Atlético Huracán]]
+|[[Buenos Aires|C.A.B.A.]]
+|[[Buenos Aires|C.A.B.A.]]
+|-
+|[[Club Ciudad de Buenos Aires|Ciudad Bs. As.]]
+|[[Buenos Aires|C.A.B.A.]]
+|[[Buenos Aires|C.A.B.A.]]
+|-
+|[[Sindicato Empleados de Comercio de San Juan|S.E.C.]]
+|[[Ciudad de San Juan|San Juan]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Concepción Patín Club]]
+|[[Ciudad de San Juan|Concepción, San Juan]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Centro Valenciano]]
+|[[Departamento Rawson (San Juan)|Rawson]]
+|[[Provincia de San Juan|San Juan]]
+|-
+|[[Andes Talleres Sport Club|Andes Talleres]]
+|[[Ciudad de Mendoza]]
+|[[Provincia de Mendoza|Mendoza]]
+|-
+|[[Palmira Sport Club|Palmira]]
+|[[San Martín (Mendoza)|San Martín]]
+|[[Provincia de Mendoza|Mendoza]]
+|}
+
+== Lista de campeones<ref name="Lista de Campeones">[http://rink-hockey.net/Userfiles/docs/palmares-world.xls Historial de la Liga.] {{Wayback|url=http://rink-hockey.net/Userfiles/docs/palmares-world.xls |date=20120319155035 }}</ref> ==
+{{col-begin}}
+=== Campeones de la Liga ===
+{| class="wikitable"
+|-
+|2025
+|[[Richet-Zapata]]
+|Centro Valenciano
+|-
+|2024
+|[[Centro Valenciano]]
+|Olimpia Patin Club Trinidad
+|-
+|2023
+|[[Olimpia Patin Club Trinidad]]
+|Lomas de Rivadavia
+|-
+|2019
+|[[Centro Valenciano]]
+|Leonardo Murialdo
+|-
+|2018
+|[[Concepción Patín Club]]
+|Leonardo Murialdo
+|-
+|2017
+|[[U.V.T]]
+|Leonardo Murialdo
+|-
+|2016
+|[[Concepción Patín Club]]
+|Banco Hispano
+|-
+|2015
+|[[Richet-Zapata]]
+|SEC
+|-
+|2014
+|[[Richet-Zapata]]
+|Banco Mendoza
+|-
+|2013
+|[[Petroleros-YPF]]
+|SEC
+|-
+|2012
+|[[Andes Talleres]]
+|Club Deportivo Unión Estudiantil
+|-
+|2011
+|[[Centro Valenciano]]
+|Club Deportivo Unión Estudiantil
+|-
+|2010
+|[[U.V.T.]]
+|Rivadavia
+|-
+|2009
+|[[U.V.T.]]
+|Olímpia Patín Club Trinidad
+|-
+|2008
+|[[Club Atlético Unión]]
+|Club Deportivo Unión Estudiantil
+|-
+|2007
+|[[Concepción Patín Club]]
+|Andes Talleres
+|-
+|2006
+|[[Club Deportivo Unión Estudiantil]]
+|Olímpia Patín Club Trinidad
+|-
+|2005
+|[[Olímpia Patín Club Trinidad]]
+|Concepción Patín Club 
+|-
+|2004
+|[[Olímpia Patín Club Trinidad|Olímpia]]
+|U.V.T.
+|-
+|2003
+|[[U.V.T.]]
+|Centro Valenciano
+|-
+|2002
+|[[U.V.T.]]
+|Olímpia Patín Club Trinidad
+|-
+|2001
+|[[Olímpia Patín Club Trinidad]]
+|Club Unión Deportiva Bancaria
+|-
+|2000
+|[[Olímpia Patín Club Trinidad]]
+|Concepción Patín Club
+|-
+|1999
+|[[Club Unión Deportiva Bancaria]]
+|Social
+|-
+|1998
+|[[Concepción Patín Club]]
+|Olímpia Patín Club Trinidad
+|-
+|1997
+|[[Olímpia Patín Club Trinidad]]
+|Palmira
+|-
+|1996
+|[[Olímpia Patín Club Trinidad]]
+|Social
+|-
+|1995
+|[[U.V.T.]]
+|Club Deportivo Unión Estudiantil
+|-
+|1994
+|[[Concepción Patín Club]]
+|U.V.T.
+|}
+{{Nueva columna}}
+
+=== Número de Ligas por equipo ===
+{| class="wikitable"
+|-
+!Equipos
+!Ligas
+|-
+![[Olímpia Patín Club Trinidad|Olímpia]]
+!7
+|-
+|U.V.T.
+|6
+|-
+|Concepción
+|5
+|-
+|Richet
+|3
+|-
+|Valenciano
+|3
+|-
+|Estudiantil
+|1
+|-
+|Unión S.J.
+|1
+|-
+|Bancaria
+|1
+|-
+|Andes Talleres
+|1
+|-
+|Petroleros-YPF
+|1
+|-
+!TOTAL
+!29
+|}
+
+=== Número de Ligas por Provincia ===
+{| class="wikitable"
+|-
+!Provincia
+!Ligas
+|-
+|San Juan
+|27
+|-
+|Mendoza
+|2
+|}
+{{col-end}}
+
+=== Campeones de la Liga Femenina ===
+{| class="wikitable"
+|-
+!Ano
+!Campeón
+!Subcampeón
+|-
+|2005
+|Centro Valenciano - SJ
+|D.U. Estudiantil - SJ
+|-
+|2008
+|D.U. Estudiantil - SJ
+|Centro Valenciano - SJ
+|-
+|2013
+|Concepción Patín Club - SJ
+|Unión Vecinal Trinidad - SJ
+|-
+|2018
+|Concepción Patín Club - SJ
+|C. Atlético Unión - SJ
+|-
+|2019
+|Concepción Patín Club - SJ
+|Andes Talleres S.C. - MZ
+|-
+
+=== Número de Ligas por equipo ===
+{| class="wikitable"
+|-
+!Equipos
+!Ligas
+|-
+|Concepción Patín Club
+|3
+|-
+|Centro Valenciano
+|1
+|-
+|D. Unión Estudiantil
+|1
+|-
+
+== Referencias ==
+{{listaref}}
+
+== Enlaces externos ==
+=== Sitios web de Argentina ===
+* [https://web.archive.org/web/20120324191632/http://www.hockeyliganacional.com.ar/ Liga Nacional.]
+* [http://www.capatin.com/ Cofederation Argentina de Patín.] {{Wayback|url=http://www.capatin.com/ |date=20100623081834 }}
+* [http://www.diariodecuyo.com.ar Diario de Cuyo.]
+* [http://www.bochinstick.com Bochin Stick.]
+* [https://web.archive.org/web/20111012195024/http://www.canal4sanjuan.com.ar/sanjuan/index.html Canal 4 San Juan.]
+* [https://web.archive.org/web/20150420005840/http://rh-news.com/index.php/es/argentina/buenos-aires/torneo-oficial-femenino-clasificacion Torneo oficial femenino; clasificación.]
+
+{{Control de autoridades}}
+[[Categoría:Hockey sobre patines en Argentina]]
+[[Categoría:Campeonatos de hockey sobre patines entre clubes|Argentina]]
+[[Categoría:Ligas deportivas de Argentina]]

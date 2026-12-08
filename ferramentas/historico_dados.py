@@ -58,6 +58,29 @@ NOMES = {
     'Girondins ASP Bordeaux': '~Girondins ASP Bordeaux', 'ASPTT Bordeaux': '~ASPTT Bordeaux', 'Burdigala HC': '~Burdigala HC',
     'Burdigala Bordeaux': '~Burdigala HC', 'AC Bretons de la Loire': '~AC Bretons de la Loire',
     'Metallo Sport Chantenay': '~Metallo Sport Chantenay',
+    # Alemanha
+    'RESG Walsum': 'RESG Walsum', 'RSC Cronenberg': 'RSC Cronenberg', 'SK Germania Herringen': 'Germania Herringen',
+    'ERG Iserlohn': 'ERG Iserlohn', 'IG Remscheid': 'IGR Remscheid', 'IGR Remscheid': 'IGR Remscheid', 'RSC Darmstadt': 'RSC Darmstadt',
+    'TuS Düsseldorf-Nord': 'Dusseldorf-Nord', 'RSV Weil': '~RSV Weil', 'GRSC Mönchengladbach': '~GRSC Mönchengladbach',
+    'TV Dortmund-Mengede': '~TV Dortmund-Mengede', 'TV Friesen Wuppertal': '~TV Friesen Wuppertal', 'RSC Berlin': '~RSC Berlin',
+    'RSK Breslau': '~RSK Breslau', 'RSV Stuttgart': '~RSV Stuttgart', 'SVR Berlin': '~SVR Berlin', 'RSC Hannover': '~RSC Hannover',
+    'REC Nürnberg': '~REC Nürnberg', 'RSEV Stuttgart': '~RSEV Stuttgart', 'Stuttgarter SRC': '~Stuttgarter SRC',
+    '1. FC Nürnberg': '~1. FC Nürnberg', 'Post SV Nürnberg': '~Post SV Nürnberg', 'TuS Eintracht Dortmund': '~TuS Eintracht Dortmund',
+    'SpVgg Herten': '~SpVgg Herten', 'Stuttgarter ERC': '~Stuttgarter ERC', 'TSG Darmstadt': '~TSG Darmstadt', 'VfL Hüls': '~VfL Hüls',
+    'TGS Ober-Ramstadt': '~TGS Ober-Ramstadt',
+    # Suíça
+    'Montreux HC': 'Montreux HC', 'Genève RHC': 'Genève RHC', 'SC Thunerstern': 'SC Thunerstern', 'RHC Wimmis': 'RHC Wimmis',
+    'RSC Uttigen': 'RSC Uttigen', 'RHC Diessbach': 'RHC Diessbach', 'RC Biasca': 'RC Biasca', 'RHC Gipf-Oberfrick': 'RHC Gipf-Oberfrick',
+    'RHC Dornbirn (A)': 'RHC Dornbirn', 'RSV Weil am Rhein (D)': '~RSV Weil am Rhein (Alemanha)', 'RC Zürich': '~RC Zürich',
+    'RS Zürich': '~RS Zürich', 'Lausanne HC': '~Lausanne HC', 'Lausanne Roller Club': '~Lausanne Roller Club', 'RS Basel': '~RS Basel',
+    'Vevey HC': '~Vevey HC', 'Villeneuve HC': '~Villeneuve HC',
+    # Argentina (liga nacional = Superliga Argentina no jogo)
+    'Richet-Zapata': 'Richet Zapata', 'Centro Valenciano': 'Valenciano', 'Olimpia Patin Club Trinidad': 'Olimpia',
+    'Olímpia Patín Club Trinidad': 'Olimpia', 'Olímpia': 'Olimpia', 'Lomas de Rivadavia': 'Lomas', 'Leonardo Murialdo': 'Murialdo',
+    'Concepción Patín Club': 'CPC', 'U.V.T': 'UVT', 'U.V.T.': 'UVT', 'Banco Hispano': 'Hispano', 'SEC': 'SEC',
+    'Banco Mendoza': 'Banco Mendoza', 'Petroleros-YPF': 'Petroleros', 'Andes Talleres': 'A. Talleres',
+    'Club Deportivo Unión Estudiantil': 'Estudiantil', 'Rivadavia': '~Rivadavia', 'Club Atlético Unión': 'Unión',
+    'Club Unión Deportiva Bancaria': 'Bancaria', 'Social': 'Social', 'Palmira': 'Palmira',
 }
 # Itália: nome da predefinição «Hockey su pista X» da Wikipédia italiana → clube do jogo
 NOMES_IT = {
@@ -78,6 +101,7 @@ SEDES = {  # sedes em português de Portugal / nome local
     'Oliv. Azeméis': 'Oliveira de Azeméis', 'V. Franca Xira': 'Vila Franca de Xira', 'S. J. Madeira': 'São João da Madeira',
     'Oliv. Hospital': 'Oliveira do Hospital', 'Angra Heroísmo': 'Angra do Heroísmo', 'Figueira Foz': 'Figueira da Foz',
     'Carregal Sal': 'Carregal do Sal', 'Madalena Pico': 'Madalena do Pico',
+    'Genf': 'Genebra', 'Zürich': 'Zurique', 'Basel': 'Basileia', 'Luzern': 'Lucerna', 'Bern': 'Berna',
 }
 
 
@@ -381,8 +405,72 @@ def supercoupe_france():
     return rows[::-1]
 
 
+def ep_de(s):
+    """«1986» fica; «1991/92» e «1999/2000» → «1999/00»."""
+    m = re.match(r"(\d{4})/(\d{2,4})", s)
+    return f"{m.group(1)}/{m.group(2)[-2:]}" if m else s
+
+
+def bundesliga():
+    rows = []
+    txt = (WIKI / 'de_Deutscher_Meister__Rollhockey_.txt').read_text(encoding='utf-8')
+    for ln in txt.split('\n'):
+        if ln.startswith('==') and rows:
+            break
+        m = re.match(r"\* (\d{4}(?:/\d{2})?): (.*)$", ln)
+        if not m or int(m.group(1)[:4]) < 1910:   # 1905–1909: campeonatos não oficiais
+            continue
+        a = clean(m.group(2))
+        if a in ('-', '–', ''):
+            rows.append({'y': m.group(1), 'nota': 'Não se disputou' if int(m.group(1)[:4]) < 2000 else 'Não se disputou (pandemia)'})
+            continue
+        rows.append({'y': m.group(1), 'a': nomes(a)})
+    return rows[::-1]
+
+
+def driv_pokal():
+    t = table_with('de_Deutscher_Rollhockey_Pokal.txt', 'Pokalsieger')
+    rows = []
+    for r in t['rows']:
+        if not re.fullmatch(r"\d{4}(/\d{2,4})?", r[0] or ''):
+            continue
+        y = ep_de(r[0])
+        if r[1] == 'kein Sieger':
+            rows.append({'y': y, 'nota': 'Não se realizou' + (' (pandemia)' if y >= '2019' else '')})
+            continue
+        par = [x.strip() for x in r[3].split('–')] if '–' in (r[3] if len(r) > 3 else '') else []
+        fin = [x for x in par if x != r[1]]
+        rows.append({'y': y, 'a': nomes(r[1]), 'b': nomes(fin[0]) if fin else []})
+    return rows[::-1]
+
+
+def taca_suica():
+    t = table_with('de_Schweizer_Cup__Rollhockey_.txt', 'Cupsieger')
+    rows = []
+    for r in t['rows']:
+        y = int(r[0])
+        if r[1].startswith(('nicht ausgetragen', 'abgesagt')):
+            rows.append({'y': epoca(y - 1), 'nota': 'Não se realizou' + (' (pandemia)' if 'COVID' in r[1] else '')})
+            continue
+        s = 'Duas mãos' if ' / ' in r[3] else sede(r[4])
+        rows.append({'y': epoca(y - 1), 'a': nomes(r[1]), 'b': nomes(r[2]), 's': s})
+    return rows[::-1]
+
+
+def superliga_ar():
+    ts = tables((WIKI / 'es_Liga_Argentina_de_Hockey_sobre_Patines___Serie_A1.txt').read_text(encoding='utf-8'))
+    t = [t for t in ts if t['rows'] and re.fullmatch(r'\d{4}', t['rows'][0][0] if t['rows'][0] else '') and len(t['rows']) > 20][0]
+    return [{'y': r[0], 'a': nomes(r[1]), 'b': nomes(r[2])} for r in t['rows'] if r and re.fullmatch(r'\d{4}', r[0])]
+
+
 def main():
     sys.stdout.reconfigure(encoding='utf-8')
+    de_ch_ar = {
+        '1. Bundesliga': {'src': 'Wikipédia · Deutscher Meister im Rollhockey (desde 1910; só o campeão)', 'rows': bundesliga()},
+        'DRIV-Pokal': {'src': 'Wikipédia · Deutscher Rollhockey-Pokal (desde 1986)', 'rows': driv_pokal()},
+        'Taça da Suíça': {'src': 'Wikipédia · Schweizer Cup (desde 1958)', 'rows': taca_suica()},
+        'Superliga Argentina': {'src': 'Wikipédia · Liga Argentina de Hockey sobre Patines (liga nacional, desde 1994)', 'yh': 'Torneio', 'rows': superliga_ar()},
+    }
     it_fr = {
         'Serie A1': {'src': 'Wikipédia · Albo d\'oro do campeonato italiano (desde 1922; só o campeão)', 'rows': serie_a1()},
         'Coppa Italia': {'src': 'Wikipédia · Coppa Italia di hockey su pista (desde 1966)', 'rows': coppa_italia()},
@@ -407,7 +495,8 @@ def main():
         sys.exit(1)
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding='utf-8')
     (OUT.parent / 'italia_franca.json').write_text(json.dumps(it_fr, ensure_ascii=False, indent=1), encoding='utf-8')
-    for k, v in {**data, **it_fr}.items():
+    (OUT.parent / 'alemanha_suica_argentina.json').write_text(json.dumps(de_ch_ar, ensure_ascii=False, indent=1), encoding='utf-8')
+    for k, v in {**data, **it_fr, **de_ch_ar}.items():
         print(f"{k}: {len(v['rows'])} linhas, {v['rows'][-1]['y']} → {v['rows'][0]['y']}")
 
 
