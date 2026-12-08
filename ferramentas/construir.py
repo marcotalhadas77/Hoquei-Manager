@@ -39,7 +39,10 @@ def correr(args, **kw):
 def proxima_versao():
     atual = (RAIZ / "VERSAO").read_text(encoding="utf-8").strip()
     maior, menor = atual.split(".")
-    return f"{maior}.{int(menor) + 1}"
+    menor = int(menor) + 1
+    if menor >= 100:   # 5.99 → 6.00
+        return f"{int(maior) + 1}.00"
+    return f"{maior}.{menor:02d}"
 
 
 def patches():

@@ -1,0 +1,132 @@
+{{Infobox Compétition sportive
+| titre              = Coupe de France
+| image               = 
+| création           = 2002
+| disparition        = 
+| catégorie          = 
+| périodicité        = Annuelle
+| nations            = 
+| participants       = 
+| statut des joueurs = 
+| organisateur       = 
+| tenant             = [[Club sportif Noisy-le-Grand|CS Noisy-le-Grand]]
+| plus titré         = [[LV La Roche sur Yon]] et [[Skating Club de la région audomaroise|SCRA Saint Omer]] (6 titres)
+| titre libre 1      = 
+| texte libre 1      = 
+| titre libre 2      = 
+| texte libre 2      = 
+| titre libre 3      = 
+| texte libre 3      = 
+| site web           = [http://rinkhockey.ffrs.asso.fr Site du CNRH]
+| Saison à venir     = 
+| Saison en cours    = {{Coupe de France de rink hockey en cours}}
+| Saison dernière    = 
+}}
+Créée en 2001, la '''coupe de France de rink hockey''', est une compétition annuelle mettant aux prises les clubs de [[rink hockey]] en France. Chaque club, dont une des équipes senior participe à un championnat national (N1, N2 ou N3) ou régional, peut s'inscrire à la compétition. Le vainqueur de cette compétition gagne la Coupe de France de rink hockey et peut participer à la [[Coupe CERS]] la saison suivante. La coupe est organisée par le [[Comité national de rink hockey]] de la [[Fédération française de roller et skateboard]].
+
+== Format ==
+La compétition se déroule sous la forme d'un tournoi à élimination directe, à l'exception de la finale qui se joue en matchs aller et retour depuis la saison [[Coupe de France de rink hockey masculin 2007-2008|2007-2008]].
+
+Jusqu'aux huitièmes de finale inclus, le club qui reçoit est celui qui évolue dans le plus faible championnat, ou au club qui a effectué le plus de déplacements ou à défaut par tirage au sort.
+
+Des quarts aux demi-finales, une équipe N3 reçoit systématiquement si son adversaire évolue en N2 ou N3. Ensuite, la réception du match est attribuée à l'équipe ayant fait le plus de déplacements, ou par défaut par tirage au sort.
+
+La finale se déroule en match aller retour. L'ordre des matchs est décidé par tirage au sort<ref>{{Lien web
+ | url = http://rinkhockey.ffrs.asso.fr/component/option,com_docman/task,doc_view/gid,97/Itemid,35/
+ | titre = Règlement des compétitions françaises de rink hockey
+ | site = rinkhockey.ffrs.asso.fr
+ | consulté le=24 mars 2009
+ | page = 44,45
+}}</ref>.
+
+== Palmarès ==
+{| class="wikitable"
+! Édition !! Saison !! Vainqueur !! Finaliste !! Demi-finalistes
+|-
+| 1 ||{{Lien|langue=it|trad=Coppa di Francia 2001-2002 (hockey su pista)|fr=Coupe de France de rink hockey masculin 2001-2002|texte=2001-2002}}
+|'''[[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]]''' || [[Hockey Club Quévertois|HC Quévert]] || [[Nantes Longchamp patinage à roulette|Nantes Longchamp]] '''(N3)''' et [[Biarritz OL]] '''(N2)'''
+|- {{ligne grise}}
+| 2 || [[Coupe de France masculine de rink hockey 2002-2003|2002-2003]] ||'''[[Roller Armor Club Saint-Brieuc|RAC St-Brieuc]]''' || [[SA Mérignac]] || [[Roller Olympique Club Vaulx-en-Velin|ROC Vaulx en Velin]] '''(N2)''' et [[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]]
+|-
+| 3 || [[Coupe de France masculine de rink hockey 2003-2004|2003-2004]] || '''[[Roller Armor Club Saint-Brieuc|RAC St-Brieuc]]''' || [[Hockey Club Quévertois|HC Quévert]] || [[Club sportif Noisy-le-Grand|CS Noisy-le-Grand]] et [[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]]
+|- {{ligne grise}}
+| 4 || [[Coupe de France masculine de rink hockey 2004-2005|2004-2005]] || '''[[Skating Club de la Région Audomaroise|SCRA Saint-Omer]]''' || [[Stade Ploufraganais Roller-Skating|SPRS Ploufragan]] || [[Club sportif Noisy-le-Grand|CS Noisy-le-Grand]] et [[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]]
+|-
+| 5 || [[Coupe de France masculine de rink hockey 2005-2006|2005-2006]] || '''[[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]]''' || [[Skating Club de la Région Audomaroise|SCRA Saint-Omer]] || [[US Coutras]] et [[Club des patineurs de Roubaix|CP Roubaix]] '''(N2)'''
+|- {{ligne grise}}
+| 6 || [[Coupe de France masculine de rink hockey 2006-2007|2006-2007]] || '''[[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]]'''|| [[US Coutras]] || [[Hockey Club Quévertois|HC Quévert]] et [[Roller Armor Club Saint-Brieuc|RAC St-Brieuc]]
+|-
+| 7 || [[Coupe de France masculine de rink hockey 2007-2008|2007-2008]] || '''[[Hockey Club Quévertois|HC Quévert]]''' || [[US Coutras]] || [[Roller Armor Club Saint-Brieuc|RAC St-Brieuc]] '''(N2)''' et [[Skating Club de la Région Audomaroise|SCRA Saint-Omer]]
+|- {{ligne grise}}
+| 8 || [[Coupe de France masculine de rink hockey 2008-2009|2008-2009]] || '''[[SA Mérignac]]''' || [[Hockey Club Quévertois|HC Quévert]] || [[Nantes Atlantique Rink Hockey|Nantes ARH]] et [[Roller Olympique Club Vaulx-en-Velin|ROC Vaulx en Velin]]
+|-
+| 9 || [[Coupe de France masculine de rink hockey 2009-2010|2009-2010]] || '''[[Skating Club de la Région Audomaroise|SCRA Saint-Omer]]''' || [[Roller Armor Club Saint-Brieuc|RAC St-Brieuc]] || [[US Coutras]] et [[Stade Ploufraganais Roller-Skating|SPRS Ploufragan]]
+|- {{ligne grise}}
+| 10 || [[Coupe de France masculine de rink hockey 2010-2011|2010-2011]] || '''[[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]]''' || [[Skating Club de la Région Audomaroise|SCRA Saint-Omer]] || [[Roller Armor Club Saint-Brieuc|RAC St-Brieuc]] et [[Club olympique pacéen|CO Pacé]] '''(N2)'''
+|-
+| 11 || [[Coupe de France masculine de rink hockey 2011-2012|2011-2012]] || '''[[Skating Club de la Région Audomaroise|SCRA Saint-Omer]]''' || [[Hockey Club Quévertois|HC Quévert]] || [[Roller Armor Club Saint-Brieuc|RAC St-Brieuc]] et [[SAG Cestas (rink-hockey)|SA Gazinet-Cestas]] '''(N2)'''
+|- {{ligne grise}}
+| 12 || [[Coupe de France masculine de rink hockey 2012-2013|2012-2013]] || '''[[Hockey Club Quévertois|HC Quévert]]''' || [[Skating Club de la Région Audomaroise|SCRA Saint-Omer]] || [[Roller Armor Club Saint-Brieuc|RAC St-Brieuc]] et [[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]]
+|- 
+| 13 || [[Coupe de France masculine de rink hockey 2013-2014|2013-2014]] || '''[[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]]''' || [[Club sportif Noisy-le-Grand|CS Noisy-le-Grand]] || [[Skating Club de la Région Audomaroise|SCRA Saint-Omer]] et [[US Coutras]]
+|- {{ligne grise}}
+| 14 || [[Coupe de France masculine de rink hockey 2014-2015|2014-2015]] || '''[[Hockey Club Quévertois|HC Quévert]]''' || [[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]] || [[Stade Ploufraganais Roller-Skating|SPRS Ploufragan]] et [[Skating Club de la Région Audomaroise|SCRA Saint-Omer]]
+|-
+| 15 ||[[Coupe de France de rink hockey masculin 2015-2016|2015-2016]]
+|'''[[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]]''' || [[Skating Club de la Région Audomaroise|SCRA Saint-Omer]] || [[Hockey Club Quévertois|HC Quévert]] et [[Amical Laïque Plonéour-Lanvern|AL Plonéour-Lanvern]]
+|- {{ligne grise}}
+| 16 ||{{Lien|langue=it|trad=Coppa di Francia 2016-2017 (hockey su pista)|fr=Coupe de France de rink hockey masculin 2016-2017|texte=2016-2017}}||'''[[Skating Club de la Région Audomaroise|SCRA Saint-Omer]]''' || [[Nantes Atlantique Rink Hockey|Nantes ARH]] || [[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]] et [[Hockey Club Quévertois|HC Quévert]]
+|-
+| 17 || [[Coupe de France masculine de rink hockey 2017-2018|2017-2018]] || '''[[Skating Club de la Région Audomaroise|SCRA Saint-Omer]]''' || [[Club sportif Noisy-le-Grand|CS Noisy-le-Grand]] || [[Nantes Atlantique Rink Hockey|Nantes ARH]] et [[Sport athlétique Mérignac|SA Mérignac]]
+|-{{ligne grise}}
+| 18 || [[Coupe de France masculine de rink hockey 2018-2019|2018-2019]] || '''[[Skating Club de la Région Audomaroise|SCRA Saint-Omer]]''' || [[Rink hockey club de Lyon|RHC Lyon]] || [[Union Sportive Coutras|US Coutras]] et [[Poiré Roller]]
+|-
+| 19 || [[Coupe de France masculine de rink hockey 2019-2020|2019-2020]] || '''[[Club sportif Noisy-le-Grand|CS Noisy-le-Grand]]''' || [[Skating Club de la Région Audomaroise|SCRA Saint-Omer]] || [[Nantes Atlantique Rink Hockey|Nantes ARH]] et [[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]]
+|-{{ligne grise}}
+| 20 || [[Coupe de France masculine de rink hockey 2020-2021|2020-2021]] || colspan=3 align="center" | ''Titre non attribué pour des raisons sanitaires.'' 
+|-
+| 21 || [[Coupe de France masculine de rink hockey 2021-2022|2021-2022]] || '''[[Hockey Club Quévertois|HC Quévert]]''' || [[Rink hockey club de Lyon|RHC Lyon]] || [[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]] et [[Union Sportive de Villejuif (rink-hockey)|US Villejuif]]
+|- {{ligne grise}}
+| 22 || [[Coupe de France masculine de rink hockey 2022-2023|2022-2023]] || '''[[Skating Club de la Région Audomaroise|SCRA Saint-Omer]]''' || [[Union Sportive Coutras|US Coutras]] || [[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]] et [[Club sportif Noisy-le-Grand|CS Noisy-le-Grand]]
+|-
+| 23 || [[Coupe de France masculine de rink hockey 2023-2024|2023-2024]] || '''[[Hockey Club Quévertois|HC Quévert]]''' || [[Stade Ploufraganais Roller-Skating|SPRS Ploufragan]] || [[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]] et Quintin RC
+|- {{ligne grise}}
+| 24 || [[Coupe de France masculine de rink hockey 2024-2025|2024-2025]] || '''[[Hockey Club Quévertois|HC Quévert]]''' || [[Union Sportive Coutras|US Coutras]] || [[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]] et [[Stade Ploufraganais Roller-Skating|SPRS Ploufragan]]
+|}
+
+== Bilan des clubs ==
+{| class="wikitable sortable"
+|-
+! {{abréviation discrète|Cl|Classement}} !! Équipe !! {{abréviation discrète|NT|Nombre de titre}}!! {{abréviation discrète|DA|Dernière année}} !! {{abréviation discrète|NT|Nombre de titre}} !! {{abréviation discrète|DA|Dernière année}}
+|-
+| 1 || [[Skating Club de la Région Audomaroise|SCRA Saint-Omer]] || 6 || 2019 || 5 || 2020
+|-
+| 2 || [[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]] || 6 || 2016 || 1 || 2015
+|-
+| 3 || [[HC Quévert]] || 3 || 2015 || 4 || 2012
+|-
+| 4 || [[Roller Armor Club Saint-Brieuc|RAC Saint-Brieuc]] || 2 || 2004 || 1 || 2010
+|-
+| 5 || [[SA Mérignac]] || 1 || 2009 || 2 || 2018
+|-
+| 6 || [[CS Noisy-le-Grand]] || 1 || 2020 || 1 || 2014
+|-
+| 7 || [[US Coutras]] || 0 || - || 2 || 2008
+|-
+| 8 || [[Stade Ploufraganais Roller-Skating|SPRS Ploufragan]] || 0 || - || 1 || 2005
+|-
+| - || [[Nantes Atlantique Rink Hockey|Nantes ARH]] || 0 || - || 1 || 2017
+|-
+| - || [[Rink hockey club de Lyon|RHC Lyon]] || 0 || - || 1 || 2019
+|}
+
+== Notes et références ==
+<references/>
+
+== Voir aussi ==
+* [https://ffroller.fr/discipline/roller_hockey/ Site] de la [[Fédération française de roller et skateboard]] (Section roller in line hockey)
+
+{{Palette|Coupe de France de rink hockey|Rink hockey en France}}
+{{Portail|rink hockey|France}}
+
+[[Catégorie:Coupe de France masculine de rink hockey|*]]

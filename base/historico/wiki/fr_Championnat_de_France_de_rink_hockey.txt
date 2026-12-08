@@ -1,0 +1,595 @@
+{{Infobox Compétition sportive
+ | sport              = [[Rink hockey]]
+ | titre              = Nationale 1
+ | image              = Logo Championnat France N1 Elite Rink hockey.png
+ | création           = 1910
+ | catégorie          = 
+ | périodicité        = Annuelle
+ | lieu               = {{France}}
+ | participants       = 12 équipes
+ | statut des joueurs = 
+ | organisateur       = [[Fédération française de roller et skateboard]]
+ | tenant             = [[Skating Club de la Région Audomaroise|SCRA Saint-Omer]] ([[Championnat de France de rink hockey 2024-2025|2024-2025]])
+ | plus titré         = [[Union sportive Coutras|US Coutras]] (16)
+ | site web           = {{Site officiel|https://ffroller-skateboard.fr/blog/discipline/rink_hockey/}}
+ | Saison en cours    = {{Championnat de France de rink hockey en cours}}
+}}
+
+Le '''championnat de France de rink hockey''', appelé '''Nationale 1''', est une compétition annuelle mettant aux prises les douze meilleurs clubs de [[rink hockey]] en [[France]]. Le vainqueur de cette compétition est désigné champion de France de rink hockey. Le championnat est organisé par le [[Comité national de rink hockey]] de la [[Fédération française de roller et skateboard]].
+
+== Format ==
+
+[[File:Excelsior AC rink hockey 1932 décembre.jpg|thumb|Équipe de rink hockey de l'[[Excelsior Athlétic Club|Excelsior AC]] en décembre 1932]]
+
+Les douze équipes participant au championnat se rencontrent en matchs aller-retour. Le nombre de points attribués pour une victoire, une égalité et une défaite sont 3 points, 1 point et 0 point respectivement. Le classement final du championnat est déterminé par le nombre de points acquis. En cas d'égalité de points, les équipes sont départagées au goal-average particulier en déterminant celle ayant le plus grand nombre de points lors des matches joués entre équipes à égalité, puis si nécessaire celle ayant la plus grande différence de buts lors des matches joués entre équipes à égalité, puis si nécessaire celle ayant la plus grande différence de buts sur toute la compétition. En cas de nouvelle égalité le quotient entre le nombre de buts marqués et encaissés pendant le championnat détermine le classement.
+
+Le premier, désigné champion de France de Nationale 1, ainsi que le deuxième sont qualifiés pour l'édition suivante de la [[Ligue européenne des champions de rink hockey|Ligue européenne des champions]]. Les équipes classées de la troisième à la sixième place sont qualifiées pour la [[Coupe CERS]].
+
+Les équipes classées de la première à la neuvième place se maintiennent en Nationale 1, alors que les équipes classées onzième et douzième descendent en Nationale 2. Les deux équipes reléguées sont remplacées par les deux équipes classées première de chacune des poules du championnat de Nationale 2. Un barrage d'accession et de descente est organisé entre le dixième de Nationale 1 et une équipe classée deuxième de sa poule de Nationale 2. Le vainqueur de ce barrage participe la saison suivante au championnat de Nationale 1 et le vaincu au championnat de Nationale 2<ref name="Règlement">{{Lien web |titre=Règlement du Comité national de rink-hockey |url=http://rinkhockey.ffrs.asso.fr/component/option,com_docman/task,doc_details/gid,97/Itemid,35/ |site=rinkhockey.ffrs.asso.fr |date=juin 2008 |consulté le=9 mars 2009 |brisé le=22 novembre 2026 |archive-url=https://web.archive.org/web/20081114112846/http://rinkhockey.ffrs.asso.fr/component/option,com_docman/task,doc_details/gid,97/Itemid,35/ |archive-date=14 novembre 2008}}.</ref>.
+
+== Palmarès ==
+=== Palmarès entre 1911 et 1989 ===
+{| width="100%"
+| align="center" valign="top"|
+{| class="wikitable" style="text-align:center; width:90%;"
+! scope=col style="text-align:center; width:10%;"|Saison 
+! scope=col style="text-align:center; width:80%;"|Vainqueur 
+|-align="center" {{ligne grise}}
+| 1911
+|[[HC Orléans]] (1)
+|-align="center"
+| 1912
+| [[Hockey Club du Fresnoy|HC  Fresnoy (1)]]<ref>[https://gallica.bnf.fr/ark:/12148/bpt6k5749256n/f9.image.r=rink-hockey.langFR La Vie Sportive n°7]</ref>
+|-align="center" {{ligne grise}}
+| 1913
+| [[Hockey Club du Fresnoy|HC  Fresnoy]] (2)
+|-align="center"
+| 1914
+|[[Paris HC]] (1)
+|-align="center" {{ligne grise}}
+| 1915
+| Non joué
+|-align="center"
+| 1916
+| Non joué
+|-align="center" {{ligne grise}}
+| 1917
+| Non joué
+|-align="center"
+| 1918
+| Non joué
+|-align="center" {{ligne grise}}
+| 1919
+| [[Hockey Club du Fresnoy|HC  Fresnoy]] (3)<ref>[https://gallica.bnf.fr/ark:/12148/bpt6k5753488q/f3.zoom.r=rink-hockey.langFR La Vie Sportive n°119]</ref>
+|-align="center"
+| 1920
+|[[Paris HC]] (2)
+|-align="center" {{ligne grise}}
+| 1921
+|[[Paris HC]] (3)
+|-align="center"
+| 1922
+| [[Hockey Club du Fresnoy|HC  Fresnoy]] (4)
+|-align="center" {{ligne grise}}
+| 1923
+| [[Hockey Club du Fresnoy|HC  Fresnoy]] (5)
+|-align="center"
+| 1924
+|[[Rink Burdigalien]] (1)
+|-align="center" {{ligne grise}}
+| 1925
+| [[Stade bordelais omnisports|Stade Bordeaux UC]] (1)
+|-align="center"
+| 1926
+| Non joué
+|-align="center" {{ligne grise}}
+| 1927
+| [[Stade bordelais omnisports|Stade Bordeaux UC]] (2)
+|-align="center"
+| 1928
+| [[Hockey Club du Fresnoy|HC  Fresnoy]] (6)
+|-align="center" {{ligne grise}}
+| 1929
+| [[Stade bordelais omnisports|Stade Bordeaux UC]] (3)
+|-align="center"
+| 1930
+| [[Stade bordelais omnisports|Stade Bordeaux UC]] (4)
+|-align="center" {{ligne grise}}
+| 1931
+| [[Stade bordelais omnisports|Stade Bordeaux UC]] (5)
+|-align="center"
+| 1932
+| [[Stade bordelais omnisports|Stade Bordeaux UC]] (6)
+|-align="center" {{ligne grise}}
+| 1933
+| [[Stade bordelais omnisports|Stade Bordeaux UC]] (7)
+|-align="center"
+| 1934
+| [[Stade bordelais omnisports|Stade Bordeaux UC]] (8)
+|-align="center" {{ligne grise}}
+| 1935
+|[[Wattrelos HC]] (1)
+|-align="center"
+| 1936
+| [[SAG Cestas (rink-hockey)|SA Gazinet]] (1)
+|-align="center" {{ligne grise}}
+| 1937
+| [[Stade bordelais omnisports|Stade Bordeaux UC]] (9)
+|}
+| align="center" valign="top"|
+{| class="wikitable" style="text-align:center; width:70%;"
+! scope=col style="text-align:center; width:10%;"|Saison 
+! scope=col style="text-align:center; width:60%;"|Vainqueur 
+|-align="center" {{ligne grise}}
+| 1938
+| [[Football Club de Lyon|FC Lyon]] (1)
+|-align="center"
+| 1939
+| [[Football Club de Lyon|FC Lyon]] (2)
+|-align="center" {{ligne grise}}
+| 1940
+| Non joué
+|-align="center"
+| 1941
+| Non joué
+|-align="center" {{ligne grise}}
+| 1942
+| [[Biarritz olympique (rink hockey)|Biarritz OL]] (1) + [[Football Club de Lyon|FC Lyon]] (3)
+|-align="center"
+| 1943
+| [[Stade bordelais omnisports|Stade Bordeaux UC]] (10)
+|-align="center" {{ligne grise}}
+| 1944
+|[[Girondins de Bordeaux omnisports|Girondins ASP Bordeaux]] (1)<ref>{{Article
+|auteur1=Georges Duchesne
+|titre= Le Bilan du Rink-Hockey
+|périodique= Tous les sports : hebdomadaire officiel du Comité national des sports et des fédérations sportives françaises
+|volume=
+|numéro=135
+|date=13 mai 1944
+|pages=1
+|issn=
+|lire en ligne=https://gallica.bnf.fr/ark:/12148/bpt6k96656988/f1.item.r=1911%20Orl%C3%A9ans%20rink%20hockey.zoom
+|consulté le=21 mars 2021
+}}.</ref>
+|-align="center"
+| 1945
+| [[Biarritz olympique (rink hockey)|Biarritz OL]] (2)
+|-align="center" {{ligne grise}}
+| 1946
+| [[Biarritz olympique (rink hockey)|Biarritz OL]] (3)
+|-align="center"
+| 1947
+| [[SAG Cestas (rink-hockey)|SA Gazinet]] (2)
+|-align="center" {{ligne grise}}
+| 1948
+| [[ASPTT Bordeaux]] (1)
+|-align="center"
+| 1949
+| [[ASPTT Bordeaux]] (2)
+|-align="center" {{ligne grise}}
+| 1950
+| [[ASPTT Bordeaux]] (3)
+|-align="center"
+| 1951
+| [[ASPTT Bordeaux]] (4)
+|-align="center" {{ligne grise}}
+| 1952
+| [[Hockey Club du Fresnoy|HC  Fresnoy]] (7) ou [[Burdigala HC]] (1)
+|-align="center"
+| 1953
+| [[Hockey Club du Fresnoy|HC  Fresnoy]] (8) ou [[SAG Cestas (rink-hockey)|SA Gazinet]] (3)
+|-align="center" {{ligne grise}}
+| 1954
+|[[AC Bretons de la Loire]] (1) ou [[Burdigala HC]] (2)
+|-align="center"
+| 1955
+|[[AC Bretons de la Loire]] (2)
+|-align="center" {{ligne grise}}
+| 1956
+| [[ASPTT Bordeaux]] (5)
+|-align="center"
+| 1957
+|[[AC Bretons de la Loire]] (3)
+|-align="center" {{ligne grise}}
+| 1958
+| [[Biarritz olympique (rink hockey)|Biarritz OL]] (4)
+|-align="center"
+| 1959
+| [[Biarritz olympique (rink hockey)|Biarritz OL]] (5)
+|-align="center" {{ligne grise}}
+| 1960
+|[[Metallo Sport Chantenay]] (1)
+|-align="center"
+| 1961
+|[[Metallo Sport Chantenay]] (2)
+|-align="center" {{ligne grise}}
+| 1962
+|[[Burdigala Bordeaux]] (1)
+|-align="center"
+| 1963
+|[[Metallo Sport Chantenay]] (3)
+|-align="center" {{ligne grise}}
+| 1964
+| [[US Coutras]] (1)
+|}
+| align="center" valign="top"|
+{| class="wikitable" style="text-align:center; width:90%;"
+! scope=col style="text-align:center; width:10%;"|Saison 
+! scope=col style="text-align:center; width:80%;"|Vainqueur  
+|-align="center" {{ligne grise}}
+| 1965
+| [[Roller Skating de Gujan-Mestras|RS Gujan-Mestras]] (1)
+|-align="center"
+| 1966
+| [[US Coutras]] (2)
+|-align="center" {{ligne grise}}
+| 1967
+| [[Roller Skating de Gujan-Mestras|RS Gujan-Mestras]] (2)
+|-align="center"
+| 1968
+| [[US Coutras]] (3)
+|-align="center" {{ligne grise}}
+| 1969
+| [[Roller Skating de Gujan-Mestras|RS Gujan-Mestras]] (3)
+|-align="center"
+| 1970
+| [[US Coutras]] (4)
+|-align="center" {{ligne grise}}
+| 1971
+| [[US Coutras]] (5)
+|-align="center"
+| 1972
+| [[US Coutras]] (6)
+|-align="center" {{ligne grise}}
+| 1973
+| [[Roller Skating de Gujan-Mestras|RS Gujan-Mestras]] (4)
+|-align="center"
+| 1974
+| [[US Coutras]] (7)
+|-align="center" {{ligne grise}}
+| 1975
+| [[US Coutras]] (8)
+|-align="center"
+| 1976
+| [[LV La Roche sur Yon]] (1)
+|-align="center" {{ligne grise}}
+| 1977
+| [[US Coutras]] (9)
+|-align="center"
+| 1978
+| [[LV La Roche sur Yon]] (2)
+|-align="center" {{ligne grise}}
+| 1979
+| [[LV La Roche sur Yon]] (3)
+|-align="center"
+| 1980
+| [[US Coutras]] (10)
+|-align="center" {{ligne grise}}
+| 1981
+| [[Roller Skating de Gujan-Mestras|RS Gujan-Mestras]] (5)
+|-align="center"
+| 1982
+| [[LV La Roche sur Yon]] (4)
+|-align="center" {{ligne grise}}
+| 1983
+| [[US Coutras]] (11)
+|-align="center"
+| 1984
+| [[US Coutras]] (12)
+|-align="center" {{ligne grise}}
+| 1985
+| [[US Coutras]] (13)
+|-align="center"
+| 1986
+| [[US Coutras]] (14)
+|-align="center" {{ligne grise}}
+| 1987
+| [[LV La Roche sur Yon]] (5)
+|-align="center"
+| 1988
+| [[Roller Skating de Gujan-Mestras|RS Gujan-Mestras]] (6)
+|-align="center" {{ligne grise}}
+| 1989
+| [[LV La Roche sur Yon]] (6)
+|}
+|}
+
+Source : [http://www.ffrs.asso.fr/CommitesNat/RinkHockey/Rink-Hockey/Palmares/Fr-Sen-1911.html Le Palmarès sur le site de la fédération]
+
+=== Palmarès depuis 1990 ===
+{| class="wikitable centre"
+! scope=col;width="75"|Saison 
+! scope=col;width="150"|Vainqueur 
+! scope=col;width="150"|Second 
+! scope=col;width="150"|Troisième
+|- align="center" {{ligne grise}}
+| '''[[Championnat de France de rink hockey N1 1989-1990|1989-1990]]'''
+| '''[[Roller Skating de Gujan-Mestras|RS Gujan-Mestras]] (7)'''
+| [[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]]
+| [[SAG Cestas (rink-hockey)|SA Gazinet-Cestas]]
+|- align="center"
+| '''[[Championnat de France de rink hockey N1 1990-1991|1990-1991]]'''
+| '''[[Skating Club de la Région Audomaroise|SCRA Saint-Omer]] (1)'''
+| [[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]]
+| [[Roller Skating de Gujan-Mestras|RS Gujan-Mestras]]
+|- align="center" {{ligne grise}}
+| '''[[Championnat de France de rink hockey N1 1991-1992|1991-1992]]'''
+| '''[[Skating Club de la Région Audomaroise|SCRA Saint-Omer]] (2)'''
+| [[SAG Cestas (rink-hockey)|SA Gazinet-Cestas]]
+| [[Nantes Atlantique Rink Hockey|Nantes ARH]]
+|- align="center"
+| '''[[Championnat de France de rink hockey N1 1992-1993|1992-1993]]'''
+| '''[[Skating Club de la Région Audomaroise|SCRA Saint-Omer]] (3)'''
+| [[Nantes Atlantique Rink Hockey|Nantes ARH]]
+| [[Roller Skating de Gujan-Mestras|RS Gujan-Mestras]]
+|- align="center" {{ligne grise}}
+| '''[[Championnat de France de rink hockey N1 1993-1994|1993-1994]]'''
+| '''[[Skating Club de la Région Audomaroise|SCRA Saint-Omer]] (4)'''
+| [[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]]
+| [[Nantes Atlantique Rink Hockey|Nantes ARH]]
+|- align="center"
+| '''[[Championnat de France de rink hockey N1 1994-1995|1994-1995]]'''
+| '''[[Nantes Atlantique Rink Hockey|Nantes ARH]] (1)'''
+| [[Skating Club de la Région Audomaroise|SCRA Saint-Omer]]
+| [[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]]
+|- align="center" {{ligne grise}}
+| '''[[Championnat de France de rink hockey N1 1995-1996|1995-1996]]'''
+| '''[[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]] (7)'''
+| [[Hockey Club Quévertois|HC Quévert]]
+| [[Skating Club de la Région Audomaroise|SCRA Saint-Omer]]
+|- align="center"
+| '''[[Championnat de France de rink hockey N1 1996-1997|1996-1997]]'''
+| '''[[Hockey Club Quévertois|HC Quévert]] (1)'''
+| [[Roller Olympique Club Vaulx-en-Velin|ROC Vaulx en Velin]]
+| [[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]]
+|- align="center" {{ligne grise}}
+| '''[[Championnat de France de rink hockey N1 1997-1998|1997-1998]]'''
+| '''[[Hockey Club Quévertois|HC Quévert]] (2)'''
+| [[Sport athlétique Mérignac|SA Mérignac]]
+| [[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]]
+|- align="center"
+| '''[[Championnat de France de rink hockey N1 1998-1999|1998-1999]]'''
+| '''[[Hockey Club Quévertois|HC Quévert]] (3)'''
+| [[Skating Club de la Région Audomaroise|SCRA Saint-Omer]]
+| [[Sport athlétique Mérignac|SA Mérignac]]
+|- align="center" {{ligne grise}}
+| '''[[Championnat de France de rink hockey N1 1999-2000|1999-2000]]'''
+| '''[[Hockey Club Quévertois|HC Quévert]] (4)'''
+| [[Roller Olympique Club Vaulx-en-Velin|ROC Vaulx-en-Velin]]
+| [[Skating Club de la Région Audomaroise|SCRA Saint-Omer]]
+|- align="center"
+| '''[[Championnat de France de rink hockey N1 2000-2001|2000-2001]]'''
+| '''[[Skating Club de la Région Audomaroise|SCRA Saint-Omer]] (5)'''
+| [[Hockey Club Quévertois|HC Quévert]]
+| [[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]]
+|- align="center" {{ligne grise}}
+| '''[[Championnat de France de rink hockey N1 2001-2002|2001-2002]]'''
+| '''[[Hockey Club Quévertois|HC Quévert]] (5)'''
+| [[Skating Club de la Région Audomaroise|SCRA Saint-Omer]]
+| [[Nantes Atlantique Rink Hockey|Nantes ARH]]
+|- align="center"
+| '''[[Championnat de France de rink hockey N1 2002-2003|2002-2003]]'''
+| '''[[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]] (8)'''
+| [[Skating Club de la Région Audomaroise|SCRA Saint-Omer]]
+| [[Sport athlétique Mérignac|SA Mérignac]]
+|- align="center" {{ligne grise}}
+| '''[[Championnat de France de rink hockey N1 2003-2004|2003-2004]]'''
+| '''[[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]] (9)'''
+| [[Hockey Club Quévertois|HC Quévert]]
+| [[Skating Club de la Région Audomaroise|SCRA Saint-Omer]]
+|- align="center"
+| '''[[Championnat de France de rink hockey N1 2004-2005|2004-2005]]'''
+| '''[[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]] (10)'''
+| [[Sport athlétique Mérignac|SA Mérignac]]
+| [[Hockey Club Quévertois|HC Quévert]]
+|- align="center" {{ligne grise}}
+| '''[[Championnat de France de rink hockey N1 2005-2006|2005-2006]]'''
+| '''[[Skating Club de la Région Audomaroise|SCRA Saint-Omer]] (6)'''
+| [[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]]
+| [[Union sportive Coutras|US Coutras]]
+|- align="center"
+| '''[[Championnat de France de rink hockey N1 2006-2007|2006-2007]]'''
+| '''[[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]] (11)'''
+| [[Stade Ploufraganais Roller-Skating|SPRS Ploufragan]]
+| [[Skating Club de la Région Audomaroise|SCRA Saint-Omer]]
+|- align="center"
+| '''[[Championnat de France de rink hockey N1 2007-2008|2007-2008]]'''
+| '''[[Hockey Club Quévertois|HC Quévert]] (6)'''
+| [[Skating Club de la Région Audomaroise|SCRA Saint-Omer]]
+| [[Sport athlétique Mérignac|SA Mérignac]]
+|- align="center" {{ligne grise}}
+| '''[[Championnat de France de rink hockey N1 2008-2009|2008-2009]]'''
+| '''[[Skating Club de la Région Audomaroise|SCRA Saint-Omer]] (7)'''
+| [[Hockey Club Quévertois|HC Quévert]]
+| [[US Coutras]]
+|- align="center"
+| '''[[Championnat de France de rink hockey N1 2009-2010|2009-2010]]'''
+| '''[[US Coutras]] (15)'''
+| [[Hockey Club Quévertois|HC Quévert]]
+| [[Skating Club de la Région Audomaroise|SCRA Saint-Omer]]
+|- align="center" {{ligne grise}}
+| '''[[Championnat de France de rink hockey N1 2010-2011|2010-2011]]'''
+| '''[[US Coutras]] (16)'''
+| [[Skating Club de la Région Audomaroise|SCRA Saint-Omer]]
+| [[Hockey Club Quévertois|HC Quévert]]
+|- align="center"
+| '''[[Championnat de France de rink hockey N1 2011-2012|2011-2012]]'''
+| '''[[Hockey Club Quévertois|HC Quévert]] (7)'''
+| [[Skating Club de la Région Audomaroise|SCRA Saint-Omer]]
+| [[US Coutras]]
+|- align="center"
+| '''[[Championnat de France de rink hockey N1 2012-2013|2012-2013]]'''
+| '''[[Skating Club de la Région Audomaroise|SCRA Saint-Omer]] (8)'''
+| [[Hockey Club Quévertois|HC Quévert]]
+| [[RAC Saint-Brieuc]]
+|- align="center"
+| '''[[Championnat de France de rink hockey N1 2013-2014|2013-2014]]'''
+| '''[[Hockey Club Quévertois|HC Quévert]] (8)'''
+| [[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]]
+| [[Skating Club de la Région Audomaroise|SCRA Saint-Omer]]
+|- align="center"
+| '''[[Championnat de France de rink hockey 2014-2015|2014-2015]]'''
+| '''[[Hockey Club Quévertois|HC Quévert]] (9)'''
+| [[Sport athlétique Mérignac|SA Mérignac]]
+| [[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]]
+|- align="center"
+| '''[[Championnat de France de rink hockey N1 2015-2016|2015-2016]]'''
+| '''[[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]] (12)'''
+| [[Sport athlétique Mérignac|SA Mérignac]]
+| [[Hockey Club Quévertois|HC Quévert]]
+|- align="center"
+| '''[[Championnat de France de rink hockey 2016-2017|2016-2017]]'''
+| '''[[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]] (13)'''
+| [[Hockey Club Quévertois|HC Quévert]]
+| [[Skating Club de la Région Audomaroise|SCRA Saint-Omer]]
+|- align="center"
+| '''[[Championnat de France de rink hockey 2017-2018|2017-2018]]'''
+| '''[[Hockey Club Quévertois|HC Quévert]] (10)'''
+| [[Skating Club de la Région Audomaroise|SCRA Saint-Omer]]
+| [[Sport athlétique Mérignac|SA Mérignac]]
+|- align="center"
+| '''[[Championnat de France de rink hockey 2018-2019|2018-2019]]'''
+| '''[[Hockey Club Quévertois|HC Quévert]] (11)'''
+| [[Skating Club de la Région Audomaroise|SCRA Saint-Omer]]
+| [[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]]
+|- align="center"
+| '''[[Championnat de France de rink hockey 2019-2020|2019-2020]]'''
+| '''[[Skating Club de la Région Audomaroise|SCRA Saint-Omer]] (9)'''
+| [[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]]
+| [[Hockey Club Quévertois|HC Quévert]]
+|- align="center"
+| '''[[Championnat de France de rink hockey 2020-2021|2020-2021]]'''
+| colspan="3" align="center" | ''Non attribué''
+|- align="center"
+| '''[[Championnat de France de rink hockey 2021-2022|2021-2022]]'''
+| '''[[Skating Club de la Région Audomaroise|SCRA Saint-Omer]] (10)'''
+| [[Hockey Club Quévertois|HC Quévert]]
+| [[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]]
+|- align="center"
+|'''[[Championnat de France de rink hockey 2022-2023|2022-2023]]'''
+|'''[[Skating Club de la Région Audomaroise|SCRA Saint-Omer]] (11)'''
+| [[Hockey Club Quévertois|HC Quévert]]
+| [[Union sportive Coutras|US Coutras]]
+|- align="center"
+|'''[[Championnat de France de rink hockey 2023-2024|2023-2024]]'''
+|'''[[Skating Club de la Région Audomaroise|SCRA Saint-Omer]] (12)'''
+| [[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche-sur-Yon]]
+| [[Hockey Club Quévertois|HC Quévert]]
+|- align="center"
+|'''[[Championnat de France de rink hockey 2024-2025|2024-2025]]'''
+|'''[[Skating Club de la Région Audomaroise|SCRA Saint-Omer]] (13)'''
+| [[Hockey Club Quévertois|HC Quévert]]
+| [[Union sportive Coutras|US Coutras]]
+|- align="center"
+|'''[[Championnat de France de rink hockey 2025-2026|2025-2026]]'''
+|'''[[SCRA Saint-Omer]]''' '''(14)'''
+|'''[[HC Quévert]]'''
+|'''[[LV La Roche sur Yon]]'''
+|}
+
+== Victoires par club ==
+
+{| border="0" style="border: 1px solid #999; background-color:#FFFFFF"
+|-align="center" bgcolor="#CCCCCC"
+!width="30"|Rang
+!width="150"|Club
+!width="30"|Nb
+|- {{ligne grise}}
+| 1
+| [[Union sportive Coutras|US Coutras]]
+| 16
+|- {{ligne grise}}
+| 2
+| [[La Vendéenne La Roche-sur-Yon (rink hockey)|LV La Roche/Yon]]
+| 13
+|- {{ligne grise}}
+| 3
+| [[Skating Club de la région audomaroise|SCRA Saint-Omer]]
+| 13
+|- {{ligne grise}}
+| -
+| [[Hockey Club quévertois|HC Quévert]]
+| 11
+|- {{ligne grise}}
+| 5
+| [[Stade bordelais omnisports|Stade Bordelais UC]]
+| 10
+|- {{ligne grise}}
+| 6
+| [[Hockey Club du Fresnoy|HC Fresnoy]]
+| 8
+|- {{ligne grise}}
+| 7
+| [[Roller skating de Gujan-Mestras|RS Gujan-Mestras]]
+| 7
+|- {{ligne grise}}
+| 8
+| [[Biarritz olympique (rink hockey)|Biarritz OL]]
+| 5
+|- {{ligne grise}}
+| 9
+| [[ASPTT Bordeaux]]
+| 5
+|- {{ligne grise}}
+| 10
+| [[Paris HC]]
+| 3
+|-  {{ligne grise}}
+| 11
+| [[SA Gazinet]]
+| 3
+|- {{ligne grise}}
+| 12
+| [[Football Club de Lyon|FC Lyon]]
+| 3
+|- {{ligne grise}}
+| 13
+| [[AC Bretons de la Loire]]
+| 3
+|- {{ligne grise}}
+| 14
+| [[Metallo Sport Chantenay]]
+| 3
+|- {{ligne grise}}
+| 15
+| [[Burdigala HC]]
+| 2
+|- {{ligne grise}}
+| 16
+| [[HC Orléans]]
+| 1
+|- {{ligne grise}}
+| 17
+| [[Rink Burdigalien]]
+| 1
+|- {{ligne grise}}
+| 18
+| [[Wattrelos HC]]
+| 1
+|- {{ligne grise}}
+| 19
+| [[Girondins de Bordeaux omnisports|Girondins Bordeaux]]
+| 1
+|- {{ligne grise}}
+| 20
+| [[Burdigala Bordeaux]]
+| 1
+|}
+
+== Voir aussi ==
+* [[Championnat de France de rink hockey féminin]]
+
+== Notes et références ==
+{{Références}}
+
+== Liens externes ==
+* {{Lien web |titre=Site de la Fédération française de roller et skateboard (Section rink hockey) |url=https://ffroller.fr/discipline/rink_hockey/ |site=ffroller.fr |brisé le=22 novembre 2026 |archive-url=https://web.archive.org/web/20160330060200/http://ffroller.fr:80/discipline/rink_hockey/ |archive-date=30 mars 2016}}
+
+{{Palette|Championnat de France de rink hockey N1|Rink hockey en France}}
+{{Portail|rink hockey|France}}
+
+[[Catégorie:Championnat de France de rink hockey|*]]
+[[Catégorie:Compétition fondée en 1910]]
+[[Catégorie:Rink hockey en 1911]]
+[[Catégorie:Sport en France en 1911]]

@@ -1,0 +1,2521 @@
+{
+ "Serie A1": {
+  "src": "Wikipédia · Albo d'oro do campeonato italiano (desde 1922; só o campeão)",
+  "rows": [
+   {
+    "y": "2025/26",
+    "a": [
+     "Hockey Trissino"
+    ]
+   },
+   {
+    "y": "2024/25",
+    "a": [
+     "Hockey Trissino"
+    ]
+   },
+   {
+    "y": "2023/24",
+    "a": [
+     "HC Forte dei Marmi"
+    ]
+   },
+   {
+    "y": "2022/23",
+    "a": [
+     "Hockey Trissino"
+    ]
+   },
+   {
+    "y": "2021/22",
+    "a": [
+     "Hockey Trissino"
+    ]
+   },
+   {
+    "y": "2020/21",
+    "a": [
+     "Amatori Lodi"
+    ]
+   },
+   {
+    "y": "2019/20",
+    "nota": "Título não atribuído (pandemia)"
+   },
+   {
+    "y": "2018/19",
+    "a": [
+     "HC Forte dei Marmi"
+    ]
+   },
+   {
+    "y": "2017/18",
+    "a": [
+     "Amatori Lodi"
+    ]
+   },
+   {
+    "y": "2016/17",
+    "a": [
+     "Amatori Lodi"
+    ]
+   },
+   {
+    "y": "2015/16",
+    "a": [
+     "HC Forte dei Marmi"
+    ]
+   },
+   {
+    "y": "2014/15",
+    "a": [
+     "HC Forte dei Marmi"
+    ]
+   },
+   {
+    "y": "2013/14",
+    "a": [
+     "HC Forte dei Marmi"
+    ]
+   },
+   {
+    "y": "2012/13",
+    "a": [
+     "HC Valdagno"
+    ]
+   },
+   {
+    "y": "2011/12",
+    "a": [
+     "HC Valdagno"
+    ]
+   },
+   {
+    "y": "2010/11",
+    "a": [
+     "CGC Viareggio"
+    ]
+   },
+   {
+    "y": "2009/10",
+    "a": [
+     "HC Valdagno"
+    ]
+   },
+   {
+    "y": "2008/09",
+    "a": [
+     "Hockey Bassano"
+    ]
+   },
+   {
+    "y": "2007/08",
+    "a": [
+     "Follonica Hockey"
+    ]
+   },
+   {
+    "y": "2006/07",
+    "a": [
+     "Follonica Hockey"
+    ]
+   },
+   {
+    "y": "2005/06",
+    "a": [
+     "Follonica Hockey"
+    ]
+   },
+   {
+    "y": "2004/05",
+    "a": [
+     "Follonica Hockey"
+    ]
+   },
+   {
+    "y": "2003/04",
+    "a": [
+     "Hockey Bassano"
+    ]
+   },
+   {
+    "y": "2002/03",
+    "a": [
+     "Hockey Prato"
+    ]
+   },
+   {
+    "y": "2001/02",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "2000/01",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1999/00",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1998/99",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1997/98",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1996/97",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1995/96",
+    "a": [
+     "~Roller Monza"
+    ]
+   },
+   {
+    "y": "1994/95",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1993/94",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1992/93",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1991/92",
+    "a": [
+     "~Roller Monza"
+    ]
+   },
+   {
+    "y": "1990/91",
+    "a": [
+     "Seregno Hockey"
+    ]
+   },
+   {
+    "y": "1989/90",
+    "a": [
+     "~Roller Monza"
+    ]
+   },
+   {
+    "y": "1988/89",
+    "a": [
+     "~Roller Monza"
+    ]
+   },
+   {
+    "y": "1987/88",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1986/87",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1985/86",
+    "a": [
+     "Amatori Vercelli"
+    ]
+   },
+   {
+    "y": "1984/85",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1983/84",
+    "a": [
+     "Amatori Vercelli"
+    ]
+   },
+   {
+    "y": "1982/83",
+    "a": [
+     "Amatori Vercelli"
+    ]
+   },
+   {
+    "y": "1981/82",
+    "a": [
+     "~Reggiana"
+    ]
+   },
+   {
+    "y": "1980/81",
+    "a": [
+     "Amatori Lodi"
+    ]
+   },
+   {
+    "y": "1979/80",
+    "a": [
+     "AFP Giovinazzo"
+    ]
+   },
+   {
+    "y": "1979",
+    "a": [
+     "Hockey Breganze"
+    ]
+   },
+   {
+    "y": "1978",
+    "a": [
+     "Hockey Trissino"
+    ]
+   },
+   {
+    "y": "1977",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1976",
+    "a": [
+     "Hockey Breganze"
+    ]
+   },
+   {
+    "y": "1975",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1974",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1973",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1972",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1971",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1970",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1969",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1968",
+    "a": [
+     "HRC Monza"
+    ]
+   },
+   {
+    "y": "1967",
+    "a": [
+     "~Triestina"
+    ]
+   },
+   {
+    "y": "1966",
+    "a": [
+     "HRC Monza"
+    ]
+   },
+   {
+    "y": "1965",
+    "a": [
+     "HRC Monza"
+    ]
+   },
+   {
+    "y": "1964",
+    "a": [
+     "~Triestina"
+    ]
+   },
+   {
+    "y": "1963",
+    "a": [
+     "~Triestina"
+    ]
+   },
+   {
+    "y": "1962",
+    "a": [
+     "~Triestina"
+    ]
+   },
+   {
+    "y": "1961",
+    "a": [
+     "HRC Monza"
+    ]
+   },
+   {
+    "y": "1960",
+    "a": [
+     "Amatori Modena"
+    ]
+   },
+   {
+    "y": "1959",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1958",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1957",
+    "a": [
+     "Amatori Modena"
+    ]
+   },
+   {
+    "y": "1956",
+    "a": [
+     "HRC Monza"
+    ]
+   },
+   {
+    "y": "1955",
+    "a": [
+     "~Triestina"
+    ]
+   },
+   {
+    "y": "1954",
+    "a": [
+     "~Triestina"
+    ]
+   },
+   {
+    "y": "1953",
+    "a": [
+     "HRC Monza"
+    ]
+   },
+   {
+    "y": "1952",
+    "a": [
+     "~Triestina"
+    ]
+   },
+   {
+    "y": "1951",
+    "a": [
+     "HRC Monza"
+    ]
+   },
+   {
+    "y": "1950",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1949",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1948",
+    "a": [
+     "~Edera Trieste"
+    ]
+   },
+   {
+    "y": "1947",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1946",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1945",
+    "a": [
+     "~Triestina"
+    ]
+   },
+   {
+    "y": "1943 e 1944",
+    "nota": "Não se disputou (guerra)"
+   },
+   {
+    "y": "1942",
+    "a": [
+     "~Triestina"
+    ]
+   },
+   {
+    "y": "1941",
+    "a": [
+     "~Triestina"
+    ]
+   },
+   {
+    "y": "1940",
+    "a": [
+     "~Triestina"
+    ]
+   },
+   {
+    "y": "1939",
+    "a": [
+     "~Triestina"
+    ]
+   },
+   {
+    "y": "1938",
+    "a": [
+     "~Triestina"
+    ]
+   },
+   {
+    "y": "1937",
+    "a": [
+     "~Triestina"
+    ]
+   },
+   {
+    "y": "1936",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1935",
+    "a": [
+     "~Milan"
+    ]
+   },
+   {
+    "y": "1934",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1933",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1932",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1931",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1930",
+    "a": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1929",
+    "a": [
+     "~Triestina"
+    ]
+   },
+   {
+    "y": "1928",
+    "a": [
+     "~Triestina"
+    ]
+   },
+   {
+    "y": "1927",
+    "a": [
+     "~Triestina"
+    ]
+   },
+   {
+    "y": "1926",
+    "a": [
+     "~Triestina"
+    ]
+   },
+   {
+    "y": "1925",
+    "a": [
+     "~Triestina"
+    ]
+   },
+   {
+    "y": "1924",
+    "a": [
+     "~Sempione Milano"
+    ]
+   },
+   {
+    "y": "1923",
+    "a": [
+     "~Sempione Milano"
+    ]
+   },
+   {
+    "y": "1922",
+    "a": [
+     "~Pola"
+    ]
+   }
+  ]
+ },
+ "Coppa Italia": {
+  "src": "Wikipédia · Coppa Italia di hockey su pista (desde 1966)",
+  "rows": [
+   {
+    "y": "2025/26",
+    "a": [
+     "Hockey Trissino"
+    ],
+    "b": []
+   },
+   {
+    "y": "2024/25",
+    "a": [
+     "Hockey Trissino"
+    ],
+    "b": [
+     "Amatori Lodi"
+    ]
+   },
+   {
+    "y": "2023/24",
+    "a": [
+     "HC Forte dei Marmi"
+    ],
+    "b": [
+     "Follonica Hockey"
+    ]
+   },
+   {
+    "y": "2022/23",
+    "a": [
+     "Hockey Trissino"
+    ],
+    "b": [
+     "Amatori Lodi"
+    ]
+   },
+   {
+    "y": "2021/22",
+    "a": [
+     "Hockey Sarzana"
+    ],
+    "b": [
+     "HC Forte dei Marmi"
+    ]
+   },
+   {
+    "y": "2020/21",
+    "a": [
+     "Amatori Lodi"
+    ],
+    "b": [
+     "HC Forte dei Marmi"
+    ]
+   },
+   {
+    "y": "2018/19",
+    "a": [
+     "Hockey Breganze"
+    ],
+    "b": [
+     "Hockey Sarzana"
+    ]
+   },
+   {
+    "y": "2017/18",
+    "a": [
+     "Follonica Hockey"
+    ],
+    "b": [
+     "HC Forte dei Marmi"
+    ]
+   },
+   {
+    "y": "2016/17",
+    "a": [
+     "HC Forte dei Marmi"
+    ],
+    "b": [
+     "Hockey Bassano"
+    ]
+   },
+   {
+    "y": "2015/16",
+    "a": [
+     "Amatori Lodi"
+    ],
+    "b": [
+     "Hockey Bassano"
+    ]
+   },
+   {
+    "y": "2014/15",
+    "a": [
+     "Hockey Breganze"
+    ],
+    "b": [
+     "CGC Viareggio"
+    ]
+   },
+   {
+    "y": "2013/14",
+    "a": [
+     "HC Valdagno"
+    ],
+    "b": [
+     "CGC Viareggio"
+    ]
+   },
+   {
+    "y": "2012/13",
+    "a": [
+     "HC Valdagno"
+    ],
+    "b": [
+     "CGC Viareggio"
+    ]
+   },
+   {
+    "y": "2011/12",
+    "a": [
+     "Amatori Lodi"
+    ],
+    "b": [
+     "Hockey Bassano"
+    ]
+   },
+   {
+    "y": "2010/11",
+    "a": [
+     "CGC Viareggio"
+    ],
+    "b": [
+     "HC Valdagno"
+    ]
+   },
+   {
+    "y": "2009/10",
+    "a": [
+     "Follonica Hockey"
+    ],
+    "b": [
+     "CGC Viareggio"
+    ]
+   },
+   {
+    "y": "2008/09",
+    "a": [
+     "Follonica Hockey"
+    ],
+    "b": [
+     "HC Valdagno"
+    ]
+   },
+   {
+    "y": "2007/08",
+    "a": [
+     "Follonica Hockey"
+    ],
+    "b": [
+     "Amatori Lodi"
+    ]
+   },
+   {
+    "y": "2006/07",
+    "a": [
+     "Follonica Hockey"
+    ],
+    "b": [
+     "Hockey Bassano"
+    ]
+   },
+   {
+    "y": "2005/06",
+    "a": [
+     "Follonica Hockey"
+    ],
+    "b": [
+     "Hockey Prato"
+    ]
+   },
+   {
+    "y": "2004/05",
+    "a": [
+     "Follonica Hockey"
+    ],
+    "b": [
+     "Hockey Bassano"
+    ]
+   },
+   {
+    "y": "2003/04",
+    "a": [
+     "Hockey Bassano"
+    ],
+    "b": [
+     "Hockey Prato"
+    ]
+   },
+   {
+    "y": "2002/03",
+    "a": [
+     "Hockey Prato"
+    ],
+    "b": [
+     "Hockey Bassano"
+    ]
+   },
+   {
+    "y": "2001/02",
+    "a": [
+     "~Hockey Novara"
+    ],
+    "b": [
+     "Hockey Prato"
+    ]
+   },
+   {
+    "y": "2000/01",
+    "a": [
+     "~Hockey Novara"
+    ],
+    "b": [
+     "Hockey Bassano"
+    ]
+   },
+   {
+    "y": "1999/00",
+    "a": [
+     "~Hockey Novara"
+    ],
+    "b": [
+     "Amatori Vercelli"
+    ]
+   },
+   {
+    "y": "1998/99",
+    "a": [
+     "~Hockey Novara"
+    ],
+    "b": [
+     "~Salerno"
+    ]
+   },
+   {
+    "y": "1997/98",
+    "a": [
+     "~Hockey Novara"
+    ],
+    "b": [
+     "~Salerno"
+    ]
+   },
+   {
+    "y": "1996/97",
+    "a": [
+     "~Hockey Novara"
+    ],
+    "b": [
+     "Hockey Bassano"
+    ]
+   },
+   {
+    "y": "1995/96",
+    "a": [
+     "~Hockey Novara"
+    ],
+    "b": [
+     "Amatori Lodi"
+    ]
+   },
+   {
+    "y": "1994/95",
+    "a": [
+     "~Hockey Novara"
+    ],
+    "b": [
+     "~Roller Monza"
+    ]
+   },
+   {
+    "y": "1993/94",
+    "a": [
+     "~Hockey Novara"
+    ],
+    "b": [
+     "~Roller Monza"
+    ]
+   },
+   {
+    "y": "1992/93",
+    "a": [
+     "~Hockey Novara"
+    ],
+    "b": [
+     "Amatori Lodi"
+    ]
+   },
+   {
+    "y": "1989/90",
+    "a": [
+     "~Roller Monza"
+    ],
+    "b": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1988/89",
+    "a": [
+     "HRC Monza"
+    ],
+    "b": [
+     "~Roller Monza"
+    ]
+   },
+   {
+    "y": "1987/88",
+    "a": [
+     "~Hockey Novara"
+    ],
+    "b": [
+     "~Roller Monza"
+    ]
+   },
+   {
+    "y": "1986/87",
+    "a": [
+     "~Hockey Novara"
+    ],
+    "b": [
+     "Amatori Lodi"
+    ]
+   },
+   {
+    "y": "1985/86",
+    "a": [
+     "~Hockey Novara"
+    ],
+    "b": [
+     "CP Grosseto"
+    ]
+   },
+   {
+    "y": "1984/85",
+    "a": [
+     "~Hockey Novara"
+    ],
+    "b": [
+     "Hockey Pordenone"
+    ]
+   },
+   {
+    "y": "1983/84",
+    "a": [
+     "HRC Monza"
+    ],
+    "b": [
+     "AFP Giovinazzo"
+    ]
+   },
+   {
+    "y": "1982/83",
+    "a": [
+     "Amatori Vercelli"
+    ],
+    "b": [
+     "AFP Giovinazzo"
+    ]
+   },
+   {
+    "y": "1981/82",
+    "a": [
+     "Follonica Hockey"
+    ],
+    "b": [
+     "AFP Giovinazzo"
+    ]
+   },
+   {
+    "y": "1980/81",
+    "a": [
+     "Hockey Bassano"
+    ],
+    "b": [
+     "Hockey Pordenone"
+    ]
+   },
+   {
+    "y": "1979/80",
+    "a": [
+     "Hockey Pordenone"
+    ],
+    "b": [
+     "~Reggiana"
+    ]
+   },
+   {
+    "y": "1977/78",
+    "a": [
+     "Amatori Lodi"
+    ],
+    "b": [
+     "AFP Giovinazzo"
+    ]
+   },
+   {
+    "y": "1976/77",
+    "a": [
+     "Follonica Hockey"
+    ],
+    "b": [
+     "AFP Giovinazzo"
+    ]
+   },
+   {
+    "y": "1975/76",
+    "a": [
+     "~Hockey Novara"
+    ],
+    "b": [
+     "CGC Viareggio"
+    ]
+   },
+   {
+    "y": "1974/75",
+    "a": [
+     "Hockey Breganze"
+    ],
+    "b": [
+     "~Hockey Novara"
+    ]
+   },
+   {
+    "y": "1973/74",
+    "a": [
+     "Hockey Trissino"
+    ],
+    "b": [
+     "AFP Giovinazzo"
+    ]
+   },
+   {
+    "y": "1971/72",
+    "a": [
+     "~Hockey Novara"
+    ],
+    "b": [
+     "Hockey Breganze"
+    ]
+   },
+   {
+    "y": "1970/71",
+    "a": [
+     "HRC Monza"
+    ],
+    "b": [
+     "Amatori Modena"
+    ]
+   },
+   {
+    "y": "1969/70",
+    "a": [
+     "~Hockey Novara"
+    ],
+    "b": [
+     "Hockey Breganze"
+    ]
+   },
+   {
+    "y": "1968/69",
+    "a": [
+     "~Hockey Novara"
+    ],
+    "b": [
+     "Amatori Modena"
+    ]
+   },
+   {
+    "y": "1967/68",
+    "a": [
+     "Hockey Breganze"
+    ],
+    "b": [
+     "~Triestina"
+    ]
+   },
+   {
+    "y": "1966/67",
+    "a": [
+     "~Hockey Novara"
+    ],
+    "b": [
+     "~DLF Trieste"
+    ]
+   },
+   {
+    "y": "1965/66",
+    "a": [
+     "~Hockey Novara"
+    ],
+    "b": [
+     "~HC Lodi"
+    ]
+   }
+  ]
+ },
+ "Supercoppa Italiana": {
+  "src": "Wikipédia · Supercoppa italiana di hockey su pista (desde 2005)",
+  "rows": [
+   {
+    "y": "2025/26",
+    "a": [
+     "Hockey Trissino"
+    ],
+    "b": [
+     "Amatori Lodi"
+    ]
+   },
+   {
+    "y": "2024/25",
+    "a": [
+     "Follonica Hockey"
+    ],
+    "b": [
+     "HC Forte dei Marmi"
+    ]
+   },
+   {
+    "y": "2023/24",
+    "a": [
+     "Hockey Trissino"
+    ],
+    "b": [
+     "Amatori Lodi"
+    ]
+   },
+   {
+    "y": "2022/23",
+    "a": [
+     "Hockey Trissino"
+    ],
+    "b": [
+     "Hockey Sarzana"
+    ]
+   },
+   {
+    "y": "2021/22",
+    "a": [
+     "HC Forte dei Marmi"
+    ],
+    "b": [
+     "Amatori Lodi"
+    ]
+   },
+   {
+    "y": "2019/20",
+    "a": [
+     "HC Forte dei Marmi"
+    ],
+    "b": [
+     "Hockey Breganze"
+    ]
+   },
+   {
+    "y": "2018/19",
+    "a": [
+     "Amatori Lodi"
+    ],
+    "b": [
+     "Follonica Hockey"
+    ]
+   },
+   {
+    "y": "2017/18",
+    "a": [
+     "HC Forte dei Marmi"
+    ],
+    "b": [
+     "Amatori Lodi"
+    ]
+   },
+   {
+    "y": "2016/17",
+    "a": [
+     "Amatori Lodi"
+    ],
+    "b": [
+     "HC Forte dei Marmi"
+    ]
+   },
+   {
+    "y": "2015/16",
+    "a": [
+     "Hockey Breganze"
+    ],
+    "b": [
+     "HC Forte dei Marmi"
+    ]
+   },
+   {
+    "y": "2014/15",
+    "a": [
+     "HC Forte dei Marmi"
+    ],
+    "b": [
+     "HC Valdagno"
+    ]
+   },
+   {
+    "y": "2013/14",
+    "a": [
+     "CGC Viareggio"
+    ],
+    "b": [
+     "HC Valdagno"
+    ]
+   },
+   {
+    "y": "2012/13",
+    "a": [
+     "HC Valdagno"
+    ],
+    "b": [
+     "Amatori Lodi"
+    ]
+   },
+   {
+    "y": "2011/12",
+    "a": [
+     "HC Valdagno"
+    ],
+    "b": [
+     "CGC Viareggio"
+    ]
+   },
+   {
+    "y": "2010/11",
+    "a": [
+     "HC Valdagno"
+    ],
+    "b": [
+     "Follonica Hockey"
+    ]
+   },
+   {
+    "y": "2009/10",
+    "a": [
+     "Hockey Bassano"
+    ],
+    "b": [
+     "Follonica Hockey"
+    ]
+   },
+   {
+    "y": "2008/09",
+    "a": [
+     "Follonica Hockey"
+    ],
+    "b": [
+     "Amatori Lodi"
+    ]
+   },
+   {
+    "y": "2007/08",
+    "a": [
+     "Hockey Bassano"
+    ],
+    "b": [
+     "Follonica Hockey"
+    ]
+   },
+   {
+    "y": "2006/07",
+    "a": [
+     "Follonica Hockey"
+    ],
+    "b": [
+     "Hockey Prato"
+    ]
+   },
+   {
+    "y": "2005/06",
+    "a": [
+     "Follonica Hockey"
+    ],
+    "b": [
+     "Hockey Bassano"
+    ]
+   }
+  ]
+ },
+ "Nationale 1 Élite": {
+  "src": "Wikipédia · Championnat de France de rink hockey (desde 1911; 2.º e 3.º desde 1989/90)",
+  "rows": [
+   {
+    "y": "2025/26",
+    "a": [
+     "SCRA Saint-Omer"
+    ],
+    "b": [
+     "Dinan Quévert HC"
+    ],
+    "c": [
+     "La Vendéenne"
+    ]
+   },
+   {
+    "y": "2024/25",
+    "a": [
+     "SCRA Saint-Omer"
+    ],
+    "b": [
+     "Dinan Quévert HC"
+    ],
+    "c": [
+     "US Coutras"
+    ]
+   },
+   {
+    "y": "2023/24",
+    "a": [
+     "SCRA Saint-Omer"
+    ],
+    "b": [
+     "La Vendéenne"
+    ],
+    "c": [
+     "Dinan Quévert HC"
+    ]
+   },
+   {
+    "y": "2022/23",
+    "a": [
+     "SCRA Saint-Omer"
+    ],
+    "b": [
+     "Dinan Quévert HC"
+    ],
+    "c": [
+     "US Coutras"
+    ]
+   },
+   {
+    "y": "2021/22",
+    "a": [
+     "SCRA Saint-Omer"
+    ],
+    "b": [
+     "Dinan Quévert HC"
+    ],
+    "c": [
+     "La Vendéenne"
+    ]
+   },
+   {
+    "y": "2020/21",
+    "nota": "Título não atribuído (pandemia)"
+   },
+   {
+    "y": "2019/20",
+    "a": [
+     "SCRA Saint-Omer"
+    ],
+    "b": [
+     "La Vendéenne"
+    ],
+    "c": [
+     "Dinan Quévert HC"
+    ]
+   },
+   {
+    "y": "2018/19",
+    "a": [
+     "Dinan Quévert HC"
+    ],
+    "b": [
+     "SCRA Saint-Omer"
+    ],
+    "c": [
+     "La Vendéenne"
+    ]
+   },
+   {
+    "y": "2017/18",
+    "a": [
+     "Dinan Quévert HC"
+    ],
+    "b": [
+     "SCRA Saint-Omer"
+    ],
+    "c": [
+     "SA Mérignac"
+    ]
+   },
+   {
+    "y": "2016/17",
+    "a": [
+     "La Vendéenne"
+    ],
+    "b": [
+     "Dinan Quévert HC"
+    ],
+    "c": [
+     "SCRA Saint-Omer"
+    ]
+   },
+   {
+    "y": "2015/16",
+    "a": [
+     "La Vendéenne"
+    ],
+    "b": [
+     "SA Mérignac"
+    ],
+    "c": [
+     "Dinan Quévert HC"
+    ]
+   },
+   {
+    "y": "2014/15",
+    "a": [
+     "Dinan Quévert HC"
+    ],
+    "b": [
+     "SA Mérignac"
+    ],
+    "c": [
+     "La Vendéenne"
+    ]
+   },
+   {
+    "y": "2013/14",
+    "a": [
+     "Dinan Quévert HC"
+    ],
+    "b": [
+     "La Vendéenne"
+    ],
+    "c": [
+     "SCRA Saint-Omer"
+    ]
+   },
+   {
+    "y": "2012/13",
+    "a": [
+     "SCRA Saint-Omer"
+    ],
+    "b": [
+     "Dinan Quévert HC"
+    ],
+    "c": [
+     "RAC Saint-Brieuc"
+    ]
+   },
+   {
+    "y": "2011/12",
+    "a": [
+     "Dinan Quévert HC"
+    ],
+    "b": [
+     "SCRA Saint-Omer"
+    ],
+    "c": [
+     "US Coutras"
+    ]
+   },
+   {
+    "y": "2010/11",
+    "a": [
+     "US Coutras"
+    ],
+    "b": [
+     "SCRA Saint-Omer"
+    ],
+    "c": [
+     "Dinan Quévert HC"
+    ]
+   },
+   {
+    "y": "2009/10",
+    "a": [
+     "US Coutras"
+    ],
+    "b": [
+     "Dinan Quévert HC"
+    ],
+    "c": [
+     "SCRA Saint-Omer"
+    ]
+   },
+   {
+    "y": "2008/09",
+    "a": [
+     "SCRA Saint-Omer"
+    ],
+    "b": [
+     "Dinan Quévert HC"
+    ],
+    "c": [
+     "US Coutras"
+    ]
+   },
+   {
+    "y": "2007/08",
+    "a": [
+     "Dinan Quévert HC"
+    ],
+    "b": [
+     "SCRA Saint-Omer"
+    ],
+    "c": [
+     "SA Mérignac"
+    ]
+   },
+   {
+    "y": "2006/07",
+    "a": [
+     "La Vendéenne"
+    ],
+    "b": [
+     "SPRS Ploufragan"
+    ],
+    "c": [
+     "SCRA Saint-Omer"
+    ]
+   },
+   {
+    "y": "2005/06",
+    "a": [
+     "SCRA Saint-Omer"
+    ],
+    "b": [
+     "La Vendéenne"
+    ],
+    "c": [
+     "US Coutras"
+    ]
+   },
+   {
+    "y": "2004/05",
+    "a": [
+     "La Vendéenne"
+    ],
+    "b": [
+     "SA Mérignac"
+    ],
+    "c": [
+     "Dinan Quévert HC"
+    ]
+   },
+   {
+    "y": "2003/04",
+    "a": [
+     "La Vendéenne"
+    ],
+    "b": [
+     "Dinan Quévert HC"
+    ],
+    "c": [
+     "SCRA Saint-Omer"
+    ]
+   },
+   {
+    "y": "2002/03",
+    "a": [
+     "La Vendéenne"
+    ],
+    "b": [
+     "SCRA Saint-Omer"
+    ],
+    "c": [
+     "SA Mérignac"
+    ]
+   },
+   {
+    "y": "2001/02",
+    "a": [
+     "Dinan Quévert HC"
+    ],
+    "b": [
+     "SCRA Saint-Omer"
+    ],
+    "c": [
+     "Nantes ARH"
+    ]
+   },
+   {
+    "y": "2000/01",
+    "a": [
+     "SCRA Saint-Omer"
+    ],
+    "b": [
+     "Dinan Quévert HC"
+    ],
+    "c": [
+     "La Vendéenne"
+    ]
+   },
+   {
+    "y": "1999/00",
+    "a": [
+     "Dinan Quévert HC"
+    ],
+    "b": [
+     "ROC Vaulx-en-Velin"
+    ],
+    "c": [
+     "SCRA Saint-Omer"
+    ]
+   },
+   {
+    "y": "1998/99",
+    "a": [
+     "Dinan Quévert HC"
+    ],
+    "b": [
+     "SCRA Saint-Omer"
+    ],
+    "c": [
+     "SA Mérignac"
+    ]
+   },
+   {
+    "y": "1997/98",
+    "a": [
+     "Dinan Quévert HC"
+    ],
+    "b": [
+     "SA Mérignac"
+    ],
+    "c": [
+     "La Vendéenne"
+    ]
+   },
+   {
+    "y": "1996/97",
+    "a": [
+     "Dinan Quévert HC"
+    ],
+    "b": [
+     "ROC Vaulx-en-Velin"
+    ],
+    "c": [
+     "La Vendéenne"
+    ]
+   },
+   {
+    "y": "1995/96",
+    "a": [
+     "La Vendéenne"
+    ],
+    "b": [
+     "Dinan Quévert HC"
+    ],
+    "c": [
+     "SCRA Saint-Omer"
+    ]
+   },
+   {
+    "y": "1994/95",
+    "a": [
+     "Nantes ARH"
+    ],
+    "b": [
+     "SCRA Saint-Omer"
+    ],
+    "c": [
+     "La Vendéenne"
+    ]
+   },
+   {
+    "y": "1993/94",
+    "a": [
+     "SCRA Saint-Omer"
+    ],
+    "b": [
+     "La Vendéenne"
+    ],
+    "c": [
+     "Nantes ARH"
+    ]
+   },
+   {
+    "y": "1992/93",
+    "a": [
+     "SCRA Saint-Omer"
+    ],
+    "b": [
+     "Nantes ARH"
+    ],
+    "c": [
+     "RS Gujan-Mestras"
+    ]
+   },
+   {
+    "y": "1991/92",
+    "a": [
+     "SCRA Saint-Omer"
+    ],
+    "b": [
+     "SA Gazinet-Cestas"
+    ],
+    "c": [
+     "Nantes ARH"
+    ]
+   },
+   {
+    "y": "1990/91",
+    "a": [
+     "SCRA Saint-Omer"
+    ],
+    "b": [
+     "La Vendéenne"
+    ],
+    "c": [
+     "RS Gujan-Mestras"
+    ]
+   },
+   {
+    "y": "1989/90",
+    "a": [
+     "RS Gujan-Mestras"
+    ],
+    "b": [
+     "La Vendéenne"
+    ],
+    "c": [
+     "SA Gazinet-Cestas"
+    ]
+   },
+   {
+    "y": "1989",
+    "a": [
+     "La Vendéenne"
+    ]
+   },
+   {
+    "y": "1988",
+    "a": [
+     "RS Gujan-Mestras"
+    ]
+   },
+   {
+    "y": "1987",
+    "a": [
+     "La Vendéenne"
+    ]
+   },
+   {
+    "y": "1986",
+    "a": [
+     "US Coutras"
+    ]
+   },
+   {
+    "y": "1985",
+    "a": [
+     "US Coutras"
+    ]
+   },
+   {
+    "y": "1984",
+    "a": [
+     "US Coutras"
+    ]
+   },
+   {
+    "y": "1983",
+    "a": [
+     "US Coutras"
+    ]
+   },
+   {
+    "y": "1982",
+    "a": [
+     "La Vendéenne"
+    ]
+   },
+   {
+    "y": "1981",
+    "a": [
+     "RS Gujan-Mestras"
+    ]
+   },
+   {
+    "y": "1980",
+    "a": [
+     "US Coutras"
+    ]
+   },
+   {
+    "y": "1979",
+    "a": [
+     "La Vendéenne"
+    ]
+   },
+   {
+    "y": "1978",
+    "a": [
+     "La Vendéenne"
+    ]
+   },
+   {
+    "y": "1977",
+    "a": [
+     "US Coutras"
+    ]
+   },
+   {
+    "y": "1976",
+    "a": [
+     "La Vendéenne"
+    ]
+   },
+   {
+    "y": "1975",
+    "a": [
+     "US Coutras"
+    ]
+   },
+   {
+    "y": "1974",
+    "a": [
+     "US Coutras"
+    ]
+   },
+   {
+    "y": "1973",
+    "a": [
+     "RS Gujan-Mestras"
+    ]
+   },
+   {
+    "y": "1972",
+    "a": [
+     "US Coutras"
+    ]
+   },
+   {
+    "y": "1971",
+    "a": [
+     "US Coutras"
+    ]
+   },
+   {
+    "y": "1970",
+    "a": [
+     "US Coutras"
+    ]
+   },
+   {
+    "y": "1969",
+    "a": [
+     "RS Gujan-Mestras"
+    ]
+   },
+   {
+    "y": "1968",
+    "a": [
+     "US Coutras"
+    ]
+   },
+   {
+    "y": "1967",
+    "a": [
+     "RS Gujan-Mestras"
+    ]
+   },
+   {
+    "y": "1966",
+    "a": [
+     "US Coutras"
+    ]
+   },
+   {
+    "y": "1965",
+    "a": [
+     "RS Gujan-Mestras"
+    ]
+   },
+   {
+    "y": "1964",
+    "a": [
+     "US Coutras"
+    ]
+   },
+   {
+    "y": "1963",
+    "a": [
+     "~Metallo Sport Chantenay"
+    ]
+   },
+   {
+    "y": "1962",
+    "a": [
+     "~Burdigala HC"
+    ]
+   },
+   {
+    "y": "1961",
+    "a": [
+     "~Metallo Sport Chantenay"
+    ]
+   },
+   {
+    "y": "1960",
+    "a": [
+     "~Metallo Sport Chantenay"
+    ]
+   },
+   {
+    "y": "1959",
+    "a": [
+     "Biarritz Olympique"
+    ]
+   },
+   {
+    "y": "1958",
+    "a": [
+     "Biarritz Olympique"
+    ]
+   },
+   {
+    "y": "1957",
+    "a": [
+     "~AC Bretons de la Loire"
+    ]
+   },
+   {
+    "y": "1956",
+    "a": [
+     "~ASPTT Bordeaux"
+    ]
+   },
+   {
+    "y": "1955",
+    "a": [
+     "~AC Bretons de la Loire"
+    ]
+   },
+   {
+    "y": "1954",
+    "a": [
+     "~AC Bretons de la Loire",
+     "~Burdigala HC"
+    ],
+    "j": {
+     "a": "ou"
+    }
+   },
+   {
+    "y": "1953",
+    "a": [
+     "~HC Fresnoy",
+     "SA Gazinet-Cestas"
+    ],
+    "j": {
+     "a": "ou"
+    }
+   },
+   {
+    "y": "1952",
+    "a": [
+     "~HC Fresnoy",
+     "~Burdigala HC"
+    ],
+    "j": {
+     "a": "ou"
+    }
+   },
+   {
+    "y": "1951",
+    "a": [
+     "~ASPTT Bordeaux"
+    ]
+   },
+   {
+    "y": "1950",
+    "a": [
+     "~ASPTT Bordeaux"
+    ]
+   },
+   {
+    "y": "1949",
+    "a": [
+     "~ASPTT Bordeaux"
+    ]
+   },
+   {
+    "y": "1948",
+    "a": [
+     "~ASPTT Bordeaux"
+    ]
+   },
+   {
+    "y": "1947",
+    "a": [
+     "SA Gazinet-Cestas"
+    ]
+   },
+   {
+    "y": "1946",
+    "a": [
+     "Biarritz Olympique"
+    ]
+   },
+   {
+    "y": "1945",
+    "a": [
+     "Biarritz Olympique"
+    ]
+   },
+   {
+    "y": "1944",
+    "a": [
+     "~Girondins ASP Bordeaux"
+    ]
+   },
+   {
+    "y": "1943",
+    "a": [
+     "~Stade Bordeaux UC"
+    ]
+   },
+   {
+    "y": "1942",
+    "a": [
+     "Biarritz Olympique",
+     "~FC Lyon"
+    ]
+   },
+   {
+    "y": "1941",
+    "nota": "Não se disputou"
+   },
+   {
+    "y": "1940",
+    "nota": "Não se disputou"
+   },
+   {
+    "y": "1939",
+    "a": [
+     "~FC Lyon"
+    ]
+   },
+   {
+    "y": "1938",
+    "a": [
+     "~FC Lyon"
+    ]
+   },
+   {
+    "y": "1937",
+    "a": [
+     "~Stade Bordeaux UC"
+    ]
+   },
+   {
+    "y": "1936",
+    "a": [
+     "SA Gazinet-Cestas"
+    ]
+   },
+   {
+    "y": "1935",
+    "a": [
+     "~Wattrelos HC"
+    ]
+   },
+   {
+    "y": "1934",
+    "a": [
+     "~Stade Bordeaux UC"
+    ]
+   },
+   {
+    "y": "1933",
+    "a": [
+     "~Stade Bordeaux UC"
+    ]
+   },
+   {
+    "y": "1932",
+    "a": [
+     "~Stade Bordeaux UC"
+    ]
+   },
+   {
+    "y": "1931",
+    "a": [
+     "~Stade Bordeaux UC"
+    ]
+   },
+   {
+    "y": "1930",
+    "a": [
+     "~Stade Bordeaux UC"
+    ]
+   },
+   {
+    "y": "1929",
+    "a": [
+     "~Stade Bordeaux UC"
+    ]
+   },
+   {
+    "y": "1928",
+    "a": [
+     "~HC Fresnoy"
+    ]
+   },
+   {
+    "y": "1927",
+    "a": [
+     "~Stade Bordeaux UC"
+    ]
+   },
+   {
+    "y": "1926",
+    "nota": "Não se disputou"
+   },
+   {
+    "y": "1925",
+    "a": [
+     "~Stade Bordeaux UC"
+    ]
+   },
+   {
+    "y": "1924",
+    "a": [
+     "~Rink Burdigalien"
+    ]
+   },
+   {
+    "y": "1923",
+    "a": [
+     "~HC Fresnoy"
+    ]
+   },
+   {
+    "y": "1922",
+    "a": [
+     "~HC Fresnoy"
+    ]
+   },
+   {
+    "y": "1921",
+    "a": [
+     "~Paris HC"
+    ]
+   },
+   {
+    "y": "1920",
+    "a": [
+     "~Paris HC"
+    ]
+   },
+   {
+    "y": "1919",
+    "a": [
+     "~HC Fresnoy"
+    ]
+   },
+   {
+    "y": "1918",
+    "nota": "Não se disputou"
+   },
+   {
+    "y": "1917",
+    "nota": "Não se disputou"
+   },
+   {
+    "y": "1916",
+    "nota": "Não se disputou"
+   },
+   {
+    "y": "1915",
+    "nota": "Não se disputou"
+   },
+   {
+    "y": "1914",
+    "a": [
+     "~Paris HC"
+    ]
+   },
+   {
+    "y": "1913",
+    "a": [
+     "~HC Fresnoy"
+    ]
+   },
+   {
+    "y": "1912",
+    "a": [
+     "~HC Fresnoy"
+    ]
+   },
+   {
+    "y": "1911",
+    "a": [
+     "~HC Orléans"
+    ]
+   }
+  ]
+ },
+ "Coupe de France": {
+  "src": "Wikipédia · Coupe de France de rink hockey (desde 2001/02)",
+  "rows": [
+   {
+    "y": "2024/25",
+    "a": [
+     "Dinan Quévert HC"
+    ],
+    "b": [
+     "US Coutras"
+    ]
+   },
+   {
+    "y": "2023/24",
+    "a": [
+     "Dinan Quévert HC"
+    ],
+    "b": [
+     "SPRS Ploufragan"
+    ]
+   },
+   {
+    "y": "2022/23",
+    "a": [
+     "SCRA Saint-Omer"
+    ],
+    "b": [
+     "US Coutras"
+    ]
+   },
+   {
+    "y": "2021/22",
+    "a": [
+     "Dinan Quévert HC"
+    ],
+    "b": [
+     "RHC Lyon"
+    ]
+   },
+   {
+    "y": "2020/21",
+    "nota": "Não se realizou (pandemia)"
+   },
+   {
+    "y": "2019/20",
+    "a": [
+     "CS Noisy Le Grand"
+    ],
+    "b": [
+     "SCRA Saint-Omer"
+    ]
+   },
+   {
+    "y": "2018/19",
+    "a": [
+     "SCRA Saint-Omer"
+    ],
+    "b": [
+     "RHC Lyon"
+    ]
+   },
+   {
+    "y": "2017/18",
+    "a": [
+     "SCRA Saint-Omer"
+    ],
+    "b": [
+     "CS Noisy Le Grand"
+    ]
+   },
+   {
+    "y": "2016/17",
+    "a": [
+     "SCRA Saint-Omer"
+    ],
+    "b": [
+     "Nantes ARH"
+    ]
+   },
+   {
+    "y": "2015/16",
+    "a": [
+     "La Vendéenne"
+    ],
+    "b": [
+     "SCRA Saint-Omer"
+    ]
+   },
+   {
+    "y": "2014/15",
+    "a": [
+     "Dinan Quévert HC"
+    ],
+    "b": [
+     "La Vendéenne"
+    ]
+   },
+   {
+    "y": "2013/14",
+    "a": [
+     "La Vendéenne"
+    ],
+    "b": [
+     "CS Noisy Le Grand"
+    ]
+   },
+   {
+    "y": "2012/13",
+    "a": [
+     "Dinan Quévert HC"
+    ],
+    "b": [
+     "SCRA Saint-Omer"
+    ]
+   },
+   {
+    "y": "2011/12",
+    "a": [
+     "SCRA Saint-Omer"
+    ],
+    "b": [
+     "Dinan Quévert HC"
+    ]
+   },
+   {
+    "y": "2010/11",
+    "a": [
+     "La Vendéenne"
+    ],
+    "b": [
+     "SCRA Saint-Omer"
+    ]
+   },
+   {
+    "y": "2009/10",
+    "a": [
+     "SCRA Saint-Omer"
+    ],
+    "b": [
+     "RAC Saint-Brieuc"
+    ]
+   },
+   {
+    "y": "2008/09",
+    "a": [
+     "SA Mérignac"
+    ],
+    "b": [
+     "Dinan Quévert HC"
+    ]
+   },
+   {
+    "y": "2007/08",
+    "a": [
+     "Dinan Quévert HC"
+    ],
+    "b": [
+     "US Coutras"
+    ]
+   },
+   {
+    "y": "2006/07",
+    "a": [
+     "La Vendéenne"
+    ],
+    "b": [
+     "US Coutras"
+    ]
+   },
+   {
+    "y": "2005/06",
+    "a": [
+     "La Vendéenne"
+    ],
+    "b": [
+     "SCRA Saint-Omer"
+    ]
+   },
+   {
+    "y": "2004/05",
+    "a": [
+     "SCRA Saint-Omer"
+    ],
+    "b": [
+     "SPRS Ploufragan"
+    ]
+   },
+   {
+    "y": "2003/04",
+    "a": [
+     "RAC Saint-Brieuc"
+    ],
+    "b": [
+     "Dinan Quévert HC"
+    ]
+   },
+   {
+    "y": "2002/03",
+    "a": [
+     "RAC Saint-Brieuc"
+    ],
+    "b": [
+     "SA Mérignac"
+    ]
+   },
+   {
+    "y": "2001/02",
+    "a": [
+     "La Vendéenne"
+    ],
+    "b": [
+     "Dinan Quévert HC"
+    ]
+   }
+  ]
+ },
+ "Supercoupe de France": {
+  "src": "Wikipédia · Supercoupe de France de rink hockey (desde 2018)",
+  "rows": [
+   {
+    "y": "2025/26",
+    "a": [
+     "SCRA Saint-Omer"
+    ],
+    "b": [
+     "Dinan Quévert HC"
+    ]
+   },
+   {
+    "y": "2024/25",
+    "a": [
+     "SCRA Saint-Omer"
+    ],
+    "b": [
+     "Dinan Quévert HC"
+    ]
+   },
+   {
+    "y": "2023/24",
+    "a": [
+     "SCRA Saint-Omer"
+    ],
+    "b": [
+     "Dinan Quévert HC"
+    ]
+   },
+   {
+    "y": "2022/23",
+    "a": [
+     "SCRA Saint-Omer"
+    ],
+    "b": [
+     "Dinan Quévert HC"
+    ]
+   },
+   {
+    "y": "2021/22",
+    "a": [
+     "SCRA Saint-Omer"
+    ],
+    "b": [
+     "CS Noisy Le Grand"
+    ]
+   },
+   {
+    "y": "2020/21",
+    "nota": "Não se realizou (pandemia)"
+   },
+   {
+    "y": "2019/20",
+    "a": [
+     "SCRA Saint-Omer"
+    ],
+    "b": [
+     "Dinan Quévert HC"
+    ]
+   },
+   {
+    "y": "2018/19",
+    "a": [
+     "SCRA Saint-Omer"
+    ],
+    "b": [
+     "Dinan Quévert HC"
+    ]
+   }
+  ]
+ }
+}

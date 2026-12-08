@@ -46,6 +46,28 @@ NOMES = {
     'CP Flix': '~CP Flix', 'CN Reus Ploms': '~CN Reus Ploms', 'Arrahona de Sabadell': '~Arrahona de Sabadell',
     'Unión Barcelona': '~Unión Barcelona', 'Club Patí': '~Club Patí', 'Girona CH': '~Girona CH', 'CA Montemar': '~CA Montemar',
     'Blanes HCF': '~Blanes HCF',
+    # França
+    'SCRA Saint-Omer': 'SCRA Saint-Omer', 'HC Quévert': 'Dinan Quévert HC', 'LV La Roche-sur-Yon': 'La Vendéenne',
+    'LV La Roche sur Yon': 'La Vendéenne', 'US Coutras': 'US Coutras', 'SA Mérignac': 'SA Mérignac', 'Nantes ARH': 'Nantes ARH',
+    'SPRS Ploufragan': 'SPRS Ploufragan', 'RAC Saint-Brieuc': 'RAC Saint-Brieuc', 'RAC St-Brieuc': 'RAC Saint-Brieuc',
+    'ROC Vaulx en Velin': 'ROC Vaulx-en-Velin', 'ROC Vaulx-en-Velin': 'ROC Vaulx-en-Velin', 'SA Gazinet-Cestas': 'SA Gazinet-Cestas',
+    'SA Gazinet': 'SA Gazinet-Cestas', 'RS Gujan-Mestras': 'RS Gujan-Mestras', 'CS Noisy-le-Grand': 'CS Noisy Le Grand',
+    'RHC Lyon': 'RHC Lyon', 'Biarritz OL': 'Biarritz Olympique',
+    'HC Orléans': '~HC Orléans', 'HC Fresnoy': '~HC Fresnoy', 'Paris HC': '~Paris HC', 'Rink Burdigalien': '~Rink Burdigalien',
+    'Stade Bordeaux UC': '~Stade Bordeaux UC', 'Wattrelos HC': '~Wattrelos HC', 'FC Lyon': '~FC Lyon',
+    'Girondins ASP Bordeaux': '~Girondins ASP Bordeaux', 'ASPTT Bordeaux': '~ASPTT Bordeaux', 'Burdigala HC': '~Burdigala HC',
+    'Burdigala Bordeaux': '~Burdigala HC', 'AC Bretons de la Loire': '~AC Bretons de la Loire',
+    'Metallo Sport Chantenay': '~Metallo Sport Chantenay',
+}
+# Itália: nome da predefinição «Hockey su pista X» da Wikipédia italiana → clube do jogo
+NOMES_IT = {
+    'Novara': '~Hockey Novara', 'Triestina': '~Triestina', 'Trissino': 'Hockey Trissino', 'Forte dei Marmi': 'HC Forte dei Marmi',
+    'Monza': 'HRC Monza', 'Follonica': 'Follonica Hockey', 'Amatori Lodi': 'Amatori Lodi', 'Valdagno': 'HC Valdagno',
+    'Roller Monza': '~Roller Monza', 'Breganze': 'Hockey Breganze', 'Bassano': 'Hockey Bassano', 'CGC Viareggio': 'CGC Viareggio',
+    'Amatori Vercelli': 'Amatori Vercelli', 'Prato': 'Hockey Prato', 'Sarzana': 'Hockey Sarzana', 'Amatori Modena': 'Amatori Modena',
+    'Sempione Milano': '~Sempione Milano', 'Reggiana': '~Reggiana', 'Pordenone': 'Hockey Pordenone', 'Seregno': 'Seregno Hockey',
+    'Salerno': '~Salerno', 'Pola': '~Pola', 'Milan': '~Milan', 'Lodi': '~HC Lodi', 'Grosseto': 'CP Grosseto',
+    'Giovinazzo': 'AFP Giovinazzo', 'AFP Giovinazzo': 'AFP Giovinazzo', 'Edera': '~Edera Trieste', 'DLF Trieste': '~DLF Trieste',
 }
 SEDES = {  # sedes em português de Portugal / nome local
     'La Coruña': 'Corunha', 'Gerona': 'Girona', 'Lérida': 'Lleida', 'Vich': 'Vic', 'San Sadurní de Noya': "Sant Sadurní d'Anoia",
@@ -258,8 +280,117 @@ def supertaca_es():
     return rows
 
 
+def nome_it(key):
+    key = key.strip()
+    if key not in NOMES_IT:
+        FALTA.add('IT:' + key)
+        return key
+    return NOMES_IT[key]
+
+
+def serie_a1():
+    """Predefinição «Albo d'oro»: uma linha por campeonato (só o campeão)."""
+    rows = []
+    for ln in (WIKI / 'it_Template_Albo_d_oro_Campionato_italiano_di_hockey_su_pista.txt').read_text(encoding='utf-8').split('\n'):
+        if ln.startswith('* Dal 1943'):
+            rows.append({'y': '1943 e 1944', 'nota': 'Não se disputou (guerra)'})
+            continue
+        m = re.match(r"\* \[\[[^|\]]*\|([^\]]+)\]\]:\s*(.*)$", ln)
+        if not m:
+            continue
+        y = m.group(1).strip()
+        y = f"{y[:4]}/{y[-2:]}" if '-' in y else y
+        k = re.search(r"\{\{Hockey su pista ([^|}]+)", m.group(2))
+        if not k:
+            rows.append({'y': y, 'nota': 'Título não atribuído (pandemia)'})
+            continue
+        rows.append({'y': y, 'a': [nome_it(k.group(1))]})
+    return rows[::-1]
+
+
+def por_equipa_it(fname):
+    """Tabelas «Squadra · Vittorie · Finale · Anni Vittorie · Anni Finale» → {ano: [vencedor, finalista]}."""
+    t = tables((WIKI / fname).read_text(encoding='utf-8'))[0]
+    anos = {}
+    for r in t['rows']:
+        r = list(r)
+        if '}}' not in r[0]:
+            r = [r[0] + '|' + r[1]] + r[2:]
+        k = re.search(r"Hockey su pista ([^|}]+)", r[0]).group(1)
+        for col, pos in ((3, 0), (4, 1)):
+            for y in re.findall(r"\d{4}", r[col] if len(r) > col else ''):
+                anos.setdefault(int(y), [None, None])[pos] = nome_it(k)
+    return anos
+
+
+def coppa_italia():
+    anos = por_equipa_it('it_Coppa_Italia__hockey_su_pista_.txt')
+    return [{'y': epoca(y - 1), 'a': [w] if w else [], 'b': [f] if f else []} for y, (w, f) in sorted(anos.items(), reverse=True) if w]
+
+
+def supercoppa_it():
+    anos = por_equipa_it('it_Supercoppa_italiana__hockey_su_pista_.txt')
+    return [{'y': epoca(y), 'a': [w] if w else [], 'b': [f] if f else []} for y, (w, f) in sorted(anos.items(), reverse=True) if w and y < 2026]
+
+
+def n1_elite():
+    ts = tables((WIKI / 'fr_Championnat_de_France_de_rink_hockey.txt').read_text(encoding='utf-8'))
+    rows = []
+    for t in ts[:4]:
+        for r in t['rows']:
+            s = r[0]
+            y = f"{s[:4]}/{s[-2:]}" if '-' in s else s
+            a = re.sub(r"\s*\{\{Article.*$", "", r[1]).strip()
+            if a in ('Non joué', 'Non attribué'):
+                rows.append({'y': y, 'nota': 'Não se disputou' if a == 'Non joué' else 'Título não atribuído (pandemia)'})
+                continue
+            row = {'y': y}
+            if ' ou ' in a:
+                row['a'] = [nome(x) for x in a.split(' ou ')]
+                row['j'] = {'a': 'ou'}
+            else:
+                row['a'] = [nome(x) for x in a.split(' + ')]
+            if len(t['head']) > 2:
+                row['b'] = nomes(r[2])
+                row['c'] = nomes(r[3])
+            rows.append(row)
+    return rows[::-1]
+
+
+def coupe_france():
+    t = table_with('fr_Coupe_de_France_masculine_de_rink_hockey.txt', 'Finaliste')
+    rows = []
+    for r in t['rows']:
+        y = ep_wiki(r[1].replace('texte=', ''))
+        if r[2].startswith('Titre non attribué'):
+            rows.append({'y': y, 'nota': 'Não se realizou (pandemia)'})
+            continue
+        rows.append({'y': y, 'a': nomes(r[2]), 'b': nomes(r[3])})
+    return rows[::-1]
+
+
+def supercoupe_france():
+    t = table_with('fr_Supercoupe_de_France_de_rink_hockey.txt', 'Second')
+    rows = []
+    for r in t['rows']:
+        y = int(r[0])
+        if r[1].startswith('Non disputé'):
+            rows.append({'y': epoca(y), 'nota': 'Não se realizou (pandemia)'})
+            continue
+        rows.append({'y': epoca(y), 'a': nomes(r[1]), 'b': nomes(r[2])})
+    return rows[::-1]
+
+
 def main():
     sys.stdout.reconfigure(encoding='utf-8')
+    it_fr = {
+        'Serie A1': {'src': 'Wikipédia · Albo d\'oro do campeonato italiano (desde 1922; só o campeão)', 'rows': serie_a1()},
+        'Coppa Italia': {'src': 'Wikipédia · Coppa Italia di hockey su pista (desde 1966)', 'rows': coppa_italia()},
+        'Supercoppa Italiana': {'src': 'Wikipédia · Supercoppa italiana di hockey su pista (desde 2005)', 'rows': supercoppa_it()},
+        'Nationale 1 Élite': {'src': 'Wikipédia · Championnat de France de rink hockey (desde 1911; 2.º e 3.º desde 1989/90)', 'rows': n1_elite()},
+        'Coupe de France': {'src': 'Wikipédia · Coupe de France de rink hockey (desde 2001/02)', 'rows': coupe_france()},
+        'Supercoupe de France': {'src': 'Wikipédia · Supercoupe de France de rink hockey (desde 2018)', 'rows': supercoupe_france()},
+    }
     data = {
         'Campeonato Placard': {'src': 'Wikipédia · Campeonato Português de Hóquei em Patins (desde 1938/39)', 'rows': placard()},
         'OK Liga': {'src': 'Wikipédia · OK Liga (desde 1969/70)', 'rows': okliga()},
@@ -275,7 +406,8 @@ def main():
             print('  ', repr(t))
         sys.exit(1)
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding='utf-8')
-    for k, v in data.items():
+    (OUT.parent / 'italia_franca.json').write_text(json.dumps(it_fr, ensure_ascii=False, indent=1), encoding='utf-8')
+    for k, v in {**data, **it_fr}.items():
         print(f"{k}: {len(v['rows'])} linhas, {v['rows'][-1]['y']} → {v['rows'][0]['y']}")
 
 

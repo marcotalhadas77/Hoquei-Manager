@@ -1,0 +1,110 @@
+{{Infobox Compétition sportive
+ | sport              = [[Rink hockey]]
+ | titre              = Supercoupe de France
+ | image              =
+ | création           = 2018
+ | catégorie          = 
+ | périodicité        = Annuelle
+ | lieu               = {{France}}
+ | participants       = 2 équipes
+ | statut des joueurs = 
+ | organisateur       = [[Fédération française de roller et skateboard]]
+ | tenant             = [[Skating Club de la Région Audomaroise|SCRA Saint-Omer]]
+ | plus titré         = [[Skating Club de la Région Audomaroise|SCRA Saint-Omer]] (7)
+ | site web           = 
+ | Saison en cours    = 
+}}
+
+La '''supercoupe de France de [[rink hockey]]''' est une compétition sportive annuelle opposant le vainqueur du [[Championnat de France de rink hockey|championnat de France de Nationale 1]] à celui de la [[Coupe de France masculine de rink hockey|coupe de France]].
+
+== Historique ==
+La compétition est fondée en 2018<ref>https://www.ouest-france.fr/bretagne/quevert-22100/rink-hockey-l-oeuvre-de-thierry-lemarie-celebree-5973969</ref>.
+
+== Palmarès ==
+{| class="wikitable centre"
+! scope=col;width="75"|Saison 
+! scope=col;width="150"|Vainqueur 
+! scope=col;width="150"|Second 
+|- align="center"
+|2018
+|'''[[Skating Club de la région audomaroise|SCRA Saint-Omer]] (1)'''
+| [[Hockey Club Quévertois|HC Quévert]]
+|- align="center"
+|2019
+|'''[[Skating Club de la région audomaroise|SCRA Saint-Omer]] (2)'''
+| [[Hockey Club Quévertois|HC Quévert]]
+|- align="center"
+|2020
+| colspan="2" align="center" | ''Non disputé''
+|- align="center"
+|2021
+|'''[[Skating Club de la région audomaroise|SCRA Saint-Omer]] (3)'''
+| [[Club sportif Noisy-le-Grand|CS Noisy-le-Grand]]
+|- align="center"
+|2022
+|'''[[Skating Club de la région audomaroise|SCRA Saint-Omer]] (4)'''
+| [[Hockey Club Quévertois|HC Quévert]]
+|- align="center"
+|2023
+|'''[[Skating Club de la région audomaroise|SCRA Saint-Omer]] (5)'''
+| [[Hockey Club Quévertois|HC Quévert]]
+|- align="center"
+|2024
+|'''[[Skating Club de la région audomaroise|SCRA Saint-Omer]]<ref>{{Article |auteur1=Nord Littoral |titre=Saint-Omer : la super coupe de rink-hockey reste à la maison  |périodique=[[Nord Littoral]] |date=26-10-2024 |lire en ligne=https://www.nordlittoral.fr/226226/article/2024-10-26/saint-omer-la-super-coupe-de-rink-hockey-reste-la-maison |consulté le=3 septembre 2026}}.</ref> (6)'''
+| [[Hockey Club Quévertois|HC Quévert]]
+|- align="center"
+|2025
+|'''[[Skating Club de la région audomaroise|SCRA Saint-Omer]] (7)'''
+| [[Hockey Club Quévertois|HC Quévert]]
+|}
+
+{{boîte déroulante|align=left|titre=Feuilles de matchs des rencontres|contenu=
+{{Feuille de match
+|date={{Date-|14/09/2019}}
+|heure={{heure|20|30}}
+|équipe 1=[[Skating Club de la région audomaroise|SCRA Saint-Omer]]
+|score=1-0
+|équipe 2=[[Hockey Club quévertois|HC Quévert]]
+|rapport=Rapport<ref group=FM>[https://api-competitions.ffroller.fr/matchs/50025.pdf Rapport 50025 du 14/09/2019 : Saint-Omer - Quévert]</ref>
+|buts 1=Felipe Sebastian Matias Baieli
+|buts 2=
+|stade=Saint-Omer
+|arbitre=Ludovic Boschat<br>Boris Tarassioux
+|bgcolor=#{{Charte sportive/Niveau 4}};
+}}
+-----
+{{Feuille de match
+|date={{Date-|21/09/2019}}
+|heure={{heure|21|00}}
+|équipe 1=[[Hockey Club quévertois|HC Quévert]]
+|score=5-9
+|équipe 2=[[Skating Club de la région audomaroise|SCRA Saint-Omer]]
+|rapport=Rapport<ref group=FM>[https://api-competitions.ffroller.fr/matchs/50029.pdf Rapport 50029 du 21/09/2019 : Quévert - Saint-Omer]</ref>
+|buts 1=Felipe Castro Videla (3)<br>Omar Nedder (2)
+|buts 2=Felipe Sebastian Matias Baieli<br>Jacobo Mantinan (4)<br> Mathieu Le Roux (3)<br> Thibault Colin
+|stade=Quévert
+|arbitre=Yann André<br>Julien Thibaud
+|bgcolor=#{{Charte sportive/Niveau 4}};
+}}
+-----
+}}
+
+== Voir aussi ==
+* [[Championnat de France de rink hockey]]
+
+== Notes et références ==
+{{Références}}
+
+=== Feuilles de match ===
+Les feuilles de match sont issues du site officiel de la [[Fédération française de roller sports]] : [http://ffroller.fr/ ffroller.fr].
+{{Références|colonnes = 2|groupe=FM}}
+
+== Liens externes ==
+* {{Lien web |titre=Site de la Fédération française de roller et skateboard (Section rink hockey) |url=https://ffroller-skateboard.fr/les-disciplines/rink_hockey/ |site=Fédération Française de Roller &… |consulté le=3 septembre 2026}}
+
+{{Palette|Rink hockey en France}}
+{{Portail|rink hockey|France}}
+
+[[Catégorie:Compétition de rink hockey en France]]
+[[Catégorie:Compétition fondée en 2018]]
+[[Catégorie:Supercoupe|France, rink-hockey]]

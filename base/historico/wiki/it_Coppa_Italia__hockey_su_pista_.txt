@@ -1,0 +1,248 @@
+{{Competizione sportiva
+|nome              = Coppa Italia
+|logo              = 
+|sport             = hockey su pista
+|tipologia         = squadre di club
+|confederazione    = [[Federazione Italiana Sport Rotellistici|FISR]]
+|nazione           = {{ITA}}
+|titolo            = Detentore della Coppa Italia 
+|cadenza           = annuale
+|apertura          = 
+|chiusura          = 
+|partecipanti      = 8
+|sito              = [http://www.fisr.it/ FISR]
+|fondazione        = 1966
+|numero edizioni   = 56 al 2025-2026 
+|detentore         = {{Hockey su pista Trissino}}
+|maggiori titoli   = {{Hockey su pista Novara}} (20)
+|ultima edizione   = Coppa Italia 2025-2026 (hockey su pista){{!}}2025-2026 
+|prossima edizione = 
+|trofeo            = [[File:Coccarda Coppa Italia.svg|80px]]
+|nome trofeo       = [[Coccarda italiana tricolore]] 
+|formato           = [[torneo a eliminazione diretta|eliminazione diretta]]
+|estinzione        =
+}}
+
+La '''Coppa Italia''' è la principale coppa nazionale [[italia]]na di [[hockey su pista]] maschile. Istituita nel 1966, è disputata con cadenza annuale.
+
+Dal 1976 al 1995, la conquista del trofeo comportava la qualificazione in [[Coppa delle Coppe (hockey su pista)|Coppa delle Coppe]]; dalla stagione 2013-2014, invece, la vittoria finale dà diritto, se non già conquistato in campionato, di partecipare all'[[Eurolega (hockey su pista)|Eurolega]]. Dal 2004, inoltre, il successo finale dà diritto di contendere la [[Supercoppa italiana di hockey su pista|Supercoppa italiana]] alla squadra [[Campionato italiano di hockey su pista|campione d'Italia]]. Dalla stagione 2014-2015 si disputa anche la Coppa Italia riservata a squadre militanti in [[Serie A2 (hockey su pista)|serie A2]] e dal 2019-2020 un analogo torneo è stato istituito per le squadre di [[Serie B (hockey su pista)|serie B]].
+
+== Storia ==
+=== Origini e primi anni (1966-1975) ===
+La '''Coppa Italia di hockey su pista''' è la principale competizione nazionale a eliminazione diretta dell'hockey su pista maschile italiano. Istituita nel 1966, rappresenta, insieme al [[Serie A1 (hockey su pista)|campionato di Serie A1]], uno dei trofei più prestigiosi del movimento nazionale. Nelle prime stagioni della sua storia la manifestazione adottò diverse formule organizzative, alternando turni a eliminazione diretta e fasi a gironi. L'istituzione della competizione contribuì ad ampliare il calendario agonistico nazionale e a offrire alle società italiane un secondo importante obiettivo sportivo oltre al campionato.
+
+=== Il predominio dell'Hockey Novara (1976-1999) ===
+Tra la fine degli anni sessanta e gli anni novanta il torneo fu caratterizzato dal predominio dell'Hockey Novara, che conquistò numerose edizioni della competizione e divenne la società più titolata nella storia della manifestazione. Dal 1976 al 1995 la vittoria della Coppa Italia garantì inoltre la qualificazione alla Coppa delle Coppe europea, accrescendo il prestigio della competizione e la sua rilevanza nel panorama dell'hockey continentale. Durante questo periodo la Coppa Italia consolidò il proprio ruolo all'interno del movimento nazionale, attirando una crescente attenzione da parte delle società e degli appassionati.
+
+=== Le riforme del XXI secolo (2000-2013) ===
+A partire dagli anni Duemila la competizione fu progressivamente riformata per aumentarne l'interesse sportivo e mediatico. Nel corso delle varie edizioni furono sperimentate differenti formule organizzative, comprendendo in alcuni casi anche la partecipazione di squadre provenienti dalla Serie A2. Dal 2004 il successo nella competizione consente alla squadra vincitrice di disputare la [[Supercoppa italiana di hockey su pista|Supercoppa italiana]] contro la formazione campione d'Italia, attribuendo al torneo un ulteriore valore sportivo. Nello stesso periodo si affermarono nuove protagoniste dell'hockey italiano, tra cui Amatori Lodi, Follonica Hockey, Bassano Hockey 54 e CGC Viareggio, che contribuirono ad ampliare l'albo d'oro della manifestazione.
+
+=== La formula moderna (dal 2013) ===
+Dalla stagione 2013-2014 la Coppa Italia è disputata dalle prime otto squadre classificate al termine del girone d'andata del campionato di Serie A1. La formula prevede quarti di finale in gara unica e una fase finale concentrata in sede unica. Nel corso degli anni la fase conclusiva della competizione è stata organizzata con differenti denominazioni e formati, tra cui il ''Final Four'' e il ''Final Eight''. Dalla stessa stagione il trofeo assegna inoltre, qualora non già ottenuta attraverso il campionato, la qualificazione alle competizioni europee per club. Negli anni più recenti tra le principali protagoniste della manifestazione figurano società quali Amatori Lodi, Follonica Hockey, Bassano Hockey 54, Hockey Trissino e CGC Viareggio.
+
+== Formula del torneo ==
+A partire dalla stagione [[Coppa Italia 2013-2014 (hockey su pista)|2013-2014]], la Coppa Italia è disputata secondo la formula del [[torneo a eliminazione diretta]] con incontri di sola andata; prendono parte alla competizione le prime otto classificate del campionato di [[Serie A1 (hockey su pista)|massima divisione]] al termine del girone di andata.
+
+L'attuale formula prevede che i quarti di finale avvengano con i seguenti accoppiamenti: 1a vs 8a, 2a vs 7a, 3a vs 6a e 4a vs 5a con la squadra meglio piazzata che disputa la partita in casa (gara secca). Le quattro vincitrici danno vita al weekend delle Final Four da disputarsi in sede unica (di solito il palazzetto della squadra "campione d'inverno"), composte dalle due semifinali e dalla finale.
+
+In occasione delle Final Four di Coppa Italia il campionato di Serie A1 è sospeso.
+
+== Albo d'oro ==
+{{Albo d'oro Coppa Italia di hockey su pista}}
+
+=== Edizioni vinte e secondi posti per squadra ===
+{| class="wikitable" style="font-size:95%; width: 110%;"
+|-
+!Squadra
+!Vittorie
+!Finale
+!Anni Vittorie
+!Anni Finale
+|-
+|{{Hockey su pista Novara}}
+|20
+|2
+|[[Coppa Italia 1966 (hockey su pista)|1966]], [[Coppa Italia 1967 (hockey su pista)|1967]], [[Coppa Italia 1969 (hockey su pista)|1969]], [[Coppa Italia 1970 (hockey su pista)|1970]], [[Coppa Italia 1972 (hockey su pista)|1972]], [[Coppa Italia 1976 (hockey su pista)|1976]], [[Coppa Italia 1984-1985 (hockey su pista)|1985]], [[Coppa Italia 1985-1986 (hockey su pista)|1986]], [[Coppa Italia 1986-1987 (hockey su pista)|1987]], [[Coppa Italia 1987-1988 (hockey su pista)|1988]]<br>[[Coppa Italia 1992-1993 (hockey su pista)|1993]], [[Coppa Italia 1993-1994 (hockey su pista)|1994]], [[Coppa Italia 1994-1995 (hockey su pista)|1995]], [[Coppa Italia 1995-1996 (hockey su pista)|1996]], [[Coppa Italia 1996-1997 (hockey su pista)|1997]], [[Coppa Italia 1997-1998 (hockey su pista)|1998]], [[Coppa Italia 1998-1999 (hockey su pista)|1999]], [[Coppa Italia 1999-2000 (hockey su pista)|2000]], [[Coppa Italia 2000-2001 (hockey su pista)|2001]], [[Coppa Italia 2001-2002 (hockey su pista)|2002]]
+|[[Coppa Italia 1975 (hockey su pista)|1975]], [[Coppa Italia 1989-1990 (hockey su pista)|1990]]
+|-
+|{{Hockey su pista Follonica}}
+|9
+|1
+|[[Coppa Italia 1977 (hockey su pista)|1977]], [[Coppa Italia 1981-1982 (hockey su pista)|1982]], [[Coppa Italia 2004-2005 (hockey su pista)|2005]], [[Coppa Italia 2005-2006 (hockey su pista)|2006]], [[Coppa Italia 2006-2007 (hockey su pista)|2007]], [[Coppa Italia 2007-2008 (hockey su pista)|2008]], [[Coppa Italia 2008-2009 (hockey su pista)|2009]], [[Coppa Italia 2009-2010 (hockey su pista)|2010]], [[Coppa Italia 2017-2018 (hockey su pista)|2018]]
+|[[Coppa Italia 2023-2024 (hockey su pista)|2024]]
+|-
+|{{Hockey su pista Amatori Lodi}}
+|4
+|6
+|[[Coppa Italia 1978 (hockey su pista)|1978]], [[Coppa Italia 2011-2012 (hockey su pista)|2012]], [[Coppa Italia 2015-2016 (hockey su pista)|2016]], [[Coppa Italia 2020-2021 (hockey su pista)|2021]]
+|[[Coppa Italia 1986-1987 (hockey su pista)|1987]], [[Coppa Italia 1992-1993 (hockey su pista)|1993]], [[Coppa Italia 1995-1996 (hockey su pista)|1996]], [[Coppa Italia 2007-2008 (hockey su pista)|2008]], [[Coppa Italia 2022-2023 (hockey su pista)|2023]], [[Coppa Italia 2024-2025 (hockey su pista)|2025]]
+|-
+|{{Hockey su pista Breganze}}
+|4
+|2
+|[[Coppa Italia 1968 (hockey su pista)|1968]], [[Coppa Italia 1975 (hockey su pista)|1975]], [[Coppa Italia 2014-2015 (hockey su pista)|2015]], [[Coppa Italia 2018-2019 (hockey su pista)|2019]]
+|[[Coppa Italia 1970 (hockey su pista)|1970]], [[Coppa Italia 1972 (hockey su pista)|1972]]
+|-
+|{{Hockey su pista Trissino}}
+|4
+|0
+|[[Coppa Italia 1974 (hockey su pista)|1974]], [[Coppa Italia 2022-2023 (hockey su pista)|2023]], [[Coppa Italia 2024-2025 (hockey su pista)|2025]], [[Coppa Italia 2025-2026 (hockey su pista)|2026]]
+|
+|-
+|{{Hockey su pista Monza}}
+|3
+|0
+|[[Coppa Italia 1971 (hockey su pista)|1971]], [[Coppa Italia 1983-1984 (hockey su pista)|1984]], [[Coppa Italia 1988-1989 (hockey su pista)|1989]]
+|
+|-
+|{{Hockey su pista Bassano}}
+|2
+|8
+|[[Coppa Italia 1980-1981 (hockey su pista)|1981]], [[Coppa Italia 2003-2004 (hockey su pista)|2004]]
+|[[Coppa Italia 1996-1997 (hockey su pista)|1997]], [[Coppa Italia 2000-2001 (hockey su pista)|2001]], [[Coppa Italia 2002-2003 (hockey su pista)|2003]], [[Coppa Italia 2004-2005 (hockey su pista)|2005]], [[Coppa Italia 2006-2007 (hockey su pista)|2007]], [[Coppa Italia 2011-2012 (hockey su pista)|2012]], [[Coppa Italia 2015-2016 (hockey su pista)|2016]], [[Coppa Italia 2016-2017 (hockey su pista)|2017]]
+|-
+|{{Hockey su pista Valdagno}}
+|2
+|2
+|[[Coppa Italia 2012-2013 (hockey su pista)|2013]], [[Coppa Italia 2013-2014 (hockey su pista)|2014]]
+|[[Coppa Italia 2008-2009 (hockey su pista)|2009]], [[Coppa Italia 2010-2011 (hockey su pista)|2011]]
+|-
+|{{Hockey su pista Forte dei Marmi}}
+|2
+|3
+|[[Coppa Italia 2016-2017 (hockey su pista)|2017]], [[Coppa Italia 2023-2024 (hockey su pista)|2024]]
+|[[Coppa Italia 2017-2018 (hockey su pista)|2018]], [[Coppa Italia 2020-2021 (hockey su pista)|2021]], [[Coppa Italia 2021-2022 (hockey su pista)|2022]]
+|-
+|{{Hockey su pista CGC Viareggio}}
+|1
+|5
+|[[Coppa Italia 2010-2011 (hockey su pista)|2011]]
+|[[Coppa Italia 1976 (hockey su pista)|1976]], [[Coppa Italia 2009-2010 (hockey su pista)|2010]], [[Coppa Italia 2012-2013 (hockey su pista)|2013]], [[Coppa Italia 2013-2014 (hockey su pista)|2014]], [[Coppa Italia 2014-2015 (hockey su pista)|2015]]
+|-
+|{{Hockey su pista Roller Monza}}
+|1
+|4
+|[[Coppa Italia 1989-1990 (hockey su pista)|1990]]
+|[[Coppa Italia 1987-1988 (hockey su pista)|1988]], [[Coppa Italia 1988-1989 (hockey su pista)|1989]], [[Coppa Italia 1993-1994 (hockey su pista)|1994]], [[Coppa Italia 1994-1995 (hockey su pista)|1995]]
+|-
+|{{Hockey su pista Prato||2006}}
+|1
+|3
+|[[Coppa Italia 2002-2003 (hockey su pista)|2003]]
+|[[Coppa Italia 2001-2002 (hockey su pista)|2002]], [[Coppa Italia 2003-2004 (hockey su pista)|2004]], [[Coppa Italia 2005-2006 (hockey su pista)|2006]]
+|-
+|{{Hockey su pista Pordenone}}
+|1
+|2
+|[[Coppa Italia 1979-1980 (hockey su pista)|1980]]
+|[[Coppa Italia 1980-1981 (hockey su pista)|1981]], [[Coppa Italia 1984-1985 (hockey su pista)|1985]]
+|-
+|{{Hockey su pista Amatori Vercelli}}
+|1
+|1
+|[[Coppa Italia 1982-1983 (hockey su pista)|1983]]
+|[[Coppa Italia 1999-2000 (hockey su pista)|2000]]
+|-
+|{{Hockey su pista Sarzana}}
+|1
+|1
+|[[Coppa Italia 2021-2022 (hockey su pista)|2022]]
+|[[Coppa Italia 2018-2019 (hockey su pista)|2019]]
+|-
+|{{Hockey su pista Giovinazzo||1978}}
+|0
+|6
+|
+|[[Coppa Italia 1974 (hockey su pista)|1974]], [[Coppa Italia 1977 (hockey su pista)|1977]], [[Coppa Italia 1978 (hockey su pista)|1978]], [[Coppa Italia 1981-1982 (hockey su pista)|1982]], [[Coppa Italia 1982-1983 (hockey su pista)|1983]], [[Coppa Italia 1983-1984 (hockey su pista)|1984]]
+|-
+|{{Hockey su pista Amatori Modena}}
+|0
+|2
+|
+|[[Coppa Italia 1969 (hockey su pista)|1969]], [[Coppa Italia 1971 (hockey su pista)|1971]]
+|-
+|{{Hockey su pista Salerno}}
+|0
+|2
+|
+|[[Coppa Italia 1997-1998 (hockey su pista)|1998]], [[Coppa Italia 1998-1999 (hockey su pista)|1999]]
+|-
+|{{Hockey su pista Lodi}}
+|0
+|1
+|
+|[[Coppa Italia 1966 (hockey su pista)|1966]]
+|-
+|{{Hockey su pista DLF Trieste}}
+|0
+|1
+|
+|[[Coppa Italia 1967 (hockey su pista)|1967]]
+|-
+|{{Hockey su pista Triestina}}
+|0
+|1
+|
+|[[Coppa Italia 1968 (hockey su pista)|1968]]
+|-
+|{{Hockey su pista Reggiana}}
+|0
+|1
+|
+|[[Coppa Italia 1979-1980 (hockey su pista)|1980]]
+|-
+|{{Hockey su pista Grosseto}}
+|0
+|1
+|
+|[[Coppa Italia 1985-1986 (hockey su pista)|1986]]
+|}
+
+=== Riepilogo vittorie per regione ===
+{|class="wikitable sortable"
+|-
+!Regione
+!Titoli
+!Squadre vincenti
+|-
+|'''{{IT-PIE}}'''
+|align="center"|'''21'''
+|{{Hockey su pista Novara|N}} (20), {{Hockey su pista Amatori Vercelli|N}} (1)
+|-
+|'''{{IT-TOS}}'''
+|align="center"|'''13'''
+|{{Hockey su pista Follonica|N}} (9), {{Hockey su pista Forte dei Marmi|N}} (2), {{Hockey su pista CGC Viareggio|N}} (1), {{Hockey su pista Prato|N}} (1)
+|-
+|'''{{IT-VEN}}'''
+|align="center"|'''12'''
+|{{Hockey su pista Breganze|N}} (4), {{Hockey su pista Trissino|N}} (4), {{Hockey su pista Bassano|N}} (2), {{Hockey su pista Valdagno|N}} (2)
+|-
+|'''{{IT-LOM}}'''
+|align="center"|'''8'''
+|{{Hockey su pista Amatori Lodi|N}} (4), {{Hockey su pista Monza|N}} (3), {{Hockey su pista Roller Monza|N}} (1)
+|-
+|'''{{IT-FVG}}'''
+|align="center"|'''1'''
+|{{Hockey su pista Pordenone|N}} (1)
+|-
+|'''{{IT-LIG}}'''
+|align="center"|'''1'''
+|{{Hockey su pista Sarzana|N}} (1)
+|}
+
+== Note ==
+<references/>
+
+== Bibliografia ==
+* {{cita libro|cognome=Virdi|nome=Paolo|titolo=50 minuti di gloria. Gli anni moderni dell'hockey pista. Volume 1|editore=Lodinotizie|anno=2012|città=Lodi|ISBN=978-88-908803-0-8|cid=virdi-1}}
+* {{cita libro|cognome=Virdi|nome=Paolo|titolo=50 minuti di gloria. Gli anni moderni dell'hockey pista. Volume 2|editore=Lodinotizie|anno=2013|città=Lodi|ISBN=978-88-908803-1-5|cid=virdi-2}}
+
+== Collegamenti esterni ==
+* {{cita web|http://www.fisr.it/|Sito ufficiale Federazione italiana}}
+
+{{Coppa Italia (hockey su pista) storico}}
+{{Club di hockey su pista vincitori della Coppa Italia}}
+{{Hockey su pista in Italia}}
+{{Competizioni di hockey su pista per club}}
+{{Portale|Sport}}
+[[Categoria:Coppa Italia di hockey su pista| ]]

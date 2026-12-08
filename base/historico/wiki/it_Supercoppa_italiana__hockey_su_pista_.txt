@@ -1,0 +1,138 @@
+{{Competizione sportiva
+|nome              = Supercoppa italiana di hockey su pista
+|altri nomi        = Supercoppa italiana
+|sport             = hockey su pista
+|tipologia         = squadre di club
+|confederazione    = [[Federazione Italiana Sport Rotellistici|FISR]]
+|nazione           = {{ITA}}
+|titolo            = Detentore della Supercoppa italiana
+|cadenza           = annuale
+|partecipanti      = 2
+|formula           = Gare di a/r
+|fondazione        = 2005
+|soppressione      =
+|numero edizioni   = 21 al 2026
+|detentore         = {{Hockey su pista Trissino||2025}}
+|ultimovincitore   =
+|maggiori titoli   = {{Hockey su pista Forte dei Marmi||2019}}, {{Hockey su pista Follonica}} (4)
+|ultima edizione   = Supercoppa italiana 2025 (hockey su pista){{!}}Supercoppa italiana 2025
+|stagione attuale  = 
+|prossima edizione = Supercoppa italiana 2026 (hockey su pista){{!}}Supercoppa italiana 2026
+|trofeo            = 
+|nome trofeo       = 
+}}
+
+La '''Supercoppa italiana di hockey su pista''' è una competizione [[italia]]na di [[hockey su pista]], istituita nel 2005.
+
+La manifestazione si svolge a cadenza annuale, al principio della stagione sportiva.
+
+== Storia e formula ==
+Sino al 2015 il trofeo si disputava in gara unica fra la squadra [[Campionato italiano di hockey su pista|campione d'Italia]] in carica e il sodalizio detentore della [[Coppa Italia (hockey su pista)|Coppa Italia]]; l'incontro aveva luogo di norma sulla pista di casa della compagine vincitrice dello [[scudetto (sport)|scudetto]]. Qualora una formazione conseguisse un ''[[Double (calcio)|double]]'', ovvero conquistasse ambedue le principali competizioni nazionali, il regolamento prevedeva che a contendersi il trofeo fossero la società vincitrice della Serie A1 e la finalista perdente della Coppa Italia.
+
+Nel 2016 la Supercoppa fu invece assegnata dopo un doppio confronto con partite di andata e ritorno. L'anno successivo, sul modello dell'[[Supercoppa italiana (pallacanestro maschile)|omonimo trofeo di pallacanestro]] e della [[Coppa Continentale (hockey su pista)|Coppa Continentale]], la manifestazione fu estesa a quattro squadre con la formula della [[final four]], da disputarsi in una sede designata dalla [[Federazione Italiana Sport Rotellistici]]: al torneo furono ammesse di diritto le finaliste dei [[play-off]] scudetto e della Coppa Italia della stagione precedente. Nel 2018 fu ripristinata la soluzione del doppio confronto con gare di andata e ritorno<ref>{{cita web|url=http://www.legahockey.eu/eco_admin/files/news/HP%20Svolgimento%20A1%202018-19.pdf|titolo=Cambia la formula della Supercoppa italiana|urlmorto=sì}}</ref>. A causa della [[pandemia di COVID-19]], nel 2020 il trofeo non fu aggiudicato.
+
+== Albo d'oro ==
+{{Albo d'oro Supercoppa italiana di hockey su pista}}
+=== Edizioni vinte e secondi posti per squadra ===
+{| class="wikitable" style="font-size:95%; width: 110%;"
+|-
+!Squadra
+!Vittorie
+!Finale
+!Anni Vittorie
+!Anni Finale
+|-
+|{{Hockey su pista Follonica}}
+|style="text-align: center;"|4
+|style="text-align: center;"|4
+|[[Supercoppa italiana 2005 (hockey su pista)|2005]], [[Supercoppa italiana 2006 (hockey su pista)|2006]], [[Supercoppa italiana 2008 (hockey su pista)|2008]], [[Supercoppa italiana 2024 (hockey su pista)|2024]]
+|[[Supercoppa italiana 2007 (hockey su pista)|2007]], [[Supercoppa italiana 2009 (hockey su pista)|2009]], [[Supercoppa italiana 2010 (hockey su pista)|2010]], [[Supercoppa italiana 2018 (hockey su pista)|2018]]
+|-
+|{{Hockey su pista Forte dei Marmi}}
+|style="text-align: center;"|4
+|style="text-align: center;"|3
+|[[Supercoppa italiana 2014 (hockey su pista)|2014]], [[Supercoppa italiana 2017 (hockey su pista)|2017]], [[Supercoppa italiana 2019 (hockey su pista)|2019]], [[Supercoppa italiana 2021 (hockey su pista)|2021]]
+|[[Supercoppa italiana 2015 (hockey su pista)|2015]], [[Supercoppa italiana 2016 (hockey su pista)|2016]], [[Supercoppa italiana 2024 (hockey su pista)|2024]]
+|-
+|{{Hockey su pista Valdagno}}
+|style="text-align: center;"|3
+|style="text-align: center;"|2
+|[[Supercoppa italiana 2010 (hockey su pista)|2010]], [[Supercoppa italiana 2011 (hockey su pista)|2011]], [[Supercoppa italiana 2012 (hockey su pista)|2012]]
+|[[Supercoppa italiana 2013 (hockey su pista)|2013]], [[Supercoppa italiana 2014 (hockey su pista)|2014]]
+|-
+|{{Hockey su pista Trissino}}
+|style="text-align: center;"|3
+|style="text-align: center;"|0
+|[[Supercoppa italiana 2022 (hockey su pista)|2022]], [[Supercoppa italiana 2023 (hockey su pista)|2023]], [[Supercoppa italiana 2025 (hockey su pista)|2025]]
+|
+|-
+|{{Hockey su pista Amatori Lodi}}
+|style="text-align: center;"|2
+|style="text-align: center;"|6
+|[[Supercoppa italiana 2016 (hockey su pista)|2016]], [[Supercoppa italiana 2018 (hockey su pista)|2018]]
+|[[Supercoppa italiana 2008 (hockey su pista)|2008]], [[Supercoppa italiana 2012 (hockey su pista)|2012]], [[Supercoppa italiana 2017 (hockey su pista)|2017]], [[Supercoppa italiana 2021 (hockey su pista)|2021]], [[Supercoppa italiana 2023 (hockey su pista)|2023]], [[Supercoppa italiana 2025 (hockey su pista)|2025]]
+|-
+|{{Hockey su pista Bassano}}
+|style="text-align: center;"|2
+|style="text-align: center;"|1
+|[[Supercoppa italiana 2007 (hockey su pista)|2007]], [[Supercoppa italiana 2009 (hockey su pista)|2009]]
+|[[Supercoppa italiana 2005 (hockey su pista)|2005]]
+|-
+|{{Hockey su pista CGC Viareggio}}
+|style="text-align: center;"|1
+|style="text-align: center;"|1
+|[[Supercoppa italiana 2013 (hockey su pista)|2013]]
+|[[Supercoppa italiana 2011 (hockey su pista)|2011]]
+|-
+|{{Hockey su pista Breganze}}
+|style="text-align: center;"|1
+|style="text-align: center;"|1
+|[[Supercoppa italiana 2015 (hockey su pista)|2015]]
+|[[Supercoppa italiana 2019 (hockey su pista)|2019]]
+|-
+|{{Hockey su pista Prato}}
+|style="text-align: center;"|0
+|style="text-align: center;"|1
+|
+|[[Supercoppa italiana 2006 (hockey su pista)|2006]]
+|-
+|{{Hockey su pista Sarzana}}
+|style="text-align: center;"|0
+|style="text-align: center;"|1
+|
+|[[Supercoppa italiana 2022 (hockey su pista)|2022]]
+|}
+
+=== Riepilogo vittorie per regione ===
+{|class="wikitable sortable"
+|-
+!Regione
+!Titoli
+!Squadre vincenti
+|-
+|'''{{IT-TOS}}'''
+|align="center"|'''9'''
+|{{Hockey su pista Follonica|N}} (4), {{Hockey su pista Forte dei Marmi|N}} (4), {{Hockey su pista CGC Viareggio|N}} (1)
+|-
+|'''{{IT-VEN}}'''
+|align="center"|'''9'''
+|{{Hockey su pista Trissino|N}} (3), {{Hockey su pista Valdagno|N}} (3), {{Hockey su pista Bassano|N}} (2), {{Hockey su pista Breganze|N}} (1)
+|-
+|'''{{IT-LOM}}'''
+|align="center"|'''2'''
+|{{Hockey su pista Amatori Lodi|N}} (2)
+|}
+
+== Note ==
+<references/>
+
+== Collegamenti esterni ==
+* {{cita web|http://www.fisr.it/|Sito ufficiale della Federazione italiana}}
+
+{{Supercoppa italiana (hockey su pista) storico}}
+{{Club di hockey su pista vincitori della Supercoppa italiana}}
+{{Hockey su pista in Italia}}
+{{Competizioni di hockey su pista per club}}
+{{Portale|sport}}
+
+[[Categoria:Supercoppa italiana di hockey su pista| ]]
