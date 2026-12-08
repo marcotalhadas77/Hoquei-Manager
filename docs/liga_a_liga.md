@@ -304,6 +304,7 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 - **V6.10 — Seleções: Competições juntas, Recordes como nos clubes, Histórico só com o Palmarés; recorde de golos no clube e na seleção.**
 - **V6.11 — Competições das seleções: «—» em vez de 0 quando não há títulos nem pódios.**
 - **V6.12 — Ranking WSE em separadores Países · Clubes; «Ranking Clubes» sai do menu lateral (fica no menu Mundo).**
+- **V6.13 — Finanças ao jeito do FM: Resumo com gráficos do saldo e do lucro, Receitas e Despesas mês a mês, Salários de todo o plantel, Bilhetes, Projeção a 3 épocas e extrato com datas.**
 
 ## Por fazer
 
