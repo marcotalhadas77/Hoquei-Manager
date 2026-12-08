@@ -1,0 +1,776 @@
+{{Competizione sportiva
+|nome             = Serie A2
+|sport            = Hockey su pista
+|tipologia        = Club
+|confederazione   = [[Federazione Italiana Sport Rotellistici|FISR]]
+|nazione          = {{ITA}}
+|cadenza          = annuale
+|apertura         = ottobre
+|chiusura         = maggio
+|partecipanti     = 20
+|formula          = [[Girone all'italiana|Due gironi]] (stagione regolare) 
+|promozione       = [[Serie A1 (hockey su pista)|Serie A1]]
+|retrocessione    = [[Serie B (hockey su pista)|Serie B]]
+|fondazione       = 1ª Divisione <small>([[Prima Divisione 1934 (hockey su pista)|1934]]-[[Prima Divisione 1934 (hockey su pista)|1949]])</small><br />Serie B <small>([[Serie B 1950 (hockey su pista)|1950]]-[[Serie B 1982-1983 (hockey su pista)|1983]])</small><br />Serie A2 <small>(dal [[Serie A2 1983-1984 (hockey su pista)|1983]])</small>
+|soppressione     = 
+|numero edizioni  = 89
+|detentore        = {{Hockey su pista Roller Matera}}
+|ultimovincitore  = 
+|maggiori titoli  = {{Hockey su pista Valdagno||2041}} (7)
+|ultima edizione  = Serie A2 2025-2026 (hockey su pista){{!}}Serie A2 2025-2026 
+|prossima edizione = Serie A2 2026-2027 (hockey su pista){{!}}Serie A2 2026-2027 
+|stagione attuale = 
+}}
+
+La '''Serie A2''' è il torneo di secondo livello del [[campionato italiano di hockey su pista]].
+
+== Formula ==
+Al campionato prendono parte 20 squadre divise in due gironi di 10 club ciascuno.
+=== Stagione regolare ===
+La (''[[stagione regolare]]'') si svolge secondo la formula del ''[[girone all'italiana]]'': ogni formazione affronta tutte le altre due volte, una presso la propria pista (''partita in casa''), una presso la pista avversa (''partita in trasferta''). Vengono assegnati tre punti alla squadra che vince una partita, un punto a ciascuna squadra in caso di pareggio e zero alla squadra sconfitta. La classifica viene stilata in base ai punti conseguiti complessivamente; in caso di parità tra due o più squadre, le posizioni in graduatoria vengono determinate prendendo in considerazione i seguenti criteri discriminanti, elencati in ordine di importanza<ref>Si applica il primo criterio; in caso di permanenza della parità si applica il secondo, e così via.</ref>:
+# punti conseguiti negli scontri diretti;
+# [[differenza reti]] negli scontri diretti;
+# differenza reti complessiva;
+# numero di reti segnate complessivamente.
+
+Le società vincitrici di ogni girone sono promosse in [[Serie A1 (hockey su pista)|Serie A1]] nella stagione successiva.
+
+=== Play-off promozione ===
+In passato le prime otto classificate di ogni girone della stagione regolare disputavano i [[play-off]] promozione con la formula dell'eliminazione diretta (ottavi, quarti, semifinali e finale). La società vincitrice dei play-off e la squadra finalista erano promosse in [[Serie A1 (hockey su pista)|Serie A1]] nella stagione successiva.
+
+=== Retrocessione ===
+Le ultime squadre classificate al termine della stagione regolare dei due gironi sono retrocesse in [[Serie B (hockey su pista)|Serie B]] nella stagione successiva.
+
+== Albo d'oro ==
+{{Lista in corso}}
+=== Prima Divisione ===
+* Il campionato di Prima Divisione fu disputato dal 1934 al 1949<ref>Albo d'oro pubblicato dall'"Annuario 1940-XVIII della "[[Gazzetta dello sport]]" p. 94.</ref>.
+
+{| class="wikitable" width=99% font-size=80%
+|-
+!rowspan=2 width=10%|Anno
+!colspan=2|Classifica
+|-
+!width=20%|Vincitore 
+!width=20%|Eventuali altre promozioni
+|-
+|align="center"|[[Prima Divisione 1934 (hockey su pista)|1934]] (1ª)
+|'''{{Hockey su pista Urbe Roma}}'''
+|
+|-bgcolor=#FAF8F0
+|align="center"|[[Prima Divisione 1935 (hockey su pista)|1935]] (2ª)
+|'''{{Hockey su pista Monza||1935}}'''
+|
+|-
+|align="center"|[[Prima Divisione 1936 (hockey su pista)|1936]] (3ª)
+|{{Bandiera|NC}} '''F.G.C. "Sandro Italico Mussolini"''' di [[Bologna]]
+|
+|-bgcolor=#FAF8F0
+|align="center"|[[Prima Divisione 1937 (hockey su pista)|1937]] (4ª)
+|'''{{Hockey su pista F.G.C. Bologna}}'''
+|
+|-
+|align="center"|[[Prima Divisione 1938 (hockey su pista)|1938]] (5ª)
+|'''{{Hockey su pista N.Magnani Bologna}}''' di [[Bologna]] 
+|
+|-bgcolor=#FAF8F0
+|align="center"|[[Prima Divisione 1939 (hockey su pista)|1939]] (6ª)
+|'''{{Hockey su pista DLF Trieste}} (B)'''
+|
+|-
+|align="center"|1940-1944
+|''Non disputato''
+|
+|-bgcolor=#FAF8F0
+|align="center"|[[Prima Divisione 1945 (hockey su pista)|1945]] (7ª)
+|'''{{Hockey su pista Mirabello}}'''
+|{{Hockey su pista Pirelli}}
+|-
+|align="center"|[[Prima Divisione 1946 (hockey su pista)|1946]] (8ª)
+|''?''
+|
+|-bgcolor=#FAF8F0
+|align="center"|[[Prima Divisione 1947 (hockey su pista)|1947]] (9ª)
+|''?'' 
+|
+|-
+|align="center"|[[Prima Divisione 1948 (hockey su pista)|1948]] (10ª)
+|'''{{Hockey su pista Valdagno||1948}}''' 
+|
+|-bgcolor=#FAF8F0
+|align="center"|[[Prima Divisione 1949 (hockey su pista)|1949]] (11ª)
+|''?'' 
+|
+|}
+
+=== Serie B ===
+* Dalla stagione 1950 a quella del 1982-1983 il campionato prese la denominazione di Serie B.
+
+{| class="wikitable" width=99% font-size=80%
+|-
+!rowspan=2 width=10%|Anno
+!colspan=2|Classifica
+|-
+!width=20%|Vincitore 
+!width=20%|Eventuali altre promozioni
+|-
+|align="center"|[[Serie B 1950 (hockey su pista)|1950]] (12ª)
+|'''{{Hockey su pista Pirelli}}''' 
+|
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie B 1951 (hockey su pista)|1951]] (13ª)
+|'''{{Hockey su pista DLF Trieste}}''' 
+|
+|-
+|align="center"|[[Serie B 1952 (hockey su pista)|1952]] (14ª)
+|'''{{Hockey su pista Amatori Modena||1952}}''' 
+|
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie B 1953 (hockey su pista)|1953]] (15ª)
+|'''{{Hockey su pista DLF Trieste}}''' 
+|<small>{{Hockey su pista SEF Brescia}}</small><ref>Ripescata in [[Serie A 1954 (hockey su pista)|Serie A]] al posto del {{Hockey su pista Valdagno 1938|N|1953}} che rinunciò a partecipare alla massima serie.</ref>
+|-
+|align="center"|[[Serie B 1954 (hockey su pista)|1954]] (16ª)
+|'''{{Hockey su pista Valdagno 1938||1954}}''' 
+|
+|-
+|align="center"|[[Serie B 1955 (hockey su pista)|1955]] (17ª)
+|'''{{Hockey su pista Lazio}}''' 
+|<small>{{Hockey su pista SEF Brescia}}</small><ref>Ripescata in [[Serie A 1956 (hockey su pista)|Serie A]] per allargamento delle partecipanti al torneo maggiore.</ref>
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie B 1956 (hockey su pista)|1956]] (18ª)
+|'''{{Hockey su pista CRDA Monfalcone}}''' 
+|<small>{{Hockey su pista Pistoia}}</small>
+|-
+|align="center"|[[Serie B 1957 (hockey su pista)|1957]] (19ª)
+|'''{{Hockey su pista Paglieri Alessandria}}''' 
+|
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie B 1958 (hockey su pista)|1958]] (20ª)
+|'''{{Hockey su pista CRDA Monfalcone}}''' 
+|<small>{{Hockey su pista Amatori Novara}}</small><ref>{{cita web|url=http://www.rinkhockey.net/busca/busca-competicoes.php?pass=country&country=Italy&sex=m&age=senior&comps=B&year=1958&x=7&y=7|titolo=Serie B 1958}}</ref>
+|-
+|align="center"|[[Serie B 1959 (hockey su pista)|1959]] (21ª)
+|'''{{TA|{{Hockey su pista Enal Pinsport Treviso}}}}'''<ref>Il {{Hockey su pista Enal Pinsport Treviso|N}} successivamente rinunciò a disputare la massima serie.</ref>
+|<small>{{Hockey su pista SEF Brescia}}</small> 
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie B 1960 (hockey su pista)|1960]] (22ª)
+|'''{{Hockey su pista Lodi}}'''
+|<small>{{Hockey su pista Mens Sana Siena}}</small> 
+|-
+|align="center"|[[Serie B 1961 (hockey su pista)|1961]] (23ª)
+|'''{{Hockey su pista Enal Pinsport Treviso}}'''
+|<small>{{Hockey su pista Pirelli}}</small> 
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie B 1962 (hockey su pista)|1962]] (24ª)
+|'''{{Hockey su pista Follonica||1962}}''' 
+|<small>{{Hockey su pista Bassano||1962}}</small> 
+|-
+|align="center"|[[Serie B 1963 (hockey su pista)|1963]] (25ª)
+|'''{{Hockey su pista Pirelli}}''' 
+|<small>{{Hockey su pista Bolzanetese}}</small>
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie B 1964 (hockey su pista)|1964]] (26ª)
+|'''{{Hockey su pista Follonica||1964}}''' 
+|<small>{{Hockey su pista Rapid Modena}}</small> 
+|-
+|align="center"|[[Serie B 1965 (hockey su pista)|1965]] (27ª)
+|'''{{Hockey su pista Arengo}}'''
+|<small>{{Hockey su pista Breganze||1965}}</small>
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie B 1966 (hockey su pista)|1966]] (28ª)
+|'''{{Hockey su pista Follonica||1966}}''' 
+|<small>{{Hockey su pista Pirelli}}</small>
+|-
+|align="center"|[[Serie B 1967 (hockey su pista)|1967]] (29ª)
+|'''{{Hockey su pista DLF Trieste}}'''
+|<small>{{Hockey su pista Oderzo}}</small>
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie B 1968 (hockey su pista)|1968]] (30ª)
+|'''{{Hockey su pista SC Follonica}}'''
+|<small>{{Hockey su pista Trissino}}</small>
+|-
+|align="center"|[[Serie B 1969 (hockey su pista)|1969]] (31ª)
+|'''{{Hockey su pista Amatori Lodi}}''' 
+|<small>{{Hockey su pista Bari}}</small>
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie B 1970 (hockey su pista)|1970]] (32ª)
+|'''{{Hockey su pista CGC Viareggio}}'''
+|<small>{{Hockey su pista Bassano||1970}}<br/>{{Hockey su pista Grosseto}}<br/>{{Hockey su pista Amatori Vercelli}}</small><ref>L'Amatori Vercelli, il Bassano e il Grosseto furono ripescati per allargamento delle squadre partecipanti al torneo maggiore.</ref>
+|-
+|align="center"|[[Serie B 1971 (hockey su pista)|1971]] (33ª)
+|'''{{Hockey su pista DLF Trieste}}'''
+|<small>{{Hockey su pista Bari}}</small>
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie B 1972 (hockey su pista)|1972]] (34ª)
+|'''{{Hockey su pista Goriziana}}'''
+|<small>{{Hockey su pista MDA Roma}}</small>
+|-
+|align="center"|[[Serie B 1973 (hockey su pista)|1973]] (35ª)
+|'''{{Hockey su pista CGC Viareggio}}''' 
+|<small>{{Hockey su pista Giovinazzo||1973}}</small> 
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie B 1974 (hockey su pista)|1974]] (36ª)
+|'''{{Hockey su pista Grosseto}}''' 
+|<small>{{Hockey su pista Trissino}}</small>
+|-
+|align="center"|[[Serie B 1975 (hockey su pista)|1975]] (37ª)
+|'''{{Hockey su pista Pordenone}}''' 
+|<small>{{Hockey su pista Forte dei Marmi||1975}}</small> 
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie B 1976 (hockey su pista)|1976]] (38ª)
+|'''{{Hockey su pista CGC Viareggio}}''' 
+|<small>{{Hockey su pista Reggiana}}</small> 
+|-
+|align="center"|[[Serie B 1977 (hockey su pista)|1977]] (39ª)
+|'''{{Hockey su pista Valdagno 1938||1977}}''' 
+|<small>{{TA|{{Hockey su pista Forte dei Marmi||1977}}}}</small> 
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie B 1978 (hockey su pista)|1978]] (40ª)
+|'''{{Hockey su pista Castiglione}}''' 
+|<small>{{Hockey su pista Bassano||1978}}</small> 
+|-
+|align="center"|[[Serie B 1979 (hockey su pista)|1979]] (41ª)
+|'''{{Hockey su pista Valdagno 1938||1979}}''' 
+|<small>{{Hockey su pista Salerno}}</small> 
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie B 1979-1980 (hockey su pista)|1979-1980]] (42ª)
+|'''{{Hockey su pista Seregno||1979}}''' 
+|<small>{{Hockey su pista Bassano||1979}}</small> 
+|-
+|align="center"|[[Serie B 1980-1981 (hockey su pista)|1980-1981]] (43ª)
+|'''{{Hockey su pista Amatori Vercelli}}''' 
+|<small>{{Hockey su pista Valdagno 1938||1980}}</small><br><small>{{Hockey su pista Castiglione}}</small>
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie B 1981-1982 (hockey su pista)|1981-1982]] (44ª)
+|'''{{Hockey su pista Follonica||1982}}''' 
+|<small>{{Hockey su pista Trissino}}</small><br><small>{{Hockey su pista Roller Monza}}</small>
+|-
+|align="center"|[[Serie B 1982-1983 (hockey su pista)|1982-1983]] (45ª)
+|'''{{Hockey su pista Amatori Modena}}<br>{{Hockey su pista Castiglione}}''' 
+|<small>{{Hockey su pista Seregno||1982}}</small>
+|}
+
+=== Serie A2 ===
+{| class="wikitable" width=99% font-size=80%
+|-
+!rowspan=2 width=10%|Anno
+!colspan=2|Classifica
+!rowspan=2|Coppa di categoria
+|-
+!width=30%|Vincitore 
+!width=30%|Eventuali altre promozioni
+|-
+|align="center"|[[Serie A2 1983-1984 (hockey su pista)|1983-1984]] (46ª)
+|'''{{Hockey su pista Giovinazzo||1983}}''' 
+|<small>{{Hockey su pista Valdagno 1938||1983}}</small><br><small>{{Hockey su pista Sporting Viareggio}}</small>
+|
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie A2 1984-1985 (hockey su pista)|1984-1985]] (47ª)
+|'''{{Hockey su pista Amatori Modena||1984}}''' 
+|<small>{{Hockey su pista Trissino}}</small><br><small>{{Hockey su pista CGC Viareggio}}</small>
+|
+|-
+|align="center"|[[Serie A2 1985-1986 (hockey su pista)|1985-1986]] (48ª)
+|'''{{Hockey su pista Sporting Viareggio}}''' 
+|<small>{{Hockey su pista AFP Giovinazzo||1985}}</small><br><small>{{Hockey su pista Villa d'Oro Modena}}</small>
+|
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie A2 1986-1987 (hockey su pista)|1986-1987]] (49ª)
+|'''{{Hockey su pista Roller Monza}}'''
+|<small>{{Hockey su pista Thiene fino 1997}}</small><br><small>{{Hockey su pista Goriziana}}<br/>{{Hockey su pista Seregno||1986}}</small>
+|
+|-
+|align="center"|[[Serie A2 1987-1988 (hockey su pista)|1987-1988]] (50ª)
+|'''{{Hockey su pista Pordenone}}'''
+|<small>{{Hockey su pista Valdagno 1938||1987}}</small><br><small>{{Hockey su pista Breganze||1987}}</small>
+|
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie A2 1988-1989 (hockey su pista)|1988-1989]] (51ª)
+|'''{{Hockey su pista Forte dei Marmi||1988}}''' 
+|<small>{{Hockey su pista Lodi}}</small><br><small>{{Hockey su pista Sandrigo}}</small>
+|
+|-
+|align="center"|[[Serie A2 1989-1990 (hockey su pista)|1989-1990]] (52ª)
+|'''{{Hockey su pista Bassano||1989}}''' 
+|<small>{{Hockey su pista Amatori Reggio Emilia}}</small><br><small>{{Hockey su pista HC Correggio}}</small>
+|
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie A2 1990-1991 (hockey su pista)|1990-1991]] (53ª)
+|'''{{Hockey su pista Giovinazzo||1990}}''' 
+|<small>{{Hockey su pista Rollen Pordenone}}</small><br><small>{{Hockey su pista Follonica||1990}}</small>
+|
+|-
+|align="center"|[[Serie A2 1991-1992 (hockey su pista)|1991-1992]] (54ª)
+|'''{{Hockey su pista Lodi}}''' 
+|<small>{{Hockey su pista Amatori Vercelli}}</small><br><small>{{Hockey su pista HC Salerno}}</small> 
+|
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie A2 1992-1993 (hockey su pista)|1992-1993]] (55ª)
+|'''{{Hockey su pista Sandrigo}}''' 
+|<small>{{Hockey su pista HC Correggio}}</small><br><small>{{Hockey su pista Salerno}}</small> 
+|
+|-
+|align="center"|[[Serie A2 1993-1994 (hockey su pista)|1993-1994]] (56ª)
+|'''{{Hockey su pista Giovinazzo||1993}}''' 
+|<small>{{Hockey su pista Breganze|1993}}</small>
+|
+|
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie A2 1994-1995 (hockey su pista)|1994-1995]] (57ª)
+|'''{{Hockey su pista Sandrigo||1994}}''' <small>(Girone A)</small><br>'''{{Hockey su pista Prato||1994}}''' <small>(Girone B)</small>
+|
+|
+|-
+|align="center"|[[Serie A2 1995-1996 (hockey su pista)|1995-1996]] (58ª)
+|'''{{Hockey su pista Seregno||1995}}''' <small>(Girone A)</small><br>'''{{Hockey su pista Trissino||1994}}''' <small>(Girone B)</small>
+|
+|
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie A2 1996-1997 (hockey su pista)|1996-1997]] (59ª)
+|'''{{Hockey su pista Sporting 93||1996}}''' <small>(Girone A)</small><br>'''{{Hockey su pista Molfetta||1996}}''' <small>(Girone B)</small>
+|
+|'''{{Hockey su pista Valdagno||1996}}'''
+|-
+|align="center"|[[Serie A2 1997-1998 (hockey su pista)|1997-1998]] (60ª)
+|'''{{Hockey su pista Valdagno||1997}}''' <small>(Girone A)</small><br>'''{{Hockey su pista Amatori Modena||1997}}''' <small>(Girone B)</small>
+|<small>{{Hockey su pista Forte dei Marmi||1997}}</small>
+|'''{{Hockey su pista Amatori Modena||1997}}'''
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie A2 1998-1999 (hockey su pista)|1998-1999]] (61ª)
+|'''{{Hockey su pista Sandrigo||1998}}''' <small>(Girone A)</small><br>'''{{Hockey su pista Follonica||1998}}''' <small>(Girone B)</small>
+|
+|'''{{Hockey su pista Molfetta||1998}}'''
+|-
+|align="center"|[[Serie A2 1999-2000 (hockey su pista)|1999-2000]] (62ª)
+|'''{{Hockey su pista Breganze||1999}}''' <small>(Girone A)</small><br>'''{{Hockey su pista Forte dei Marmi||1999}}''' <small>(Girone B)</small>
+|<small>{{Hockey su pista Rotellistica 93||1999}}</small>
+|'''{{Hockey su pista Molfetta||1999}}'''
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie A2 2000-2001 (hockey su pista)|2000-2001]] (63ª)
+|'''{{Hockey su pista Valdagno||2000}}''' <small>(Girone A)</small><br>'''{{Hockey su pista Follonica||2000}}''' <small>(Girone B)</small>
+|<small>{{Hockey su pista Thiene||2000}}</small>
+|'''{{Hockey su pista Seregno||2000}}'''
+|-
+|align="center"|[[Serie A2 2001-2002 (hockey su pista)|2001-2002]] (64ª)
+|'''{{Hockey su pista Amatori Vercelli||2001}}''' <small>(Girone A)</small><br>'''{{Hockey su pista CGC Viareggio||2001}}''' <small>(Girone B)</small>
+|<small>{{Hockey su pista Goriziana||2001}}</small><br><small>{{Hockey su pista Seregno||2001}}</small>
+|'''{{Hockey su pista Goriziana||2001}}'''
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie A2 2002-2003 (hockey su pista)|2002-2003]] (65ª)
+|'''{{Hockey su pista Roller Novara||2002}}'''
+|<small>{{Hockey su pista Rotellistica 93||2002}}</small>
+|
+|-
+|align="center"|[[Serie A2 2003-2004 (hockey su pista)|2003-2004]] (66ª)
+|'''{{Hockey su pista Valdagno||2003}}'''
+|<small>{{Hockey su pista Parmenide Salernitana||2003}}</small><br><small>{{Hockey su pista Amatori Lodi||2003}}</small>
+|'''{{Hockey su pista Thiene||2003}}'''
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie A2 2004-2005 (hockey su pista)|2004-2005]] (67ª)
+|'''{{Hockey su pista Amatori Modena||2004}}'''
+|<small>{{Hockey su pista Amatori Reggio Emilia}}</small><br><small>{{Hockey su pista Trissino}}</small>
+|
+|-
+|align="center"|[[Serie A2 2005-2006 (hockey su pista)|2005-2006]] (68ª)
+|'''{{Hockey su pista Roller Bassano||2005}}'''
+|<small>{{Hockey su pista Molfetta||2005}}</small>
+|'''{{Hockey su pista Montebello||2005}}'''
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie A2 2006-2007 (hockey su pista)|2006-2007]] (69ª)
+|'''{{Hockey su pista Giovinazzo||2006}}''' 
+|<small>{{Hockey su pista ASH Lodi}}</small><br><small>{{Hockey su pista Castiglione}}</small><br><small>{{Hockey su pista Forte dei Marmi||2006}}</small>
+|'''{{Hockey su pista ASH Lodi}}'''
+|-
+|align="center"|[[Serie A2 2007-2008 (hockey su pista)|2007-2008]] (70ª)
+|'''{{Hockey su pista Seregno||2007}}''' <small>(Poule A)</small><br>'''{{Hockey su pista Rotellistica 93}}''' <small>(Poule B)</small>
+|
+|'''{{Hockey su pista Rotellistica 93}}'''
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie A2 2008-2009 (hockey su pista)|2008-2009]] (71ª)
+|'''{{Hockey su pista Molfetta||2008}}''' 
+|<small>{{Hockey su pista Sarzana}}</small><br><small>{{Hockey su pista Correggio}}</small>
+|'''{{Hockey su pista Thiene||2008}}'''
+|-
+|align="center"|[[Serie A2 2009-2010 (hockey su pista)|2009-2010]] (72ª)
+|'''{{Hockey su pista Prato||2009}}''' 
+|<small>{{Hockey su pista Pordenone 2004}}</small>
+|
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie A2 2010-2011 (hockey su pista)|2010-2011]] (73ª)
+|'''{{TA|{{Hockey su pista Amatori Vercelli}}}}''' 
+|<small>{{Hockey su pista Matera}}</small><br><small>{{Hockey su pista Trissino}}</small>
+|
+|-
+|align="center"|[[Serie A2 2011-2012 (hockey su pista)|2011-2012]] (74ª)
+|'''{{Hockey su pista Thiene||2011}}''' 
+|<small>{{Hockey su pista Roller Novara||2011}}</small>
+|
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie A2 2012-2013 (hockey su pista)|2012-2013]] (75ª)
+|'''{{Hockey su pista SPV Viareggio}}'''
+|<small>{{Hockey su pista Correggio||2012}}</small>
+|
+|-
+|align="center"|[[Serie A2 2013-2014 (hockey su pista)|2013-2014]] (76ª)
+|'''{{Hockey su pista Centrosport Valdagno}}'''
+|
+|
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie A2 2014-2015 (hockey su pista)|2014-2015]] (77ª)
+|'''{{Hockey su pista HRC Monza}}'''
+|<small>{{Hockey su pista Thiene||2014}}</small>
+|'''{{Hockey su pista Thiene||2014}}'''
+|-
+|align="center"|[[Serie A2 2015-2016 (hockey su pista)|2015-2016]] (78ª)
+|'''{{Hockey su pista Correggio}}'''
+|<small>{{Hockey su pista Sandrigo}}</small>
+|'''{{Hockey su pista Scandiano}}'''
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie A2 2016-2017 (hockey su pista)|2016-2017]] (79ª)
+|'''{{Hockey su pista Scandiano}}'''
+|<small>{{Hockey su pista Thiene||2016}}</small>
+|'''{{Hockey su pista Scandiano}}'''
+|-
+|align="center"|[[Serie A2 2017-2018 (hockey su pista)|2017-2018]] (80ª)
+|'''{{Hockey su pista Sandrigo}}'''
+|<small>{{Hockey su pista Amatori Vercelli}}</small>
+|'''{{Hockey su pista Sandrigo}}'''
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie A2 2018-2019 (hockey su pista)|2018-2019]] (81ª)
+|'''{{Hockey su pista Montebello}}'''
+|<small>{{Hockey su pista Correggio}}</small>
+|'''{{Hockey su pista Montebello}}'''
+|-
+|align="center"|[[Serie A2 2019-2020 (hockey su pista)|2019-2020]] (82ª)
+|titolo non assegnato<ref>Competizione interrotta a causa della [[pandemia di COVID-19]].</ref>
+|
+|
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie A2 2020-2021 (hockey su pista)|2020-2021]] (83ª)
+|'''{{Hockey su pista Vercelli}}'''
+|<small>{{Hockey su pista Matera}}</small>
+|'''{{Hockey su pista Vercelli}}'''
+|-
+|align="center"|[[Serie A2 2021-2022 (hockey su pista)|2021-2022]] (84ª)
+|'''{{Hockey su pista CGC Viareggio}}'''
+|<small>{{Hockey su pista Montecchio Precalcino}}</small>
+|'''{{Hockey su pista Trissino 05}}'''
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie A2 2022-2023 (hockey su pista)|2022-2023]] (85ª)
+|'''{{Hockey su pista Breganze}}''' <small>(Girone A)</small><br>'''{{Hockey su pista Giovinazzo}}''' <small>(Girone B)</small>
+|
+|'''{{Hockey su pista Breganze|}}'''
+|-
+|align="center"|[[Serie A2 2023-2024 (hockey su pista)|2023-2024]] (86ª)
+|'''{{Hockey su pista Azzurra Novara}}''' <small>(Girone A)</small><br>'''{{Hockey su pista CGC Viareggio}}''' <small>(Girone B)</small>
+|
+|'''{{Hockey su pista CGC Viareggio}}'''
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie A2 2024-2025 (hockey su pista)|2024-2025]] (87ª)
+|'''{{Hockey su pista Breganze}}''' <small>(Girone A)</small><br>'''{{Hockey su pista Castiglione}}''' <small>(Girone B)</small>
+|
+|'''{{Hockey su pista Thiene}}'''
+|-
+|align="center"|[[Serie A2 2025-2026 (hockey su pista)|2025-2026]] (88ª)
+|'''{{Hockey su pista Roller Matera}}''' 
+|<small>{{Hockey su pista Pumas Viareggio}}</small>
+|'''{{Hockey su pista Roller Matera}}'''
+|}
+
+== Titoli vinti per squadra ==
+{| class="wikitable sortable"
+!Squadra
+!Vittorie
+!Anni Vittorie
+|-
+|{{Hockey su pista Valdagno||2001}}
+|style="text-align: center;"|'''7'''
+|[[Prima Divisione 1948 (hockey su pista)|1948]], [[Serie B 1954 (hockey su pista)|1954]], [[Serie B 1977 (hockey su pista)|1977]], [[Serie B 1979 (hockey su pista)|1979]], [[Serie A2 1997-1998 (hockey su pista)|1998]], [[Serie A2 2000-2001 (hockey su pista)|2001]], [[Serie A2 2003-2004 (hockey su pista)|2004]]
+|-
+|{{Hockey su pista Follonica||2001}}
+|style="text-align: center;"|'''6'''
+|[[Serie B 1962 (hockey su pista)|1962]], [[Serie B 1964 (hockey su pista)|1964]], [[Serie B 1966 (hockey su pista)|1966]], [[Serie B 1981-1982 (hockey su pista)|1982]], [[Serie A2 1998-1999 (hockey su pista)|1999]], [[Serie A2 2000-2001 (hockey su pista)|2001]]
+|-
+|{{Hockey su pista CGC Viareggio}}
+|style="text-align: center;"|'''6'''
+|[[Serie B 1970 (hockey su pista)|1970]], [[Serie B 1973 (hockey su pista)|1973]], [[Serie B 1976 (hockey su pista)|1976]], [[Serie A2 2001-2002 (hockey su pista)|2002]], [[Serie A2 2021-2022 (hockey su pista)|2022]], [[Serie A2 2023-2024 (hockey su pista)|2024]] 
+|-
+|{{Hockey su pista Amatori Modena||2004}}
+|style="text-align: center;"|'''5'''
+|[[Serie B 1952 (hockey su pista)|1952]], [[Serie B 1982-1983 (hockey su pista)|1983]], [[Serie A2 1984-1985 (hockey su pista)|1985]], [[Serie A2 1997-1998 (hockey su pista)|1998]], [[Serie A2 2004-2005 (hockey su pista)|2005]]
+|-
+|{{Hockey su pista Giovinazzo||2023}}
+|style="text-align: center;"|'''5'''
+|[[Serie A2 1983-1984 (hockey su pista)|1984]], [[Serie A2 1990-1991 (hockey su pista)|1991]], [[Serie A2 1993-1994 (hockey su pista)|1994]], [[Serie A2 2006-2007 (hockey su pista)|2007]], [[Serie A2 2022-2023 (hockey su pista)|2023]]
+|-
+|{{Hockey su pista DLF Trieste}}
+|style="text-align: center;"|'''4'''
+|[[Serie B 1951 (hockey su pista)|1951]], [[Serie B 1953 (hockey su pista)|1953]], [[Serie B 1967 (hockey su pista)|1967]], [[Serie B 1971 (hockey su pista)|1971]]
+|-
+|{{Hockey su pista Sandrigo||1998}}
+|style="text-align: center;"|'''4'''
+|[[Serie A2 1992-1993 (hockey su pista)|1993]], [[Serie A2 1994-1995 (hockey su pista)|1995]], [[Serie A2 1998-1999 (hockey su pista)|1999]], [[Serie A2 2017-2018 (hockey su pista)|2018]]
+|-
+|{{Hockey su pista Seregno||2008}}
+|style="text-align: center;"|'''3'''
+|[[Serie B 1979-1980 (hockey su pista)|1980]], [[Serie A2 1995-1996 (hockey su pista)|1996]], [[Serie A2 2007-2008 (hockey su pista)|2008]]
+|-
+|{{Hockey su pista Amatori Vercelli}}
+|style="text-align: center;"|'''3'''
+|[[Serie B 1980-1981 (hockey su pista)|1981]], [[Serie A2 2001-2002 (hockey su pista)|2002]], [[Serie A2 2010-2011 (hockey su pista)|2011]]
+|-
+|{{Hockey su pista Breganze||2023}}
+|style="text-align: center;"|'''3'''
+|[[Serie A2 1999-2000 (hockey su pista)|2000]], [[Serie A2 2022-2023 (hockey su pista)|2023]], [[Serie A2 2024-2025 (hockey su pista)|2025]]
+|-
+|{{Hockey su pista Castiglione}}
+|style="text-align: center;"|'''3'''
+|[[Serie B 1978 (hockey su pista)|1978]], [[Serie B 1982-1983 (hockey su pista)|1983]], [[Serie A2 2024-2025 (hockey su pista)|2025]]
+|-
+|{{Hockey su pista CRDA Monfalcone}}
+|style="text-align: center;"|'''2'''
+|[[Serie B 1956 (hockey su pista)|1956]], [[Serie B 1958 (hockey su pista)|1958]]
+|-
+|{{Hockey su pista Enal Pinsport Treviso}}
+|style="text-align: center;"|'''2'''
+|[[Serie B 1959 (hockey su pista)|1959]], [[Serie B 1961 (hockey su pista)|1961]]
+|-
+|{{Hockey su pista Pirelli}}
+|style="text-align: center;"|'''2'''
+|[[Serie B 1950 (hockey su pista)|1950]], [[Serie B 1963 (hockey su pista)|1963]]
+|-
+|{{Hockey su pista Pordenone}}
+|style="text-align: center;"|'''2'''
+|[[Serie B 1975 (hockey su pista)|1975]], [[Serie A2 1987-1988 (hockey su pista)|1988]]
+|-
+|{{Hockey su pista Lodi}}
+|style="text-align: center;"|'''2'''
+|[[Serie B 1960 (hockey su pista)|1960]], [[Serie A2 1991-1992 (hockey su pista)|1992]]
+|-
+|{{Hockey su pista Forte dei Marmi||1999}}
+|style="text-align: center;"|'''2'''
+|[[Serie A2 1988-1989 (hockey su pista)|1989]], [[Serie A2 1999-2000 (hockey su pista)|2000]]
+|-
+|{{Hockey su pista Molfetta||1996}}
+|style="text-align: center;"|'''2'''
+|[[Serie A2 1996-1997 (hockey su pista)|1997]], [[Serie A2 2008-2009 (hockey su pista)|2009]]
+|-
+|{{Hockey su pista Prato||1994}}
+|style="text-align: center;"|'''2'''
+|[[Serie A2 1994-1995 (hockey su pista)|1995]], [[Serie A2 2009-2010 (hockey su pista)|2010]]
+|-
+|{{Hockey su pista Urbe Roma}}
+|style="text-align: center;"|'''1'''
+|[[Prima Divisione 1934 (hockey su pista)|1934]]
+|-
+|{{Hockey su pista Monza||1935}}
+|style="text-align: center;"|'''1'''
+|[[Prima Divisione 1935 (hockey su pista)|1935]]
+|-
+|{{Bandiera|NC}} F.G.C. "Sandro Italico Mussolini" di [[Bologna]]
+|style="text-align: center;"|'''1'''
+|[[Prima Divisione 1936 (hockey su pista)|1936]]
+|-
+|{{Hockey su pista F.G.C. Bologna}}
+|style="text-align: center;"|'''1'''
+|[[Prima Divisione 1937 (hockey su pista)|1937]]
+|-
+|{{Hockey su pista N.Magnani Bologna}} di [[Bologna]]
+|style="text-align: center;"|'''1'''
+|[[Prima Divisione 1938 (hockey su pista)|1938]]
+|-
+|{{Hockey su pista DLF Trieste}} (B)
+|style="text-align: center;"|'''1'''
+|[[Prima Divisione 1939 (hockey su pista)|1939]]
+|-
+|{{Hockey su pista Mirabello}}
+|style="text-align: center;"|'''1'''
+|[[Prima Divisione 1945 (hockey su pista)|1945]]
+|-
+|{{Hockey su pista Lazio}}
+|style="text-align: center;"|'''1'''
+|[[Serie B 1955 (hockey su pista)|1955]]
+|-
+|{{Hockey su pista Paglieri Alessandria}}
+|style="text-align: center;"|'''1'''
+|[[Serie B 1957 (hockey su pista)|1957]]
+|-
+|{{Hockey su pista Arengo}}
+|style="text-align: center;"|'''1'''
+|[[Serie B 1965 (hockey su pista)|1965]]
+|-
+|{{Hockey su pista SC Follonica}}
+|style="text-align: center;"|'''1'''
+|[[Serie B 1968 (hockey su pista)|1968]]
+|-
+|{{Hockey su pista Amatori Lodi}}
+|style="text-align: center;"|'''1'''
+|[[Serie B 1969 (hockey su pista)|1969]]
+|-
+|{{Hockey su pista Goriziana}}
+|style="text-align: center;"|'''1'''
+|[[Serie B 1972 (hockey su pista)|1972]]
+|-
+|{{Hockey su pista Grosseto}}
+|style="text-align: center;"|'''1'''
+|[[Serie B 1974 (hockey su pista)|1974]]
+|-
+|{{Hockey su pista Sporting Viareggio}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 1985-1986 (hockey su pista)|1986]]
+|-
+|{{Hockey su pista Roller Monza}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 1986-1987 (hockey su pista)|1987]]
+|-
+|{{Hockey su pista Bassano||1989}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 1989-1990 (hockey su pista)|1990]]
+|-
+|{{Hockey su pista Trissino||1995}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 1995-1996 (hockey su pista)|1996]]
+|-
+|{{Hockey su pista Sporting 93||1996}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 1996-1997 (hockey su pista)|1997]]
+|-
+|{{Hockey su pista Roller Novara||2002}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 2002-2003 (hockey su pista)|2003]]
+|-
+|{{Hockey su pista Roller Bassano||2005}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 2005-2006 (hockey su pista)|2006]]
+|-
+|{{Hockey su pista Rotellistica 93}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 2007-2008 (hockey su pista)|2008]]
+|-
+|{{Hockey su pista Thiene||2008}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 2011-2012 (hockey su pista)|2012]]
+|-
+|{{Hockey su pista SPV Viareggio}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 2012-2013 (hockey su pista)|2013]]
+|-
+|{{Hockey su pista Centrosport Valdagno}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 2013-2014 (hockey su pista)|2014]]
+|-
+|{{Hockey su pista HRC Monza}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 2014-2015 (hockey su pista)|2015]]
+|-
+|{{Hockey su pista Correggio}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 2015-2016 (hockey su pista)|2016]]
+|-
+|{{Hockey su pista Scandiano}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 2016-2017 (hockey su pista)|2017]]
+|-
+|{{Hockey su pista Montebello}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 2018-2019 (hockey su pista)|2019]]
+|-
+|{{Hockey su pista Vercelli}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 2020-2021 (hockey su pista)|2021]]
+|-
+|{{Hockey su pista Azzurra Novara}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 2023-2024 (hockey su pista)|2024]]
+|-
+|{{Hockey su pista Roller Matera}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 2025-2026 (hockey su pista)|2026]]
+|-
+|}
+
+== Titoli vinti della coppa di categoria ==
+Dal 1997 al 2009 denominata Coppa di Lega A2, dal 2015 '''Coppa Italia A2'''.
+
+{| class="wikitable sortable"
+!Squadra
+!Vittorie
+!Anni Vittorie
+|-
+|{{Hockey su pista Thiene||2015}}
+|style="text-align: center;"|'''4'''
+|[[Serie A2 2003-2004 (hockey su pista)|2004]], [[Serie A2 2008-2009 (hockey su pista)|2009]], [[Serie A2 2014-2015 (hockey su pista)|2015]], [[Serie A2 2024-2025 (hockey su pista)|2025]]
+|-
+|{{Hockey su pista Molfetta||1999}}
+|style="text-align: center;"|'''2'''
+|[[Serie A2 1998-1999 (hockey su pista)|1999]], [[Serie A2 1999-2000 (hockey su pista)|2000]]
+|-
+|{{Hockey su pista Scandiano}}
+|style="text-align: center;"|'''2'''
+|[[Serie A2 2015-2016 (hockey su pista)|2016]], [[Serie A2 2016-2017 (hockey su pista)|2017]]
+|-
+|{{Hockey su pista Montebello||2005}}
+|style="text-align: center;"|'''2'''
+|[[Serie A2 2005-2006 (hockey su pista)|2006]], [[Serie A2 2018-2019 (hockey su pista)|2019]]
+|-
+|{{Hockey su pista Valdagno||1996}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 1996-1997 (hockey su pista)|1997]]
+|-
+|{{Hockey su pista Amatori Modena||1997}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 1997-1998 (hockey su pista)|1998]]
+|-
+|{{Hockey su pista Seregno||2000}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 2000-2001 (hockey su pista)|2001]]
+|-
+|{{Hockey su pista Goriziana||2001}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 2001-2002 (hockey su pista)|2002]]
+|-
+|{{Hockey su pista ASH Lodi}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 2006-2007 (hockey su pista)|2007]]
+|-
+|{{Hockey su pista Rotellistica 93}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 2007-2008 (hockey su pista)|2008]]
+|-
+|{{Hockey su pista Sandrigo}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 2017-2018 (hockey su pista)|2018]]
+|-
+|{{Hockey su pista Vercelli}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 2020-2021 (hockey su pista)|2021]]
+|-
+|{{Hockey su pista Trissino 05}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 2021-2022 (hockey su pista)|2022]]
+|-
+|{{Hockey su pista Breganze}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 2022-2023 (hockey su pista)|2023]]
+|-
+|{{Hockey su pista CGC Viareggio}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 2023-2024 (hockey su pista)|2024]]
+|-
+|{{Hockey su pista Roller Matera}}
+|style="text-align: center;"|'''1'''
+|[[Serie A2 2025-2026 (hockey su pista)|2026]]
+|}
+
+== Note ==
+<references/>
+
+== Collegamenti esterni ==
+* {{cita testo|url=http://www.fisr.it/|titolo=Sito ufficiale Federazione italiana}}
+
+{{Serie A2 (hockey su pista)}}
+{{Serie A2 (hockey su pista) storico}}
+{{Hockey su pista in Italia}}
+{{Portale|sport}}
+[[Categoria:Campionato italiano di hockey su pista| ]]

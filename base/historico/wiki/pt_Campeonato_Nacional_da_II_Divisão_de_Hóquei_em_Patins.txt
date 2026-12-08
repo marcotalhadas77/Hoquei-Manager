@@ -1,0 +1,476 @@
+{{Sem fontes|data=abril de 2025}}
+{{Reciclagem|data=setembro de 2017}}
+Campeonato Português de Hóquei em Patins 2.ª Divisão
+
+== Campeões da 2ª Divisão ==
+
+{| class="wikitable"
+|-
+!rowspan=2 width=5%|Year
+!width=1% rowspan=95 bgcolor=ffffff|
+!colspan=3|Classificações Finais
+|-
+!style="background-color: #F7F6A8;" |Vencedor
+!style="background-color: #DCE5E5;" |Resultado
+!style="background-color: #FFDAB9;" |Finalista
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 2024-25|2024-25]]
+| [[HC Turquel]]
+| 1-1 & 6-4, 7-5 on agg
+| [[CH Carvalhos]]
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 2023-24|2023-24]]
+| [[AD Sanjoanense]]
+| 2-4 & 5-1, 7-5 on agg
+| [[Candelária SC]]
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 2022-23|2022-23]]
+| [[HC Turquel]]
+| 4-3 & 5-5, 9-8 on agg
+| [[Juventude Pacense]]
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 2021-22|2021-22]]
+| [[Riba d'Ave]]
+| 3-5 & 7-2, 12-5 on agg
+| [[S Alenquer B]]
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 2020–21|2020–21]]
+| [[Parede FC]]
+| 5-3
+| [[SC Marinhense]]
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 2019–20|2019–20]]
+| Sem campeão devido à pandemia de Covid-19
+| 
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 2018–19|2018–19]]
+| [[AD Sanjoanense]]
+| 7-1 & 8-3, 10-9 on agg
+| [[HC "Os Tigres"]]
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 2017–18|2017–18]]
+| [[SL Benfica "B"]]
+| 4-4 & 9-5, 13-9 on agg
+| [[Riba d'Ave HC]]
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 2016–17|2016–17]]
+| [[HCP Grândola]]
+| 6-4 & 6-3, 10-9 on agg
+| [[HC Braga]]
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 2015–16|2015–16]]
+| [[SC Tomar]]
+| 3-3 & 5-0, 8-3 on agg
+| [[Valença Hóquei Clube|Valença HC]]
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 2014–15|2014–15]]
+| [[HA Cambra]]
+| 3-2 & 4-3, 7-5 on agg
+| [[AE Física D]]
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 2013–14|2013–14]]
+| [[Hoquei Clube "Os Tigres"]]
+| 5-5 & 10-8, 15-13 on agg
+| [[CD Póvoa]]
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 2012–13|2012–13]]
+| [[A Juventude de Viana]]
+| 4-6 & 7-3, 11-9 on agg
+| [[HC Mealhada]]
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 2011–12|2011–12]]
+| [[Sporting CP]]
+| 6-3 & 8-3, 14-6 on agg 
+| [[HA Cambra]]
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 2010–11|2010–11]]
+| [[Hoquei Clube "Os Tigres"]]
+| 4-7 & 7-3, 11-10 on agg
+| [[Clube Infante Sagres]]
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 2009–10|2009–10]]
+| [[Hóquei Académico de Cambra]]
+| 2-1 & 7-5, 9-6 on agg
+| [[GDS Cascais]]
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 2008–09|2008–09]]
+| [[AE Fisica de Torres Vedras]]
+| 1-0 & 2-2, 3-2 on agg
+| [[Associação Académica de Espinho]]
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 2007–08|2007–08]]
+| [[AD Oeiras]]
+| 3-2 & 3-3, 6-5 on agg
+| [[CH Carvalhos]]
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 2006–07|2006–07]]
+| [[HC Braga]]
+| 2-7 & 10-4, 12-11 on agg
+| [[Sport Alenquer e Benfica]]
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 2005–06|2005–06]]
+| [[AE Fisica de Torres Vedras]]
+|  -
+| [[AD Valongo]]
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 2004–05|2004–05]]
+| [[HC Braga]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 2003–04|2003–04]]
+| [[Sporting CP]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 2002–03|2002–03]]
+| [[AD Oeiras]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 2001–02|2001–02]]
+| [[CD Nortecoope]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 2000–01|2000–01]]
+| [[AD Sanjoanense]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1999–00|1999–00]]
+| [[Riba D'Ave HC and Sporting C. Tomar]]
+|  
+| n/a
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1998–99|1998–99]]
+| [[Seixal FC]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1997–98|1997–98]]
+| [[HC Sintra]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1996–97|1996–97]]
+| [[AD Valongo]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1995–96|1995–96]]
+| [[Seixal FC]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1994–95|1994–95]]
+| [[VSC Barcelinhos]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1993–94|1993–94]]
+| [[SC Tomar]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1992–93|1992–93]]
+| [[HC Sintra]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1991–92|1991–92]]
+| [[AE Fisica de Torres Vedras]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1990–91|1990–91]]
+| [[Parede FC]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1989–90|1989–90]]
+| [[AJ Viana]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1988–89|1988–89]]
+| [[AD Valongo]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1987–88|1987–88]]
+| [[CA Campo de Ourique]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1986–87|1986–87]]
+| [[HC Turquel]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1985–86|1985–86]]
+| [[AD Valongo]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1984–85|1984–85]]
+| [[CD Ferpinta]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1983–84|1983–84]]
+| [[AD Valongo]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1982–83|1982–83]]
+| [[Parede FC]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1981–82|1981–82]]
+| [[AE Fisica de Torres Vedras]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1980–81|1980–81]]
+| [[SC Tomar]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1979–80|1979–80]]
+| [[Famalicense AC]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1978–79|1978–79]]
+| [[AD Sanjoanense]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1977–78|1977–78]]
+| [[Grupo Desportivo de Sesimbra|GD Sesimbra]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1976–77|1976–77]]
+| [[Parede FC]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1975–76|1975–76]]
+| [[CF Estremoz]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1974–75|1974–75]]
+| [[Associação Académica da Amadora]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1973–74|1973–74]]
+| [[Parede FC]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1972–73|1972–73]]
+| [[CF "Os Belenenses"]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1971–72|1971–72]]
+| [[CF Estremoz]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1970–71|1970–71]]
+| [[GDS Cascais]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1969–70|1969–70]]
+| [[Sporting CP]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1968–69|1968–69]]
+| [[GDS Cascais]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1967–68|1967–68]]
+| [[CF "Os Belenenses"]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1966–67|1966–67]]
+| [[LRM Algés]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1965–66|1965–66]]
+| [[Parede FC]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1964–65|1964–65]]
+| [[GD Lisgas]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1960|1960]]
+| [[GD Mundet]]
+|  -
+| 
+|- align=center
+| [[Campeonato Português de Hóquei em Patins 2.ª Divisão 1954|1954]]
+| [[Parede FC]]
+|  -
+| 
+|- align=center
+|}
+
+==Palmarés==
+{| class="wikitable sortable"
+|-
+!scope="col"|Clube
+!scope="col"|Títulos
+!scope="col" class="unsortable"| Épocas dos Títulos
+|-
+| Parede FC
+| align="center"| 7
+| 1954, 1965-66, 1973-74, 1976-77, 1982-83, 1990-91, 2020-21
+|-
+| AD Sanjoanense
+| align="center"| 4
+| 1978-79, 2000-01, 2018-19, 2023-24
+|-
+| SC Tomar
+| align="center"| 4
+| 1980-81, 1993-94, 1999-00*, 2015-16
+|-
+| AE Física D
+| align="center"| 4
+| 1981-82, 1991-92, 2005-06, 2008-09
+|-
+| AD Valongo
+| align="center"| 4
+| 1983-84, 1985-86, 1988-89, 1996-97
+|-
+| HC Turquel
+| align="center"| 3
+| 1986-87, 2022-23, 2024-25
+|-
+| Sporting CP
+| align="center"| 3
+| 2004-05, 2006-07, 2011-12
+|-
+| Riba d'Ave HC
+| align="center"| 2
+| 1999-00*, 2021-22
+|-
+| HA Cambra
+| align="center"| 2
+| 2009-10, 2014-15
+|-
+| HC "Os Tigres"
+| align="center"| 2
+| 2010-11, 2013-14
+|-
+| AJ Viana
+| align="center"| 2
+| 1989-90, 2012-13
+|-
+| AD Oeiras
+| align="center"| 2
+| 2002-03, 2007-08
+|-
+| HC Braga
+| align="center"| 2
+| 1969-70, 2003-04
+|-
+| Seixal FC
+| align="center"| 2
+| 1995-96, 1998-99
+|-
+| HC Sintra
+| align="center"| 2
+| 1992-93, 1997-98
+|-
+| CF Estremoz
+| align="center"| 2
+| 1971-72, 1975-76
+|-
+| CF "Os Belenenses
+| align="center"| 2
+| 1967-68, 1972-73
+|-
+| GDS Cascais
+| align="center"| 2
+| 1968-69, 1970-71
+|-
+| Sl Benfica "B"
+| align="center"| 1
+| 2017-18
+|-
+| HCP Grândola
+| align="center"| 1
+| 2016-17
+|-
+| CD Nortecoope
+| align="center"| 1
+| 2001-02
+|-
+| VSC Barcelinhos
+| align="center"| 1
+| 1994-95
+|-
+| CA Campo de Ourique
+| align="center"| 1
+| 1987-88
+|-
+| CD Ferpinta
+| align="center"| 1
+| 1984-85
+|-
+| Famalicense AC
+| align="center"| 1
+| 1979-80
+|-
+| GD Sesimbra
+| align="center"| 1
+| 1977-78
+|-
+| AA Amadora
+| align="center"| 1
+| 1974-75
+|-
+| LRM Algés
+| align="center"| 1
+| 1966-67
+|-
+| GD Lisgas
+| align="center"| 1
+| 1964-65
+|-
+| GD Mundet
+| align="center"| 1
+| 1960
+|-
+|}
+* 1999-00 - Título Conjunto Entre Riba d'Ave e SC Tomar
+
+{{Referências}}
+http://hoqueipatins.pt/2016-17/act_nacional/1div.htm
+
+2018/19: http://hoqueipatins.pt/2018-19/act_nacional/2div_campeao.htm
+
+==Ligações externas==
+*{{link|pt|2=http://hoqueipatins.com |3=Portal HóqueiPatins - Todos os resultados de Hóquei em Patins}}
+
+{{Hóquei em Patins em Portugal}}
+{{Hóquei em Patins no Mundo}}
+
+[[Categoria:Campeonato Português de Hóquei em Patins|*]]
+[[Categoria:Competições de hóquei em patins de Portugal]]

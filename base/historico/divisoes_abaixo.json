@@ -1,0 +1,2429 @@
+{
+ "2.ª Divisão": {
+  "src": "Wikipédia · Campeonato Nacional da II Divisão (vencedor e finalista da final entre zonas)",
+  "rows": [
+   {
+    "y": "2024/25",
+    "a": [
+     "HC Turquel"
+    ],
+    "b": [
+     "CH Carvalhos"
+    ]
+   },
+   {
+    "y": "2023/24",
+    "a": [
+     "AD Sanjoanense"
+    ],
+    "b": [
+     "Candelária"
+    ]
+   },
+   {
+    "y": "2022/23",
+    "a": [
+     "HC Turquel"
+    ],
+    "b": [
+     "Juventude Pacense"
+    ]
+   },
+   {
+    "y": "2021/22",
+    "a": [
+     "Riba d´Ave"
+    ],
+    "b": [
+     "Alenquer e Benfica B"
+    ]
+   },
+   {
+    "y": "2020/21",
+    "a": [
+     "Parede FC"
+    ],
+    "b": [
+     "SC Marinhense"
+    ]
+   },
+   {
+    "y": "2019/20",
+    "nota": "Sem campeão (pandemia)"
+   },
+   {
+    "y": "2018/19",
+    "a": [
+     "AD Sanjoanense"
+    ],
+    "b": [
+     "HC Tigres"
+    ]
+   },
+   {
+    "y": "2017/18",
+    "a": [
+     "Benfica B"
+    ],
+    "b": [
+     "Riba d´Ave"
+    ]
+   },
+   {
+    "y": "2016/17",
+    "a": [
+     "HCP Grândola"
+    ],
+    "b": [
+     "HC Braga"
+    ]
+   },
+   {
+    "y": "2015/16",
+    "a": [
+     "SC Tomar"
+    ],
+    "b": [
+     "Valença HC"
+    ]
+   },
+   {
+    "y": "2014/15",
+    "a": [
+     "HA Cambra"
+    ],
+    "b": [
+     "~AE Física D"
+    ]
+   },
+   {
+    "y": "2013/14",
+    "a": [
+     "HC Tigres"
+    ],
+    "b": [
+     "CD Póvoa"
+    ]
+   },
+   {
+    "y": "2012/13",
+    "a": [
+     "Juventude de Viana"
+    ],
+    "b": [
+     "HC Mealhada"
+    ]
+   },
+   {
+    "y": "2011/12",
+    "a": [
+     "Sporting"
+    ],
+    "b": [
+     "HA Cambra"
+    ]
+   },
+   {
+    "y": "2010/11",
+    "a": [
+     "HC Tigres"
+    ],
+    "b": [
+     "Infante Sagres"
+    ]
+   },
+   {
+    "y": "2009/10",
+    "a": [
+     "HA Cambra"
+    ],
+    "b": [
+     "GDS Cascais"
+    ]
+   },
+   {
+    "y": "2008/09",
+    "a": [
+     "AE Física"
+    ],
+    "b": [
+     "AA Espinho"
+    ]
+   },
+   {
+    "y": "2007/08",
+    "a": [
+     "AD Oeiras"
+    ],
+    "b": [
+     "CH Carvalhos"
+    ]
+   },
+   {
+    "y": "2006/07",
+    "a": [
+     "HC Braga"
+    ],
+    "b": [
+     "Alenquer e Benfica"
+    ]
+   },
+   {
+    "y": "2005/06",
+    "a": [
+     "AE Física"
+    ],
+    "b": [
+     "AD Valongo"
+    ]
+   },
+   {
+    "y": "2004/05",
+    "a": [
+     "HC Braga"
+    ],
+    "b": []
+   },
+   {
+    "y": "2003/04",
+    "a": [
+     "Sporting"
+    ],
+    "b": []
+   },
+   {
+    "y": "2002/03",
+    "a": [
+     "AD Oeiras"
+    ],
+    "b": []
+   },
+   {
+    "y": "2001/02",
+    "a": [
+     "~CD Nortecoope"
+    ],
+    "b": []
+   },
+   {
+    "y": "2000/01",
+    "a": [
+     "AD Sanjoanense"
+    ],
+    "b": []
+   },
+   {
+    "y": "1999/00",
+    "a": [
+     "Riba d´Ave",
+     "SC Tomar"
+    ],
+    "b": []
+   },
+   {
+    "y": "1998/99",
+    "a": [
+     "~Seixal FC"
+    ],
+    "b": []
+   },
+   {
+    "y": "1997/98",
+    "a": [
+     "HC Sintra"
+    ],
+    "b": []
+   },
+   {
+    "y": "1996/97",
+    "a": [
+     "AD Valongo"
+    ],
+    "b": []
+   },
+   {
+    "y": "1995/96",
+    "a": [
+     "~Seixal FC"
+    ],
+    "b": []
+   },
+   {
+    "y": "1994/95",
+    "a": [
+     "~VSC Barcelinhos"
+    ],
+    "b": []
+   },
+   {
+    "y": "1993/94",
+    "a": [
+     "SC Tomar"
+    ],
+    "b": []
+   },
+   {
+    "y": "1992/93",
+    "a": [
+     "HC Sintra"
+    ],
+    "b": []
+   },
+   {
+    "y": "1991/92",
+    "a": [
+     "AE Física"
+    ],
+    "b": []
+   },
+   {
+    "y": "1990/91",
+    "a": [
+     "Parede FC"
+    ],
+    "b": []
+   },
+   {
+    "y": "1989/90",
+    "a": [
+     "Juventude de Viana"
+    ],
+    "b": []
+   },
+   {
+    "y": "1988/89",
+    "a": [
+     "AD Valongo"
+    ],
+    "b": []
+   },
+   {
+    "y": "1987/88",
+    "a": [
+     "~CA Campo de Ourique"
+    ],
+    "b": []
+   },
+   {
+    "y": "1986/87",
+    "a": [
+     "HC Turquel"
+    ],
+    "b": []
+   },
+   {
+    "y": "1985/86",
+    "a": [
+     "AD Valongo"
+    ],
+    "b": []
+   },
+   {
+    "y": "1984/85",
+    "a": [
+     "~CD Ferpinta"
+    ],
+    "b": []
+   },
+   {
+    "y": "1983/84",
+    "a": [
+     "AD Valongo"
+    ],
+    "b": []
+   },
+   {
+    "y": "1982/83",
+    "a": [
+     "Parede FC"
+    ],
+    "b": []
+   },
+   {
+    "y": "1981/82",
+    "a": [
+     "AE Física"
+    ],
+    "b": []
+   },
+   {
+    "y": "1980/81",
+    "a": [
+     "SC Tomar"
+    ],
+    "b": []
+   },
+   {
+    "y": "1979/80",
+    "a": [
+     "Famalicense"
+    ],
+    "b": []
+   },
+   {
+    "y": "1978/79",
+    "a": [
+     "AD Sanjoanense"
+    ],
+    "b": []
+   },
+   {
+    "y": "1977/78",
+    "a": [
+     "GD Sesimbra"
+    ],
+    "b": []
+   },
+   {
+    "y": "1976/77",
+    "a": [
+     "Parede FC"
+    ],
+    "b": []
+   },
+   {
+    "y": "1975/76",
+    "a": [
+     "~CF Estremoz"
+    ],
+    "b": []
+   },
+   {
+    "y": "1974/75",
+    "a": [
+     "~AA Amadora"
+    ],
+    "b": []
+   },
+   {
+    "y": "1973/74",
+    "a": [
+     "Parede FC"
+    ],
+    "b": []
+   },
+   {
+    "y": "1972/73",
+    "a": [
+     "~CF Os Belenenses"
+    ],
+    "b": []
+   },
+   {
+    "y": "1971/72",
+    "a": [
+     "~CF Estremoz"
+    ],
+    "b": []
+   },
+   {
+    "y": "1970/71",
+    "a": [
+     "GDS Cascais"
+    ],
+    "b": []
+   },
+   {
+    "y": "1969/70",
+    "a": [
+     "Sporting"
+    ],
+    "b": []
+   },
+   {
+    "y": "1968/69",
+    "a": [
+     "GDS Cascais"
+    ],
+    "b": []
+   },
+   {
+    "y": "1967/68",
+    "a": [
+     "~CF Os Belenenses"
+    ],
+    "b": []
+   },
+   {
+    "y": "1966/67",
+    "a": [
+     "~LRM Algés"
+    ],
+    "b": []
+   },
+   {
+    "y": "1965/66",
+    "a": [
+     "Parede FC"
+    ],
+    "b": []
+   },
+   {
+    "y": "1964/65",
+    "a": [
+     "~GD Lisgas"
+    ],
+    "b": []
+   },
+   {
+    "y": "1960",
+    "a": [
+     "~GD Mundet"
+    ],
+    "b": []
+   },
+   {
+    "y": "1954",
+    "a": [
+     "Parede FC"
+    ],
+    "b": []
+   }
+  ]
+ },
+ "3.ª Divisão": {
+  "src": "Wikipédia · Campeonato Nacional da III Divisão",
+  "rows": [
+   {
+    "y": "2024/25",
+    "a": [
+     "OC Barcelos B"
+    ],
+    "b": [
+     "CRIAR-T"
+    ],
+    "c": [
+     "Infante Sagres"
+    ]
+   },
+   {
+    "y": "2023/24",
+    "a": [
+     "AD OH Sports"
+    ],
+    "b": [
+     "~Marítimo SC"
+    ],
+    "c": [
+     "Alcobacense"
+    ]
+   },
+   {
+    "y": "2022/23",
+    "a": [
+     "Valença HC"
+    ],
+    "b": [
+     "HCP Grândola"
+    ],
+    "c": [
+     "CP Sobreira"
+    ]
+   },
+   {
+    "y": "2021/22",
+    "a": [
+     "UF Entroncamento"
+    ],
+    "b": [
+     "Escola Livre"
+    ],
+    "c": [
+     "AD Valongo B"
+    ]
+   },
+   {
+    "y": "2020/21",
+    "a": [
+     "Benfica B"
+    ],
+    "b": [
+     "Termas OC"
+    ],
+    "c": [
+     "HC Maia"
+    ]
+   },
+   {
+    "y": "2019/20",
+    "nota": "Sem campeão (pandemia)"
+   },
+   {
+    "y": "2018/19",
+    "a": [
+     "AD Valongo B"
+    ],
+    "b": [
+     "~FC Alverca"
+    ],
+    "c": [
+     "GD Sesimbra"
+    ]
+   },
+   {
+    "y": "2017/18",
+    "a": [
+     "Biblioteca IR"
+    ],
+    "b": [
+     "CRPF Lavra"
+    ],
+    "c": [
+     "GRF Murches"
+    ]
+   },
+   {
+    "y": "2016/17",
+    "a": [
+     "FC Porto B"
+    ],
+    "b": [
+     "Sporting B"
+    ],
+    "c": [
+     "Académica"
+    ]
+   },
+   {
+    "y": "2015/16",
+    "a": [
+     "SC Marinhense"
+    ],
+    "b": [
+     "ADJ Vila Praia"
+    ],
+    "c": [
+     "Parede FC"
+    ]
+   },
+   {
+    "y": "2014/15",
+    "a": [
+     "OC Barcelos B"
+    ],
+    "b": [
+     "~CA Campo de Ourique"
+    ],
+    "c": [
+     "Académica"
+    ]
+   },
+   {
+    "y": "2013/14",
+    "a": [
+     "Benfica B"
+    ],
+    "b": [
+     "Valença HC"
+    ],
+    "c": [
+     "~UDC Nafarros"
+    ]
+   },
+   {
+    "y": "2012/13",
+    "a": [
+     "~CART/Superinertes"
+    ],
+    "b": [
+     "~Marítimo SC"
+    ],
+    "c": [
+     "~AC Sismaria"
+    ]
+   },
+   {
+    "y": "2011/12",
+    "a": [
+     "Alcobacense"
+    ],
+    "b": [
+     "CP Sobreira"
+    ],
+    "c": [
+     "HCP Grândola"
+    ]
+   },
+   {
+    "y": "2010/11",
+    "a": [
+     "Sporting"
+    ],
+    "b": [
+     "Famalicense"
+    ],
+    "c": [
+     "ACR Santa Cita"
+    ]
+   },
+   {
+    "y": "2009/10",
+    "a": [
+     "CD Póvoa"
+    ],
+    "b": [
+     "HC Mealhada"
+    ],
+    "c": [
+     "~CD São Roque"
+    ]
+   },
+   {
+    "y": "2008/09",
+    "a": [
+     "Biblioteca IR"
+    ],
+    "b": [
+     "Académica"
+    ],
+    "c": [
+     "~APDG Penafiel"
+    ]
+   },
+   {
+    "y": "2007/08",
+    "a": [
+     "~AA Amadora"
+    ],
+    "b": [
+     "Escola Livre"
+    ],
+    "c": [
+     "Infante Sagres"
+    ]
+   },
+   {
+    "y": "2006/07",
+    "a": [
+     "~CA Campo de Ourique"
+    ],
+    "b": [
+     "~FC Bom Sucesso"
+    ],
+    "c": [
+     "~AD Os Limianos"
+    ]
+   },
+   {
+    "y": "2005/06",
+    "a": [
+     "CD Boliqueime"
+    ],
+    "b": [
+     "~AD Pasteleira"
+    ],
+    "c": [
+     "Biblioteca IR"
+    ]
+   },
+   {
+    "y": "2004/05",
+    "a": [
+     "Escola Livre"
+    ],
+    "b": [],
+    "c": []
+   },
+   {
+    "y": "2003/04",
+    "a": [
+     "Juventude Ouriense"
+    ],
+    "b": [],
+    "c": []
+   },
+   {
+    "y": "2002/03",
+    "a": [
+     "~AA Amadora"
+    ],
+    "b": [],
+    "c": []
+   },
+   {
+    "y": "2001/02",
+    "a": [
+     "CRPF Lavra"
+    ],
+    "b": [],
+    "c": []
+   },
+   {
+    "y": "2000/01",
+    "a": [
+     "~HC Lourinhã"
+    ],
+    "b": [],
+    "c": []
+   },
+   {
+    "y": "1999/00",
+    "a": [
+     "Sporting"
+    ],
+    "b": [],
+    "c": []
+   },
+   {
+    "y": "1998/99",
+    "a": [
+     "AD Oeiras"
+    ],
+    "b": [],
+    "c": []
+   },
+   {
+    "y": "1997/98",
+    "a": [
+     "Juventude Pacense"
+    ],
+    "b": [],
+    "c": []
+   },
+   {
+    "y": "1996/97",
+    "a": [
+     "~AA Amadora"
+    ],
+    "b": [],
+    "c": []
+   },
+   {
+    "y": "1995/96",
+    "a": [
+     "Académico FC"
+    ],
+    "b": [],
+    "c": []
+   },
+   {
+    "y": "1994/95",
+    "a": [
+     "~AHC Santa Cruz"
+    ],
+    "b": [],
+    "c": []
+   },
+   {
+    "y": "1993/94",
+    "a": [
+     "AA Espinho"
+    ],
+    "b": [],
+    "c": []
+   },
+   {
+    "y": "1992/93",
+    "a": [
+     "Riba d´Ave"
+    ],
+    "b": [],
+    "c": []
+   },
+   {
+    "y": "1991/92",
+    "a": [
+     "CA Feira"
+    ],
+    "b": [],
+    "c": []
+   },
+   {
+    "y": "1990/91",
+    "a": [
+     "SC Marinhense"
+    ],
+    "b": [],
+    "c": []
+   },
+   {
+    "y": "1989/90",
+    "a": [
+     "AD Oeiras"
+    ],
+    "b": [],
+    "c": []
+   },
+   {
+    "y": "1988/89",
+    "a": [
+     "~CD Torres Novas"
+    ],
+    "b": [],
+    "c": []
+   },
+   {
+    "y": "1987/88",
+    "nota": "Não se disputou"
+   },
+   {
+    "y": "1986/87",
+    "nota": "Não se disputou"
+   },
+   {
+    "y": "1985/86",
+    "nota": "Não se disputou"
+   },
+   {
+    "y": "1984/85",
+    "nota": "Não se disputou"
+   },
+   {
+    "y": "1983/84",
+    "nota": "Não se disputou"
+   },
+   {
+    "y": "1982/83",
+    "nota": "Não se disputou"
+   },
+   {
+    "y": "1981/82",
+    "a": [
+     "~Santos Venda Nova"
+    ],
+    "b": [],
+    "c": []
+   }
+  ]
+ },
+ "OK Liga Plata": {
+  "src": "Wikipédia · OK Liga Plata (2.º escalão de Espanha, desde 1969/70)",
+  "rows": [
+   {
+    "y": "2025/26",
+    "a": [
+     "Igualada HC B"
+    ],
+    "b": [
+     "CH Lloret"
+    ],
+    "c": [
+     "CP Vilanova"
+    ]
+   },
+   {
+    "y": "2024/25",
+    "a": [
+     "SHUM Maçanet"
+    ],
+    "b": [
+     "Rivas Las Lagunas"
+    ],
+    "c": [
+     "Cerdanyola CH"
+    ]
+   },
+   {
+    "y": "2023/24",
+    "a": [
+     "~HC Alpicat"
+    ],
+    "b": [
+     "CP Vilafranca"
+    ],
+    "c": [
+     "CP Vic"
+    ]
+   },
+   {
+    "y": "2022/23",
+    "a": [
+     "CH Mataró"
+    ],
+    "b": [
+     "Rivas Las Lagunas"
+    ],
+    "c": [
+     "HC Sant Just"
+    ]
+   },
+   {
+    "y": "2021/22",
+    "a": [
+     "PHC Sant Cugat"
+    ],
+    "b": [
+     "~CE Arenys de Munt"
+    ],
+    "c": [
+     "CP Vilafranca"
+    ]
+   },
+   {
+    "y": "2020/21",
+    "a": [
+     "PAS Alcoi"
+    ],
+    "b": [
+     "CP Manlleu"
+    ],
+    "c": [
+     "CP Alcobendas"
+    ]
+   },
+   {
+    "y": "2019/20",
+    "a": [
+     "CE Vendrell"
+    ],
+    "b": [
+     "CH Mataró"
+    ],
+    "c": [
+     "PAS Alcoi"
+    ]
+   },
+   {
+    "y": "2018/19",
+    "a": [
+     "CH Palafrugell"
+    ],
+    "b": [
+     "~CP Taradell"
+    ],
+    "c": [
+     "~HC Alpicat"
+    ]
+   },
+   {
+    "y": "2017/18",
+    "a": [
+     "CP Calafell"
+    ],
+    "b": [
+     "PHC Sant Cugat"
+    ],
+    "c": [
+     "CP Alcobendas"
+    ]
+   },
+   {
+    "y": "2016/17",
+    "a": [
+     "CH Palafrugell"
+    ],
+    "b": [
+     "~Asturhockey CP"
+    ],
+    "c": [
+     "~CE Arenys de Munt"
+    ]
+   },
+   {
+    "y": "2015/16",
+    "a": [
+     "FC Barcelona B"
+    ],
+    "b": [
+     "CP Manlleu"
+    ],
+    "c": [
+     "~Girona CH"
+    ]
+   },
+   {
+    "y": "2014/15",
+    "a": [
+     "CH Lloret"
+    ],
+    "b": [
+     "SHUM Maçanet"
+    ],
+    "c": [
+     "CH Caldes"
+    ]
+   },
+   {
+    "y": "2013/14",
+    "a": [
+     "CP Manlleu"
+    ],
+    "b": [
+     "CH Mataró"
+    ],
+    "c": [
+     "PAS Alcoi"
+    ]
+   },
+   {
+    "y": "2012/13",
+    "a": [
+     "~CP Cerceda"
+    ],
+    "b": [
+     "Oviedo Roller"
+    ],
+    "c": [
+     "CP Vilafranca"
+    ]
+   },
+   {
+    "y": "2011/12",
+    "a": [
+     "CH Lloret"
+    ],
+    "b": [
+     "~CH Sant Feliu"
+    ],
+    "c": [
+     "GEIEG"
+    ]
+   },
+   {
+    "y": "2010/11",
+    "a": [
+     "SHUM Maçanet"
+    ],
+    "b": [
+     "~CP Monjos"
+    ],
+    "c": [
+     "CP Calafell"
+    ]
+   },
+   {
+    "y": "2009/10",
+    "a": [
+     "CP Voltregà"
+    ],
+    "b": [
+     "CE Vendrell"
+    ],
+    "c": [
+     "~CH Sant Feliu"
+    ]
+   },
+   {
+    "y": "2008/09",
+    "a": [
+     "~CP Cerceda"
+    ],
+    "b": [
+     "GEIEG"
+    ],
+    "c": [
+     "CP Vilafranca"
+    ]
+   },
+   {
+    "y": "2007/08",
+    "a": [
+     "~CP Sitges"
+    ],
+    "b": [
+     "PAS Alcoi"
+    ],
+    "c": [
+     "SHUM Maçanet"
+    ]
+   },
+   {
+    "y": "2006/07",
+    "a": [
+     "Oviedo Roller"
+    ],
+    "b": [
+     "CP Vilafranca"
+    ],
+    "c": [
+     "Cerdanyola CH"
+    ]
+   },
+   {
+    "y": "2005/06",
+    "a": [
+     "CH Mataró"
+    ],
+    "b": [
+     "~Vigo Stick HC"
+    ],
+    "c": [
+     "CE Lleida"
+    ]
+   },
+   {
+    "y": "2004/05",
+    "a": [
+     "CP Vilafranca"
+    ],
+    "b": [
+     "Oviedo Roller"
+    ],
+    "c": [
+     "CP Tordera"
+    ]
+   },
+   {
+    "y": "2003/04",
+    "a": [
+     "SHUM Maçanet"
+    ],
+    "b": [
+     "PAS Alcoi"
+    ],
+    "c": [
+     "~CP Macarena"
+    ]
+   },
+   {
+    "y": "2002/03",
+    "a": [
+     "CH Vila-seca"
+    ],
+    "b": [
+     "Oviedo Roller"
+    ],
+    "c": [
+     "CP Tordera"
+    ]
+   },
+   {
+    "y": "2001/02",
+    "a": [
+     "CH Lloret"
+    ],
+    "b": [
+     "CP Vilanova"
+    ],
+    "c": [
+     "~CP Macarena"
+    ]
+   },
+   {
+    "y": "2000/01",
+    "a": [
+     "CH Mataró"
+    ],
+    "b": [
+     "~CP Areces"
+    ],
+    "c": [
+     "~CP Tenerife"
+    ]
+   },
+   {
+    "y": "1999/00",
+    "a": [
+     "CE Lleida"
+    ],
+    "b": [
+     "~CP Cibeles"
+    ],
+    "c": [
+     "GEIEG"
+    ]
+   },
+   {
+    "y": "1998/99",
+    "a": [
+     "SHUM Maçanet"
+    ],
+    "b": [
+     "~Blanes HCF"
+    ],
+    "c": [
+     "~HC Piera"
+    ]
+   },
+   {
+    "y": "1997/98",
+    "a": [
+     "~Liceo La Paz"
+    ],
+    "b": [
+     "~CP Tenerife"
+    ],
+    "c": [
+     "~CP Jonquerenc"
+    ]
+   },
+   {
+    "y": "1996/97",
+    "a": [
+     "CH Vila-seca"
+    ],
+    "b": [
+     "~CP Areces"
+    ],
+    "c": [
+     "~CE Arenys de Munt"
+    ]
+   },
+   {
+    "y": "1995/96",
+    "a": [
+     "Cerdanyola CH"
+    ],
+    "b": [
+     "CP Alcobendas"
+    ],
+    "c": [
+     "~CP Santo Domingo"
+    ]
+   },
+   {
+    "y": "1994/95",
+    "a": [
+     "CH Mataró"
+    ],
+    "b": [
+     "CE Noia"
+    ],
+    "c": []
+   },
+   {
+    "y": "1993/94",
+    "a": [
+     "~CP Areces"
+    ],
+    "b": [
+     "CP Alcobendas"
+    ],
+    "c": [
+     "CP Mieres"
+    ]
+   },
+   {
+    "y": "1992/93",
+    "a": [
+     "CP Manlleu"
+    ],
+    "b": [
+     "CE Vendrell"
+    ],
+    "c": [
+     "CH Vila-seca"
+    ]
+   },
+   {
+    "y": "1991/92",
+    "a": [
+     "~CP Cibeles"
+    ],
+    "b": [
+     "Igualada HC B"
+    ],
+    "c": [
+     "SHUM Maçanet"
+    ]
+   },
+   {
+    "y": "1990/91",
+    "a": [
+     "~HC Sentmenat"
+    ],
+    "b": [
+     "~UD Horta"
+    ],
+    "c": [
+     "Cerdanyola CH"
+    ]
+   },
+   {
+    "y": "1989/90",
+    "a": [
+     "CP Vic"
+    ],
+    "b": [
+     "~SHUM Maçanet B"
+    ],
+    "c": [
+     "~CP Flix"
+    ]
+   },
+   {
+    "y": "1988/89",
+    "a": [
+     "~Blanes HCF"
+    ],
+    "b": [
+     "SHUM Maçanet"
+    ],
+    "c": [
+     "~UD Horta"
+    ]
+   },
+   {
+    "y": "1987/88",
+    "a": [
+     "~HC Sentmenat"
+    ],
+    "b": [
+     "~CN Reus Ploms"
+    ],
+    "c": [
+     "CP Vic"
+    ]
+   },
+   {
+    "y": "1986/87",
+    "a": [
+     "Reus Deportiu"
+    ],
+    "b": [
+     "CP Alcobendas"
+    ],
+    "c": [
+     "~CP Santo Domingo"
+    ]
+   },
+   {
+    "y": "1985/86",
+    "a": [
+     "CP Vic"
+    ],
+    "b": [
+     "CE Noia B"
+    ],
+    "c": [
+     "CH Lloret"
+    ]
+   },
+   {
+    "y": "1984/85",
+    "a": [
+     "~HC Sentmenat"
+    ],
+    "b": [
+     "Dominicos HC"
+    ],
+    "c": [
+     "CH Lloret"
+    ]
+   },
+   {
+    "y": "1983/84",
+    "a": [
+     "CP Alcobendas"
+    ],
+    "b": [
+     "Igualada HC"
+    ],
+    "c": [
+     "~CH Ripollet"
+    ]
+   },
+   {
+    "y": "1982/83",
+    "a": [
+     "Dominicos HC"
+    ],
+    "b": [
+     "~HC Piera"
+    ],
+    "c": [
+     "~CE Molins de Rei"
+    ]
+   },
+   {
+    "y": "1981/82",
+    "a": [
+     "CP Alcobendas"
+    ],
+    "b": [
+     "~HC Ripoll"
+    ],
+    "c": [
+     "~CP Tenerife"
+    ]
+   },
+   {
+    "y": "1980/81",
+    "a": [
+     "RC Jolaseta"
+    ],
+    "b": [
+     "~CE Arenys de Munt"
+    ],
+    "c": [
+     "~CP Claret"
+    ]
+   },
+   {
+    "y": "1979/80",
+    "a": [
+     "~Mollet HC"
+    ],
+    "b": [
+     "CP Alcobendas"
+    ],
+    "c": [
+     "~CP Claret B"
+    ]
+   },
+   {
+    "y": "1978/79",
+    "a": [
+     "~CP Claret"
+    ],
+    "b": [
+     "HC Liceo"
+    ],
+    "c": [
+     "CP Vilafranca"
+    ]
+   },
+   {
+    "y": "1977/78",
+    "a": [
+     "CP Mieres"
+    ],
+    "b": [
+     "~Sferic Terrassa"
+    ],
+    "c": [
+     "CD Alameda de Osuna"
+    ]
+   },
+   {
+    "y": "1976/77",
+    "a": [
+     "Cerdanyola CH"
+    ],
+    "b": [
+     "~CN Reus Ploms"
+    ],
+    "c": [
+     "CP Calafell"
+    ]
+   },
+   {
+    "y": "1975/76",
+    "a": [
+     "CE Vendrell"
+    ],
+    "b": [
+     "~CA Montemar"
+    ],
+    "c": [
+     "CP Calafell"
+    ]
+   },
+   {
+    "y": "1974/75",
+    "a": [
+     "~CP Claret"
+    ],
+    "b": [
+     "CP Mieres"
+    ],
+    "c": [
+     "~CN Reus Ploms"
+    ]
+   },
+   {
+    "y": "1973/74",
+    "a": [
+     "~CE Sabadell"
+    ],
+    "b": [
+     "~CP Cibeles"
+    ],
+    "c": [
+     "~CN Reus Ploms"
+    ]
+   },
+   {
+    "y": "1972/73",
+    "a": [
+     "CP Vilanova"
+    ],
+    "b": [
+     "CP Vic"
+    ],
+    "c": [
+     "CH Caldes"
+    ]
+   },
+   {
+    "y": "1971/72",
+    "a": [
+     "Igualada HC"
+    ],
+    "b": [
+     "~Sferic Terrassa"
+    ],
+    "c": [
+     "CP Vic"
+    ]
+   },
+   {
+    "y": "1970/71",
+    "a": [
+     "~CA Montemar"
+    ],
+    "b": [
+     "CP Calafell"
+    ],
+    "c": [
+     "~Coma Cros Salt"
+    ]
+   },
+   {
+    "y": "1969/70",
+    "a": [
+     "~CD Femsa"
+    ],
+    "b": [
+     "CP Vic"
+    ],
+    "c": [
+     "CP Calafell"
+    ]
+   }
+  ]
+ },
+ "OK Liga Bronce · Norte": {
+  "src": "Wikipédia · OK Liga Bronce (desde 2018/19; 1.º e 2.º do grupo norte)",
+  "rows": [
+   {
+    "y": "2025/26",
+    "a": [
+     "Acordes"
+    ],
+    "b": [
+     "Oviedo Roller"
+    ]
+   },
+   {
+    "y": "2024/25",
+    "a": [
+     "RC Jolaseta"
+    ],
+    "b": [
+     "Lubiáns"
+    ]
+   },
+   {
+    "y": "2023/24",
+    "a": [
+     "~Compañía de María"
+    ],
+    "b": [
+     "Oviedo Roller"
+    ]
+   },
+   {
+    "y": "2022/23",
+    "a": [
+     "Lubiáns"
+    ],
+    "b": [
+     "Acordes"
+    ]
+   },
+   {
+    "y": "2021/22",
+    "a": [
+     "Oviedo Roller"
+    ],
+    "b": [
+     "~CP Areces"
+    ]
+   },
+   {
+    "y": "2020/21",
+    "a": [
+     "~Compañía de María"
+    ],
+    "b": [
+     "~UDC Rochapea"
+    ]
+   },
+   {
+    "y": "2019/20",
+    "nota": "Competição não concluída (pandemia)"
+   },
+   {
+    "y": "2018/19",
+    "a": [
+     "RC Jolaseta"
+    ],
+    "b": [
+     "Dominicos HC"
+    ]
+   }
+  ]
+ },
+ "OK Liga Bronce · Sul": {
+  "src": "Wikipédia · OK Liga Bronce (desde 2018/19; 1.º e 2.º do grupo sul)",
+  "rows": [
+   {
+    "y": "2025/26",
+    "a": [
+     "Rivas Las Lagunas B"
+    ],
+    "b": [
+     "CP Alhambra Cájar"
+    ]
+   },
+   {
+    "y": "2024/25",
+    "a": [
+     "Sporting Alcoi"
+    ],
+    "b": [
+     "CP Alcorcón"
+    ]
+   },
+   {
+    "y": "2023/24",
+    "a": [
+     "CP Alhambra Cájar"
+    ],
+    "b": [
+     "Sporting Alcoi"
+    ]
+   },
+   {
+    "y": "2022/23",
+    "a": [
+     "CP Alcorcón"
+    ],
+    "b": [
+     "CPP Raspeig"
+    ]
+   },
+   {
+    "y": "2021/22",
+    "a": [
+     "CD Alameda de Osuna"
+    ],
+    "b": [
+     "CP Las Rozas"
+    ]
+   },
+   {
+    "y": "2020/21",
+    "a": [
+     "CPP Raspeig"
+    ],
+    "b": [
+     "Rivas Las Lagunas"
+    ]
+   },
+   {
+    "y": "2019/20",
+    "nota": "Competição não concluída (pandemia)"
+   },
+   {
+    "y": "2018/19",
+    "a": [
+     "CP Las Rozas"
+    ],
+    "b": [
+     "Rivas Las Lagunas"
+    ]
+   }
+  ]
+ },
+ "Serie A2": {
+  "src": "Wikipédia · Serie A2 / antiga Serie B (2.º escalão de Itália, desde 1934; vencedores)",
+  "rows": [
+   {
+    "y": "2025/26",
+    "a": [
+     "Roller Matera"
+    ]
+   },
+   {
+    "y": "2024/25",
+    "a": [
+     "Hockey Breganze",
+     "HC Castiglione"
+    ]
+   },
+   {
+    "y": "2023/24",
+    "a": [
+     "Azzurra Novara",
+     "CGC Viareggio"
+    ]
+   },
+   {
+    "y": "2022/23",
+    "a": [
+     "Hockey Breganze",
+     "AFP Giovinazzo"
+    ]
+   },
+   {
+    "y": "2021/22",
+    "a": [
+     "CGC Viareggio"
+    ]
+   },
+   {
+    "y": "2020/21",
+    "a": [
+     "Amatori Vercelli"
+    ]
+   },
+   {
+    "y": "2019/20",
+    "nota": "Título não atribuído"
+   },
+   {
+    "y": "2018/19",
+    "a": [
+     "Hockey Montebello"
+    ]
+   },
+   {
+    "y": "2017/18",
+    "a": [
+     "Hockey Sandrigo"
+    ]
+   },
+   {
+    "y": "2016/17",
+    "a": [
+     "~Scandiano"
+    ]
+   },
+   {
+    "y": "2015/16",
+    "a": [
+     "Correggio Hockey"
+    ]
+   },
+   {
+    "y": "2014/15",
+    "a": [
+     "HRC Monza"
+    ]
+   },
+   {
+    "y": "2013/14",
+    "a": [
+     "~Centrosport Valdagno"
+    ]
+   },
+   {
+    "y": "2012/13",
+    "a": [
+     "~SPV Viareggio"
+    ]
+   },
+   {
+    "y": "2011/12",
+    "a": [
+     "Hockey Thiene"
+    ]
+   },
+   {
+    "y": "2010/11",
+    "a": [
+     "Amatori Vercelli"
+    ]
+   },
+   {
+    "y": "2009/10",
+    "a": [
+     "Hockey Prato"
+    ]
+   },
+   {
+    "y": "2008/09",
+    "a": [
+     "~Molfetta"
+    ]
+   },
+   {
+    "y": "2007/08",
+    "a": [
+     "Seregno Hockey",
+     "~Rotellistica 93"
+    ]
+   },
+   {
+    "y": "2006/07",
+    "a": [
+     "AFP Giovinazzo"
+    ]
+   },
+   {
+    "y": "2005/06",
+    "a": [
+     "Roller Bassano"
+    ]
+   },
+   {
+    "y": "2004/05",
+    "a": [
+     "Amatori Modena"
+    ]
+   },
+   {
+    "y": "2003/04",
+    "a": [
+     "HC Valdagno"
+    ]
+   },
+   {
+    "y": "2002/03",
+    "a": [
+     "~Roller Novara"
+    ]
+   },
+   {
+    "y": "2001/02",
+    "a": [
+     "Amatori Vercelli",
+     "CGC Viareggio"
+    ]
+   },
+   {
+    "y": "2000/01",
+    "a": [
+     "HC Valdagno",
+     "Follonica Hockey"
+    ]
+   },
+   {
+    "y": "1999/00",
+    "a": [
+     "Hockey Breganze",
+     "HC Forte dei Marmi"
+    ]
+   },
+   {
+    "y": "1998/99",
+    "a": [
+     "Hockey Sandrigo",
+     "Follonica Hockey"
+    ]
+   },
+   {
+    "y": "1997/98",
+    "a": [
+     "HC Valdagno",
+     "Amatori Modena"
+    ]
+   },
+   {
+    "y": "1996/97",
+    "a": [
+     "~Sporting 93",
+     "~Molfetta"
+    ]
+   },
+   {
+    "y": "1995/96",
+    "a": [
+     "Seregno Hockey",
+     "Hockey Trissino"
+    ]
+   },
+   {
+    "y": "1994/95",
+    "a": [
+     "Hockey Sandrigo",
+     "Hockey Prato"
+    ]
+   },
+   {
+    "y": "1993/94",
+    "a": [
+     "AFP Giovinazzo"
+    ]
+   },
+   {
+    "y": "1992/93",
+    "a": [
+     "Hockey Sandrigo"
+    ]
+   },
+   {
+    "y": "1991/92",
+    "a": [
+     "~HC Lodi"
+    ]
+   },
+   {
+    "y": "1990/91",
+    "a": [
+     "AFP Giovinazzo"
+    ]
+   },
+   {
+    "y": "1989/90",
+    "a": [
+     "Hockey Bassano"
+    ]
+   },
+   {
+    "y": "1988/89",
+    "a": [
+     "HC Forte dei Marmi"
+    ]
+   },
+   {
+    "y": "1987/88",
+    "a": [
+     "Hockey Pordenone"
+    ]
+   },
+   {
+    "y": "1986/87",
+    "a": [
+     "~Roller Monza"
+    ]
+   },
+   {
+    "y": "1985/86",
+    "a": [
+     "~Sporting Viareggio"
+    ]
+   },
+   {
+    "y": "1984/85",
+    "a": [
+     "Amatori Modena"
+    ]
+   },
+   {
+    "y": "1983/84",
+    "a": [
+     "AFP Giovinazzo"
+    ]
+   },
+   {
+    "y": "1982/83",
+    "a": [
+     "Amatori Modena"
+    ]
+   },
+   {
+    "y": "1981/82",
+    "a": [
+     "Follonica Hockey"
+    ]
+   },
+   {
+    "y": "1980/81",
+    "a": [
+     "Amatori Vercelli"
+    ]
+   },
+   {
+    "y": "1979/80",
+    "a": [
+     "Seregno Hockey"
+    ]
+   },
+   {
+    "y": "1979",
+    "a": [
+     "~Valdagno 1938"
+    ]
+   },
+   {
+    "y": "1978",
+    "a": [
+     "HC Castiglione"
+    ]
+   },
+   {
+    "y": "1977",
+    "a": [
+     "~Valdagno 1938"
+    ]
+   },
+   {
+    "y": "1976",
+    "a": [
+     "CGC Viareggio"
+    ]
+   },
+   {
+    "y": "1975",
+    "a": [
+     "Hockey Pordenone"
+    ]
+   },
+   {
+    "y": "1974",
+    "a": [
+     "CP Grosseto"
+    ]
+   },
+   {
+    "y": "1973",
+    "a": [
+     "CGC Viareggio"
+    ]
+   },
+   {
+    "y": "1972",
+    "a": [
+     "~Goriziana"
+    ]
+   },
+   {
+    "y": "1971",
+    "a": [
+     "~DLF Trieste"
+    ]
+   },
+   {
+    "y": "1970",
+    "a": [
+     "CGC Viareggio"
+    ]
+   },
+   {
+    "y": "1969",
+    "a": [
+     "Amatori Lodi"
+    ]
+   },
+   {
+    "y": "1968",
+    "a": [
+     "~SC Follonica"
+    ]
+   },
+   {
+    "y": "1967",
+    "a": [
+     "~DLF Trieste"
+    ]
+   },
+   {
+    "y": "1966",
+    "a": [
+     "Follonica Hockey"
+    ]
+   },
+   {
+    "y": "1965",
+    "a": [
+     "~Arengo"
+    ]
+   },
+   {
+    "y": "1964",
+    "a": [
+     "Follonica Hockey"
+    ]
+   },
+   {
+    "y": "1963",
+    "a": [
+     "~Pirelli"
+    ]
+   },
+   {
+    "y": "1962",
+    "a": [
+     "Follonica Hockey"
+    ]
+   },
+   {
+    "y": "1961",
+    "a": [
+     "~Enal Pinsport Treviso"
+    ]
+   },
+   {
+    "y": "1960",
+    "a": [
+     "~HC Lodi"
+    ]
+   },
+   {
+    "y": "1959",
+    "a": [
+     "~Enal Pinsport Treviso"
+    ]
+   },
+   {
+    "y": "1958",
+    "a": [
+     "~CRDA Monfalcone"
+    ]
+   },
+   {
+    "y": "1957",
+    "a": [
+     "~Paglieri Alessandria"
+    ]
+   },
+   {
+    "y": "1956",
+    "a": [
+     "~CRDA Monfalcone"
+    ]
+   },
+   {
+    "y": "1955",
+    "a": [
+     "~Lazio"
+    ]
+   },
+   {
+    "y": "1954",
+    "a": [
+     "~Valdagno 1938"
+    ]
+   },
+   {
+    "y": "1953",
+    "a": [
+     "~DLF Trieste"
+    ]
+   },
+   {
+    "y": "1952",
+    "a": [
+     "Amatori Modena"
+    ]
+   },
+   {
+    "y": "1951",
+    "a": [
+     "~DLF Trieste"
+    ]
+   },
+   {
+    "y": "1950",
+    "a": [
+     "~Pirelli"
+    ]
+   },
+   {
+    "y": "1949",
+    "nota": "Vencedor desconhecido"
+   },
+   {
+    "y": "1948",
+    "a": [
+     "HC Valdagno"
+    ]
+   },
+   {
+    "y": "1947",
+    "nota": "Vencedor desconhecido"
+   },
+   {
+    "y": "1946",
+    "nota": "Vencedor desconhecido"
+   },
+   {
+    "y": "1945",
+    "a": [
+     "~Mirabello"
+    ]
+   },
+   {
+    "y": "1940",
+    "nota": "Não se disputou"
+   },
+   {
+    "y": "1939",
+    "a": [
+     "~DLF Trieste B"
+    ]
+   },
+   {
+    "y": "1938",
+    "a": [
+     "~N. Magnani Bologna"
+    ]
+   },
+   {
+    "y": "1937",
+    "a": [
+     "~FGC Bologna"
+    ]
+   },
+   {
+    "y": "1936",
+    "a": [
+     "~FGC Sandro Italico Mussolini"
+    ]
+   },
+   {
+    "y": "1935",
+    "a": [
+     "HRC Monza"
+    ]
+   },
+   {
+    "y": "1934",
+    "a": [
+     "~Urbe Roma"
+    ]
+   }
+  ]
+ },
+ "Serie B": {
+  "src": "Wikipédia · Serie B (3.º escalão de Itália, desde 2000/01; vencedores)",
+  "rows": [
+   {
+    "y": "2025/26",
+    "a": [
+     "Hockey Bassano B"
+    ]
+   },
+   {
+    "y": "2024/25",
+    "a": [
+     "Hockey Recoaro",
+     "HC Castiglione B"
+    ]
+   },
+   {
+    "y": "2023/24",
+    "a": [
+     "HC Valdagno B",
+     "~SPV Viareggio"
+    ]
+   },
+   {
+    "y": "2022/23",
+    "a": [
+     "Hockey Breganze B",
+     "Hockey Prato"
+    ]
+   },
+   {
+    "y": "2021/22",
+    "a": [
+     "Roller Bassano B",
+     "Follonica Hockey B"
+    ]
+   },
+   {
+    "y": "2020/21",
+    "a": [
+     "Correggio Hockey B",
+     "~Grosseto B"
+    ]
+   },
+   {
+    "y": "2019/20",
+    "nota": "Título não atribuído"
+   },
+   {
+    "y": "2018/19",
+    "a": [
+     "~Molfetta"
+    ]
+   },
+   {
+    "y": "2017/18",
+    "a": [
+     "~Maliseti Prato"
+    ]
+   },
+   {
+    "y": "2016/17",
+    "a": [
+     "Hockey Pico Mirandola"
+    ]
+   },
+   {
+    "y": "2015/16",
+    "a": [
+     "~Molfetta"
+    ]
+   },
+   {
+    "y": "2014/15",
+    "a": [
+     "CGC Viareggio B"
+    ]
+   },
+   {
+    "y": "2013/14",
+    "a": [
+     "~UVP Mirandola"
+    ]
+   },
+   {
+    "y": "2012/13",
+    "a": [
+     "HC Castiglione"
+    ]
+   },
+   {
+    "y": "2011/12",
+    "a": [
+     "~Pieve 010"
+    ]
+   },
+   {
+    "y": "2010/11",
+    "a": [
+     "~SPV Viareggio"
+    ]
+   },
+   {
+    "y": "2009/10",
+    "a": [
+     "~Salerno",
+     "HC Castiglione"
+    ]
+   },
+   {
+    "y": "2008/09",
+    "a": [
+     "Amatori Vercelli",
+     "Hockey Breganze B"
+    ]
+   },
+   {
+    "y": "2007/08",
+    "a": [
+     "Follonica Hockey B"
+    ]
+   },
+   {
+    "y": "2006/07",
+    "a": [
+     "Hockey Montebello"
+    ]
+   },
+   {
+    "y": "2005/06",
+    "a": [
+     "Correggio Hockey"
+    ]
+   },
+   {
+    "y": "2004/05",
+    "a": [
+     "~Frogs Seregno",
+     "~Villa d'Oro Modena"
+    ]
+   },
+   {
+    "y": "2003/04",
+    "a": [
+     "Roller Bassano",
+     "~Amatori Reggio Emilia"
+    ]
+   },
+   {
+    "y": "2002/03",
+    "a": [
+     "Hockey Pordenone"
+    ]
+   },
+   {
+    "y": "2001/02",
+    "a": [
+     "~Scandiano"
+    ]
+   },
+   {
+    "y": "2000/01",
+    "a": [
+     "Hockey Montebello"
+    ]
+   }
+  ]
+ }
+}

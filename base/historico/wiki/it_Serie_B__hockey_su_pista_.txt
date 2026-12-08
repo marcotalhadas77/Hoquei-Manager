@@ -1,0 +1,302 @@
+{{Competizione sportiva
+|nome             = Serie B
+|logo             = 
+|dimensioni logo  = 
+|altri nomi       = 
+|sport            = Hockey su pista
+|tipologia        = Club
+|confederazione   = [[Federazione Italiana Sport Rotellistici|FISR]]
+|nazione          = {{ITA}}
+|cadenza          = annuale
+|apertura         = novembre
+|chiusura         = maggio
+|partecipanti     = 38
+|formula          = [[Girone all'italiana]] (stagione regolare) + Fase finale 
+|promozione       = [[Serie A2 (hockey su pista)|Serie A2]]
+|fondazione       = Promozione <small>([[Promozione 1938 (hockey su pista)|1938]]-[[Promozione (hockey su pista)|1949]])</small><br />Serie C <small>([[Serie C 1950 (hockey su pista)|1950]]-[[Serie C 1982-1983 (hockey su pista)|1983]])</small><br />Serie B <small>(dal [[Serie B 1983-1984 (hockey su pista)|1983]])</small>
+|soppressione     = 
+|numero edizioni  = 78
+|detentore        = {{Hockey su pista Bassano}} (B)
+|ultima edizione  = Serie B 2025-2026 (hockey su pista){{!}}Serie B 2025-2026 
+|stagione attuale = 
+|prossima edizione = Serie B 2026-2027 (hockey su pista){{!}}Serie B 2026-2027 
+}}
+
+La '''Serie B''' è il torneo di terzo livello del [[campionato italiano di hockey su pista]].
+
+== Storia ==
+{{...|hockey su pista}}
+
+== Formula ==
+Al campionato prendono parte un numero variabile di squadre divise generalmente in cinque/sei gironi territoriali<ref>{{cita web|url=https://www.fisr.it/news/16283-le-novit%C3%A0-della-prossima-stagione-play-off-per-10,-play-out-salvezza-e-in-pista-anche-mercoled%C3%AC-e-domenica.html|titolo=Le novità della prossima stagione.}}</ref>.
+=== Stagione regolare ===
+La prima fase (''[[stagione regolare]]'') si svolge secondo la formula del ''[[girone all'italiana]]'': ogni formazione affronta tutte le altre del proprio girone due volte, una presso la propria pista (''partita in casa''), una presso la pista avversa (''partita in trasferta''). Vengono assegnati tre punti alla squadra che vince una partita, un punto a ciascuna squadra in caso di pareggio e zero alla squadra sconfitta. La classifica viene stilata in base ai punti conseguiti complessivamente; in caso di parità tra due o più squadre, le posizioni in graduatoria vengono determinate prendendo in considerazione i seguenti criteri discriminanti, elencati in ordine di importanza<ref>Si applica il primo criterio; in caso di permanenza della parità si applica il secondo, e così via.</ref>:
+# punti conseguiti negli scontri diretti;
+# [[differenza reti]] negli scontri diretti;
+# differenza reti complessiva;
+# numero di reti segnate complessivamente.
+=== Fase finale ===
+Le prime classificate della stagione regolare disputano la fase finale. Le società vincitrici sono promosse in [[Serie A2 (hockey su pista)|Serie A2]] nella stagione successiva.
+
+== Albo d'oro recente ==
+{{Lista in corso}}
+{| class="wikitable" width=99% font-size=80%
+|-
+!rowspan=2 width=10%|Anno
+!colspan=2|Classifica
+!rowspan=2|Coppa di categoria
+|-
+!width=30%|Vincitore 
+!width=30%|Eventuali altre promozioni
+|-
+|align="center"|[[Serie B 2000-2001 (hockey su pista)|2000-2001]]
+|'''{{Hockey su pista Montebello}}'''
+|<small>{{Hockey su pista Suzzara}}</small>
+|
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie B 2001-2002 (hockey su pista)|2001-2002]]
+|'''{{Hockey su pista Scandiano||2001}}'''
+|<small>{{Hockey su pista Parmenide Salernitana}}</small>
+| 
+|-
+|align="center"|[[Serie B 2002-2003 (hockey su pista)|2002-2003]]
+|'''{{Hockey su pista Pordenone}}'''
+|<small>{{Hockey su pista Correggio}}</small>
+|'''{{Hockey su pista Correggio}}'''
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie B 2003-2004 (hockey su pista)|2003-2004]]
+|'''{{Hockey su pista Roller Bassano}}''' <small>(Girone A)</small><br>'''{{Hockey su pista Amatori Reggio Emilia}}''' <small>(Girone B)</small>
+|<small>{{Hockey su pista Sarzana}}</small>
+|
+|-
+|align="center"|[[Serie B 2004-2005 (hockey su pista)|2004-2005]]
+|'''{{Hockey su pista Frogs Seregno}}'''<br>'''{{Hockey su pista Villa d'Oro Modena}}'''
+|
+|'''{{Hockey su pista Frogs Seregno}}'''
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie B 2005-2006 (hockey su pista)|2005-2006]]
+|'''{{Hockey su pista Correggio}}'''
+|
+|'''{{Hockey su pista Sandrigo}}'''
+|-
+|align="center"|[[Serie B 2006-2007 (hockey su pista)|2006-2007]]
+|'''{{Hockey su pista Montebello}}'''
+|<small>{{Hockey su pista Sandrigo}}</small>
+|'''{{Hockey su pista Rotellistica 93}}'''
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie B 2007-2008 (hockey su pista)|2007-2008]]
+|'''{{Hockey su pista Follonica||2007}} (B)'''
+|<small>{{Hockey su pista Amatori Lodi||2007}} (B)</small>
+|'''{{Hockey su pista Castiglione}}'''
+|-
+|align="center"|[[Serie B 2008-2009 (hockey su pista)|2008-2009]]
+|'''{{Hockey su pista Amatori Vercelli||2008}}''' <small>(Finale A)</small><br>'''{{Hockey su pista Breganze||2008}} (B)''' <small>(Finale B)</small>
+|<small>{{Hockey su pista Prato||2008}}</small>
+|'''{{Hockey su pista Amatori Vercelli||2008}}'''
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie B 2009-2010 (hockey su pista)|2009-2010]]
+|'''{{Hockey su pista Salerno||2009}}''' <small>(Finale A)</small><br>'''{{Hockey su pista Castiglione||2009}}''' <small>(Finale B)</small>
+|<small>{{Hockey su pista Villa d'Oro Modena}}</small>
+|'''{{Hockey su pista Castiglione}}'''
+|-
+|align="center"|[[Serie B 2010-2011 (hockey su pista)|2010-2011]]
+|'''{{Hockey su pista SPV Viareggio}}'''
+|<small>{{Hockey su pista Montecchio Precalcino}}</small>
+|'''{{Hockey su pista La Mela}}'''
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie B 2011-2012 (hockey su pista)|2011-2012]]
+|'''{{Hockey su pista Pieve 010}}'''
+|<small>{{Hockey su pista Scandiano}}</small>
+|
+|-
+|align="center"|[[Serie B 2012-2013 (hockey su pista)|2012-2013]]
+|'''{{Hockey su pista Castiglione}}'''
+|<small>{{Hockey su pista Forte dei Marmi||2012}} (B)</small>
+|
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie B 2013-2014 (hockey su pista)|2013-2014]]
+|'''{{Hockey su pista UVP Mirandola}}'''
+|
+|
+|-
+|align="center"|[[Serie B 2014-2015 (hockey su pista)|2014-2015]]
+|'''{{Hockey su pista CGC Viareggio}} (B)'''
+|<small>{{Hockey su pista Valdagno||2014}} (B)</small>
+|
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie B 2015-2016 (hockey su pista)|2015-2016]]
+|'''{{Hockey su pista Molfetta||2015}}'''
+|<small>{{Hockey su pista La Mela}}</small>
+|
+|-
+|align="center"|[[Serie B 2016-2017 (hockey su pista)|2016-2017]]
+|'''{{Hockey su pista Pico Mirandola}}'''
+|<small>{{Hockey su pista Montebello}}</small>
+|
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie B 2017-2018 (hockey su pista)|2017-2018]]
+|'''{{Hockey su pista Maliseti Prato}}'''
+|<small>{{Hockey su pista Trissino}} (B)</small>
+|
+|-
+|align="center"|[[Serie B 2018-2019 (hockey su pista)|2018-2019]]
+|'''{{Hockey su pista Molfetta||2018}}''' 
+|<small>{{Hockey su pista Grosseto}}</small>
+|
+|-bgcolor=#FAF8F0
+|align="center"|[[Serie B 2019-2020 (hockey su pista)|2019-2020]] 
+|titolo non assegnato<ref>Competizione interrotta a causa della [[pandemia di COVID-19]].</ref>
+|
+|
+|-
+|align="center"|[[Serie B 2020-2021 (hockey su pista)|2020-2021]]
+|'''{{Hockey su pista Correggio}} (B)''' <small>(Finale A)</small><br>'''{{Hockey su pista Grosseto}} (B)''' <small>(Finale B)</small>
+|
+|'''{{Hockey su pista Vercelli}} (B)'''
+|--bgcolor=#FAF8F0
+|align="center"|[[Serie B 2021-2022 (hockey su pista)|2021-2022]]
+|'''{{Hockey su pista Roller Bassano}} (B)''' <small>(Finale Nord)</small><br>'''{{Hockey su pista Follonica}} (B)''' <small>(Finale Sud)</small>
+|
+|'''{{Hockey su pista Amatori Modena||2021}} (B)'''
+|--
+|align="center"|[[Serie B 2022-2023 (hockey su pista)|2022-2023]]
+|'''{{Hockey su pista Breganze}} (B)''' <small>(Finale Nord)</small><br>'''{{Hockey su pista Prato}}''' <small>(Finale Sud)</small>
+|
+|'''{{Hockey su pista Pumas Viareggio||2021}} (B)'''
+|--bgcolor=#FAF8F0
+|align="center"|[[Serie B 2023-2024 (hockey su pista)|2023-2024]]
+|'''{{Hockey su pista Valdagno}} (B)''' <small>(Finale Nord)</small><br>'''{{Hockey su pista SPV Viareggio}}''' <small>(Finale Sud)</small>
+|
+|'''{{Hockey su pista Trissino}} (B)'''
+|--
+|align="center"|[[Serie B 2024-2025 (hockey su pista)|2024-2025]]
+|'''{{Hockey su pista Roller Recoaro}}''' <small>(Finale Nord)</small><br>'''{{Hockey su pista Castiglione}} (B)''' <small>(Finale Sud)
+|
+|'''{{Hockey su pista Castiglione}} (B)'''
+|--
+|align="center"|[[Serie B 2025-2026 (hockey su pista)|2025-2026]]
+| 1 '''{{Hockey su pista Bassano}} (B)''' <small>(Final six)</small>
+| 2 {{simbolo|Giallo e Nero (Strisce).svg}} '''Rotellistica Scandiano''' <small>(Final six)</small>
+|'''{{Hockey su pista Pumas Viareggio}} (B)'''
+|}
+
+== Titoli vinti per squadra recente ==
+{| class="wikitable sortable"
+!Squadra
+!Vittorie
+!Anni Vittorie
+|-
+|{{Hockey su pista Castiglione||2001}}
+|style="text-align: center;"|'''3'''
+|[[Serie B 2009-2010 (hockey su pista)|2010]], [[Serie B 2012-2013 (hockey su pista)|2013]], [[Serie B 2024-2025 (hockey su pista)|2025]]
+|-
+|{{Hockey su pista SPV Viareggio||2001}}
+|style="text-align: center;"|'''2'''
+|[[Serie B 2010-2011 (hockey su pista)|2011]], [[Serie B 2023-2024 (hockey su pista)|2024]]
+|-
+|{{Hockey su pista Breganze}}
+|style="text-align: center;"|'''2'''
+|[[Serie B 2008-2009 (hockey su pista)|2009]], [[Serie B 2022-2023 (hockey su pista)|2023]] 
+|-
+|{{Hockey su pista Roller Bassano||2004}}
+|style="text-align: center;"|'''2'''
+|[[Serie B 2003-2004 (hockey su pista)|2004]], [[Serie B 2021-2022 (hockey su pista)|2022]]
+|-
+|{{Hockey su pista Follonica||1998}}
+|style="text-align: center;"|'''2'''
+|[[Serie B 2007-2008 (hockey su pista)|2008]], [[Serie B 2021-2022 (hockey su pista)|2022]]
+|-
+|{{Hockey su pista Correggio||2023}}
+|style="text-align: center;"|'''2'''
+|[[Serie B 2005-2006 (hockey su pista)|2006]], [[Serie B 2020-2021 (hockey su pista)|2021]]
+|-
+|{{Hockey su pista Molfetta}}
+|style="text-align: center;"|'''2'''
+|[[Serie B 2015-2016 (hockey su pista)|2016]], [[Serie B 2018-2019 (hockey su pista)|2019]]
+|-
+|{{Hockey su pista Montebello||2008}}
+|style="text-align: center;"|'''2'''
+|[[Serie B 2000-2001 (hockey su pista)|2001]], [[Serie B 2006-2007 (hockey su pista)|2007]]
+|-
+|{{Hockey su pista Bassano}}
+|style="text-align: center;"|'''1'''
+|[[Serie B 2025-2026 (hockey su pista)|2026]]
+|-
+|{{Hockey su pista Roller Recoaro||2023}}
+|style="text-align: center;"|'''1'''
+|[[Serie B 2024-2025 (hockey su pista)|2025]]
+|-
+|{{Hockey su pista Valdagno}}
+|style="text-align: center;"|'''1'''
+|[[Serie B 2023-2024 (hockey su pista)|2024]]
+|-
+|{{Hockey su pista Prato}}
+|style="text-align: center;"|'''1'''
+|[[Serie B 2022-2023 (hockey su pista)|2023]]
+|-
+|{{Hockey su pista Grosseto}}
+|style="text-align: center;"|'''1'''
+|[[Serie B 2020-2021 (hockey su pista)|2021]]
+|-
+|{{Hockey su pista Maliseti Prato}}
+|style="text-align: center;"|'''1'''
+|[[Serie B 2017-2018 (hockey su pista)|2018]]
+|-
+|{{Hockey su pista Pico Mirandola}}
+|style="text-align: center;"|'''1'''
+|[[Serie B 2016-2017 (hockey su pista)|2017]]
+|-
+|{{Hockey su pista CGC Viareggio}}
+|style="text-align: center;"|'''1'''
+|[[Serie B 2014-2015 (hockey su pista)|2015]]
+|-
+|{{Hockey su pista UVP Mirandola||1999}}
+|style="text-align: center;"|'''1'''
+|[[Serie B 2013-2014 (hockey su pista)|2014]]
+|-
+|{{Hockey su pista Pieve 010}}
+|style="text-align: center;"|'''1'''
+|[[Serie B 2011-2012 (hockey su pista)|2012]]
+|-
+|{{Hockey su pista Salerno||1994}}
+|style="text-align: center;"|'''1'''
+|[[Serie B 2009-2010 (hockey su pista)|2010]]
+|-
+|{{Hockey su pista Amatori Vercelli}}
+|style="text-align: center;"|'''1'''
+|[[Serie B 2008-2009 (hockey su pista)|2009]]
+|-
+|{{Hockey su pista Villa d'Oro Modena||1935}}
+|style="text-align: center;"|'''1'''
+|[[Serie B 2004-2005 (hockey su pista)|2005]]
+|-
+|{{Hockey su pista Frogs Seregno}}
+|style="text-align: center;"|'''1'''
+|[[Serie B 2004-2005 (hockey su pista)|2005]]
+|-
+|{{Hockey su pista Amatori Reggio Emilia}}
+|style="text-align: center;"|'''1'''
+|[[Serie B 2003-2004 (hockey su pista)|2004]]
+|-
+|{{Hockey su pista Pordenone}}
+|style="text-align: center;"|'''1'''
+|[[Serie B 2002-2003 (hockey su pista)|2003]]
+|-
+|{{Hockey su pista Scandiano||2002}}
+|style="text-align: center;"|'''1'''
+|[[Serie B 2001-2002 (hockey su pista)|2002]]
+|-
+|}
+
+== Note ==
+<references/>
+
+== Collegamenti esterni ==
+* {{cita web|http://www.fisr.it/|Sito ufficiale Federazione italiana}}
+
+{{Serie B (hockey su pista)}}
+{{Serie B (hockey su pista) storico}}
+{{Hockey su pista in Italia}}
+{{Portale|sport}}
+
+[[Categoria:Campionato italiano di hockey su pista| ]]

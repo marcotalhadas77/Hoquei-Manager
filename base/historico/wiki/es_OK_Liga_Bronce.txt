@@ -1,0 +1,405 @@
+{{Ficha de liga deportiva
+| titulo         = OK Liga Bronce
+| deporte        = Hockey sobre patines
+| temporada      = 
+| fundación      = 2018
+| equipos        = 24
+| lema           = 
+| país           = {{ESP}}
+| continente     = {{UE}} [[CERH]]
+| ascenso        = [[OK Liga Plata]]
+| descenso       = Primera Categoría autonómica
+| campeón        = 
+| anterior       = 
+| siguiente      = 
+| web            = [http://www.competiciones.fep.es/ Web Oficial]
+| TV             = 
+}}
+La '''OK Liga Bronce''' es la tercera categoría masculina del [[sistema de ligas de hockey patines en España]] y está organizada por la [[Real Federación Española de Patinaje|RFEP]], que la aprobó en la Asamblea de 2018.<ref>[http://fearpa.com/download/BASES-OK-Liga-Bronce.pdf Bases OK Liga Bronce]</ref> Con anterioridad, el tercer nivel del hockey sobre patines español se denominó '''Segunda División Española''' y '''Primera División B''', y estuvo compuesto por seis ligas de carácter autonómico o pluriautonómico bajo la supervisión de la federación española, disputándose a su finalización tres fases de ascenso, ascendiendo los tres campeones clasificados a la ''Primera División'' (actualmente [[OK Liga Plata]]).
+
+== Historia ==
+El actual formato surge en 2018 como una iniciativa de la Federación Española para revitalizar a los clubes españoles modestos no catalanes. Mientras en Cataluña, por debajo de las dos categorías nacionales, se competía a alto nivel en la Lliga Nacional Catalana, en el resto de España los clubes participaban en ligas autonómicas de bajo nivel y solamente se enfrentaban entre sí al final de cada temporada en una breve fase de ascenso. Ante ello se planteó sustituir aquella antigua Primera-B por una auténtica competición nacional en el tercer nivel que ocupara toda la temporada.
+
+Inicialmente los equipos continuaron disputando durante la primera parte de la temporada sus respectivas ligas autonómicas, mientras que en la segunda parte de la temporada, en lugar de disputarse las fases de ascenso, se implantó esta nueva competición con formato de liga.
+En su [[OK Liga Bronce 2018-19|primera edición]] estuvo compuesta por dos grupos de ocho equipos cada uno, que se enfrentaron en formato de liga a doble vuelta, ascendiendo los cuatro primeros clasificados a la ampliada OK Liga Plata y regresando el resto de equipos a disputar las Ligas Autonómicas de la siguiente temporada.
+Este formato se mantuvo en la segunda y tercera ediciones, obteniendo el ascenso los tres primeros clasificados.
+
+A partir de la cuarta edición se amplia a dos grupos de catorce equipos cada uno y se desarrolla durante toda la temporada, dejando de ser una segunda fase de las ligas autonómicas y convirtiéndose en una auténtica categoría nacional.
+
+== Grupos ==
+*OK Liga Bronce Grupo A (Norte), formado por equipos pertenecientes a las Federaciones Autonómicas de Galicia, Asturias, Cantabria, País Vasco, Navarra, Aragón, Castilla y León, y La Rioja. Durante las tres primeras temporadas se clasificaban de la siguiente manera:
+**Los tres primeros clasificados de la Liga Autonómica de Galicia.
+**Los tres primeros clasificados de la Liga Autonómica de Asturias.
+**Los dos primeros clasificados de la Liga Norte (Castilla y León, Navarra, País Vasco, Cantabria y Aragón).
+*OK Liga bronce Grupo B (Sur), formado por equipos procedentes de las Federaciones Autonómicas de Madrid, Valencia, Andalucía, Extremadura, Canarias, Murcia, Baleares y Castilla-La Mancha. Durante las tres primeras temporadas se clasificaban de la siguiente manera:
+**Los cuatro primeros clasificados de la liga autonómica de Madrid.
+**Los cuatro primeros clasificados de la liga Sur (Andalucía, Valencia, Murcia y Extremadura).
+
+== Palmarés ==
+{| cellspacing="0" style="background: #EBF5FF; border: 1px #aaa solid; border-collapse: collapse; font-size: 100%;" width=100%
+|- bgcolor=#006699 style="color:white; border: 1px #aaa solid;" align="center"
+!width=5%|Edición
+!width=5%|Año
+!width=3%|Eq.
+!width=15%|Primero
+!width=15%|Segundo
+!width=3%|Eq.
+!width=15%|Primero
+!width=15%|Segundo
+|- align=center bgcolor=#D0E7FF
+|[[OK Liga Bronce 2018-19|I]]
+|2019
+|8
+|{{bandera|País Vasco}} [[Real Club Jolaseta|R.C. Jolaseta]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Galicia}} [[Club A.A. Dominicos|C.A.A. Dominicos]] [[Archivo:Sub on.svg|10px]] 
+|8
+|{{bandera|Comunidad de Madrid}} [[Club Patín Las Rozas|C.P. Las Rozas]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Comunidad de Madrid}} Rivas Las Lagunas [[Archivo:Sub on.svg|10px]] 
+|- align=center
+|[[OK Liga Bronce 2019-20|II]]
+|2020
+|8
+|Competición no concluida
+| ---
+|8
+| ---
+| ---
+|- align=center bgcolor=#D0E7FF
+|[[OK Liga Bronce 2020-21|III]]
+|2021
+|8
+|{{bandera|Galicia}} Compañía de María [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Navarra}} U.D.C. Rochapea [[Archivo:Sub on.svg|10px]] 
+|8
+|{{bandera|Comunidad Valenciana}} C.P.P. Raspeig [[Archivo:Sub on.svg|10px]]
+|{{bandera|Comunidad de Madrid}} Rivas Las Lagunas [[Archivo:Sub on.svg|10px]]
+|- align=center
+|[[OK Liga Bronce 2021-22|IV]]
+|2022
+|11
+|{{bandera|Asturias}} [[Club Patín Roller Oviedo|Roller Oviedo]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Asturias}} [[Club Patín Areces|C.P. Areces]] [[Archivo:Sub on.svg|10px]]
+|12
+|{{bandera|Comunidad de Madrid}} Alameda de Osuna [[Archivo:Sub on.svg|10px]]
+|{{bandera|Comunidad de Madrid}} [[Club Patín Las Rozas|C.P. Las Rozas]] [[Archivo:Sub on.svg|10px]] 
+|- align=center bgcolor=#D0E7FF
+|[[OK Liga Bronce 2022-23|V]]
+|2023
+|11
+|{{bandera|Galicia}} Escola Lubians [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Galicia}} A.C. Ordes [[Archivo:Sub on.svg|10px]] 
+|12
+|{{bandera|Comunidad de Madrid}}  [[Club Patín Alcorcón|C.P. Alcorcón]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Comunidad Valenciana}} C.P.P. Raspeig [[Archivo:Straight_Line_Steady.svg|10px]]
+|- align=center
+|[[OK Liga Bronce 2023-24|VI]]
+|2024
+|13
+|{{bandera|Galicia}} Compañía de María [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Asturias}} [[Club Patín Roller Oviedo|Roller Oviedo]] [[Archivo:Sub on.svg|10px]]
+|14
+|{{bandera|Andalucía}} C.P. Alhambra [[Archivo:Sub on.svg|10px]]
+|{{bandera|Comunidad Valenciana}} Sporting Alcoy [[Archivo:Straight_Line_Steady.svg|10px]]
+|- align=center bgcolor=#D0E7FF
+|[[OK Liga Bronce 2024-25|VII]]
+|2025
+|14
+|{{bandera|País Vasco}} [[Real Club Jolaseta|R.C. Jolaseta]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Galicia}} Escola Lubians [[Archivo:Straight_Line_Steady.svg|10px]]
+|13
+|{{bandera|Comunidad Valenciana}} Sporting Alcoy [[Archivo:Sub on.svg|10px]]
+|{{bandera|Comunidad de Madrid}}  [[Club Patín Alcorcón|C.P. Alcorcón]] [[Archivo:Sub on.svg|10px]]
+|- align=center 
+|[[OK Liga Bronce 2025-26|VIII]]
+|2026
+|14
+|{{bandera|Galicia}} A.C. Ordes [[Archivo:Sub on.svg|10px]]
+|{{bandera|Asturias}} [[Club Patín Roller Oviedo|Roller Oviedo]][[Archivo:Sub on.svg|10px]]
+|12
+|{{bandera|Comunidad de Madrid}} Rivas Las Lagunas B [[Archivo:Sub on.svg|10px]]
+|{{bandera|Andalucía}} C.P. Alhambra
+|- align=center bgcolor=#D0E7FF
+|[[OK Liga Bronce 2026-27|IX]]
+|2027
+|13
+|
+|
+|13
+|
+|
+|}
+
+== Equipos participantes ==
+
+Relación de los 47 equipos participantes en la OK Liga Bronce a lo largo de su historia, indicando el año de su primera participación y el número de temporadas disputadas en esta categoría. 42 son los primeros equipos del club, y los 5 restantes son equipos filiales de clubes de las dos categorías superiores. Actualizado a la temporada 2026/27.
+
+{| class="wikitable"
+|+ Leyenda
+|- style="background-color:#FFFF66
+| Equipos que han competido en la máxima categoríaː OK Liga (antes División de Honor)
+|- style="background:#DFDFDF
+| Equipos que han competido en la segunda categoríaː OK Liga Plata (antes Primera División)
+|-
+| Equipos que no han pasado del tercer nivelː OK Liga Bronce (antes Segunda División ó 1ªB)
+|-
+| '''En negritaː''' Equipos participantes en la OK Liga Bronce en la temporada 2026/27
+|}
+{| class="wikitable sortable" style="font-size:90%;center;width:65%;text-align:center;"
+|-
+!width=25%|Club
+!width=20%|Localidad
+!width=2%|Debut
+!width=2%|Temporadas
+|- 
+| align="left" style="background-color:#FFFF66;"|[[Club A.A. Dominicos|Club Antiguos Alumnos Dominicos]]
+| align="left" |{{bandera|Galicia}} [[La Coruña]]
+| align="right" |2018
+| align="right" |1
+|- 
+| align="left" style="background:#DFDFDF;"|Club Compañía de María
+| align="left" |{{bandera|Galicia}} [[La Coruña]]
+| align="right" |2018
+| align="right" |4
+|- 
+| align="left" style="background:#DFDFDF;"|'''Escola Lubians'''
+| align="left" |{{bandera|Galicia}} [[Carballo]]
+| align="right" |2018
+| align="right" |6
+|- 
+| align="left" style="background-color:#FFFF66;"|'''[[Oviedo Booling Club]]'''
+| align="left" |{{bandera|Asturias}} [[Oviedo]]
+| align="right" |2018
+| align="right" |5
+|- 
+| align="left" style="background-color:#FFFF66;"|[[Club Patín Areces]]
+| align="left" |{{bandera|Asturias}} [[Grado]]
+| align="right" |2018
+| align="right" |5
+|- 
+| align="left" style="background-color:#FFFF66;"|[[Asturhockey Club Patín]]
+| align="left" |{{bandera|Asturias}} [[Grado]]
+| align="right" |2018
+| align="right" |1
+|- 
+| align="left" style="background-color:#FFFF66;"|[[Real Club Jolaseta]]
+| align="left" |{{bandera|País Vasco}} [[Guecho]]
+| align="right" |2018
+| align="right" |6
+|- 
+| align="left" |'''Iruña Hockey'''
+| align="left" |{{bandera|Navarra}} [[Pamplona]]
+| align="right" |2018
+| align="right" |3
+|- 
+| align="left" style="background:#DFDFDF;"|'''[[Club Patín Las Rozas]]'''
+| align="left" |{{bandera|Comunidad de Madrid}} [[Las Rozas de Madrid]]
+| align="right" |2018
+| align="right" |7
+|- 
+| align="left" style="background:#DFDFDF;"|'''Club Deportivo Santa María del Pilar'''
+| align="left" |{{bandera|Comunidad de Madrid}} [[Madrid]]
+| align="right" |2018
+| align="right" |8
+|- 
+| align="left" style="background-color:#FFFF66;"|Club Patín Rivas Las Lagunas
+| align="left" |{{bandera|Comunidad de Madrid}} [[Rivas-Vaciamadrid]]
+| align="right" |2018
+| align="right" |3
+|- 
+| align="left" style="background:#DFDFDF;"|'''[[Club Patín Alcorcón]]'''
+| align="left" |{{bandera|Comunidad de Madrid}} [[Alcorcón]]
+| align="right" |2018
+| align="right" |6
+|- 
+| align="left" style="background:#DFDFDF;"|Hockey Club Concentaina
+| align="left" |{{bandera|Comunidad Valenciana}} [[Concentaina]]
+| align="right" |2018
+| align="right" |6
+|- 
+| align="left" style="background:#DFDFDF;"|Hockey Club Burguillos
+| align="left" |{{bandera|Extremadura}} [[Burguillos del Cerro]]
+| align="right" |2018
+| align="right" |1
+|- 
+| align="left" |C.H.P. Cájar Granada
+| align="left" |{{bandera|Andalucía}} [[Cájar]]
+| align="right" |2018
+| align="right" |5
+|- 
+| align="left" |'''Club Patín Irlandesas'''
+| align="left" |{{bandera|Andalucía}} [[Sevilla]]
+| align="right" |2018
+| align="right" |8
+|- 
+| align="left" style="background:#DFDFDF;"|'''Asociación Cultural Órdenes'''
+| align="left" |{{bandera|Galicia}} [[Órdenes]]
+| align="right" |2019
+| align="right" |6
+|- 
+| align="left" style="background:#DFDFDF;"|'''[[Club Patín Roller Oviedo]]'''
+| align="left" |{{bandera|Asturias}} [[Oviedo]]
+| align="right" |2019
+| align="right" |5
+|- 
+| align="left" |'''[[Club Deportivo Patinalón]]'''
+| align="left" |{{bandera|Asturias}} [[Langreo]]
+| align="right" |2019
+| align="right" |6
+|- 
+| align="left" |'''Club Deportivo Urdaneta'''
+| align="left" |{{bandera|País Vasco}} [[Lujua]]
+| align="right" |2019
+| align="right" |7
+|- 
+| align="left" |Colegio Virgen de Europa
+| align="left" |{{bandera|Comunidad de Madrid}} [[Boadilla del Monte]]
+| align="right" |2019
+| align="right" |4
+|- 
+| align="left" style="background:#DFDFDF;"|'''Club Promoción Patín Raspeig'''
+| align="left" |{{bandera|Comunidad Valenciana}} [[San Vicente del Raspeig]]
+| align="right" |2019
+| align="right" |8
+|- 
+| align="left" |Club de Hockey Compostela
+| align="left" |{{bandera|Galicia}} [[Santiago de Compostela]]
+| align="right" |2020
+| align="right" |4
+|- 
+| align="left" |'''[[Club Patín Gijón Solimar]]'''
+| align="left" |{{bandera|Asturias}} [[Gijón]]
+| align="right" |2020
+| align="right" |7
+|- 
+| align="left" |'''Unión Deportiva Cultural Rochapea'''
+| align="left" |{{bandera|Navarra}} [[Pamplona]]
+| align="right" |2020
+| align="right" |5
+|- 
+| align="left" style="background:#DFDFDF;"|'''Club Deportivo Alameda de Osuna'''
+| align="left" |{{bandera|Comunidad de Madrid}} [[Madrid]]
+| align="right" |2020
+| align="right" |6
+|- 
+| align="left" style="background:#DFDFDF;"|'''Club Patín Alhambra Cájar'''
+| align="left" |{{bandera|Andalucía}} [[La Zubia]]
+| align="right" |2020
+| align="right" |6
+|- 
+| align="left" |'''Hockey Club Raxoi'''
+| align="left" |{{bandera|Galicia}} [[Santiago de Compostela]]
+| align="right" |2021
+| align="right" |4
+|- 
+| align="left" style="background:#DFDFDF;"|[[Real Sociedad de Tenis de la Magdalena]]
+| align="left" |{{bandera|Cantabria}} [[Santander (España)|Santander]]
+| align="right" |2021
+| align="right" |1
+|- 
+| align="left" style="background:#DFDFDF;"|'''Club Patinaje Coslada'''
+| align="left" |{{bandera|Comunidad de Madrid}} [[Coslada]]
+| align="right" |2021
+| align="right" |6
+|- 
+| align="left" style="background:#DFDFDF;"|'''Club Hockey Patín Aluche'''
+| align="left" |{{bandera|Comunidad de Madrid}} [[Aluche]]
+| align="right" |2021
+| align="right" |6
+|- 
+| align="left" style="background:#DFDFDF;"|Sporting Hoquei Alcoi
+| align="left" |{{bandera|Comunidad Valenciana}} [[Alcoy]]
+| align="right" |2021
+| align="right" |4
+|- 
+| align="left" |[[Club Deportivo Aurrera de Vitoria|Club Deportivo Aurrera]]
+| align="left" |{{bandera|País Vasco}} [[Vitoria]]
+| align="right" |2022
+| align="right" |2
+|- 
+| align="left" |Club Patín Fuengirola
+| align="left" |{{bandera|Andalucía}} [[Fuengirola]]
+| align="right" |2022
+| align="right" |1
+|- 
+| align="left" style="background:#DFDFDF;"|'''Traviesas Hockey Club'''
+| align="left" |{{bandera|Galicia}} [[Vigo]]
+| align="right" |2023
+| align="right" |4
+|- 
+| align="left" style="background-color:#FFFF66;"|'''[[Club Patín Mieres]]'''
+| align="left" |{{bandera|Asturias}} [[Mieres]]
+| align="right" |2023
+| align="right" |4
+|- 
+| align="left" |Club Deportivo Mundaiz Hockey
+| align="left" |{{bandera|País Vasco}} [[San Sebastián]]
+| align="right" |2023
+| align="right" |1
+|-
+| align="left" |Bat-Gora Kirol Kluba
+| align="left" |{{bandera|País Vasco}} [[Vitoria]]
+| align="right" |2024
+| align="right" |1
+|-
+| align="left" style="background:#DFDFDF;"|'''Santutxu Hockey Taldea'''
+| align="left" |{{bandera|País Vasco}} [[Bilbao]]
+| align="right" |2024
+| align="right" |2
+|-
+| align="left" |'''[[Tres Cantos Patín Club]]'''
+| align="left" |{{bandera|Comunidad de Madrid}} [[Tres Cantos]]
+| align="right" |2024
+| align="right" |2
+|-
+| align="left" |'''Club Hockey Oleiros'''
+| align="left" |{{bandera|Galicia}} [[Oleiros]]
+| align="right" |2025
+| align="right" |2
+|-
+| align="left"style="background:#DFDFDF;" |'''Hóckey Club Borbolla'''
+| align="left" |{{bandera|Galicia}} [[La Coruña]]
+| align="right" |2026
+| align="right" |1
+|}
+
+{| class="wikitable sortable" style="font-size:90%;center;width:65%;text-align:center;"
+|-
+!width=25%|Equipo filial
+!width=20%|Localidad
+!width=2%|Debut
+!width=2%|Temporadas
+|- 
+| align="left" style="background:#DFDFDF;"|'''[[Club Patín Alcobendas]] B'''
+| align="left" |{{bandera|Comunidad de Madrid}} [[Alcobendas]]
+| align="right" |2019
+| align="right" |7
+|- 
+| align="left" |'''[[Patín Alcodiam Salesiano]] B'''
+| align="left" |{{bandera|Comunidad Valenciana}} [[Alcoy]]
+| align="right" |2021
+| align="right" |6
+|- 
+| align="left" style="background:#DFDFDF;"|'''[[Hockey Club Liceo]] B'''
+| align="left" |{{bandera|Galicia}} [[La Coruña]]
+| align="right" |2022
+| align="right" |4
+|-
+| align="left" |'''Club Compañía de María B'''
+| align="left" |{{bandera|Galicia}} [[La Coruña]]
+| align="right" |2024
+| align="right" |3
+|-
+| align="left" |'''Club Patín Rivas Las Lagunas B'''
+| align="left" |{{bandera|Comunidad de Madrid}} [[Rivas-Vaciamadrid]]
+| align="right" |2024
+| align="right" |3
+|}
+
+== Referencias ==
+{{Listaref}}
+
+== Enlaces externos ==
+*[http://www.hockeypatines.fep.es/league/1006 Web oficial]
+
+{{Control de autoridades}}
+[[Categoría:OK Liga Bronce]]

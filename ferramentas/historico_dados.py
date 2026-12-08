@@ -186,6 +186,8 @@ def nome(raw):
 
 
 def nomes(raw):
+    if (raw or '').strip() == 'n/a':
+        return []
     """«FC Porto e OC Barcelos» (meias-finais) → duas equipas; «Alenquer e Benfica» é um só clube."""
     t = re.sub(r"\s*\(\d+\)$", "", (raw or '').strip())
     if not t:
@@ -463,6 +465,199 @@ def superliga_ar():
     return [{'y': r[0], 'a': nomes(r[1]), 'b': nomes(r[2])} for r in t['rows'] if r and re.fullmatch(r'\d{4}', r[0])]
 
 
+# V6.02 · nomes das divisões abaixo (feitos à mão; «~» = só texto)
+NOMES.update({
+    # Portugal
+    'A Juventude de Viana': 'Juventude de Viana', 'AC Sismaria': '~AC Sismaria', 'ACR Santa Cita': 'ACR Santa Cita',
+    'AD "Os Limianos"': '~AD Os Limianos', 'AD Pasteleira': '~AD Pasteleira', 'AD Valongo "B"': 'AD Valongo B', 'AD Valongo B': 'AD Valongo B',
+    'ADJ Vila-Praia': 'ADJ Vila Praia', 'AE Fisica de Torres Vedras': 'AE Física', 'AE Física D': '~AE Física D',
+    'AHC Santa Cruz': '~AHC Santa Cruz', 'APDG Penafiel': '~APDG Penafiel', 'Alcobacense': 'Alcobacense', 'Associação Alcobacense CD': 'Alcobacense',
+    'Associação Académica da Amadora': '~AA Amadora', 'Associação Académica de Coimbra': 'Académica', 'Associação Académica de Espinho': 'AA Espinho',
+    'Bibioteca Instrucao e Recreio': 'Biblioteca IR', 'Biblioteca Instrucão e Recreio': 'Biblioteca IR', 'Biblioteca IR': 'Biblioteca IR',
+    'C Infante Sagres': 'Infante Sagres', 'CA Campo Ourique': '~CA Campo de Ourique', 'CA Campo de Ourique': '~CA Campo de Ourique', 'CA Feira': 'CA Feira',
+    'CART/Superinertes': '~CART/Superinertes', 'CD Boliqueime': 'CD Boliqueime', 'CD Ferpinta': '~CD Ferpinta', 'CD Nortecoope': '~CD Nortecoope',
+    'CD Póvoa': 'CD Póvoa', 'Clube Desportivo da Póvoa': 'CD Póvoa', 'CD São Roque': '~CD São Roque', 'CD Torres Novas': '~CD Torres Novas',
+    'CF "Os Belenenses"': '~CF Os Belenenses', 'CF Estremoz': '~CF Estremoz', 'CH Carvalhos': 'CH Carvalhos', 'CP Sobreira': 'CP Sobreira',
+    'CPRF Lavra': 'CRPF Lavra', 'CRPF Lavra': 'CRPF Lavra', 'Escola Livre Azeméis': 'Escola Livre', 'Escola Livre de Azeméis': 'Escola Livre',
+    'FC Alverca': '~FC Alverca', 'FC Bom Sucesso': '~FC Bom Sucesso', 'FC Porto "B"': 'FC Porto B', 'Famalicense AC': 'Famalicense',
+    'GD CRIAR-T': 'CRIAR-T', 'GD Lisgas': '~GD Lisgas', 'GD Mundet': '~GD Mundet', 'GD Sesimbra': 'GD Sesimbra', 'GRF Murches': 'GRF Murches',
+    'HC "Os Tigres"': 'HC Tigres', 'Hoquei Clube "Os Tigres"': 'HC Tigres', 'HC Lourinhã': '~HC Lourinhã', 'HC Maia': 'HC Maia',
+    'HC Mealhada': 'HC Mealhada', 'HCP Grândola': 'HCP Grândola', 'Hóquei Académico de Cambra': 'HA Cambra',
+    'Juventude Ouriense': 'Juventude Ouriense', 'Juventude Pacense': 'Juventude Pacense', 'LRM Algés': '~LRM Algés', 'Marítimo SC': '~Marítimo SC',
+    'OC Barcelos "B"': 'OC Barcelos B', 'OH Sports': 'AD OH Sports', 'Parede FC': 'Parede FC',
+    "Riba D'Ave HC": 'Riba d´Ave', "Riba d'Ave": 'Riba d´Ave', "Riba d'Ave HC": 'Riba d´Ave', 'Sporting C. Tomar': 'SC Tomar',
+    'S Alenquer B': 'Alenquer e Benfica B', 'Sport Alenquer e Benfica': 'Alenquer e Benfica', 'SC Marinhense': 'SC Marinhense',
+    'SL Benfica "B"': 'Benfica B', 'Santos Venda Nova': '~Santos Venda Nova', 'Seixal FC': '~Seixal FC', 'Sporting CP "B"': 'Sporting B',
+    'Termas OC': 'Termas OC', 'UDC Nafarros': '~UDC Nafarros', 'UF Entroncamento': 'UF Entroncamento', 'VSC Barcelinhos': '~VSC Barcelinhos',
+    'Valença HC': 'Valença HC',
+    # Espanha (OK Liga Plata e Bronce)
+    'A.C. Ordes': 'Acordes', 'Alameda de Osuna': 'CD Alameda de Osuna', 'C.D. Alameda de Osuna': 'CD Alameda de Osuna',
+    'Asturhockey Club Patín': '~Asturhockey CP', 'Blanes H.C.F.': '~Blanes HCF', 'C. Hoquei Cerdanyola': 'Cerdanyola CH', 'C.H. Cerdanyola': 'Cerdanyola CH',
+    'C.A. Montemar': '~CA Montemar', 'C.A.A. Dominicos': 'Dominicos HC', 'C.D. Femsa': '~CD Femsa', 'C.E. Arenys de Munt': '~CE Arenys de Munt',
+    'C.E. Molins de Rei': '~CE Molins de Rei', 'C.E. Noia': 'CE Noia', 'C.E. Noia B': 'CE Noia B', 'C.E. Sabadell': '~CE Sabadell',
+    'C.E. Vendrell': 'CE Vendrell', "Club d'Esports Vendrell": 'CE Vendrell', 'C.H. Caldes': 'CH Caldes', 'Club Hoquei Caldes': 'CH Caldes',
+    'C.H. Lloret': 'CH Lloret', 'Club Hoquei Lloret': 'CH Lloret', 'C.H. Mataró': 'CH Mataró', 'Club Hoquei Mataró': 'CH Mataró',
+    'C.H. Ripollet': '~CH Ripollet', 'C.H. Sant Feliu': '~CH Sant Feliu', 'C.H. Vila-Seca': 'CH Vila-seca', 'C.N. Reus Ploms': '~CN Reus Ploms',
+    'C.P. Alcobendas': 'CP Alcobendas', 'C.P. Alcorcón': 'CP Alcorcón', 'C.P. Alhambra': 'CP Alhambra Cájar', 'C.P. Areces': '~CP Areces',
+    'C.P. Calafell': 'CP Calafell', 'C.P. Calafell l': 'CP Calafell', 'Club Patí Calafell': 'CP Calafell', 'C.P. Cibeles': '~CP Cibeles',
+    'C.P. Claret': '~CP Claret', 'C.P. Claret B': '~CP Claret B', 'C.P. Jonquerenc': '~CP Jonquerenc', 'C.P. Las Rozas': 'CP Las Rozas',
+    'C.P. Macarena': '~CP Macarena', 'C.P. Manlleu': 'CP Manlleu', 'Club Patí Manlleu': 'CP Manlleu', 'C.P. Mieres': 'CP Mieres',
+    'C.P. Monjos': '~CP Monjos', 'C.P. Santo Domingo': '~CP Santo Domingo', 'C.P. Sitges': '~CP Sitges', 'C.P. Tenerife': '~CP Tenerife',
+    'C.P. Vic': 'CP Vic', 'Club Patí Vic': 'CP Vic', 'C.P. Vilafranca': 'CP Vilafranca', 'C.P. Vilanova': 'CP Vilanova', 'C.P.P. Raspeig': 'CPP Raspeig',
+    'Club Hoquei Palafrugell': 'CH Palafrugell', 'Club Patí Flix': '~CP Flix', 'Club Patí Taradell': '~CP Taradell', 'Club Patí Tordera': 'CP Tordera',
+    'Club Patí Voltregà': 'CP Voltregà', 'Club Patín Cerceda': '~CP Cerceda', 'Coma Cros Salt': '~Coma Cros Salt', 'Compañía de María': '~Compañía de María',
+    'Escola Lubians': 'Lubiáns', 'F.C. Barcelona B': 'FC Barcelona B', 'GEIEG': 'GEIEG', 'Girona Club de Hoquei': '~Girona CH',
+    'H.C. Alpicat': '~HC Alpicat', 'Hoquei Club Alpicat': '~HC Alpicat', 'H.C. Liceo': 'HC Liceo', 'H.C. Piera': '~HC Piera', 'H.C. Ripoll': '~HC Ripoll',
+    'Hockey C. Sentmenat': '~HC Sentmenat', 'Igualada H.C.': 'Igualada HC', 'Igualada H.C. B': 'Igualada HC B', 'Liceo La Paz': '~Liceo La Paz',
+    'Lleida Llista Blava': 'CE Lleida', 'Mollet H.C.': '~Mollet HC', 'P.H.C. Sant Cugat': 'PHC Sant Cugat', 'PAS Alcoy': 'PAS Alcoi',
+    'R.C. Jolaseta': 'RC Jolaseta', 'Rivas Las Lagunas': 'Rivas Las Lagunas', 'Rivas Las Lagunas B': 'Rivas Las Lagunas B', 'Roller Oviedo': 'Oviedo Roller',
+    'SHUM Maçanet': 'SHUM Maçanet', 'SHUM Maçanet B': '~SHUM Maçanet B', 'Sferic Terrassa': '~Sferic Terrassa', 'Sporting Alcoy': 'Sporting Alcoi',
+    'U.D. Horta': '~UD Horta', 'U.D.C. Rochapea': '~UDC Rochapea', 'Vigo Stick H.C.': '~Vigo Stick HC',
+})
+NOMES_IT.update({
+    'Amatori Reggio Emilia': '~Amatori Reggio Emilia', 'Arengo': '~Arengo', 'Azzurra Novara': 'Azzurra Novara',
+    'Bassano (B)': 'Hockey Bassano B', 'Breganze (B)': 'Hockey Breganze B', 'CGC Viareggio (B)': 'CGC Viareggio B', 'CRDA Monfalcone': '~CRDA Monfalcone',
+    'Castiglione': 'HC Castiglione', 'Castiglione (B)': 'HC Castiglione B', 'Centrosport Valdagno': '~Centrosport Valdagno',
+    'Correggio': 'Correggio Hockey', 'Correggio (B)': 'Correggio Hockey B', 'DLF Trieste (B)': '~DLF Trieste B', 'Enal Pinsport Treviso': '~Enal Pinsport Treviso',
+    'F.G.C. "Sandro Italico Mussolini"': '~FGC Sandro Italico Mussolini', 'F.G.C. Bologna': '~FGC Bologna', 'Follonica (B)': 'Follonica Hockey B',
+    'Frogs Seregno': '~Frogs Seregno', 'Goriziana': '~Goriziana', 'Grosseto (B)': '~Grosseto B', 'HRC Monza': 'HRC Monza', 'Lazio': '~Lazio',
+    'Maliseti Prato': '~Maliseti Prato', 'Mirabello': '~Mirabello', 'Molfetta': '~Molfetta', 'Montebello': 'Hockey Montebello',
+    'N.Magnani Bologna': '~N. Magnani Bologna', 'Paglieri Alessandria': '~Paglieri Alessandria', 'Pico Mirandola': 'Hockey Pico Mirandola',
+    'Pieve 010': '~Pieve 010', 'Pirelli': '~Pirelli', 'Roller Bassano': 'Roller Bassano', 'Roller Bassano (B)': 'Roller Bassano B',
+    'Roller Matera': 'Roller Matera', 'Roller Novara': '~Roller Novara', 'Roller Recoaro': 'Hockey Recoaro', 'Rotellistica 93': '~Rotellistica 93',
+    'SC Follonica': '~SC Follonica', 'SPV Viareggio': '~SPV Viareggio', 'Sandrigo': 'Hockey Sandrigo', 'Scandiano': '~Scandiano',
+    'Sporting 93': '~Sporting 93', 'Sporting Viareggio': '~Sporting Viareggio', 'Thiene': 'Hockey Thiene', 'UVP Mirandola': '~UVP Mirandola',
+    'Urbe Roma': '~Urbe Roma', 'Valdagno (B)': 'HC Valdagno B', 'Valdagno 1938': '~Valdagno 1938', 'Vercelli': 'Amatori Vercelli',
+    "Villa d'Oro Modena": "~Villa d'Oro Modena",
+})
+
+# ===== V6.02 · divisões abaixo =====
+def pt_ii():
+    """Campeões nacionais da 2.ª Divisão (final entre os vencedores das zonas)."""
+    t = table_with('pt_Campeonato_Nacional_da_II_Divisão_de_Hóquei_em_Patins.txt', 'Vencedor')
+    rows = []
+    for r in t['rows']:
+        y = ep_wiki(r[0]) or (r[0].strip() if re.fullmatch(r"\d{4}", r[0].strip()) else None)
+        if not y or len(r) < 2:
+            continue
+        a = r[1].strip().replace(' and ', ' e ')
+        if a.startswith('Sem campeão'):
+            rows.append({'y': y, 'nota': 'Sem campeão (pandemia)'})
+            continue
+        if not a or re.search(r"realiz|disput", a, re.I):
+            rows.append({'y': y, 'nota': 'Não se disputou'})
+            continue
+        rows.append({'y': y, 'a': nomes(a), 'b': nomes(r[3]) if len(r) > 3 and r[3].strip() else []})
+    return rows
+
+
+def pt_iii():
+    t = table_with('pt_Campeonato_Nacional_da_III_Divisão_de_Hóquei_em_Patins.txt', 'Campeão')
+    rows = []
+    for r in t['rows']:
+        y = ep_wiki(r[0])
+        if not y or len(r) < 2:
+            continue
+        a = r[1].strip()
+        if a.startswith('Sem campeão'):
+            rows.append({'y': y, 'nota': 'Sem campeão (pandemia)'})
+            continue
+        if not a or re.search(r"realiz|disput", a, re.I):
+            rows.append({'y': y, 'nota': 'Não se disputou'})
+            continue
+        rows.append({'y': y, 'a': nomes(a), 'b': nomes(r[2]) if len(r) > 2 else [], 'c': nomes(r[3]) if len(r) > 3 else []})
+    return rows
+
+
+def nome_es(s):
+    s = re.sub(r"\s*\d+px\s*$", "", s or '').strip()
+    s = re.sub(r"\s*\d+px\s*$", "", s).strip()
+    if not s or set(s) <= set('-– '):
+        return []
+    return [nome(s)]
+
+
+def plata():
+    t = table_with('es_OK_Liga_Plata.txt', 'Primero')
+    rows = []
+    for r in t['rows']:
+        if len(r) < 7 or not re.fullmatch(r"\d{4}", r[1].strip()):
+            continue
+        a = nome_es(r[4])
+        if not a:
+            continue
+        rows.append({'y': epoca(int(r[1]) - 1), 'a': a, 'b': nome_es(r[5]), 'c': nome_es(r[6])})
+    return rows[::-1]
+
+
+def bronce():
+    """Dois grupos: o 1.º é o Norte (Galiza, Astúrias, País Basco, Navarra), o 2.º o Sul."""
+    t = table_with('es_OK_Liga_Bronce.txt', 'Primero')
+    nor, sul = [], []
+    for r in t['rows']:
+        if len(r) < 8 or not re.fullmatch(r"\d{4}", r[1].strip()):
+            continue
+        y = epoca(int(r[1]) - 1)
+        if 'no concluida' in r[3]:
+            nor.append({'y': y, 'nota': 'Competição não concluída (pandemia)'})
+            sul.append({'y': y, 'nota': 'Competição não concluída (pandemia)'})
+            continue
+        a = nome_es(r[3])
+        if not a:
+            continue
+        nor.append({'y': y, 'a': a, 'b': nome_es(r[4])})
+        sul.append({'y': y, 'a': nome_es(r[6]), 'b': nome_es(r[7])})
+    return nor[::-1], sul[::-1]
+
+
+def it_win(cell):
+    """Vencedores de uma célula: partes a negrito; «X (B)» = equipa B."""
+    parts = re.findall(r"'''(.*?)'''", cell) or [cell]
+    out = []
+    for b in parts:
+        k = re.search(r"\{\{Hockey su pista ([^|}]+)", b)
+        key = k.group(1).strip() if k else clean(b)
+        if not key or key == '?':
+            continue
+        m = re.search(r"\((B|C)\)", b)
+        if m:
+            key += ' (' + m.group(1) + ')'
+        out.append(nome_it(key))
+    return out
+
+
+def it_table(fname, nums):
+    text = (WIKI / fname).read_text(encoding='utf-8')
+    blocks = re.findall(r"\{\|.*?\n\|\}", text, flags=re.S)
+    rows = []
+    for i in nums:
+        for raw in re.split(r"\n\|-+[^\n]*", blocks[i])[1:]:
+            cells = [ln[1:] for ln in raw.split('\n') if ln.startswith('|') and not ln.startswith('|}')]
+            if len(cells) < 2:
+                continue
+            m = re.search(r"\|(\d{4})(?:-(\d{4}))?\]\]|^[^\[]*?(\d{4})", cells[0])
+            if not m:
+                continue
+            y = f"{m.group(1)}/{m.group(2)[-2:]}" if m.group(2) else (m.group(1) or m.group(3))
+            if re.search(r"Non disputato", cells[1], re.I):
+                rows.append({'y': y, 'nota': 'Não se disputou'})
+                continue
+            if re.search(r"non assegnato", cells[1], re.I):
+                rows.append({'y': y, 'nota': 'Título não atribuído'})
+                continue
+            a = it_win(cells[1])
+            rows.append({'y': y, 'a': a} if a else {'y': y, 'nota': 'Vencedor desconhecido'})
+    return rows[::-1]
+
+
+def serie_a2():
+    return it_table('it_Serie_A2__hockey_su_pista_.txt', [0, 1, 2])
+
+
+def serie_b():
+    return it_table('it_Serie_B__hockey_su_pista_.txt', [0])
+
+
 def main():
     sys.stdout.reconfigure(encoding='utf-8')
     de_ch_ar = {
@@ -478,6 +673,16 @@ def main():
         'Nationale 1 Élite': {'src': 'Wikipédia · Championnat de France de rink hockey (desde 1911; 2.º e 3.º desde 1989/90)', 'rows': n1_elite()},
         'Coupe de France': {'src': 'Wikipédia · Coupe de France de rink hockey (desde 2001/02)', 'rows': coupe_france()},
         'Supercoupe de France': {'src': 'Wikipédia · Supercoupe de France de rink hockey (desde 2018)', 'rows': supercoupe_france()},
+    }
+    nor, sul = bronce()
+    baixo = {
+        '2.ª Divisão': {'src': 'Wikipédia · Campeonato Nacional da II Divisão (vencedor e finalista da final entre zonas)', 'rows': pt_ii()},
+        '3.ª Divisão': {'src': 'Wikipédia · Campeonato Nacional da III Divisão', 'rows': pt_iii()},
+        'OK Liga Plata': {'src': 'Wikipédia · OK Liga Plata (2.º escalão de Espanha, desde 1969/70)', 'rows': plata()},
+        'OK Liga Bronce · Norte': {'src': 'Wikipédia · OK Liga Bronce (desde 2018/19; 1.º e 2.º do grupo norte)', 'rows': nor},
+        'OK Liga Bronce · Sul': {'src': 'Wikipédia · OK Liga Bronce (desde 2018/19; 1.º e 2.º do grupo sul)', 'rows': sul},
+        'Serie A2': {'src': 'Wikipédia · Serie A2 / antiga Serie B (2.º escalão de Itália, desde 1934; vencedores)', 'rows': serie_a2()},
+        'Serie B': {'src': 'Wikipédia · Serie B (3.º escalão de Itália, desde 2000/01; vencedores)', 'rows': serie_b()},
     }
     data = {
         'Campeonato Placard': {'src': 'Wikipédia · Campeonato Português de Hóquei em Patins (desde 1938/39)', 'rows': placard()},
@@ -496,7 +701,8 @@ def main():
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding='utf-8')
     (OUT.parent / 'italia_franca.json').write_text(json.dumps(it_fr, ensure_ascii=False, indent=1), encoding='utf-8')
     (OUT.parent / 'alemanha_suica_argentina.json').write_text(json.dumps(de_ch_ar, ensure_ascii=False, indent=1), encoding='utf-8')
-    for k, v in {**data, **it_fr, **de_ch_ar}.items():
+    (OUT.parent / 'divisoes_abaixo.json').write_text(json.dumps(baixo, ensure_ascii=False, indent=1), encoding='utf-8')
+    for k, v in {**data, **it_fr, **de_ch_ar, **baixo}.items():
         print(f"{k}: {len(v['rows'])} linhas, {v['rows'][-1]['y']} → {v['rows'][0]['y']}")
 
 

@@ -1,0 +1,1391 @@
+{{Ficha de competición deportiva
+| titulo         = OK Liga Plata
+| deporte        = Hockey sobre patines
+| tipo           = [[OK Liga Plata 2025-26|2025-26]]
+| fundación      = 1969
+| participantes  = 24
+| lema           = 
+| país           = {{ESP}}
+| continente     = {{UE}} [[CERH]]
+| campeón        = 
+| anterior       = 
+| siguiente      = 
+| est_nombre2    = Ascenso
+| est2           = [[OK Liga]]
+| est_nombre3    = Descenso
+| est3           = [[OK Liga Bronce]]
+| web            = [http://www.competiciones.fep.es/ Web Oficial]
+| TV             = 
+}}
+La '''OK Liga Plata''' es la segunda categoría masculina del [[sistema de ligas de hockey patines en España]] y está organizada por la [[Real Federación Española de Patinaje|RFEP]]. La actual denominación de OK Liga Plata se remonta a la temporada 2018-2019.<ref>{{cita web|título=La OK Liga se reducirá a 14 equipos en 2019/2020|url=https://www.mundodeportivo.com/hockey-patines/20180610/444286328439/la-ok-liga-se-reducira-a-14-equipos-en-20192020.html|editorial=Mundo Deportivo|fecha=10 de junio de 2018|fechaacceso=21 de enero de 2019}}</ref> Con anterioridad, desde su fundación la temporada 1969-1970, su nombre fue '''Primera División Nacional de hockey sobre patines'''.
+
+Siempre ha constituido el segundo nivel del sistema de ligas, excepto en las temporadas 1992/93 y 1993/94, cuando la Primera División se convirtió de hecho en el tercer nivel de la competición, al subdividirse la [[OK Liga|División de Honor]] en un primer nivel denominado Liga A-1 y un segundo nivel denominado Liga A-2, con doce equipos cada uno.
+
+Compiten un total de 24 equipos, divididos en dos grupos de 12 equipos, disputando 22 jornadas a doble vuelta. Habitualmente los tres últimos clasificados en la [[OK Liga]] -primer nivel del campeonato- descienden a la OK Liga Plata, mientras que los tres primeros clasificados en la OK Liga Plata ascienden a la OK Liga. Ascienden directamente el campeón de cada grupo, más el ganador de una eliminatoria disputada entre los segundos clasificados de cada grupo. Los cuatro últimos clasificados en la OK Liga Plata -los dos últimos de cada grupo- descienden a la [[OK Liga Bronce]], o a la Lliga Nacional Catalana si se trata de equipos pertenecientes a esta Comunidad.
+
+== Historial ==
+{| cellspacing="0" style="background: #EBF5FF; border: 1px #aaa solid; border-collapse: collapse; font-size: 100%;" width=100%
+|- bgcolor=#006699 style="color:white; border: 1px #aaa solid;" align="center"
+!width=5%|Edición
+!width=5%|Año
+!width=2%|Gr.
+!width=3%|Eq.
+!width=16%|Primero
+!width=16%|Segundo
+!width=16%|Tercero
+!width=16%|Cuarto
+|- align=center bgcolor=#D0E7FF
+|[[Primera División de hockey sobre patines 1969-70|I]]
+|1970
+|1
+|12
+|{{bandera|Comunidad de Madrid}} C.D. Femsa [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Club Patí Vic|C.P. Vic]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[Club Patí Calafell|C.P. Calafell]] [[Archivo:Straight_Line_Steady.svg|10px]]
+|{{bandera|Asturias}} [[Club Patín Cibeles|C.P. Cibeles]] [[Archivo:Straight_Line_Steady.svg|10px]]
+|- align=center
+|[[Primera División de hockey sobre patines 1970-71|II]]
+|1971
+|1
+|12
+|{{bandera|Comunidad Valenciana}} [[Club Atlético Montemar|C.A. Montemar]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Club Patí Calafell|C.P. Calafell]]<nowiki/>l [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} Coma Cros Salt [[Archivo:Straight_Line_Steady.svg|10px]]
+|{{bandera|Cataluña}} [[Club Patí Vilanova|C.P. Vilanova]] 
+|- align=center bgcolor=#D0E7FF
+|III
+|1972
+|1
+|12
+|{{bandera|Cataluña}} [[Igualada Hoquei Club|Igualada H.C.]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[Sferic Terrassa]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[Club Patí Vic|C.P. Vic]]
+|{{bandera|Cataluña}} [[Club Hoquei Caldes|C.H. Caldes]]
+|- align=center
+|IV
+|1973
+|1
+|12
+|{{bandera|Cataluña}} [[Club Patí Vilanova|C.P. Vilanova]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[Club Patí Vic|C.P. Vic]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[Club Hoquei Caldes|C.H. Caldes]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Comunidad Valenciana}} [[Club Atlético Montemar|C.A. Montemar]] [[Archivo:Sub on.svg|10px]]
+|- align=center bgcolor=#D0E7FF
+|V
+|1974
+|1
+|14
+|{{bandera|Cataluña}} [[Centre d'Esports Sabadell Futbol Club|C.E. Sabadell]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Asturias}} [[Club Patín Cibeles|C.P. Cibeles]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[Club Natació Reus Ploms|C.N. Reus Ploms]] 
+|{{bandera|Comunidad de Madrid}} C.D. Femsa
+|- align=center
+|VI
+|1975
+|1
+|12
+|{{bandera|Andalucía}} C.P. Claret [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Asturias}} [[Club Patín Mieres|C.P. Mieres]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[Club Natació Reus Ploms|C.N. Reus Ploms]] 
+|{{bandera|Comunidad Valenciana}} [[Club Atlético Montemar|C.A. Montemar]]
+|- align=center bgcolor=#D0E7FF
+|VII
+|1976
+|1
+|14
+|{{bandera|Cataluña}} [[CE Vendrell|C.E. Vendrell]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Comunidad Valenciana}} [[Club Atlético Montemar|C.A. Montemar]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[Club Patí Calafell|C.P. Calafell]]
+|{{bandera|Comunidad de Madrid}} Pilaristas Madrid
+|- align=center
+|VIII
+|1977
+|1
+|14
+|{{bandera|Cataluña}} [[CH Cerdanyola|C.H. Cerdanyola]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[Club Natació Reus Ploms|C.N. Reus Ploms]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[Club Patí Calafell|C.P. Calafell]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Andalucía}} C.P. Claret
+|- align=center bgcolor=#D0E7FF
+|IX
+|1978
+|1
+|14
+|{{bandera|Asturias}} [[Club Patín Mieres|C.P. Mieres]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[Sferic Terrassa]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Comunidad de Madrid}} C.D. Alameda de Osuna
+|{{bandera|Comunidad de Madrid}} Pilaristas Madrid
+|- align=center
+|X
+|1979
+|4
+|47
+|{{bandera|Andalucía}} C.P. Claret [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Galicia}} [[Hockey Club Liceo|H.C. Liceo]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Club Patí Vilafranca|C.P. Vilafranca]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Club Patí Tordera|C.P. Tordera]] [[Archivo:Sub on.svg|10px]]
+|- align=center bgcolor=#D0E7FF
+|XI
+|1980
+|4
+|48
+|{{bandera|Cataluña}} Mollet H.C. [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Comunidad de Madrid}} [[Club Patín Alcobendas|C.P. Alcobendas]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Andalucía}} C.P. Claret B
+|{{bandera|Galicia}} [[Club A.A. Dominicos|C.A.A. Dominicos]] [[Archivo:Sub on.svg|10px]]
+|- align=center
+|XII
+|1981
+|4
+|50
+|{{bandera|País Vasco}} R.C. Jolaseta [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[CE Arenys de Munt|C.E. Arenys de Munt]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Andalucía}} C.P. Claret [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Club Patí Calafell|C.P. Calafell]] [[Archivo:Sub on.svg|10px]]
+|- align=center bgcolor=#D0E7FF
+|XIII
+|1982
+|4
+|55
+|{{bandera|Comunidad de Madrid}} [[Club Patín Alcobendas|C.P. Alcobendas]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} H.C. Ripoll [[Archivo:Sub on.svg|10px]]
+|{{bandera|Canarias}} [[Club Patín Tenerife|C.P. Tenerife]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Club Patí Vilanova|C.P. Vilanova]] [[Archivo:Sub on.svg|10px]] 
+|- align=center
+|XIV
+|1983
+|4
+|52
+|{{bandera|Galicia}} [[Club A.A. Dominicos|C.A.A. Dominicos]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} H.C. Piera [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} C.E. Molins de Rei [[Archivo:Sub on.svg|10px]]
+|{{bandera|Andalucía}} C.P. Claret 
+|- align=center bgcolor=#D0E7FF
+|XV
+|1984
+|4
+|43
+|{{bandera|Comunidad de Madrid}} [[Club Patín Alcobendas|C.P. Alcobendas]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Igualada Hoquei Club|Igualada H.C.]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} C.H. Ripollet 
+|{{bandera|País Vasco}} [[Real Club Jolaseta]] 
+|- align=center
+|XVI
+|1985
+|2
+|32
+|{{bandera|Cataluña}} [[HC Sentmenat|Hockey C. Sentmenat]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Galicia}} [[Club A.A. Dominicos|C.A.A. Dominicos]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Club Hoquei Lloret|C.H. Lloret]]
+|{{bandera|Andalucía}} C.P. Claret
+|- align=center bgcolor=#D0E7FF
+|XVII
+|1986
+|2
+|28
+|{{bandera|Cataluña}} [[Club Patí Vic]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Club Esportiu Noia|C.E. Noia]] B [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Club Hoquei Lloret|C.H. Lloret]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Club Patí Vilanova|C.P. Vilanova]]
+|- align=center
+|XVIII
+|1987
+|2
+|25
+|{{bandera|Cataluña}} [[Reus Deportiu]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Comunidad de Madrid}} [[Club Patín Alcobendas|C.P. Alcobendas]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Asturias}} [[Oviedo Hockey Club|C.P. Santo Domingo]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} C.H. Ripollet [[Archivo:Straight_Line_Steady.svg|10px]]
+|- align=center bgcolor=#D0E7FF
+|XIX
+|1988
+|2
+|21
+|{{bandera|Cataluña}} [[HC Sentmenat|Hockey C. Sentmenat]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Club Natació Reus Ploms|C.N. Reus Ploms]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[Club Patí Vic|C.P. Vic]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[Club Patí Vilafranca|C.P. Vilafranca]] [[Archivo:Sub on.svg|10px]] 
+|- align=center
+|XX
+|1989
+|1
+|18
+|{{bandera|Cataluña}} [[Blanes HCF]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[Secció Hoquei Unió Maçanetenca|SHUM Maçanet]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} U.D. Horta [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[Club Patí Vilanova|C.P. Vilanova]] [[Archivo:Sub on.svg|10px]] 
+|- align=center bgcolor=#D0E7FF
+|XXI
+|1990
+|2
+|20
+|{{bandera|Cataluña}} [[Club Patí Vic]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[Secció Hoquei Unió Maçanetenca|SHUM Maçanet]] B 
+|{{bandera|Cataluña}} Club Patí Flix [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[Real Club Deportivo Español|R.C.D. Español]] [[Archivo:Straight_Line_Steady.svg|10px]] 
+|- align=center
+|XXII
+|1991
+|2
+|20
+|{{bandera|Cataluña}} [[HC Sentmenat|Hockey C. Sentmenat]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} U.D. Horta [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[CH Cerdanyola|C.H. Cerdanyola]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Club Hoquei Lloret]] [[Archivo:Straight_Line_Steady.svg|10px]]
+|- align=center bgcolor=#D0E7FF
+|XXIII
+|1992
+|2
+|19
+|{{bandera|Asturias}} [[Club Patín Cibeles|C.P. Cibeles]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Igualada Hoquei Club|Igualada H.C.]] B
+|{{bandera|Cataluña}} [[Secció Hoquei Unió Maçanetenca|SHUM Maçanet]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[Club Patí Vilanova|C.P. Vilanova]] [[Archivo:Sub on.svg|10px]]
+|- align=center
+|XXIV
+|1993
+|1
+|12
+|{{bandera|Cataluña}} [[Club Patí Manlleu]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[CE Vendrell|C.E. Vendrell]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} C.H. Vila-Seca [[Archivo:Sub on.svg|10px]]
+|{{bandera|Asturias}} [[Club Patín Areces|C.P. Areces]]
+|- align=center bgcolor=#D0E7FF
+|XXV
+|1994
+|1
+|12
+|{{bandera|Asturias}} [[Club Patín Areces|C.P. Areces]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Comunidad de Madrid}} [[Club Patín Alcobendas|C.P. Alcobendas]]
+|{{bandera|Asturias}} [[Club Patín Mieres|C.P. Mieres]] 
+|{{bandera|Canarias}} [[Club Patín Tenerife|C.P. Tenerife]]
+|- align=center
+|XXVI
+|1995
+|
+|
+|{{bandera|Cataluña}} [[Club Hoquei Mataró]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Club Esportiu Noia|C.E. Noia]]
+|
+|
+|- align=center bgcolor=#D0E7FF
+|XXVII
+|1996
+|2
+|20
+|{{bandera|Cataluña}} [[CH Cerdanyola|C.H. Cerdanyola]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Comunidad de Madrid}} [[Club Patín Alcobendas|C.P. Alcobendas]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Asturias}} C.P. Santo Domingo [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} C.P. Jonquerenc [[Archivo:Straight_Line_Steady.svg|10px]]
+|- align=center
+|XXVIII
+|1997
+|2
+|19
+|{{bandera|Cataluña}} C.H. Vila-Seca [[Archivo:Sub on.svg|10px]]
+|{{bandera|Asturias}} [[Club Patín Areces|C.P. Areces]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[CE Arenys de Munt|C.E. Arenys de Munt]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} U.D. Horta [[Archivo:Straight_Line_Steady.svg|10px]]
+|- align=center bgcolor=#D0E7FF
+|XXIX
+|1998
+|2
+|20
+|{{bandera|Galicia}} Liceo La Paz [[Archivo:Sub on.svg|10px]]
+|{{bandera|Canarias}} [[Club Patín Tenerife|C.P. Tenerife]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} C.P. Jonquerenc [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Blanes HCF|Blanes H.C.F.]]
+|- align=center
+|XXX
+|1999
+|2
+|20
+|{{bandera|Cataluña}} [[Secció Hoquei Unió Maçanetenca|SHUM Maçanet]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Blanes HCF|Blanes H.C.F.]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} H.C. Piera [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[CE Arenys de Munt|C.E. Arenys de Munt]]
+|- align=center bgcolor=#D0E7FF
+|XXXI
+|2000
+|1
+|18
+|{{bandera|Cataluña}} [[Club Esportiu Lleida Llista Blava|Lleida Llista Blava]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Asturias}} [[Club Patín Cibeles|C.P. Cibeles]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Grupo Excursionista y Deportivo Gerundense|GEIEG]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Asturias}} [[Club Patín Areces|C.P. Areces]]
+|- align=center
+|XXXII
+|2001
+|1
+|16
+|{{bandera|Cataluña}} [[Club Hoquei Mataró|C.H. Mataró]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Asturias}} [[Club Patín Areces|C.P. Areces]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Canarias}} [[Club Patín Tenerife|C.P. Tenerife]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[CH Cerdanyola|C.H. Cerdanyola]]
+|- align=center bgcolor=#D0E7FF
+|XXXIII
+|2002
+|1
+|16
+|{{bandera|Cataluña}} [[Club Hoquei Lloret|C.H. Lloret]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Club Patí Vilanova|C.P. Vilanova]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Andalucía}} C.P. Macarena [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[CH Cerdanyola|C.H. Cerdanyola]]
+|- align=center
+|XXXIV
+|2003
+|1
+|16
+|{{bandera|Cataluña}} C.H. Vila-Seca
+|{{bandera|Asturias}} [[Club Patín Roller Oviedo|Roller Oviedo]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Club Patí Tordera]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Club Hoquei Mataró]]
+|- align=center bgcolor=#D0E7FF
+|XXXV
+|2004
+|1
+|16
+|{{bandera|Cataluña}} [[Secció Hoquei Unió Maçanetenca|SHUM Maçanet]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Comunidad Valenciana}} [[Patín Alcodiam Salesiano|PAS Alcoy]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Andalucía}} C.P. Macarena
+|{{bandera|Cataluña}} [[Club Hoquei Mataró]]
+|- align=center
+|XXXVI
+|2005
+|1
+|16
+|{{bandera|Cataluña}} [[Club Patí Vilafranca|C.P. Vilafranca]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Asturias}} [[Club Patín Roller Oviedo|Roller Oviedo]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Club Patí Tordera]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Club Hoquei Mataró]]
+|- align=center bgcolor=#D0E7FF
+|XXXVII
+|2006
+|1
+|16
+|{{bandera|Cataluña}} [[Club Hoquei Mataró]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Galicia}} Vigo Stick H.C. [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Club Esportiu Lleida Llista Blava|Lleida Llista Blava]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[CH Cerdanyola|C.H. Cerdanyola]]
+|- align=center
+|XXXVIII
+|2007
+|1
+|16
+|{{bandera|Asturias}} [[Club Patín Roller Oviedo|Roller Oviedo]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[Club Patí Vilafranca|C.P. Vilafranca]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[CH Cerdanyola|C.H. Cerdanyola]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} C.P. Sitges 
+|- align=center bgcolor=#D0E7FF
+|[[Primera División de hockey sobre patines 2007-08|XXXIX]]
+|2008
+|1
+|16
+|{{bandera|Cataluña}} C.P. Sitges [[Archivo:Sub on.svg|10px]]
+|{{bandera|Comunidad Valenciana}} [[Patín Alcodiam Salesiano|PAS Alcoy]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Secció Hoquei Unió Maçanetenca|SHUM Maçanet]][[Archivo:Sub on.svg|10px]] 
+|{{bandera|Asturias}} [[Club Patín Areces|C.P. Areces]]
+|- align=center
+|[[Primera División de hockey sobre patines 2008-09|XL]]
+|2009
+|1
+|16
+|{{bandera|Galicia}} [[Club Patín Cerceda]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Grupo Excursionista y Deportivo Gerundense|GEIEG]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Club Patí Vilafranca|C.P. Vilafranca]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Galicia}} Vigo Stick Traviesas
+|- align=center bgcolor=#D0E7FF
+|[[Primera División de hockey sobre patines 2009-10|XLI]]
+|2010
+|1
+|16
+|{{bandera|Cataluña}} [[Club Patí Voltregà]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[CE Vendrell|Club d'Esports Vendrell]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} C.H. Sant Feliu 
+|{{bandera|Navarra}} [[Sociedad Deportiva Cultural San Antonio|S.D.C. San Antonio]]
+|- align=center
+|[[Primera División de hockey sobre patines 2010-11|XLII]]
+|2011
+|1
+|16
+|{{bandera|Cataluña}} [[Secció Hoquei Unió Maçanetenca|SHUM Maçanet]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} C.P. Monjos [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[Club Patí Calafell]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[Club Patí Tordera]]
+|- align=center bgcolor=#D0E7FF
+|[[Primera División de hockey sobre patines 2011-12|XLIII]]
+|2012
+|1
+|16
+|{{bandera|Cataluña}} [[Club Hoquei Lloret|Club Hoquei Lloret]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} C.H. Sant Feliu [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Grupo Excursionista y Deportivo Gerundense|GEIEG]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Club Esportiu Lleida Llista Blava|Lleida Llista Blava]] [[Archivo:Sub on.svg|10px]]
+|- align=center
+|[[Primera División de hockey sobre patines 2012-13|XLIV]]
+|2013
+|1
+|12
+|{{bandera|Galicia}} [[Club Patín Cerceda]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Asturias}} [[Club Patín Roller Oviedo|Roller Oviedo]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Club Patí Vilafranca|C.P. Vilafranca]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Comunidad de Madrid}} [[Club Patín Alcobendas|C.P. Alcobendas]]
+|- align=center bgcolor=#D0E7FF
+|[[Primera División de hockey sobre patines 2013-14|XLV]]
+|2014
+|1
+|14
+|{{bandera|Cataluña}} [[Club Patí Manlleu|C.P. Manlleu]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Club Hoquei Mataró]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Comunidad Valenciana}} [[Patín Alcodiam Salesiano|PAS Alcoy]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Secció Hoquei Unió Maçanetenca|SHUM Maçanet]]
+|- align=center
+|[[Primera División de hockey sobre patines 2014-15|XLVI]]
+|2015
+|1
+|14
+|{{bandera|Cataluña}} [[Club Hoquei Lloret|C.H. Lloret]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Secció Hoquei Unió Maçanetenca|SHUM Maçanet]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[Club Hoquei Caldes]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[CE Arenys de Munt|C.E. Arenys de Munt]]
+|- align=center bgcolor=#D0E7FF
+|[[Primera División de hockey sobre patines 2015-16|XLVII]]
+|2016
+|1
+|14
+|{{bandera|Cataluña}} F.C. Barcelona B 
+|{{bandera|Cataluña}} [[Club Patí Manlleu|C.P. Manlleu]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Girona Club de Hoquei]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Comunidad de Madrid}} [[Club Patín Alcobendas|C.P. Alcobendas]] [[Archivo:Sub on.svg|10px]]
+|- align=center
+|[[Primera División de hockey sobre patines 2016-17|XLVIII]]
+|2017
+|1
+|14
+|{{bandera|Cataluña}} [[Club Hoquei Palafrugell]]  [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Asturias}} [[Asturhockey Club Patín]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[CE Arenys de Munt|C.E. Arenys de Munt]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} P.H.C. Sant Cugat
+|- align=center bgcolor=#D0E7FF
+|[[Primera División de hockey sobre patines 2017-18|XLIX]]
+|2018
+|1
+|14
+|{{bandera|Cataluña}} [[Club Patí Calafell]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} P.H.C. Sant Cugat [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Comunidad de Madrid}} [[Club Patín Alcobendas|C.P. Alcobendas]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Club Patí Manlleu|C.P. Manlleu]]
+|- align=center
+|[[OK Liga Plata 2018-19|L]]
+|2019
+|1
+|14
+|{{bandera|Cataluña}} [[Club Hoquei Palafrugell]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[Club Patí Taradell]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[Hoquei Club Alpicat]]
+| {{bandera|Cataluña}} [[Club Hoquei Mataró]]
+|- align=center bgcolor=#D0E7FF
+|[[OK Liga Plata 2019-20|LI]]
+|2020
+|2
+|24
+| {{bandera|Cataluña}} [[CE Vendrell|Club d'Esports Vendrell]] [[Archivo:Sub on.svg|10px]]
+| {{bandera|Cataluña}} [[Club Hoquei Mataró]] [[Archivo:Sub on.svg|10px]]
+| {{bandera|Comunidad Valenciana}} [[Patín Alcodiam Salesiano|PAS Alcoy]]
+| {{bandera|Cataluña}} [[Club Patí Manlleu|C.P. Manlleu]]
+|- align=center
+|[[OK Liga Plata 2020-21|LII]]
+|2021
+|2
+|24
+| {{bandera|Comunidad Valenciana}} [[Patín Alcodiam Salesiano|PAS Alcoy]] [[Archivo:Sub on.svg|10px]]
+| {{bandera|Cataluña}} [[Club Patí Manlleu|C.P. Manlleu]] [[Archivo:Sub on.svg|10px]]
+| {{bandera|Comunidad de Madrid}} [[Club Patín Alcobendas|C.P. Alcobendas]] [[Archivo:Sub on.svg|10px]]
+| {{bandera|Cataluña}} [[Club Patí Vilafranca|C.P. Vilafranca]]
+|- align=center bgcolor=#D0E7FF
+|[[OK Liga Plata 2021-22|LIII]]
+|2022
+|2
+|24
+| {{bandera|Cataluña}} P.H.C. Sant Cugat [[Archivo:Sub on.svg|10px]]
+| {{bandera|Cataluña}} [[CE Arenys de Munt]] [[Archivo:Sub on.svg|10px]]
+| {{bandera|Cataluña}} [[Club Patí Vilafranca|C.P. Vilafranca]] [[Archivo:Sub on.svg|10px]]
+| {{bandera|Cataluña}} [[Club Hoquei Mataró]]
+|- align=center
+|[[OK Liga Plata 2022-23|LIV]]
+|2023
+|2
+|24
+| {{bandera|Cataluña}} [[Club Hoquei Mataró]] [[Archivo:Sub on.svg|10px]]
+| {{bandera|Comunidad de Madrid}} Rivas Las Lagunas [[Archivo:Sub on.svg|10px]]
+| {{bandera|Cataluña}} [[Hoquei Club Sant Just]] [[Archivo:Sub on.svg|10px]]
+| {{bandera|Cataluña}} [[Club Patí Manlleu|C.P. Manlleu]] [[Archivo:Straight_Line_Steady.svg|10px]]
+|- align=center bgcolor=#D0E7FF
+|[[OK Liga Plata 2023-24|LV]]
+|2024
+|2
+|24
+|{{bandera|Cataluña}} [[Hoquei Club Alpicat|H.C. Alpicat]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Club Patí Vilafranca|C.P. Vilafranca]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Club Patí Vic]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[Club Hoquei Lloret]] [[Archivo:Straight_Line_Steady.svg|10px]]
+|- align=center 
+|[[OK Liga Plata 2024-25|LVI]]
+|2025
+|2
+|24
+|{{bandera|Cataluña}} [[Secció Hoquei Unió Maçanetenca|SHUM Maçanet]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Comunidad de Madrid}} Rivas Las Lagunas [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[CH Cerdanyola|C. Hoquei Cerdanyola]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[Club Patí Manlleu|C.P. Manlleu]] [[Archivo:Straight_Line_Steady.svg|10px]]
+|- align=center bgcolor=#D0E7FF
+|[[OK Liga Plata 2025-26|LVII]]
+|2026
+|2
+|24
+|{{bandera|Cataluña}} [[Igualada Hoquei Club|Igualada H.C.]] B
+|{{bandera|Cataluña}} [[Club Hoquei Lloret]] [[Archivo:Sub on.svg|10px]]
+|{{bandera|Cataluña}} [[Club Patí Vilanova|C.P. Vilanova]] [[Archivo:Sub on.svg|10px]] 
+|{{bandera|Cataluña}} [[Club Patí Manlleu|C.P. Manlleu]] [[Archivo:Straight_Line_Steady.svg|10px]]
+|- align=center 
+|[[OK Liga Plata 2026-27|LVIII]]
+|2027
+|2
+|24
+|
+|
+|
+|
+|}
+
+== Equipos participantes ==
+
+Relación de los 153 equipos participantes en la OK Liga Plata (anteriormente llamada Primera División) a lo largo de su historia, indicando el año de su primera participación y el número de temporadas disputadas en esta categoría. Actualizado a la temporada 2026/27.
+
+{| class="wikitable"
+|+ Leyenda
+|- style="background-color:#FCE903
+| Los 14 equipos participantes en la OK Liga en la temporada 2026/27
+|- style="background-color:#FFFF66
+| Otros equipos que han competido anteriormente en la máxima categoríaː OK Liga o División de Honor
+|- style="background:#DFDFDF
+| Clubes desaparecidos
+|-
+| Equipos aún existentes que no han pasado de la segunda categoría
+|-
+| '''En negritaː''' Los 24 equipos participantes en la OK Liga Plata en la temporada 2025/26
+|}
+
+{| class="wikitable sortable" style="font-size:90%;center;width:65%;text-align:center;"
+|-
+!width=30%|Club
+!width=25%|Localidad
+!width=3%|Debut
+!width=3%|Temp.
+|- 
+| align="left" style="background-color:#DFDFDF;"|Club Deportivo Femsa Madrid
+| align="left" |{{bandera|Comunidad de Madrid}} [[Madrid]]
+| align="left" |1969
+| align="right" |3
+|- 
+| align="left" style="background-color:#FFFF66;"|'''[[Club Patí Vic]]'''
+| align="left" |{{bandera|Cataluña}} [[Vich]]
+| align="left" |1969
+| align="right" |'''11'''
+|- 
+| align="left" style="background-color:#FCE903;"|[[Club Patí Calafell]]
+| align="left" |{{bandera|Cataluña}} [[Calafell]]
+| align="left" |1969
+| align="right" |'''23'''
+|- 
+| align="left" style="background-color:#DFDFDF;"|[[Club Patín Cibeles]] / Ovideo H.C.
+| align="left" |{{bandera|Asturias}} [[Oviedo]]
+| align="left" |1969
+| align="right" |'''18'''
+|-
+| align="left" style="background-color:#DFDFDF;"|[[Picadero Jockey Club]]
+| align="left" |{{bandera|Cataluña}} [[Barcelona]]
+| align="left" |1969
+| align="right" |1
+|-
+| align="left" style="background-color:#FFFF66;"|[[Sferic Terrassa]]
+| align="left" |{{bandera|Cataluña}} [[Tarrasa]]
+| align="left" |1969
+| align="right" |'''10'''
+|- 
+| align="left" style="background-color:#FFFF66;"|[[Club Atlético Montemar]]
+| align="left" |{{bandera|Comunidad Valenciana}} [[Alicante]]
+| align="left" |1969
+| align="right" |9
+|-
+| align="left" style="background-color:#FFFF66;"|Unión Deportiva Horta
+| align="left" |{{bandera|Cataluña}} [[Barcelona]]
+| align="left" |1969
+| align="right" |'''22'''
+|-
+| align="left" style="background-color:#DFDFDF;"|Patín Club Salamanca
+| align="left" |{{bandera|Castilla y León}} [[Salamanca]]
+| align="left" |1969
+| align="right" |6
+|-
+| align="left" style="background-color:#DFDFDF;"|El Abra Bilbao
+| align="left" |{{bandera|País Vasco}} [[Bilbao]]
+| align="left" |1969
+| align="right" |2
+|- 
+| align="left" |'''[[Girona Club de Hoquei]]'''
+| align="left" |{{bandera|Cataluña}} [[Gerona]]
+| align="left" |1969
+| align="right" |'''10'''
+|-
+| align="left" style="background-color:#DFDFDF;"|Agustinos Valencia / [[Valencia Club de Fútbol]]
+| align="left" |{{bandera|Comunidad Valenciana}} [[Valencia]]
+| align="left" |1969
+| align="right" |4
+|-
+| align="left" |[[Club Patí Vilanova|Club Patín Vilanova]] 
+| align="left" |{{bandera|Cataluña}} [[Villanueva y Geltrú]]
+| align="left" |1970
+| align="right" |'''27'''
+|-
+| align="left" style="background-color:#DFDFDF;"|U.D. Coma Cros Salt
+| align="left" |{{bandera|Cataluña}} [[Salt]]
+| align="left" |1970
+| align="right" |4
+|-
+| align="left" |Club Patín Claret
+| align="left" |{{bandera|Andalucía}} [[Sevilla]]
+| align="left" |1970
+| align="right" |'''16'''
+|-
+| align="left" style="background-color:#FCE903;"|[[Club Hoquei Caldes]]
+| align="left" |{{bandera|Cataluña}} [[Caldas de Montbui]]
+| align="left" |1970
+| align="right" |8
+|-
+| align="left" style="background-color:#FCE903;"|[[Igualada Hoquei Club]]
+| align="left" |{{bandera|Cataluña}} [[Igualada]]
+| align="left" |1971
+| align="right" |'''10'''
+|-
+| align="left" |Club Tennis Barcino
+| align="left" |{{bandera|Cataluña}} [[Barcelona]]
+| align="left" |1971
+| align="right" |'''11'''
+|-
+| align="left" |Club Pilaristas Madrid
+| align="left" |{{bandera|Comunidad de Madrid}} [[Madrid]]
+| align="left" |1971
+| align="right" |7
+|-
+| align="left" |[[Laietà Basket Club|Club Esportiu Laietà]]
+| align="left" |{{bandera|Cataluña}} [[Barcelona]]
+| align="left" |1972
+| align="right" |1
+|-
+| align="left" style="background-color:#FCE903;"|[[Club Patí Vilafranca]]
+| align="left" |{{bandera|Cataluña}} [[Villafranca del Panadés]]
+| align="left" |1972
+| align="right" |'''32'''
+|-
+| align="left" |[[Club Patín Mieres]]
+| align="left" |{{bandera|Asturias}} [[Mieres]]
+| align="left" |1972
+| align="right" |'''24'''
+|-
+| align="left" |[[Centre d'Esports Sabadell Futbol Club|Centre d'Esports Sabadell]]
+| align="left" |{{bandera|Cataluña}} [[Sabadell]]
+| align="left" |1973
+| align="right" |2
+|-
+| align="left" |[[Club Natació Reus Ploms]]
+| align="left" |{{bandera|Cataluña}} [[Reus]]
+| align="left" |1973
+| align="right" |'''13'''
+|-
+| align="left" style="background-color:#FCE903;"|[[Club Esportiu Lleida Llista Blava]]
+| align="left" |{{bandera|Cataluña}} [[Lérida]]
+| align="left" |1973
+| align="right" |'''14'''
+|-
+| align="left" style="background-color:#FCE903;"|[[Patín Alcodiam Salesiano]]
+| align="left" |{{bandera|Comunidad Valenciana}} [[Alcoy]]
+| align="left" |1973
+| align="right" |'''14'''
+|-
+| align="left" |'''[[Club Hoquei Mataró]]'''
+| align="left" |{{bandera|Cataluña}} [[Mataró]]
+| align="left" |1973
+| align="right" |'''31'''
+|-
+| align="left" style="background-color:#FCE903;"|[[Hockey Club Liceo]]	
+| align="left" |{{bandera|Galicia}} [[La Coruña]]
+| align="left" |1974
+| align="right" |5
+|-
+| align="left" |[[CE Vendrell|'''Club d'Esports Vendrell''']]
+| align="left" |{{bandera|Cataluña}} [[El Vendrell]]
+| align="left" |1975
+| align="right" |'''28'''
+|-
+| align="left" |[[Real Club Deportivo Español|R.C.D. Español]] / '''Seccions Deportives Espanyol'''
+| align="left" |{{bandera|Cataluña}} [[Barcelona]]
+| align="left" |1975
+| align="right" |'''20'''
+|-
+| align="left" |[[Sicoris Club]] / '''[[Hoquei Club Alpicat]]'''
+| align="left" |{{bandera|Cataluña}} [[Lérida]] / [[Alpicat]] [[Provincia de Lérida|(L)]] [[Archivo:Escut de la provincia de Lleida.svg|15px]]
+
+| align="left" |1975
+| align="right" |'''16'''
+|-
+| align="left" |Club Deportivo Alameda de Osuna
+| align="left" |{{bandera|Comunidad de Madrid}} [[Madrid]]
+| align="left" |1975
+| align="right" |5
+|-
+| align="left" style="background-color:#FFFF66;"|'''[[Hoquei Club Sant Just]]'''
+| align="left" |{{bandera|Cataluña}} [[San Justo Desvern]]
+| align="left" |1975
+| align="right" |9
+|-
+| align="left "style="background-color:#FFFF66;"|[[CH Cerdanyola|'''Club d'Hoquei Cerdanyola''']]
+| align="left" |{{bandera|Cataluña}} [[Sardañola del Vallés]]
+| align="left" |1976
+| align="right" |'''24'''
+|-
+| align="left" |Associació Esportiva Sarrià
+| align="left" |{{bandera|Cataluña}} [[Barcelona]]
+| align="left" |1976
+| align="right" |1
+|-
+| align="left" |Mollet Hoquei Club
+| align="left" |{{bandera|Cataluña}} [[Mollet del Vallès]]
+| align="left" |1977
+| align="right" |4
+|-
+| align="left" |'''[[Grupo Excursionista y Deportivo Gerundense]]'''
+| align="left" |{{bandera|Cataluña}} [[Gerona]]
+| align="left" |1977
+| align="right" |'''27'''
+|-
+| align="left" |[[Club A.A. Dominicos|'''C.A.A. Dominicos''']]
+| align="left" |{{bandera|Galicia}} [[La Coruña]]
+| align="left" |1978
+| align="right" |'''16'''
+|-
+| align="left" |[[Oviedo Hockey Club|Club Patín Santo Domingo]]
+| align="left" |{{bandera|Asturias}} [[Oviedo]]
+| align="left" |1978
+| align="right" |9
+|-
+| align="left" |'''[[Real Club Jolaseta]]'''
+| align="left" |{{bandera|País Vasco}} [[Guecho]]
+| align="left" |1978
+| align="right" |'''12'''
+|-
+| align="left" |C.D. Sniace Torrelavega
+| align="left" |{{bandera|Cantabria}} [[Torrelavega]]
+| align="left" |1978
+| align="right" |3
+|-
+| align="left" |[[Sociedad Deportiva Cultural San Antonio]]
+| align="left" |{{bandera|Navarra}} [[Pamplona]]
+| align="left" |1978
+| align="right" |'''20'''
+|-
+| align="left" |[[Real Club Deportivo de La Coruña]]
+| align="left" |{{bandera|Galicia}} [[La Coruña]]
+| align="left" |1978
+| align="right" |1
+|-
+| align="left" |[[Club Patín Areces]]
+| align="left" |{{bandera|Asturias}} [[Grado]]
+| align="left" |1978
+| align="right" |'''27'''
+|-
+| align="left" |H.C. Ingenieros / Deportivo Universitario
+| align="left" |{{bandera|País Vasco}} [[Bilbao]]
+| align="left" |1978
+| align="right" |5
+|-
+| align="left" |[[Vigo Stick Traviesas H.C.]]
+| align="left" |{{bandera|Galicia}} [[Vigo]]
+| align="left" |1978
+| align="right" |'''10'''
+|-
+| align="left" |'''[[Club Patí Tordera]]'''
+| align="left" |{{bandera|Cataluña}} [[Tordera]]
+| align="left" |1978
+| align="right" |'''23'''
+|-
+| align="left" |Hoquei Club Piera
+| align="left" |{{bandera|Cataluña}} [[Piera]]
+| align="left" |1978
+| align="right" |8
+|-
+| align="left" |'''[[Club Patín Alcobendas]]'''
+| align="left" |{{bandera|Comunidad de Madrid}} [[Alcobendas]]
+| align="left" |1978
+| align="right" |'''30'''
+|-
+| align="left" |Club Esportiu Cornellà
+| align="left" |{{bandera|Cataluña}} [[Cornellá de Llobregat]]
+| align="left" |1978
+| align="right" |5
+|-
+| align="left" |H.C. Ripoll
+| align="left" |{{bandera|Cataluña}} [[Ripoll]]
+| align="left" |1978
+| align="right" |'''12'''
+|-
+| align="left" |[[Club Patí Taradell]]
+| align="left" |{{bandera|Cataluña}} [[Taradell]]
+| align="left" |1978
+| align="right" |'''12'''
+|-
+| align="left" |Alberic Hockey Club
+| align="left" |{{bandera|Comunidad Valenciana}} [[Alberique]]
+| align="left" |1978
+| align="right" |2
+|-
+| align="left" |Club Patín Elche
+| align="left" |{{bandera|Comunidad Valenciana}} [[Elche]]
+| align="left" |1978
+| align="right" |1
+|-
+| align="left" |Helioplis
+| align="left" |{{bandera|Andalucía}} [[Sevilla]]
+| align="left" |1978
+| align="right" |6
+|-
+| align="left" |[[Club Patín Tenerife]]
+| align="left" |{{bandera|Canarias}} [[Santa Cruz de Tenerife]]
+| align="left" |1978
+| align="right" |'''17'''
+|-
+| align="left" |C.H. Medicina
+| align="left" |{{bandera|Andalucía}} [[Sevilla]]
+| align="left" |1978
+| align="right" |6
+|-
+| align="left" |Club Patín Claret Las Palmas
+| align="left" |{{bandera|Canarias}} [[Las Palmas de Gran Canaria]]
+| align="left" |1978
+| align="right" |6
+|-
+| align="left" |Mirandilla Patín Club
+| align="left" |{{bandera|Andalucía}} [[Cádiz]]
+| align="left" |1978
+| align="right" |1
+|-
+| align="left" |Club Universitario de Granada
+| align="left" |{{bandera|Andalucía}} [[Granada]]
+| align="left" |1978
+| align="right" |4
+|-
+| align="left" |Patín Club Sevilla
+| align="left" |{{bandera|Andalucía}} [[Sevilla]]
+| align="left" |1978
+| align="right" |4
+|-
+| align="left" |Patín Club Nazareth
+| align="left" |{{bandera|Andalucía}} [[Jerez de la Frontera]]
+| align="left" |1978
+| align="right" |5
+|-
+| align="left" |Cambrils Club Hoquei
+| align="left" |{{bandera|Cataluña}} [[Cambrils]]
+| align="left" |1978
+| align="right" |'''11'''
+|-
+| align="left" |España Hockey Club
+| align="left" |{{bandera|Baleares}} [[Palma de Mallorca]]
+| align="left" |1978
+| align="right" |'''12'''
+|-
+| align="left" |Stadium Casablanca
+| align="left" |{{bandera|Aragón}} [[Zaragoza]]
+| align="left" |1978
+| align="right" |3
+|-
+| align="left" |H.C.P. Castelldefels
+| align="left" |{{bandera|Cataluña}} [[Castelldefels]]
+| align="left" |1978
+| align="right" |6
+|-
+| align="left" |Club Patín Murcia
+| align="left" |{{bandera|Región de Murcia}} [[Murcia]]
+| align="left" |1978
+| align="right" |1
+|-
+| align="left" |Iberduero Bilbao
+| align="left" |{{bandera|País Vasco}} [[Bilbao]]
+| align="left" |1979
+| align="right" |6
+|-
+| align="left" |Puenteareas Hockey Club
+| align="left" |{{bandera|Galicia}} [[Puenteareas]]
+| align="left" |1979
+| align="right" |3
+|-
+| align="left" |Club Patí Premià de Mar
+| align="left" |{{bandera|Cataluña}} [[Premiá de Mar]]
+| align="left" |1979
+| align="right" |5
+|-
+| align="left" |Roque Nublo
+| align="left" |{{bandera|Canarias}} [[Las Palmas de Gran Canaria]]
+| align="left" |1979
+| align="right" |3
+|-
+| align="left" |C.H. Ripollet
+| align="left" |{{bandera|Cataluña}} [[Ripollet]]
+| align="left" |1979
+| align="right" |9
+|-
+| align="left" |C.E. Santa Isabel
+| align="left" |{{bandera|Cataluña}} [[Barcelona]]
+| align="left" |1979
+| align="right" |5
+|-
+| align="left" |Club Patinaje Coslada Hockey
+| align="left" |{{bandera|Comunidad de Madrid}} [[Coslada]]
+| align="left" |1980
+| align="right" |'''11'''
+|-
+| align="left" |Santutxu Hockey Taldea
+| align="left" |{{bandera|País Vasco}} [[Bilbao]]
+| align="left" |1980
+| align="right" |'''12'''
+|-
+| align="left" |[[CE Arenys de Munt]]
+| align="left" |{{bandera|Cataluña}} [[Arenys de Munt]]
+| align="left" |1980
+| align="right" |'''23'''
+|-
+| align="left" |Agustinos Granada
+| align="left" |{{bandera|Andalucía}} [[Granada]]
+| align="left" |1980
+| align="right" |2
+|-
+| align="left" |San Fernando
+| align="left" |{{bandera|Andalucía}} [[Sevilla]]
+| align="left" |1980
+| align="right" |2
+|-
+| align="left" |C.E. La Salle Bonanova
+| align="left" |{{bandera|Cataluña}} [[Barcelona]]
+| align="left" |1980
+| align="right" |4
+|-
+| align="left" |Sereyd Madrid
+| align="left" |{{bandera|Comunidad de Madrid}} [[Madrid]]
+| align="left" |1981
+| align="right" |1
+|-
+| align="left" |Donostiarrak Hockey Taldea
+| align="left" |{{bandera|País Vasco}} [[San Sebastián]]
+| align="left" |1981
+| align="right" |1
+|-
+| align="left" |Club de Mar
+| align="left" |{{bandera|Galicia}} [[La Coruña]]
+| align="left" |1981
+| align="right" |3
+|-
+| align="left" |C.P. Roda
+| align="left" |{{bandera|Cataluña}} [[Roda de Ter]]
+| align="left" |1981
+| align="right" |6
+|-
+| align="left" |[[Blanes HCF|Blanes Hoquei Club Fundació]]
+| align="left" |{{bandera|Cataluña}} [[Blanes]]
+| align="left" |1981
+| align="right" |'''12'''
+|-
+| align="left" |C.E. Molins de Rei
+| align="left" |{{bandera|Cataluña}} [[Molins de Rey]]
+| align="left" |1981
+| align="right" |4
+|-
+| align="left" |[[Club Baloncesto San José (Badalona)|Club Bàsquet Sant Josep]]
+| align="left" |{{bandera|Cataluña}} [[Badalona]]
+| align="left" |1981
+| align="right" |2
+|-
+| align="left" |Club Hockey Patín Aluche
+| align="left" |{{bandera|Comunidad de Madrid}} [[Aluche]]
+| align="left" |1982
+| align="right" |2
+|-
+| align="left" |[[Oviedo Hockey Club|C.P. Oviedo]]
+| align="left" |{{bandera|Asturias}} [[Oviedo]]
+| align="left" |1982
+| align="right" |3
+|-
+| align="left" |Ciudad Lineal
+| align="left" |{{bandera|Comunidad de Madrid}} [[Madrid]]
+| align="left" |1982
+| align="right" |1
+|-
+| align="left" style="background-color:#FCE903;"|'''[[Club Hoquei Lloret]]'''
+| align="left" |{{bandera|Cataluña}} [[Lloret de Mar]]
+| align="left" |1982
+| align="right" |'''22'''
+|-
+| align="left" |C.D. San Joan
+| align="left" |{{bandera|Cataluña}} [[Barcelona]]
+| align="left" |1982
+| align="right" |1
+|-
+| align="left" |Club Patín Santa Cruz
+| align="left" |{{bandera|Canarias}} [[Santa Cruz de Tenerife]]
+| align="left" |1982
+| align="right" |1
+|-
+| align="left" |Club Olimpia Las Palmas
+| align="left" |{{bandera|Canarias}} [[Las Palmas de Gran Canaria]]
+| align="left" |1982
+| align="right" |1
+|-
+| align="left" |San Vicente / Club Promoción Patín Raspeig
+| align="left" |{{bandera|Comunidad Valenciana}} [[San Vicente del Raspeig]]
+| align="left" |1982
+| align="right" |'''17'''
+|-
+| align="left" |Unió Esportiva Claret
+| align="left" |{{bandera|Cataluña}} [[Barcelona]]
+| align="left" |1982
+| align="right" |1
+|-
+| align="left" |Club Patí El Pla de Santa Maria
+| align="left" |{{bandera|Cataluña}} [[Pla de Santa María]]
+| align="left" |1982
+| align="right" |1
+|- 
+| align="left" style="background-color:#FCE903;"|[[Secció Hoquei Unió Maçanetenca|SHUM Maçanet]]
+| align="left" |{{bandera|Cataluña}} [[Massanet de la Selva]]
+| align="left" |1983
+| align="right" |'''22'''
+|- 
+| align="left" |[[Hoquei Club Palau de Plegamans (femenino)|Hoquei Club Palau de Plegamans]]
+| align="left" |{{bandera|Cataluña}} [[Palau-solità i Plegamans]]
+| align="left" |1983
+| align="right" |1
+|- 
+| align="left" |Banesto Madrid
+| align="left" |{{bandera|Comunidad de Madrid}} [[Madrid]]
+| align="left" |1983
+| align="right" |2
+|- 
+| align="left" |[[HC Sentmenat|Hockey Club Sentmenat]]
+| align="left" |{{bandera|Cataluña}} [[Senmanat]]
+| align="left" |1984
+| align="right" |6
+|- 
+| align="left" |Club Hoquei Arenys de Mar
+| align="left" |{{bandera|Cataluña}} [[Arenys de Mar]]
+| align="left" |1984
+| align="right" |1
+|- 
+| align="left" |Club Xuntanza
+| align="left" |{{bandera|Galicia}} [[La Coruña]]
+| align="left" |1985
+| align="right" |4
+|- 
+| align="left" style="background-color:#FCE903;"|[[Reus Deportiu]]
+| align="left" |{{bandera|Cataluña}} [[Reus]]
+| align="left" |1986
+| align="right" |1
+|- 
+| align="left" |Club Patí Flix
+| align="left" |{{bandera|Cataluña}} [[Flix]]
+| align="left" |1989
+| align="right" |2
+|- 
+| align="left" |Club Patí Manresa
+| align="left" |{{bandera|Cataluña}} [[Manresa]]
+| align="left" |1989
+| align="right" |2
+|- 
+| align="left" |'''Club Hoquei Vila-Seca'''
+| align="left" |{{bandera|Cataluña}} [[Vilaseca]]
+| align="left" |1991
+| align="right" |'''15'''
+|-
+| align="left" |'''[[Club Patí Manlleu]]'''
+| align="left" |{{bandera|Cataluña}} [[Manlleu]]
+| align="left" |1993
+| align="right" |'''18'''
+|-
+| align="left" |Hospitalet
+| align="left" |{{bandera|Cataluña}} [[Hospitalet de Llobregat]]
+| align="left" |1994
+| align="right" |2
+|-
+| align="left" |Andorra Hoquei Club
+| align="left" |{{bandera|Andorra}} [[Andorra la Vieja]]
+| align="left" |1994
+| align="right" |2
+|-
+| align="left" |Club Patí Bell-lloch
+| align="left" |{{bandera|Cataluña}} [[Bell-lloc d'Urgell]]
+| align="left" |1994
+| align="right" |9
+|-
+| align="left" |[[Hockey Club Liceo]] B / [[Club Patín Cerceda]]	
+| align="left" |{{bandera|Galicia}} [[La Coruña]] / [[Cerceda]]
+| align="left" |1994
+| align="right" |'''18'''
+|- 
+| align="left" style="background-color:#FCE903;"|'''[[Club Esportiu Noia]]'''
+| align="left" |{{bandera|Cataluña}} [[San Sadurní de Noya]]
+| align="left" |1994
+| align="right" |2
+|-
+| align="left" |Club Patí Jonquerenc 
+| align="left" |{{bandera|Cataluña}} [[La Junquera]]
+| align="left" |1995
+| align="right" |4
+|-
+| align="left" |Centro Asturiano
+| align="left" |{{bandera|Asturias}} [[Oviedo]]
+| align="left" |1996
+| align="right" |6
+|-
+| align="left" |Vilassar Club Hoquei 
+| align="left" |{{bandera|Cataluña}} [[Vilasar de Mar]]
+| align="left" |1998
+| align="right" |1
+|-
+| align="left" |'''Club Patín Órdenes'''
+| align="left" |{{bandera|Galicia}} [[Órdenes]]
+| align="left" |1999
+| align="right" |6
+|-
+| align="left" |Club Patín Macarena 
+| align="left" |{{bandera|Andalucía}} [[Sevilla]]
+| align="left" |2000
+| align="right" |5
+|-
+| align="left" |[[Oviedo Booling Club]] 
+| align="left" |{{bandera|Asturias}} [[Oviedo]]
+| align="left" |2000
+| align="right" |2
+|-
+| align="left" |[[Real Sociedad de Tenis de La Magdalena]] 
+| align="left" |{{bandera|Cantabria}} [[Santander (España)|Santander]]
+| align="left" |2002
+| align="right" |2
+|-
+| align="left" |Club Hockey Cee
+| align="left" |{{bandera|Galicia}} [[Cee]]
+| align="left" |2002
+| align="right" |3
+|-
+| align="left" |Club Hoquei Sant Feliu
+| align="left" |{{bandera|Cataluña}} [[San Felíu de Codinas]]
+| align="left" |2003
+| align="right" |'''21'''
+|-
+| align="left" |Club Patí Sitges 
+| align="left" |{{bandera|Cataluña}} [[Sitges]]
+| align="left" |2004
+| align="right" |5
+|-
+| align="left" |C.D. Santa María del Pilar
+| align="left" |{{bandera|Comunidad de Madrid}} [[Madrid]]
+| align="left" |2005
+| align="right" |5
+|-
+| align="left" |Hockey Club Concentaina
+| align="left" |{{bandera|Comunidad Valenciana}} [[Concentaina]]
+| align="left" |2006
+| align="right" |1
+|-
+| align="left" |'''Club Patín Alcorcón'''
+| align="left" |{{bandera|Comunidad de Madrid}} [[Alcorcón]]
+| align="left" |2007
+| align="right" |3
+|-
+| align="left" |'''[[Club Patín Roller Oviedo]]'''
+| align="left" |{{bandera|Asturias}} [[Oviedo]]
+| align="left" |2008
+| align="right" |8
+|-
+| align="left" |'''Club Compañía de María'''
+| align="left" |{{bandera|Galicia}} [[La Coruña]]
+| align="left" |2008
+| align="right" |9
+|-
+| align="left" style="background-color:#FCE903;"|[[Club Patí Voltregà]]
+| align="left" |{{bandera|Cataluña}} [[San Hipólito de Voltregá]]
+| align="left" |2009
+| align="right" |1
+|-
+| align="left" |Club Patí Monjos 
+| align="left" |{{bandera|Cataluña}} [[Santa Margarita y Monjós]]
+| align="left" |2009
+| align="right" |2
+|-
+| align="left" |Hóckey Club Borbolla	
+| align="left" |{{bandera|Galicia}} [[La Coruña]]
+| align="left" |2010
+| align="right" |1
+|-
+| align="left" |Club Patín Burgos
+| align="left" |{{bandera|Castilla y León}} [[Burgos]]
+| align="left" |2010
+| align="right" |1
+|-
+| align="left" |'''Patí Hoquei Club Sant Cugat'''
+| align="left" |{{bandera|Cataluña}} [[San Cugat del Vallés]]
+| align="left" |2012
+| align="right" |'''14'''
+|-
+| align="left" |Hockey Club Burguillos 
+| align="left" |{{bandera|Extremadura}} [[Burguillos del Cerro]]
+| align="left" |2014
+| align="right" |3
+|-
+| align="left" |'''[[Club Hoquei Palafrugell]]'''
+| align="left" |{{bandera|Cataluña}} [[Palafrugell]]
+| align="left" |2015
+| align="right" |8
+|-
+| align="left" style="background-color:#FCE903;"|Club Patín Rivas Las Lagunas
+| align="left" |{{bandera|Comunidad de Madrid}} [[Rivas-Vaciamadrid]]
+| align="left" |2015
+| align="right" |6
+|-
+| align="left" |[[Asturhockey Club Patín]] 
+| align="left" |{{bandera|Asturias}} [[Grado]]
+| align="left" |2016
+| align="right" |1
+|-
+| align="left" |Club Patín Las Rozas
+| align="left" |{{bandera|Comunidad de Madrid}} [[Las Rozas de Madrid]]
+| align="left" |2019
+| align="right" |2
+|-
+| align="left" |Capellades Hoquei Club
+| align="left" |{{bandera|Cataluña}} [[Capellades]]
+| align="left" |2020
+| align="right" |1
+|-
+| align="left" |'''Club Hoquei Olot'''
+| align="left" |{{bandera|Cataluña}} [[Olot]]
+| align="left" |2021
+| align="right" |7
+|-
+| align="left" |'''Club Patí Congrés'''
+| align="left" |{{bandera|Cataluña}} [[Barcelona]]
+| align="left" |2022
+| align="right" |5
+|-
+| align="left" |'''Escola Lubiáns'''
+| align="left" |{{bandera|Galicia}} [[Carballo]]
+| align="left" |2023
+| align="right" |2
+|-
+| align="left" |Club Patín Alhambra Cajar
+| align="left" |{{bandera|Andalucía}} [[La Zubia]]
+| align="left" |2024
+| align="right" |1
+|-
+| align="left" |'''Sporting Hoquei Alcoi'''
+| align="left" |{{bandera|Comunidad Valenciana}} [[Alcoy]]
+| align="left" |2025
+| align="right" |3
+|-
+| align="left" |'''Club Hoquei Mollerussa'''
+| align="left" |{{bandera|Cataluña}} [[Mollerusa]]
+| align="left" |2026
+| align="right" |1
+|}
+
+{| class="wikitable sortable" style="font-size:90%;center;width:65%;text-align:center;"
+|-
+!width=30%|Equipo filial
+!width=25%|Localidad
+!width=3%|Debut
+!width=3%|Temp
+|-
+| align="left" |Club Patín Claret B
+| align="left" |{{bandera|Andalucía}} [[Sevilla]]
+| align="left" |1979
+| align="right" |4
+|- 
+| align="left" |[[Club Patí Calafell]] B
+| align="left" |{{bandera|Cataluña}} [[Calafell]]
+| align="left" |1983
+| align="right" |1
+|- 
+| align="left" |[[Club Esportiu Noia]] B
+| align="left" |{{bandera|Cataluña}} [[San Sadurní de Noya]]
+| align="left" |1984
+| align="right" |2
+|-
+| align="left" |[[Club Patín Alcobendas]] B
+| align="left" |{{bandera|Comunidad de Madrid}} [[Alcobendas]]
+| align="left" |1985
+| align="right" |5
+|- 
+| align="left" |[[Club Patín Cibeles]] B
+| align="left" |{{bandera|Asturias}} [[Oviedo]]
+| align="left" |1989
+| align="right" |2
+|- 
+| align="left" |[[Secció Hoquei Unió Maçanetenca|SHUM Maçanet]] B
+| align="left" |{{bandera|Cataluña}} [[Massanet de la Selva]]
+| align="left" |1989
+| align="right" |2
+|-
+| align="left" |'''[[Igualada Hoquei Club]] B'''
+| align="left" |{{bandera|Cataluña}} [[Igualada]]
+| align="left" |1991
+| align="right" |6
+|-
+| align="left" |[[Fútbol Club Barcelona (hockey sobre patines)|'''Fútbol Club Barcelona B''']]
+| align="left" |{{bandera|Cataluña}} [[Barcelona]]
+| align="left" |2001
+| align="right" |'''17'''
+|-
+| align="left" |'''[[Reus Deportiu]]''' '''B'''
+| align="left" |{{bandera|Cataluña}} [[Reus]]
+| align="left" |2024
+| align="right" |4
+|}
+
+== Referencias ==
+{{listaref}}
+
+* http://www.hockeypatines.fep.es/league/716
+* http://rinkhockey.net/busca/index.php
+* http://hemeroteca.lavanguardia.com/preview/1975/04/17/pagina-35/34226457/pdf.html
+* http://hemeroteca.mundodeportivo.com/preview/1986/03/17/pagina-53/1127297/pdf.html
+* http://hemeroteca.mundodeportivo.com/preview/1987/04/13/pagina-59/1152532/pdf.html
+* http://hemeroteca.mundodeportivo.com/preview/1988/03/14/pagina-59/1176976/pdf.html
+* http://hemeroteca.mundodeportivo.com/preview/1988/03/28/pagina-67/1428854/pdf.html
+* http://hemeroteca.mundodeportivo.com/preview/1989/05/29/pagina-69/1194152/pdf.html
+* http://hemeroteca.mundodeportivo.com/preview/1990/05/28/pagina-69/1445003/pdf.html
+* http://hemeroteca.mundodeportivo.com/preview/1990/03/05/pagina-74/1444730/pdf.html
+* http://hemeroteca.mundodeportivo.com/preview/1991/01/28/pagina-67/1232054/pdf.html
+* http://hemeroteca.mundodeportivo.com/preview/1991/04/30/pagina-54/1430212/pdf.html
+* http://hemeroteca.mundodeportivo.com/preview/1991/04/15/pagina-78/1244721/pdf.html
+* http://hemeroteca.mundodeportivo.com/preview/1993/03/29/pagina-43/1270273/pdf.html
+* http://hemeroteca.mundodeportivo.com/preview/1994/03/28/pagina-48/1285729/pdf.html
+* http://hemeroteca.mundodeportivo.com/preview/1994/05/23/pagina-50/1279121/pdf.html
+* http://hemeroteca.mundodeportivo.com/preview/1995/03/27/pagina-48/1469837/pdf.html
+* http://hemeroteca.mundodeportivo.com/preview/1996/04/01/pagina-56/1328378/pdf.html
+* http://hemeroteca.mundodeportivo.com/preview/1996/03/25/pagina-50/1334227/pdf.html
+* http://hemeroteca.mundodeportivo.com/preview/1997/03/24/pagina-56/372943/pdf.html
+* http://hemeroteca.mundodeportivo.com/preview/1997/03/17/pagina-52/373747/pdf.html
+* http://hemeroteca.mundodeportivo.com/preview/1999/03/30/pagina-38/400542/pdf.html
+
+== Enlaces externos ==
+*[http://www.hockeypatines.fep.es/league/1006 Web oficial]
+
+{{Control de autoridades}}
+[[Categoría:OK Liga Plata]]

@@ -293,6 +293,7 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 - **V5.99 — Histórico real de Portugal e Espanha**: Placard, OK Liga, Taça de Portugal, Supertaça António Livramento, Elite Cup, Copa del Rey e Supertaça de Espanha com todas as edições reais (Wikipédia) na mesma tabela da carreira, com emblema e clique. Falta: V6.00 Itália/França, V6.01 Alemanha/Suíça/Argentina, V6.02 divisões abaixo.
 - **V6.00 — Histórico real de Itália e França**: Serie A1 (desde 1922), Coppa Italia, Supercoppa Italiana, Nationale 1 Élite (desde 1911), Coupe de France e Supercoupe de France. Falta: V6.01 Alemanha/Suíça/Argentina, V6.02 divisões abaixo.
 - **V6.01 — Histórico real da Alemanha, Suíça e Argentina**: 1. Bundesliga (desde 1910), DRIV-Pokal (desde 1986), Taça da Suíça (desde 1957/58, com sede) e Superliga Argentina (liga nacional desde 1994) com as edições reais no Histórico, com emblema e clique. Falta a V6.02 (divisões abaixo).
+- **V6.02 — Histórico real das divisões abaixo**: campeões nacionais da 2.ª e 3.ª Divisão de Portugal (no Apuramento de Campeão de cada zona), OK Liga Plata e Bronce, Serie A2 e Serie B com as edições reais no Histórico, com emblema e clique. Histórico real completo (V5.98–V6.02); sem dados: Chile, DRIV-Supercup, Taça/Supertaça de Angola, regionais de Inglaterra, 2. Bundesliga, NLB, Nationale 2/3, Campeonato Argentino, Mendoza e Buenos Aires.
 
 ## Por fazer
 
