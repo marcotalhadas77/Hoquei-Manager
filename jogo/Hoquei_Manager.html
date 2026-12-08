@@ -7357,7 +7357,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 5.96</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 5.97</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -32295,6 +32295,26 @@ function u96Fix(){
   if(k&&/^Taça · /.test(k.textContent))k.textContent=k.textContent.replace(/^Taça · /,cont+' · ');
 }
 frFit=(prev=>function(...a){try{u96Fix();}catch(e){console.error(e);}return prev.apply(this,a);})(frFit);
+
+// ===== V5.97 · Provas das seleções antes de começar: grupos a zeros e jogos marcados =====
+function nt97Preview(P){
+  const S=P.k==='mon'?P.y-1:P.y,id=P.k+P.y,seed={calendarSeed:state.calendarSeed,year:S},fx=[];
+  P.G.forEach((g,gi)=>fixtures(calendarDraw(seed,'nt92-'+id+'-'+gi,g),false).forEach((pairs,r)=>pairs.forEach(([a,b])=>{
+    if(a!=null&&b!=null)fx.push({ph:'g',gi,r,st:r,d:P.d0+P.sd[r]*NT92_D,h:a,a:b});})));
+  return {k:P.k,y:P.y,id,d0:P.d0,f:P.f,sd:P.sd,G:P.G,teams:P.G.flat(),fx,ro:{},ch:null,ord:null};
+}
+nt95Comp=(prev=>function(P,sel){
+  try{
+    if(!P.E&&(sel==='g'||/^g\d$/.test(sel))){
+      const E=nt97Preview(P),gis=sel==='g'?P.G.map((_,i)=>i):[Number(sel.slice(1))].filter(i=>P.G[i]);
+      return '<div class="nt92-grid">'+gis.map(gi=>{
+        const L=E.fx.filter(f=>f.gi===gi),d=L.map(f=>f.d);
+        return nt92GroupTable(E,gi)+'<section class="fx-month"><header><span>Jogos · '+nt95GName(P,gi)+'</span>'+(d.length?'<small>'+nt95D([Math.min(...d),Math.max(...d)])+'</small>':'')+'</header>'+nt92Games(L)+'</section>';
+      }).join('')+'</div>';
+    }
+  }catch(e){console.error(e);}
+  return prev.apply(this,arguments);
+})(nt95Comp);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
