@@ -7368,7 +7368,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 6.10</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 6.11</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -32716,7 +32716,7 @@ function nt610Comp(c,tours){
     const m=byL.get(name)??{w:[],v:[],t:[]};
     let best=m.w.length?'Campeão ('+last(m.w)+')':m.v.length?'2.º lugar ('+last(m.v)+')':m.t.length?'3.º lugar ('+last(m.t)+')':null;
     if(!best){const st=Ts.map(T=>nt92Stage(T,c)).filter(s=>s&&rank(s)<99).sort((a,b)=>rank(a)-rank(b));best=st[0]??null;}
-    const n=v=>v?'<b>'+v+'</b>':'<span class="muted">0</span>';
+    const n=v=>v?'<b>'+v+'</b>':'<span class="muted">—</span>';
     return '<tr><td><b>'+esc(name)+'</b></td><td class="c">'+n(m.w.length)+'</td><td class="c">'+n(m.v.length)+'</td><td class="c">'+n(m.t.length)+'</td><td>'+(best?esc(best):'<span class="muted">—</span>')+'</td></tr>';
   }).join('');
   return '<section class="fx-month"><header><span>Competições</span><small>títulos e pódios de sempre</small></header><div class="scroll"><table class="fx-table"><thead><tr><th>Prova</th><th class="c">Títulos</th><th class="c">2.º lugar</th><th class="c">3.º lugar</th><th>Melhor resultado</th></tr></thead><tbody>'+
