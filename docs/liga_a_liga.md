@@ -301,6 +301,7 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 - **V6.07 — Página da seleção arrumada**: Visão geral com a camisola principal (imagem do utilizador ou desenhada com as cores da seleção) e a lista do selecionador; Palmarés passa para o Histórico, numa só página com as provas da carreira (que passam a mostrar os jogos certos).
 - **V6.08 — Camisolas das seleções**: Portugal, Espanha, França, Itália, Suíça, Angola, Moçambique, Argentina, Brasil e Colômbia com a camisola enviada pelo utilizador; as outras continuam desenhadas.
 - **V6.09 — Visão geral das seleções ao jeito do FM**: Perfil do país e equipamento à esquerda; próximo jogo, maiores clubes, jogadores de topo e competições à direita, tudo com clique.
+- **V6.10 — Seleções: Competições juntas, Recordes como nos clubes, Histórico só com o Palmarés; recorde de golos no clube e na seleção.**
 
 ## Por fazer
 

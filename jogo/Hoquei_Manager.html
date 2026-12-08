@@ -7368,7 +7368,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 6.09</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 6.10</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -10048,6 +10048,11 @@ function clubRecordsFor(id){
   for(const p of state.players){const n=p.teamStats?.[id]?.gamesPlayed??(p.team===id?p.gamesPlayed??0:0);if(n)games.set(p.id,(games.get(p.id)??0)+n);}
   let most=null;for(const [pid,n] of games)if(!most||n>most.n)most={n,pid,name:state.players[pid]?.name??'—'};
   rec.games=most;
+  const gl=new Map();
+  for(const r of state.playerSeasons??[]){const n=r.teamStats?.[id]?.goals??(r.clubs?.length===1&&r.clubs[0]===id?r.goals??0:0);if(n)gl.set(r.id,(gl.get(r.id)??0)+n);}
+  for(const p of state.players){const n=p.teamStats?.[id]?.goals??(p.team===id?p.goals??0:0);if(n)gl.set(p.id,(gl.get(p.id)??0)+n);}
+  let bg=null;for(const [pid,n] of gl)if(!bg||n>bg.n)bg={n,pid,name:state.players[pid]?.name??'—'};
+  rec.goalsAll=bg;
   return rec;
 }
 function recordesHtml(id){
@@ -10057,6 +10062,7 @@ function recordesHtml(id){
   return '<div class="ck-grid"><section class="fx-month"><header><span>Resultados</span></header>'+clubRows([['Maior vitória de sempre',res(r.win)],['Maior derrota de sempre',res(r.loss)]])+'</section>'+
     '<section class="fx-month"><header><span>Jogadores</span></header>'+clubRows([
       ['Recorde de jogos no clube',r.games?'<b>'+r.games.n+'</b> · '+who(r.games):'<span class="muted">Ainda sem registo</span>'],
+      ['Recorde de golos no clube',r.goalsAll?'<b>'+r.goalsAll.n+'</b> · '+who(r.goalsAll):'<span class="muted">Ainda sem registo</span>'],
       ['Recorde de golos numa época',r.season?'<b>'+r.season.n+'</b> · '+who(r.season)+' · '+ep(r.season.year):'<span class="muted">Ainda sem registo</span>'],
       ['Recorde de golos num encontro',r.match?'<b>'+r.match.n+'</b> · '+who(r.match)+' · frente ao '+esc(club(r.match.opp))+' · '+ep(r.match.year):'<span class="muted">Ainda sem registo</span>']])+'</section></div>';
 }
@@ -31789,27 +31795,11 @@ function nt91Page(c){
   }else if(sub==='jogos'){
     body='<section class="fx-month"><header><span>Jogos e resultados</span><small>'+tally.v+'V · '+tally.e+'E · '+tally.d+'D</small></header>'+nt91GamesTable([...games].reverse(),c)+'</section>';
   }else if(sub==='comp'){
-    const keys=[...NT92_K.filter(k=>NT92_EL[k](c)||tours.some(T=>T.k===k&&T.teams.includes(c))),...new Set(tours.filter(T=>T.k.startsWith('old')&&T.teams.includes(c)).map(T=>T.k))];
-    const rows=keys.map(k=>{
-      const Ts=tours.filter(T=>T.k===k&&T.teams.includes(c)),name=NT92_C[k]?.n??Ts[0]?.cname??k,st=Ts.map(T=>nt92Stage(T,c)).filter(Boolean);
-      const real=(NT92_H[k]??[]).map(x=>x.split('|')).filter(x=>x[2]===c).length;
-      const rank=s=>s==='Campeão'?1:s==='Finalista'?2:/^\d+\.º/.test(s)?parseInt(s):s==='Meias-finais'?3.5:s==='Quartos de final'?5:s==='Fase de grupos'?9:99;
-      const best=st.filter(s=>rank(s)<99).sort((a,b)=>rank(a)-rank(b))[0];
-      return '<tr><td><b>'+esc(name)+'</b></td><td class="c">'+Ts.length+'</td><td class="c">'+st.filter(x=>x==='Campeão').length+'</td><td class="c">'+real+'</td><td>'+(best??'—')+'</td></tr>';
-    }).join('');
-    body='<section class="fx-month"><header><span>Competições</span><small>na carreira e títulos antes do jogo</small></header><div class="scroll"><table class="fx-table"><thead><tr><th>Prova</th><th class="c">Edições</th><th class="c">Títulos</th><th class="c">Antes do jogo</th><th>Melhor resultado</th></tr></thead><tbody>'+rows+'</tbody></table></div></section>';
+    body=nt610Comp(c,tours);
   }else if(sub==='rec'){
-    const ps=state.players.filter(p=>p.nationality===c&&p.nt91?.c);
-    const top=(k,lab)=>{const l=[...ps].filter(p=>p.nt91[k]>0).sort((a,b)=>b.nt91[k]-a.nt91[k]||b.nt91.c-a.nt91.c).slice(0,10);
-      return '<section class="fx-month"><header><span>'+lab+'</span></header>'+(l.length?'<div class="scroll"><table class="fx-table"><thead><tr><th>#</th><th>Jogador</th><th>Clube</th><th class="c">Jogos</th><th class="c">Golos</th><th>Estreia</th></tr></thead><tbody>'+
-        l.map((p,i)=>'<tr><td>'+(i+1)+'</td><td>'+playerLink(p)+(p.retired?' <small class="muted">(retirado)</small>':'')+'</td><td>'+nt91Club(p)+'</td><td class="c">'+p.nt91.c+'</td><td class="c">'+p.nt91.g+'</td><td>'+(p.nt91.d&&(p.nt91.d[2]??99)<=23?p.nt91.d[0]+' · '+esc(p.nt91.d[1]):'—')+'</td></tr>').join('')+'</tbody></table></div>':'<p class="fx-empty">Ainda sem jogos na carreira.</p>')+'</section>';};
-    body='<div class="nt91-cols">'+top('c','Mais internacionalizações')+top('g','Melhores marcadores')+'</div>';
+    body=nt610Rec(c,games);
   }else{
-    const Ts=tours.filter(T=>T.teams.includes(c)&&T.games.length);
-    body='<section class="fx-month"><header><span>Palmarés</span><small>Títulos reais de antes do jogo e da carreira</small></header>'+nt606Html(c)+'</section>'+
-      '<section class="fx-month"><header><span>Provas na carreira</span><small>'+Ts.length+(Ts.length===1?' prova':' provas')+'</small></header>'+(Ts.length?'<div class="scroll"><table class="fx-table"><thead><tr><th>Prova</th><th>Classificação</th><th class="c">J</th><th class="c">V</th><th class="c">E</th><th class="c">D</th><th class="c">Golos</th></tr></thead><tbody>'+
-      [...Ts].reverse().map(T=>{const G=games.filter(G=>G.T.lab===T.lab),k={v:0,e:0,d:0};let gf=0,ga=0;for(const x of G){k[x.r]++;gf+=x.me;ga+=x.op;}
-        return '<tr><td>'+esc(T.lab)+'</td><td>'+(nt92Stage(T,c)??'—')+'</td><td class="c">'+G.length+'</td><td class="c">'+k.v+'</td><td class="c">'+k.e+'</td><td class="c">'+k.d+'</td><td class="c">'+gf+'–'+ga+'</td></tr>';}).join('')+'</tbody></table></div>':'<p class="fx-empty">Ainda sem provas jogadas na carreira.</p>')+'</section>';
+    body='<section class="fx-month"><header><span>Palmarés</span><small>Títulos reais de antes do jogo e da carreira</small></header>'+nt606Html(c)+'</section>';
   }
   return '<div class="fx-page nt91">'+nav+hero+body+'</div>';
 }
@@ -32712,6 +32702,57 @@ function nt609Geral(c){
     '</div><div class="nt609-r">'+
     '<section class="fx-month"><header><span>Próximo jogo</span></header>'+nt609Next(c)+'</section>'+nt609Lists(c)+
     '</div></div>';
+}
+
+// ===== V6.10 · Seleções: Competições juntas, Recordes como nos clubes, Histórico só com o Palmarés =====
+function nt610Comp(c,tours){
+  const D=nt606Data(c),byL=new Map(D.map(m=>[m.label,m]));
+  const keys=[...NT92_K.filter(k=>NT92_EL[k](c)||tours.some(T=>T.k===k&&T.teams.includes(c))),...new Set(tours.filter(T=>T.k.startsWith('old')&&T.teams.includes(c)).map(T=>T.k))];
+  const items=keys.map(k=>{const Ts=tours.filter(T=>T.k===k&&T.teams.includes(c));return {name:NT92_C[k]?.n??Ts[0]?.cname??k,Ts};});
+  for(const m of D)if(!items.some(x=>x.name===m.label))items.push({name:m.label,Ts:[]});
+  const rank=s=>s==='Campeão'?1:s==='Finalista'?2:/^\d+\.º/.test(s)?parseInt(s):s==='Meias-finais'?3.5:s==='Quartos de final'?5:s==='Fase de grupos'?9:99;
+  const last=l=>[...l].sort((a,b)=>pl605Key(b)-pl605Key(a))[0];
+  const rows=items.map(({name,Ts})=>{
+    const m=byL.get(name)??{w:[],v:[],t:[]};
+    let best=m.w.length?'Campeão ('+last(m.w)+')':m.v.length?'2.º lugar ('+last(m.v)+')':m.t.length?'3.º lugar ('+last(m.t)+')':null;
+    if(!best){const st=Ts.map(T=>nt92Stage(T,c)).filter(s=>s&&rank(s)<99).sort((a,b)=>rank(a)-rank(b));best=st[0]??null;}
+    const n=v=>v?'<b>'+v+'</b>':'<span class="muted">0</span>';
+    return '<tr><td><b>'+esc(name)+'</b></td><td class="c">'+n(m.w.length)+'</td><td class="c">'+n(m.v.length)+'</td><td class="c">'+n(m.t.length)+'</td><td>'+(best?esc(best):'<span class="muted">—</span>')+'</td></tr>';
+  }).join('');
+  return '<section class="fx-month"><header><span>Competições</span><small>títulos e pódios de sempre</small></header><div class="scroll"><table class="fx-table"><thead><tr><th>Prova</th><th class="c">Títulos</th><th class="c">2.º lugar</th><th class="c">3.º lugar</th><th>Melhor resultado</th></tr></thead><tbody>'+
+    (rows||'<tr><td colspan="5" class="muted">Esta seleção ainda não jogou nenhuma prova.</td></tr>')+'</tbody></table></div></section>';
+}
+function nt610Rec(c,games){
+  const none='<span class="muted">Ainda sem registo</span>';
+  const vs=o=>FLAG_DEF[o]?flagIcon(o)+' '+esc(o):o===NT92_MHC?'Montreux HC':esc(o);
+  const where=G=>esc(G.T.cname)+' '+esc(String(G.T.y))+(G.g.ph?' <span class="muted">('+esc(G.g.ph)+')</span>':'');
+  let win=null,loss=null;
+  for(const G of games){const d=G.me-G.op;
+    if(d>0&&(!win||d>win.me-win.op||(d===win.me-win.op&&G.me>win.me)))win=G;
+    if(d<0&&(!loss||d<loss.me-loss.op||(d===loss.me-loss.op&&G.op>loss.op)))loss=G;}
+  const res=G=>G?'<b>'+G.me+'–'+G.op+'</b> frente a '+vs(G.opp)+' · '+where(G):none;
+  const ps=state.players.filter(p=>p.nationality===c&&p.nt91);
+  const top=k=>{let b=null;for(const p of ps){const v=p.nt91[k]??0;if(v>0&&(!b||v>b.nt91[k]||(v===b.nt91[k]&&(p.nt91.c??0)>(b.nt91.c??0))))b=p;}return b;};
+  const pl=p=>p?playerLink(p):'—';
+  const caps=top('c'),gls=top('g');
+  // golos numa prova e num encontro (pelos marcadores dos jogos da carreira)
+  const byT=new Map();let match=null;
+  for(const G of games){
+    const per=new Map();
+    for(const x of (G.g.sc??[]).filter(x=>x[0]===c)){const key=x[1]??x[2];per.set(key,{id:x[1],name:x[2],n:(per.get(key)?.n??0)+1});}
+    for(const [key,o] of per){
+      if(!match||o.n>match.n)match={...o,G};
+      const tk=G.T.lab+'|'+key,t=byT.get(tk)??{id:o.id,name:o.name,n:0,T:G.T};t.n+=o.n;byT.set(tk,t);
+    }
+  }
+  let tour=null;for(const t of byT.values())if(!tour||t.n>tour.n)tour=t;
+  const who=o=>Number.isInteger(o.id)&&state.players[o.id]?playerLink(state.players[o.id]):esc(o.name);
+  return '<div class="ck-grid"><section class="fx-month"><header><span>Resultados</span></header>'+clubRows([['Maior vitória de sempre',res(win)],['Maior derrota de sempre',res(loss)]])+'</section>'+
+    '<section class="fx-month"><header><span>Jogadores</span></header>'+clubRows([
+      ['Recorde de internacionalizações',caps?'<b>'+caps.nt91.c+'</b> · '+pl(caps):none],
+      ['Recorde de golos na seleção',gls?'<b>'+gls.nt91.g+'</b> · '+pl(gls):none],
+      ['Recorde de golos numa prova',tour?'<b>'+tour.n+'</b> · '+who(tour)+' · '+esc(tour.T.cname)+' '+esc(String(tour.T.y)):none],
+      ['Recorde de golos num encontro',match?'<b>'+match.n+'</b> · '+who(match)+' · frente a '+vs(match.G.opp)+' · '+where(match.G):none]])+'</section></div>';
 }
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
