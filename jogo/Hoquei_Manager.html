@@ -7397,7 +7397,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 6.13</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 6.14</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -27898,7 +27898,7 @@ function us73Create(k){
     const o=it59Make(k,s,[it59Ser(0,0,s[0],s[1],1,2)]);o.lab={[s[0]]:'1.º',[s[1]]:'2.º'};
     // a fase de grupo acaba na véspera: a final fica no dia marcado (só passa para a semana seguinte se a fase acabar depois)
     const d=it59D(US73_D.fin,{y:state.year,sh:0}),t=state.today??0;
-    o.sh=t<d?0:Math.ceil((t+DAY52-d)/(7*DAY52))*7*DAY52;return it59Put(k,o);
+    o.sh=t<=d?0:Math.ceil((t+DAY52-d)/(7*DAY52))*7*DAY52;return it59Put(k,o);
   }
   return null;
 }
