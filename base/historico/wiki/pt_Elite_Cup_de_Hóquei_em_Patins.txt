@@ -1,0 +1,148 @@
+{{Info/Torneio de Futebol
+|nome               = Elite Cup de Hóquei em Patins
+|nomecódigo         = 
+|logo               =[[File:Roller hockey pictogram.svg|80px]][[Imagem:Portuguese shield.svg|50px]][[File:Roller hockey pictogram.svg|80px]]
+|legenda_logo       = 
+|entidade           = ANACP
+|n_edições          = 7 (3 oficiais)
+|outros_nomes       = Elite Cup
+|local_disputa      = 
+|n_equipes          = 8
+|sistema            = [[Campeonatos e torneios#Sistemas eliminatórios|Eliminatórias]]
+|primeiro_vencedor  = [[Óquei Clube de Barcelos|OC Barcelos]] (1ª ed. oficial)
+|último_vencedor    = [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+|total_jogos        = 
+|total_golos        = 
+|divisões           =
+|current            = 
+}}
+
+A '''Elite Cup''' é uma competição portuguesa de clubes de [[Hóquei em Patins]] disputada no início da época. O seu actual vencedor é o SL Benfica.<ref>https://maisribatejo.pt/2023/09/17/benfica-e-o-grande-vencedor-da-elite-cup-de-hoquei-em-patins/</ref>
+
+== História ==
+Criada em 2016 e organizada pela Associação Nacional de Clubes de Patinagem (ANACP), a Elite Cup é um torneio que junta, na pré-época, as oito primeiras equipas do campeonato nacional anterior, disputado em sistema de final-oito, em eliminatórias a uma só mão.<ref>https://fpp.pt/ja-e-conhecido-o-calendario-da-elite-cup-2023-by-auditiv/</ref>
+
+Até 2019, era considerado apenas um torneio amigável passando a ser reconhecido pela Federação de Patinagem de Portugal como um troféu oficial no ano de 2021.<ref>https://www.record.pt/modalidades/hoquei-em-patins/detalhe/luis-senica-e-a-elite-cup-inicio-de-temporada-forte</ref>
+
+==Vencedores==
+{| class="wikitable"
+|+Torneio particular
+!width=100|Época
+!width=170|Vencedor
+!width=120|Resultado
+!width=170|Finalista
+!width=200|Local
+|-align=center
+|'''[[Elite Cup de Hóquei em Patins de 2016|2016]]'''
+|'''[[Hóquei em patins do Sporting Clube de Portugal|Sporting]]'''
+|align="center"| 3–1
+|[[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+|{{PORb}} [[Coimbra]]
+|-align=center
+|'''[[Elite Cup de Hóquei em Patins de 2017|2017]]'''
+|'''[[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]'''
+|align="center"| 4–1
+|[[Hóquei em patins do Sporting Clube de Portugal|Sporting]]
+|{{PORb}} [[Coimbra]]
+|-align=center
+|'''[[Elite Cup de Hóquei em Patins 2018|2018]]'''
+|'''[[Hóquei em patins do Sporting Clube de Portugal|Sporting]]'''
+|align="center"| 5–4
+|[[União Desportiva Oliveirense|Oliveirense]]
+|{{PORb}} [[Portimão]]
+|-align=center
+|'''2019'''
+|'''[[Hóquei em patins do Futebol Clube do Porto|FC Porto]]'''
+|align="center"| 2–2 (2–1 gp)
+|[[Hóquei em patins do Sporting Clube de Portugal|Sporting]]
+|{{PORb}} [[Portimão]]
+|-align=center
+|'''2020'''
+|colspan=4|Edição não realizada devido à [[Pandemia de COVID-19]]
+|-align=center
+!colspan=5|Edições oficiais
+|-align=center
+|'''[[Elite Cup de Hóquei em Patins 2021|2021]]'''
+|'''[[Óquei Clube de Barcelos|OC Barcelos]]'''
+|align="center"| 6–3
+|[[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+|{{PORb}} [[Tomar]]
+|-align=center
+|'''2022'''
+|'''[[Hóquei em patins do Futebol Clube do Porto|FC Porto]]'''
+|align="center"| 4–1
+|[[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+|{{PORb}} [[Tomar]]
+|-align=center
+|'''[[Elite Cup de Hóquei em Patins 2023|2023]]'''
+|'''[[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]'''
+|align="center"| 4–3
+|[[Hóquei em patins do Sporting Clube de Portugal|Sporting CP]]
+|{{PORb}} [[Tomar]]
+|-align=center
+|'''2024'''
+|'''[[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]'''
+|align="center"| 3–2
+|[[Hóquei em patins da União Desportiva Oliveirense|UD Oliveirense]]
+|{{PORb}} [[Odivelas]]
+|-align=center
+|'''2025'''
+|'''[[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]'''
+|align="center"| 4–2
+|[[Hóquei em patins do Sporting Clube de Portugal|Sporting CP]]
+|{{PORb}} [[Odivelas]]
+|- align="center"
+|'''2026'''
+|'''[[Hóquei em patins do Futebol Clube do Porto|FC Porto]]'''
+| align="center" |4–2
+|'''[[Óquei Clube de Barcelos|OC Barcelos]]'''
+|
+|}
+
+==Palmarés==
+Apenas contabilizadas edicões oficiais.
+{| class="wikitable sortable"
+|-
+!scope="col"|Clube
+!scope="col"|Títulos
+!scope="col"|Vice
+!scope="col" class="unsortable"| Épocas dos Títulos
+|-
+| [[Hóquei em patins do Sport Lisboa e Benfica|'''SL Benfica''']]
+| align="center" | 3
+| align="center" | 1
+| 2023, 2024, 2025
+|-
+| [[Hóquei em patins do Futebol Clube do Porto|'''FC Porto''']]
+| align="center"| 2
+| align="center"| 1
+| 2022, 2026
+|-
+| '''{{nowrap|[[Óquei Clube de Barcelos|OC Barcelos]]}}'''
+| align="center"| 1
+| align="center"| 1
+|  2021
+|-
+| [[Hóquei em patins do Sporting Clube de Portugal|'''Sporting CP''']]
+| align="center" | – 
+| align="center" | 2
+|  – 
+|-
+| [[Hóquei em patins da União Desportiva Oliveirense|'''UD Oliveirense''']]
+| align="center" | – 
+| align="center" | 1
+|  – 
+|}
+{{Referências}}
+
+==Ligações externas==
+*{{link|pt|2=http://fpp.pt/ |3=Site oficial da Federação de Patinagem de Portugal}}
+*{{link|pt|2=http://hoqueipatins.com |3=Portal HóqueiPatins - Todos os resultados de Hóquei em Patins}}
+*{{link|pt|2=https://www.plurisports.com/index.php/pt/component/joomsport/table/1397?gr_id=0|3=Portal plurisports}}
+*{{link|pt|2=http://www.multidesportos.pt/elite-cup-hoquei-patins-2016-calendario-jogos/|3=Portal multidesportos}}
+*{{link|pt|2=http://www.record.xl.pt/modalidades/hoquei-em-patins/detalhe/elite-cup-resultados-e-marcadores.html|3=Portal record}}
+
+{{Hóquei em Patins em Portugal}}
+{{Hóquei em Patins no Mundo}}
+
+[[Categoria:Competições de hóquei em patins de Portugal]]

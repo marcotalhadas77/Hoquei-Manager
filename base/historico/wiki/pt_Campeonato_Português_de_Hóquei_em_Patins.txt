@@ -1,0 +1,681 @@
+{{Mais notas||esp|pt|data=julho de 2023}}
+{{Info/Competição de Futebol
+|nome               = Campeonato Português<br /> de Hóquei em Patins
+|nomecódigo         = 
+|logo               = 
+|legenda_logo       =
+|entidade           = [[Federação Portuguesa de Patinagem]]
+|ano                = 1938
+|n_edições          = 84
+|outros_nomes       = 
+|n_equipas          = 14
+|sistema            = [[Campeonatos_e_torneios#Torneios_de_temporada|Campeonato]] em [[Competições de todos contra todos|Pontos Corridos]] (1ª Fase)<br />[[Campeonatos e torneios#Sistemas eliminatórios|Eliminatórias]] (2ª Fase)
+|local_disputa      = {{POR}}
+|atual_campeão      = [[Hóquei em patins do Sport Lisboa e Benfica|Benfica]]<br>(25° título)
+|maior_campeão      = [[Hóquei em patins do Futebol Clube do Porto|Porto]]<br>(26 títulos)
+|divisões           =
+|current            = Campeonato Português de Hóquei em Patins de 2024-25
+}}
+
+O [[Campeonato Português de Hóquei em Patins]] é um campeonato de [[Hóquei em Patins]] profissional disputado em [[Portugal]] desde a temporada de 1938–39, sendo o primeiro campeão português o Sporting CP.<ref>{{Citar web|url=https://arquivo.hoqueipatins.pt/documentos/campeoes.htm|titulo=hoqueipatins.pt - TODOS OS CAMPEÕES|acessodata=2025-04-10|website=arquivo.hoqueipatins.pt}}</ref><ref>{{citar web|url=https://www.dazn.com/pt-PT/news/h%C3%B3quei-em-patins/que-equipas-ja-venceram-o-campeonato-nacional-de-hoquei-em-patins/jafjidcox7u51u96y9a329h8s|titulo=Que equipas já venceram o campeonato nacional de hóquei em patins?|data=26-6-2024|website=DAZN}}</ref> 
+
+O atual campeão é o [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]].
+
+{{clear}}
+
+==Vencedores==
+{| class="wikitable"
+|-
+!rowspan=2 width=5%|Época
+! rowspan="96" width="1%" bgcolor="ffffff" |
+!colspan=4|Tabela de Classificações
+|-
+!width=15%|Campeão
+!width=15%|Segundo Classificado
+!width=15%|Terceiro Classificado
+!width=15%|Quarto Classificado
+|- align="center"
+|[[Campeonato Português de Hóquei em Patins de 2024-25|2025–26]]
+|[[Hóquei em patins do Sport Lisboa e Benfica|'''SL Benfica''']] (25)
+|[[Hóquei em patins do Sporting Clube de Portugal|Sporting]]
+| colspan="2" |FC Porto e OC Barcelos
+|- align="center"
+|[[Campeonato Português de Hóquei em Patins de 2024-25|2024–25]]
+|[[Hóquei em patins do Futebol Clube do Porto|'''FC Porto''']] (26)
+|[[Óquei Clube de Barcelos|'''OC Barcelos''']]
+| colspan="2" |Sporting e Benfica
+|- align="center"
+|[[Campeonato Português de Hóquei em Patins de 2023-24|2023–24]]
+|[[Hóquei em patins do Futebol Clube do Porto|'''FC Porto''']] (25)
+|[[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| colspan="2" |Sporting e Oliveirense 
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 2022–23|2022–23]]
+|[[Hóquei em patins do Sport Lisboa e Benfica|'''SL Benfica''']] (24)
+|[[Hóquei em patins do Sporting Clube de Portugal|Sporting]]
+|colspan=2| FC Porto e OC Barcelos
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 2021–22|2021–22]]
+|[[Hóquei em patins do Futebol Clube do Porto|'''FC Porto''']] (24)
+|[[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+|colspan=2| OC Barcelos e Sporting
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 2020–21|2020–21]]
+|[[Hóquei em patins do Sporting Clube de Portugal|'''Sporting''']] (9)
+|[[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+|colspan=2| OC Barcelos e Benfica
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 2019–20|2019–20]]
+|colspan=4| Campeonato cancelado devido à [[Pandemia de COVID-19 em Portugal|pandemia de COVID–19]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 2018–19|2018–19]]
+|[[Hóquei em patins do Futebol Clube do Porto|'''FC Porto''' ]] (23)
+|[[Hóquei em patins da União Desportiva Oliveirense|Oliveirense]]
+|[[Hóquei em patins do Sporting Clube de Portugal|Sporting]]
+|[[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 2017–18|2017–18]]
+|[[Hóquei em patins do Sporting Clube de Portugal|'''Sporting''']] (8)
+|[[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+|[[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+|[[Hóquei em patins da União Desportiva Oliveirense|Oliveirense]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 2016–17|2016–17]]
+|[[Hóquei em patins do Futebol Clube do Porto|'''FC Porto''']] (22)
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Hóquei em patins da União Desportiva Oliveirense|Oliveirense]]
+| [[Hóquei em patins do Sporting Clube de Portugal|Sporting]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 2015–16|2015–16]]
+|[[Hóquei em patins do Sport Lisboa e Benfica|'''SL Benfica''']] (23)
+| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Hóquei em patins da União Desportiva Oliveirense|Oliveirense]]
+| [[Hóquei em patins do Sporting Clube de Portugal|Sporting]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 2014–15|2014–15]]
+|'''[[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]''' (22)
+| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Hóquei em patins da União Desportiva Oliveirense|Oliveirense]]
+|[[Associação Desportiva de Valongo|AD Valongo]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 2013–14|2013–14]]
+| [[Associação Desportiva de Valongo|'''AD Valongo''']]
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Associação Juventude de Viana|AJ Viana]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 2012–13|2012–13]]
+| [[Hóquei em patins do Futebol Clube do Porto|'''FC Porto''']] (21)
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Hóquei em patins da União Desportiva Oliveirense|Oliveirense]]
+| [[Associação Desportiva de Valongo|AD Valongo]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 2011–12|2011–12]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|'''SL Benfica''']] (21)
+| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Candelária Sport Clube|Candelária SC]]
+| [[Hóquei em patins da União Desportiva Oliveirense|Oliveirense]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 2010–11|2010–11]]
+| [[Hóquei em patins do Futebol Clube do Porto|'''FC Porto''']] (20)
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Hóquei em patins da União Desportiva Oliveirense|Oliveirense]]
+| [[Candelária Sport Clube|Candelária SC]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 2009–10|2009–10]]
+| [[Hóquei em patins do Futebol Clube do Porto|'''FC Porto''']] (19)
+| [[Associação Juventude de Viana|AJ Viana]]
+| [[Hóquei em patins da União Desportiva Oliveirense|Oliveirense]]
+| [[Candelária Sport Clube|Candelária SC]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 2008–09|2008–09]]
+| [[Hóquei em patins do Futebol Clube do Porto|'''FC Porto''']] (18)
+| [[Associação Juventude de Viana|AJ Viana]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Hóquei em patins da União Desportiva Oliveirense|Oliveirense]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 2007–08|2007–08]]
+| [[Hóquei em patins do Futebol Clube do Porto|'''FC Porto''']] (17)
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Associação Juventude de Viana|AJ Viana]]
+| [[Hóquei em patins da União Desportiva Oliveirense|Oliveirense]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 2006–07|2006–07]]
+| [[Hóquei em patins do Futebol Clube do Porto|'''FC Porto''']] (16)
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Hóquei em patins da União Desportiva Oliveirense|Oliveirense]]
+| [[Óquei Clube de Barcelos|OC Barcelos]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 2005–06|2005–06]]
+| [[Hóquei em patins do Futebol Clube do Porto|'''FC Porto''']] (15)
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Óquei Clube de Barcelos|OC Barcelos]]
+| [[Associação Juventude de Viana|AJ Viana]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins  de 2004–05|2004–05]]
+| [[Hóquei em patins do Futebol Clube do Porto|'''FC Porto''']] (14)
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Hóquei em patins da União Desportiva Oliveirense|Oliveirense]]
+| [[Óquei Clube de Barcelos|OC Barcelos]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins  de 2003–04|2003–04]]
+| [[Hóquei em patins do Futebol Clube do Porto|'''FC Porto''']] (13)
+| [[Óquei Clube de Barcelos|OC Barcelos]]
+| [[Hóquei em patins da União Desportiva Oliveirense|Oliveirense]]
+| [[Clube Desportivo de Paço de Arcos|CD Paço de Arcos]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins  de 2002–03|2002–03]]
+| [[Hóquei em patins do Futebol Clube do Porto|'''FC Porto''']] (12)
+| [[Óquei Clube de Barcelos|OC Barcelos]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Clube Infante de Sagres|Clube Infante Sagres]]
+|- align=center
+|[[Campeonato Nacional de Hóquei em Patins de 2001–02|2001–02]]
+| [[Hóquei em patins do Futebol Clube do Porto|'''FC Porto''']] (11)
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Óquei Clube de Barcelos|OC Barcelos]]
+| [[Clube Infante de Sagres|Clube Infante Sagres]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 2000–01|2000–01]]
+| [[Óquei Clube de Barcelos|'''OC Barcelos''']] (3)
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Hóquei em patins da União Desportiva Oliveirense|Oliveirense]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1999–00|1999–00]]
+| [[Hóquei em patins do Futebol Clube do Porto|'''FC Porto''']] (10)
+| [[Óquei Clube de Barcelos|OC Barcelos]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Clube Desportivo de Paço de Arcos|CD Paço de Arcos]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1998–99|1998–99]]
+| [[Hóquei em patins do Futebol Clube do Porto|'''FC Porto''']] (9)
+| [[Óquei Clube de Barcelos|OC Barcelos]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| Barcelinhos
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1997–98|1997–98]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|'''SL Benfica''']] (20)
+| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Clube Desportivo de Paço de Arcos|CD Paço de Arcos]]
+| [[Óquei Clube de Barcelos|OC Barcelos]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1996–97|1996–97]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|'''SL Benfica''']] (19)
+| [[Óquei Clube de Barcelos|OC Barcelos]]
+| [[Hóquei em patins da União Desportiva Oliveirense|Oliveirense]]
+| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1995–96|1995–96]]
+| [[Óquei Clube de Barcelos|'''OC Barcelos''']] (2)
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Associação de Cultura e Recreio de Gulpilhares|ACR Gulpilhares]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1994–95|1994–95]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|'''SL Benfica''']] (18)
+| [[Óquei Clube de Barcelos|OC Barcelos]]
+| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Associação Desportiva de Valongo|AD Valongo]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1993–94|1993–94]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|'''SL Benfica''']] (17)
+| [[Óquei Clube de Barcelos|OC Barcelos]]
+| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Associação Desportiva de Valongo|AD Valongo]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1992–93|1992–93]]
+| [[Óquei Clube de Barcelos|'''OC Barcelos''']]
+| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Hóquei Clube de Turquel|HC Turquel]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1991–92|1991–92]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|'''SL Benfica''']] (16)
+| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Óquei Clube de Barcelos|OC Barcelos]]
+| [[Associação Desportiva de Valongo|AD Valongo]]
+ |- align=center
+|[[Campeonato Português de Hóquei em Patins de 1990–91|1990–91]]
+| [[Hóquei em patins do Futebol Clube do Porto|'''FC Porto''']] (8)
+| [[Óquei Clube de Barcelos|OC Barcelos]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Associação Desportiva de Valongo|AD Valongo]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1989–90|1989–90]]
+| [[Hóquei em patins do Futebol Clube do Porto|'''FC Porto''']] (7)
+| [[Óquei Clube de Barcelos|OC Barcelos]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Hóquei em patins do Sporting Clube de Portugal|Sporting CP]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1988–89|1988–89]]
+| [[Hóquei em patins do Futebol Clube do Porto|'''FC Porto''']] (6)
+| [[Óquei Clube de Barcelos|OC Barcelos]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Hóquei em patins da União Desportiva Oliveirense|Oliveirense]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1987–88|1987–88]]
+| [[Hóquei em patins do Sporting Clube de Portugal|'''Sporting CP''']] (7)
+| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Clube Desportivo de Paço de Arcos|CD Paço de Arcos]]
+| [[Óquei Clube de Barcelos|OC Barcelos]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1986–87|1986–87]]
+| [[Hóquei em patins do Futebol Clube do Porto|'''FC Porto''']] (5)
+| [[Hóquei em patins da União Desportiva Oliveirense|Oliveirense]]
+| [[Hóquei em patins do Sporting Clube de Portugal|Sporting CP]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1985–86|1985–86]]
+| [[Hóquei em patins do Futebol Clube do Porto|'''FC Porto''']] (4)
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Hóquei em patins do Sporting Clube de Portugal|Sporting CP]]
+| [[Associação Desportiva Sanjoanense|AD Sanjoanense]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1984–85|1984–85]]
+| [[Hóquei em patins do Futebol Clube do Porto|'''FC Porto''']] (3)
+| [[Hóquei em patins do Sporting Clube de Portugal|Sporting CP]]
+| [[Associação Desportiva Sanjoanense|AD Sanjoanense]]
+| GDS Cascais
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1983–84|1983–84]]
+| [[Hóquei em patins do Futebol Clube do Porto|'''FC Porto''']] (2)
+| [[Hóquei em patins do Sporting Clube de Portugal|Sporting CP]]
+| [[Associação Juventude de Viana|AJ Viana]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1982–83|1982–83]]
+| [[Hóquei em patins do Futebol Clube do Porto|'''FC Porto''']]
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Hóquei em patins do Sporting Clube de Portugal|Sporting CP]]
+| [[Grupo Desportivo de Sesimbra|Sesimbra]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1981–82|1981–82]]
+| [[Hóquei em patins do Sporting Clube de Portugal|'''Sporting CP''']] (6)
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Associação Juventude de Viana|AJ Viana]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1980–81|1980–81]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|'''SL Benfica''']] (15)
+| [[Hóquei em patins do Sporting Clube de Portugal|Sporting CP]]
+| [[Associação Desportiva de Valongo|AD Valongo]]
+| [[Grupo Desportivo de Sesimbra|Sesimbra]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1979–80|1979–80]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|'''SL Benfica''']] (14)
+| [[Hóquei em patins do Sporting Clube de Portugal|Sporting CP]]
+| [[Associação Desportiva de Valongo|AD Valongo]]
+| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1978–79|1978–79]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|'''SL Benfica''']] (13)
+| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Clube Infante de Sagres|Clube Infante Sagres]]
+| [[Hóquei em patins da União Desportiva Oliveirense|Oliveirense]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1977–78|1977–78]]
+| [[Hóquei em patins do Sporting Clube de Portugal|'''Sporting CP''']] (5)
+| AD Oeiras
+| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1976–77|1976–77]]
+| [[Hóquei em patins do Sporting Clube de Portugal|'''Sporting CP''']] (4)
+| AD Oeiras
+| [[Associação Desportiva de Valongo|AD Valongo]]
+| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1975–76|1975–76]]
+| [[Hóquei em patins do Sporting Clube de Portugal|'''Sporting CP''']] (3)
+| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [Http://www.ajsalesiana.pt AJ Salesiana]
+| AD Oeiras
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1974–75|1974–75]]
+| [[Hóquei em patins do Sporting Clube de Portugal|'''Sporting CP''']] (2)
+| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Associação Desportiva de Valongo|AD Valongo]]
+| [Http://www.ajsalesiana.pt AJ Salesiana]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1973–74|1973–74]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|'''SL Benfica''']] (12)
+| [[Clube Infante de Sagres|Clube Infante Sagres]]
+| [[Hóquei em patins do Sporting Clube de Portugal|Sporting CP]]
+| AD Oeiras
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1972–73|1972–73]]
+| '''{{nowrap|[[Grupo Desportivo de Maputo|GD Lourenço Marques]]}} ([[Moçambique|MOÇ]])''' (3)
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| GD Banco Comercial Angola ([[Angola|ANG]])
+| [[Sport Luanda e Benfica|S. Luanda e Benfica]] ([[Angola|ANG]])
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1971–72|1971–72]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|'''SL Benfica''']] (11)
+| GD Banco Comercial Angola ([[Angola|ANG]])
+| [[Ferroviário de Lourenço Marques]] ([[Moçambique|MOÇ]])
+| [[Hóquei em patins do Sporting Clube de Portugal|Sporting CP]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1970–71|1970–71]]
+| '''{{nowrap|[[Grupo Desportivo de Maputo|GD Lourenço Marques]]}} ([[Moçambique|MOÇ]])''' (2)
+| [[Ferroviário de Lourenço Marques]] ([[Moçambique|MOÇ]])
+| GD Banco Comercial Angola ([[Angola|ANG]])
+| [[Clube Infante de Sagres|Clube Infante Sagres]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1969–70|1969–70]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|'''SL Benfica''']] (10)
+| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| AA Moçambique ([[Moçambique|MOÇ]])
+| [[Sport Luanda e Benfica|S. Luanda e Benfica]] ([[Angola|ANG]])
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1968–69|1968–69]]
+| '''{{nowrap|[[Grupo Desportivo de Maputo|GD Lourenço Marques]]}} ([[Moçambique|MOÇ]])'''
+| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Sport Luanda e Benfica|S. Luanda e Benfica]] ([[Angola|ANG]])
+| AC Moçâmedes ([[Angola|ANG]])
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1967–68|1967–68]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|'''SL Benfica''']] (9)
+| [[Ferroviário de Lourenço Marques]] ([[Moçambique|MOÇ]])
+| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Sport Luanda e Benfica|S. Luanda e Benfica]] ([[Angola|ANG]])
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1966–67|1966–67]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|'''SL Benfica''']] (8)
+| CD Malhangalene ([[Moçambique|MOÇ]])
+| [[Ferroviário de Lourenço Marques]] ([[Moçambique|MOÇ]])
+| AC Moçâmedes ([[Angola|ANG]])
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1965–66|1965–66]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|'''SL Benfica''']] (7)
+| [[Ferroviário de Lourenço Marques]] ([[Moçambique|MOÇ]])
+| [[Clube Atlético de Campo de Ourique]]
+| [[Clube Infante de Sagres|Clube Infante Sagres]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1964–65|1964–65]]
+| [[Grupo Desportivo Fabril do Barreiro|'''GD CUF''']]
+| AD Oeiras
+| [[Clube Atlético de Campo de Ourique]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+|- align=center
+|1963–64
+|rowspan=2 colspan=4| ''Campeonato não disputado.''{{efn|name=Taça|group=N|Devido a disputas regionais sobre a alteração do formato para liga nacional, um nova competição em formato de liga, a [[Taça de Portugal de Hóquei em Patins]] foi disputada em 1962–63<ref>.http://www.rinkhockey.net/portugal63.pdf</ref> e 1963–64.<ref>http://www.rinkhockey.net/portugal64.pdf</ref>}}
+|- align=center
+|1962–63
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1961–62|1961–62]]
+| '''[[Ferroviário de Lourenço Marques]] ([[Moçambique|MOÇ]])''' 
+| SL Benfica
+| Académico FC
+| Sporting CP
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1960–61|1960–61]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|'''SL Benfica''']] (6)
+| [[Clube Atlético de Campo de Ourique|Campo de Ourique]]
+| [[Clube Desportivo de Paço de Arcos|CD Paço de Arcos]]
+| SNECI Lourenço Marques ([[Moçambique|MOÇ]])
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1959–60|1959–60]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|'''SL Benfica''']] (5)
+| [[Clube Desportivo de Paço de Arcos|CD Paço de Arcos]]
+| [[Clube Atlético de Campo de Ourique]]
+|
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1958–59|1958–59]]
+| '''HC Sintra''' (4)
+| [[Clube Atlético de Campo de Ourique]]
+| [[Clube Desportivo de Paço de Arcos|CD Paço de Arcos]]
+|
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1957–58|1957–58]]
+| '''HC Sintra''' (3)
+| [[Clube Desportivo de Paço de Arcos|CD Paço de Arcos]]
+|
+|
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1956–57|1956–57]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|'''SL Benfica''']] (4)
+| GDS Cascais
+| [[Clube Desportivo de Paço de Arcos|CD Paço de Arcos]]
+|
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1955–56|1955–56]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|'''SL Benfica''']] (3)
+| [[Clube Infante de Sagres|Clube Infante Sagres]]
+| Académico FC
+|
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1954–55|1954–55]]
+| [[Clube Desportivo de Paço de Arcos|'''CD Paço de Arcos''']] (8)
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Clube Atlético de Campo de Ourique]]
+|
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1953–54|1953–54]]
+| [[Clube Atlético de Campo de Ourique|'''Campo de Ourique''']]
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Clube Desportivo de Paço de Arcos|CD Paço de Arcos]]
+|
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1952–53|1952–53]]
+| [[Clube Desportivo de Paço de Arcos|'''CD Paço de Arcos''']] (7)
+| [[Clube Atlético de Campo de Ourique]]
+| [[Clube Infante de Sagres|Clube Infante Sagres]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1951–52|1951–52]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|'''SL Benfica''']] (2)
+| [[Clube Desportivo de Paço de Arcos|CD Paço de Arcos]]
+| HC Sintra
+| [[Clube Atlético de Campo de Ourique]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1950–51|1950–51]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|'''SL Benfica''']]
+| [[Clube Desportivo de Paço de Arcos|CD Paço de Arcos]]
+| HC Sintra
+| [[Clube Infante de Sagres|Clube Infante Sagres]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1949–50|1949–50]]
+| [[Hóquei Clube de Sintra|'''HC Sintra''']] (2)
+| [[Clube Desportivo de Paço de Arcos|CD Paço de Arcos]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Clube Infante de Sagres|Clube Infante Sagres]]
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1948–49|1948–49]]
+| [[Hóquei Clube de Sintra|'''HC Sintra''']]
+| [[Clube Desportivo de Paço de Arcos|CD Paço de Arcos]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+|
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1947–48|1947–48]]
+| [[Clube Desportivo de Paço de Arcos|'''CD Paço de Arcos''']] (6)
+| HC Sintra
+| [[Clube Infante de Sagres|Clube Infante Sagres]]
+|
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1946–47|1946–47]]
+| [[Clube Desportivo de Paço de Arcos|'''CD Paço de Arcos''']] (5)
+| HC Sintra
+| [[Clube Infante de Sagres|Clube Infante Sagres]]
+|
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1945–46|1945–46]]
+| [[Clube Desportivo de Paço de Arcos|'''CD Paço de Arcos''']] (4)
+| HC Sintra
+| [[Clube Infante de Sagres|Clube Infante Sagres]]
+|
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1944–45|1944–45]]
+| [[Clube Desportivo de Paço de Arcos|'''CD Paço de Arcos''']] (3)
+| HC Sintra
+| [[Clube Futebol Benfica]]
+|
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1943–44|1943–44]]
+| [[Clube Desportivo de Paço de Arcos|'''CD Paço de Arcos''']] (2)
+| HC Sintra
+| Académico FC
+|
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1942–43|1942–43]]
+| '''[[Clube Futebol Benfica]]''' (3)
+| Académico FC
+| [[Clube Desportivo de Paço de Arcos|CD Paço de Arcos]]
+|
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1941–42|1941–42]]
+| [[Clube Desportivo de Paço de Arcos|'''CD Paço de Arcos''']]
+| [[Clube Futebol Benfica]]
+|
+|
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1940–41|1940–41]]
+| '''[[Clube Futebol Benfica]]''' (2)
+| [[Clube Desportivo de Paço de Arcos|CD Paço de Arcos]]
+| Estrela e Vigorosa
+|
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1939–40|1939–40]]
+| '''[[Clube Futebol Benfica]]'''
+| [[Clube Infante de Sagres|Clube Infante Sagres]]
+|
+|
+|- align=center
+|[[Campeonato Português de Hóquei em Patins de 1938–39|1938–39]]
+| [[Hóquei em patins do Sporting Clube de Portugal|'''Sporting CP''']]
+| [[Clube Infante de Sagres|Clube Infante Sagres]]
+|
+|
+|}
+{{listanota}}
+
+==Palmarés==
+{| class="wikitable sortable"
+|-
+!scope="col"|Clube
+!scope="col"|Títulos
+!scope="col"|Vice
+!scope="col" class="unsortable"| Épocas dos Títulos
+|-
+| [[Hóquei em patins do Futebol Clube do Porto|'''FC Porto''']]
+| align="center"| 26
+| align="center"| 14
+| 1982–83, 1983–84, 1984–85, 1985–86, 1986–87, 1988–89, 1989–90, 1990–91, 1998–99, 1999–00, 2001–02, 2002–03, 2003–04, 2004–05, 2005–06, 2006–07, 2007–08, 2008–09, 2009–10, 2010–11, 2012–13, 2016–17, 2018–19, 2021–22, 2023–24, 2024–25
+|-
+| [[Hóquei em patins do Sport Lisboa e Benfica|'''SL Benfica''']]
+| align="center"| 25
+| align="center"| 20
+| 1950–51, 1951–52, 1955–56, 1956–57, 1959–60, 1960–61, 1965–66 1966–67, 1967–68, 1969–70, 1971–72, 1973–74, 1978–79, 1979–80, 1980–81, 1991–92, 1993–94, 1994–95, 1996–97, 1997–98, 2011–12, 2014–15, 2015–16, 2022–23, 2025-26
+|-
+| [[Hóquei em patins do Sporting Clube de Portugal|'''Sporting CP''']]
+| align="center" | 9
+| align="center" | 6
+| 1938–39, 1974–75, 1975–76, 1976–77, 1977–78, 1981–82, 1987–88,  2017–18,  2020–21
+|-
+| [[Clube Desportivo de Paço de Arcos|'''CD Paço de Arcos''']]
+| align="center"| 8
+| align="center"| 7
+| 1941–42, 1943–44, 1944–45, 1945–46, 1946–47, 1947–48, 1952–53, 1954–55
+|-
+| {{nowrap|HC Sintra}}
+| align="center"| 4
+| align="center"| 5
+| 1948–49, 1949–50, 1957–58, 1958–59
+|-
+| '''{{nowrap|[[Óquei Clube de Barcelos|OC Barcelos]]}}'''
+| align="center"| 3
+| align="center"| 11
+| 1992–93, 1995–96, 2000–01
+|-
+|'''[[Clube Futebol Benfica]]'''
+| align="center"| 3
+| align="center"| 1
+| 1939–40, 1940–41, 1942–43
+|-
+| '''{{nowrap|[[Grupo Desportivo de Maputo|GD Lourenço Marques]]}}'''
+| align="center"| 3
+| align="center"| 0
+| 1968–69, 1970–71, 1972–73
+|-
+| '''{{nowrap|[[Clube Atlético de Campo de Ourique|CA Campo de Ourique]]}}'''
+| align="center"| 1
+| align="center"| 3
+| 1953–54
+|-
+| '''{{nowrap|[[Clube Ferroviário de Maputo|CF Lourenço Marques]]}}'''
+| align="center"| 1
+| align="center"| 3
+| 1961–62
+|-
+| {{nowrap|CD Malhangalene}}
+| align="center"| 1
+| align="center"| 1
+| 1963–64
+|-
+| {{nowrap|[[Grupo Desportivo Fabril do Barreiro|'''GD CUF''']]}}
+| align="center"| 1
+| align="center"| 0
+| 1964–65
+|-
+| '''{{nowrap|[[Associação Desportiva de Valongo|AD Valongo]]}}'''
+| align="center"| 1
+| align="center"| 0
+| 2013–14
+|-
+| {{nowrap|[[Associação Desportiva de Oeiras|AD Oeiras]]}}
+| align="center"| 0
+| align="center"| 5
+| –
+|-
+| {{nowrap|[[Clube Infante de Sagres|Infante de Sagres]]}}
+| align="center"| 0
+| align="center"| 4
+| –
+|-
+| {{nowrap|[[Associação Juventude de Viana|Juventude de Viana]]}}
+| align="center"| 0
+| align="center"| 2
+| –
+|-
+| {{nowrap|[[Académico Futebol Clube|Académico FC]]}}
+| align="center"| 0
+| align="center"| 1
+| –
+|-
+| {{nowrap|GDS Cascais}}
+| align="center"| 0
+| align="center"| 1
+| –
+|-
+| {{nowrap|Banco Comercial de Angola}}
+| align="center"| 0
+| align="center"| 1
+| –
+|-
+| {{nowrap|[[Hóquei em patins da União Desportiva Oliveirense|UD Oliveirense]]}}
+| align="center"| 0
+| align="center"| 1
+| –
+|}
+
+{{Referências}}
+
+==Ligações externas==
+*{{link|pt|2=http://fpp.pt/ |3=Site oficial da Federação de Patinagem de Portugal}}
+*{{link|pt|2=http://hoqueipatins.com |3=Portal HóqueiPatins - Todos os resultados de Hóquei em Patins}}
+===Internacional===
+*{{link||2=http://rink-hockey.net/linkshoc.htm |3=Ligações ao Hóquei em todo o Mundo}}
+*{{link|pt|2=http://hoqueipatins.com |3=Portal HóqueiPatins - Atualidade mundial do hóquei em patins}}
+*{{link|pt|2=http://mundook.net |3=Mundook - Atualidade mundial do hóquei em patins}}
+*{{link|en|2=http://hardballhock.bravehost.com |3=Hardballhock - Atualidade mundial do hóquei em patins}}
+*{{link|fr|2=http://www.inforoller.com/ |3=Inforoller - Atualidade mundial do hóquei em patins}}
+*{{link|en|2=http://hardballhockey.blogspot.com |3=Blogue Hardballhock - Atualidade mundial do hóquei em patins}}
+*{{link|en|2=http://rink-hockey-news.blogspot.com/ |3=Blogue Rink-Hockey - Atualidade mundial do hóquei em patins}}
+*{{link|es|2=http://www.solohockey.net/ |3=Solo Hockey - Atualidade mundial do hóquei em patins}}
+
+{{Primeira Divisão}}{{Hóquei em Patins em Portugal}}
+{{Hóquei em Patins no Mundo}}
+
+[[Categoria:Campeonato Português de Hóquei em Patins|*]]
+[[Categoria:Competições de hóquei em patins de Portugal]]
+[[Categoria:Fundações em Portugal em 1939]]

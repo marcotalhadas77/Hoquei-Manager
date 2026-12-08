@@ -1,0 +1,263 @@
+{{Info/Competição de Futebol
+|nome               = Supertaça António Livramento
+|nomecódigo         = Supertaça de Portugal de Hóquei em Patins
+|logo               = 
+|legenda_logo       =
+|entidade           = [[Federação Portuguesa de Patinagem]]
+|ano                = 1983
+|n_edições          = 38
+|outros_nomes       = 
+|n_equipas          = 2
+|local_disputa      = {{POR}}
+|sistema            = Jogo Único
+|atual_campeão      = [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+|maior_campeão      = [[Hóquei em patins do Futebol Clube do Porto|FC Porto]] (23 títulos)
+|divisões           =
+|current            = Supertaça de Portugal de Hóquei em Patins de 2022
+}}
+
+A '''Supertaça de Portugal de Hóquei em Patins''' é uma competição do calendário nacional de [[hóquei em patins]] e é organizada pela [[Federação Portuguesa de Patinagem]].
+
+Esta competição disputa-se numa final entre o campeão nacional e o vencedor da Taça de Portugal da época anterior. 
+
+A partir da época de 1998/99, esta competição passou a designar-se '''Supertaça António Livramento''' em homenagem a [[António Livramento]], jogador e treinador da modalidade entretanto falecido.<ref name="RTP Notícias">{{citar web|url=http://www.rtp.pt/noticias/index.php?article=575514&tm=46&layout=158&visual=49|titulo=Supertaça António Livramento já tem data|autor=RTP Notícias}}</ref><ref name="FPP">{{citar web|url=http://www.fpp.pt/ficheiros/pdf/hoquei-patins/Homol11_12.pdf|titulo=Época 2011/2012|autor=FPP}} {{Ligação inativa}}</ref>
+
+==Seniores Masculinos==
+
+===Vencedores<ref>{{Citar web |url=http://fpp.pt/ficheiros/pdf/galeria/palmares/1-SUPERTACAMASCULINOS.pdf |titulo=Cópia arquivada |acessodata=2013-10-20 |arquivourl=https://web.archive.org/web/20130619112308/http://www.fpp.pt/ficheiros/pdf/galeria/palmares/1-SUPERTACAMASCULINOS.pdf |arquivodata=2013-06-19 |urlmorta=yes }}</ref>===
+{| class="wikitable"
+|-
+!Ano
+!Vencedor
+!Finalista
+!Resultado
+|-
+|2025
+|[[Hóquei em patins do Sporting Clube de Portugal|Sporting CP]]
+|[[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+|4-3
+|-
+|2024
+|[[Óquei Clube de Barcelos|OC Barcelos]]
+|[[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+|3-2
+|-
+|2023
+|[[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+|[[SC Tomar]]
+|4-1
+|-
+|2022
+|[[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+|[[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+|4-2
+|-
+|2019
+|[[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+|[[Hóquei em patins da União Desportiva Oliveirense|UD Oliveirense]]
+|6-4
+|-
+|2018
+|[[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+|[[Hóquei em patins do Sporting Clube de Portugal|Sporting CP]]
+|4-1
+|-
+|2017|| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[SC Tomar]]
+| 7–3
+|-
+|2016
+|[[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+|[[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+|13–7<ref>http://www.jn.pt/desporto/interior/f-c-porto-conquista-supertaca-de-hoquei-em-patins-ao-vencer-benfica-por-13-7-5407523.html</ref>
+|-
+|2015
+|[[Hóquei em patins do Sporting Clube de Portugal|Sporting CP]]
+|[[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+|4–2
+|-
+|2014|| [[Associação Desportiva de Valongo|AD Valongo]]
+| | [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| 7–5
+|-
+|2013|| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| | [[Hóquei em patins da União Desportiva Oliveirense|UD Oliveirense]]
+| 5–4
+|-
+|2012|| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| | [[Hóquei em patins da União Desportiva Oliveirense|UD Oliveirense]]
+| 9–5
+|-
+|2011||  [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Hóquei em patins da União Desportiva Oliveirense|UD Oliveirense]]
+| 4–1
+|-
+|2010|| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| 8–4
+|-
+|2009|| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| 6–4
+|-
+|2008|| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Hóquei Clube de Braga|HC Braga]]
+| 6–2
+|-
+|2007|| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Hóquei Académico de Cambra|HA Cambra]]
+| 5–1
+|-
+|2006|| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Associação Juventude de Viana|Juventude de Viana]]
+| 4–2
+|-
+|2005|| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| 2-2 / 5–2
+|-
+|2004|| [[Óquei Clube de Barcelos|OC Barcelos]]
+| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| 3-6 / 6-3 (2-1 g.p.)
+|-
+|2003|| [[Óquei Clube de Barcelos|OC Barcelos]]
+| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| 2–2 / 3–1
+|-
+|2002|| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| 2–2 / 12–4
+|-
+|2001|| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Óquei Clube de Barcelos|OC Barcelos]]
+| 1–0 / 2–2
+|-
+|2000|| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| 2-2 / 5-4
+|-
+|1999|| [[Óquei Clube de Barcelos|OC Barcelos]]
+| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| 6-3 / 8-6
+|-
+|1998|| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| 8-6 (8–6 ap)
+|-
+|1997|| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Hóquei em patins da União Desportiva Oliveirense|UD Oliveirense]]
+| 1-1 / 4-1
+|-
+|1996|| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Óquei Clube de Barcelos|OC Barcelos]]
+| OC Barcelos Desistiu
+|-
+|1995|| colspan="3" | ''Não realizada''
+|-
+| 1994 || [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Hóquei em patins do Sporting Clube de Portugal|Sporting CP]]
+| 13–4 / 4–0
+|-
+| 1993 || [[Óquei Clube de Barcelos|OC Barcelos]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| 5-3 / 6-3
+|-
+| 1992 || [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| [[Óquei Clube de Barcelos|OC Barcelos]]
+| 3-0 / 5-5
+|-
+| 1991 || [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| 9-4 / 2-6
+|-
+| 1990 || [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Hóquei em patins do Sporting Clube de Portugal|Sporting CP]]
+| 8-3 / 4-6
+|-
+| 1989 || [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Clube Desportivo de Paço de Arcos|CD Paço de Arcos]]
+| 7-2 / 3-7
+|-
+| 1988 || [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Hóquei em patins do Sporting Clube de Portugal|Sporting CP]]
+| 5-2 / 10-7
+|-
+| 1987 || [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Hóquei em patins da União Desportiva Oliveirense|UD Oliveirense]]
+| 6-0 / 3-7
+|-
+| 1986 || [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| 7-4 / 5-7
+|-
+| 1985 || [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Associação Desportiva Sanjoanense|AD Sanjoanense]]
+| 2-5 / 8-3
+|-
+| 1984 || [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Hóquei em patins do Sporting Clube de Portugal|Sporting CP]]
+| Sporting CP Desistiu
+|-
+| 1983 || [[Hóquei em patins do Futebol Clube do Porto|FC Porto]]
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+| 6–8 / 7–2
+|-
+|1982
+|[[Hóquei em patins do Sporting Clube de Portugal|Sporting CP]]
+|[[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]]
+|3-4 / 6-2
+|}
+
+=== Palmarés ===
+{| class="wikitable sortable" style="font-size:90%"
+|-
+!Equipa
+!Vit
+!Der
+!Anos Campeões
+!Anos Finalista
+|-
+| [[Hóquei em patins do Futebol Clube do Porto|FC Porto]] || align=center|23 || align="center" |8 || 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1996, 1998, 2000, 2005, 2006, 2007, 2008, 2009, 2011, 2013, 2016, 2017, 2018, 2019 || 1999, 2002, 2003, 2004, 2010, 2022, 2024, 2025.
+|-
+| [[Hóquei em patins do Sport Lisboa e Benfica|SL Benfica]] || align=center|9 || align=center|12 || 1992, 1994, 1997, 2001, 2002, 2010, 2012, 2022, 2023 || 1982, 1983, 1986, 1991, 1993, 1998, 2000, 2005, 2009, 2014, 2015, 2016
+|-
+| [[Óquei Clube de Barcelos|OC Barcelos]] || align=center|5 || align="center" |3 || 1993, 1999, 2003, 2004, 2024 || 1992, 1996, 2001
+|-
+| [[Hóquei em patins do Sporting Clube de Portugal|Sporting CP]] || align=center|3 || align="center" |5 || 1982, 2015, 2025 || 1984, 1988, 1990, 1994, 2018
+|-
+| [[AD Valongo]] || align=center|1 || align=center|0 || 2014 || -
+|-
+| [[Hóquei em patins da União Desportiva Oliveirense|UD Oliveirense]] || align=center|0 || align=center|6 || – || 1988, 1997, 2011, 2012, 2013, 2019| 
+|-
+|[[SC Tomar]] || align="center" |0 || align=center|2 || – || 2017, 2023
+|-
+| [[Associação Desportiva Sanjoanense|AD Sanjoanense]] || align=center|0 || align=center|1 || – || 1987
+|-
+| [[Clube Desportivo de Paço de Arcos|CD Paço de Arcos]] || align=center|0 || align=center|1 || – || 1989
+|-
+| [[Associação Juventude de Viana|Juventude de Viana]] || align=center|0 || align=center|1 || – || 2006
+|-
+| [[Hóquei Académico de Cambra|HA Cambra]] || align=center|0 || align=center|1 || – || 2007
+|-
+| [[Hóquei Clube de Braga|HC Braga]] || align=center|0 || align=center|1 || – || 2008
+|-
+|}
+
+===Títulos por clube===
+* [[Hóquei em patins do Futebol Clube do Porto|FC Porto]] - 23
+* [[hóquei em patins do Sport Lisboa e Benfica|SL Benfica]] - 8
+* [[Óquei Clube de Barcelos|OC Barcelos]] - 5
+* [[Hóquei em patins do Sporting Clube de Portugal|Sporting CP]] - 3
+* [[AD Valongo]] – 1
+
+{{Referências}}
+
+== Ligações externas ==
+* [http://fpp.pt/ Página da Federação de Patinagem de Portugal]
+* {{HoqueiPatins.cat|id=Supercopa_de_Portugal_2010}} Supertaça 2010
+* {{HoqueiPatins.cat|id=Supercopa_de_Portugal_2009}} Supertaça 2009
+* [http://www.rinkhockey.net/palmares-world.xls/ rinkhockey.net]{{Ligação inativa|1=data=maio de 2019 }}
+
+{{Hóquei em Patins em Portugal}}
+
+[[Categoria:Competições de hóquei em patins de Portugal]]

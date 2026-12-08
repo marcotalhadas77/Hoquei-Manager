@@ -1,0 +1,925 @@
+{{Ficha de liga deportiva
+| titulo         = OK Liga
+| deporte        = Hockey sobre patines
+| nombre oficial = OK Liga
+| temporada      = [[OK Liga 2025-26|2025-26]]
+| fundación      = 1969
+| equipos        = 14
+| lema           =  
+| país           = {{ESP}}
+| continente     = [[CERH]] 
+| campeón        = [[Igualada Hoquei Club|Igualada HC]]
+| web            = [https://www.hockeypatines.fep.es Web Oficial]
+| TV             = [[FORTA]], [[Esport3]], [[Xarxa de Televisions Locals]], [[Teledeporte]]
+}}
+La '''OK Liga''', es la máxima categoría masculina del [[sistema de ligas de hockey patines en España]] y es ampliamente reconocida como una de las mejores ligas del mundo. Está organizada por la [[Real Federación Española de Patinaje|RFEP]].
+
+Tradicionalmente los equipos [[Cataluña|catalanes]] han dominado la competición masculina con la única excepción del [[Galicia|gallego]] [[Hockey Club Liceo]]. El club con más títulos es el [[FC Barcelona (hockey sobre patines)|F. C. Barcelona]].
+
+== Historia ==
+Anteriormente existió una '''[[Liga Nacional de hockey sobre patines (España)|Liga Nacional]]''', cuya primera edición (1964-65) ganó el [[Club Patí Voltregà]],<ref>{{cita noticia|título=Voltregà brillante vencedor de la primera Liga Nacional|url=http://hemeroteca.lavanguardia.com/preview/1965/05/04/pagina-38/33554483/pdf.html|fechaacceso=20 de mayo de 2017|obra=La Vanguardia|fecha=4 de mayo de 1965}}</ref> a esta primera temporada le siguieron otras cuatro (hasta la 1968-69), ganadas tres de ellas (1965-66, 1966-67 y 1968-69) por el [[Reus Deportiu]] y la de 1967-68 en la que se proclamó vencedor el [[Club Hoquei Mataró|CH Mataró]].
+
+La actual denominación de OK Liga se remonta a la temporada 2002-2003, con anterioridad, desde su fundación la temporada 1969-1970, su nombre fue '''División de Honor de hockey sobre patines'''.
+
+En la temporada 2019-2020 la Comisión Delegada de la Real Federación Española de Patinaje aprobó una resolución por la que dio por finalizada la competición con el resultado clasificatorio existente en el momento en que se acordó el Estado de Alarma (jornada 25) en relación con la [[Pandemia de enfermedad por coronavirus de 2019-2020|pandemia de la COVID-19]].<ref>{{cita noticia|título= Barça y Magic Studio CP Manlleu, campeones de la OK liga masculina i femenina|url=https://fep.es/website/14-12989-barca-y-magic-studio-cp-manlleu-campeones-de-la-ok-liga-masculina-y-femenina.htm|fechaacceso=5 de mayo de 2020|obra=Real Federación Española de Patinaje|fecha=3 de mayo de 2020}}</ref><ref>{{cita noticia|título=Resolución para las competiciones de hockey patines|url=https://fep.es/website/14-12986-resolucion-para-las-competiciones-de-hockey-patines.htm|fechaacceso=5 de mayo de 2020|obra=Real Federación Española de Patinaje|fecha=4 de mayo de 2020}}</ref>
+
+== Sistema de competición ==
+La OK Liga consta de un grupo único integrado por 14 equipos, que se enfrentan todos contra todos en dos ocasiones una en campo propio y otra en campo contrario sumando un total de 26 jornadas. La clasificación final se establece con arreglo a los puntos totales obtenidos por cada equipo al finalizar el campeonato. Los equipos obtienen tres puntos por cada partido ganado, un punto por cada empate y ningún punto por los partidos perdidos.
+
+Los 8 primeros clasificados al finalizar la primera vuelta del campeonato, es decir, tras las primeras 13 jornadas, disputan la [[Copa del Rey de hockey sobre patines|Copa del Rey]].
+
+Hasta la temporada 2020-2021, al finalizar el campeonato el primer clasificado se proclamaba campeón. Desde la temporada 2021-22 el título se decide en una eliminatoria con los ocho equipos mejor clasificados en la fase regular. Los tres últimos clasificados descienden a la [[OK Liga Plata]].
+
+== Historial ==
+
+{| class="wikitable"
+|-
+!Edición
+!Año
+!Grupos
+!Equipos
+!Primero
+!Segundo
+!Tercero
+!Cuarto
+|-
+|[[OK Liga masculina 1969-70|I]]
+|1970
+|1
+|14
+|{{bandera|Cataluña}} '''[[Reus Deportiu]]'''
+|{{bandera|Cataluña}} [[Club Esportiu Noia|CE Noia]]
+|{{bandera|Cataluña}} [[Real Club Deportivo Español|RCD Español]]
+|{{bandera|Cataluña}} [[Club Hoquei Mataró|CH Mataró]]
+|-
+|[[OK Liga masculina 1970-71|II]]
+|1971
+|1
+|14
+|{{bandera|Cataluña}} '''[[Reus Deportiu]]'''
+|{{bandera|Cataluña}} [[Club Esportiu Noia|CE Noia]]
+|{{bandera|Cataluña}} [[Club Patí Voltregà|CP Voltregà]]
+|{{bandera|Cataluña}} [[CE Arenys de Munt]]
+|-
+|[[OK Liga masculina 1971-72|III]]
+|1972
+|1
+|14
+|'''{{bandera|Cataluña}} [[Reus Deportiu]]'''
+|{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|{{bandera|Cataluña}} [[Club Esportiu Noia|CE Noia]]
+|{{bandera|Cataluña}} [[HC Sentmenat]]
+|-
+|[[OK Liga masculina 1972-73|IV]]
+|1973
+|1
+|14
+|'''{{bandera|Cataluña}} [[Reus Deportiu]]'''
+|{{bandera|Cataluña}} [[HC Sentmenat]]
+|{{bandera|Cataluña}} [[CE Arenys de Munt]]
+|{{bandera|Cataluña}} [[Club Patí Voltregà|CP Voltregà]]
+|-
+|[[OK Liga masculina 1973-74|V]]
+|1974
+|1
+|14
+|'''{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Cataluña}} [[Club Patí Voltregà|CP Voltregà]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|{{bandera|Cataluña}} [[CH Cerdanyola]]
+|-
+|[[OK Liga masculina 1974-75|VI]]
+|1975
+|1
+|14
+|{{bandera|Cataluña}} '''[[Club Patí Voltregà|CP Voltregà]]'''
+|{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|{{bandera|Cataluña}} [[CH Cerdanyola]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|-
+|[[OK Liga masculina 1975-76|VII]]
+|1976
+|1
+|14
+|'''{{bandera|Cataluña}} [[Club Patí Voltregà|CP Voltregà]]'''
+|{{bandera|Cataluña}} [[Club Patí Vilanova|CP Vilanova]]
+|{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|-
+|[[OK Liga masculina 1976-77|VIII]]
+|1977
+|1
+|14
+|'''{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|{{bandera|Cataluña}} [[Club Patí Voltregà|CP Voltregà]]
+|{{bandera|Cataluña}} [[Club Patí Vilanova|CP Vilanova]]
+|-
+|[[OK Liga masculina 1977-78|IX]]
+|1978
+|1
+|14
+|{{bandera|Cataluña}} '''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Cataluña}} [[Club Patí Voltregà|CP Voltregà]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|{{bandera|Cataluña}} [[Club Patí Vic|CP Vic]]
+|-
+|[[OK Liga masculina 1978-79|X]]
+|1979
+|1
+|14
+|'''{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|{{bandera|Cataluña}} [[HC Sentmenat]]
+|{{bandera|Cataluña}} [[Club Patí Vic|CP Vic]]
+|-
+|[[OK Liga masculina 1979-80|XI]]
+|1980
+|1
+|16
+|'''{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Cataluña}} [[Club Patí Tordera|CP Tordera]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|{{bandera|Cataluña}} [[Club Patí Vic|CP Vic]]
+|-
+|[[OK Liga masculina 1980-81|XII]]
+|1981
+|1
+|16
+|'''{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Cataluña}} [[Club Esportiu Noia|CE Noia]]
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|-
+|[[OK Liga masculina 1981-82|XIII]]
+|1982
+|1
+|16
+|'''{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]] 
+|{{bandera|Asturias}} [[Club Patín Cibeles|CP Cibeles]]
+|{{bandera|Cataluña}} [[HC Sentmenat]]
+|-
+|[[OK Liga masculina 1982-83|XIV]]
+|1983
+|1
+|16
+|'''{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]'''
+|{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|{{bandera|Cataluña}} [[Club Esportiu Noia|CE Noia]]
+|-
+|[[OK Liga masculina 1983-84|XV]]
+|1984
+|1
+|16
+|{{bandera|Cataluña}} '''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Cataluña}} [[Club Patí Tordera|CP Tordera]]
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|-
+|[[OK Liga masculina 1984-85|XVI]]
+|1985
+|1
+|14
+|'''{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|{{bandera|Cataluña}} [[Club Esportiu Noia|CE Noia]]
+|{{bandera|Asturias}} [[Club Patín Cibeles|CP Cibeles]]
+|-
+|[[OK Liga masculina 1985-86|XVII]]
+|1986
+|1
+|14
+|{{bandera|Galicia}} '''[[Hockey Club Liceo|HC Liceo]]''' 
+|{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|{{bandera|Cataluña}} [[Club Esportiu Noia|CE Noia]]
+|{{bandera|Cataluña}} [[Club Patí Tordera|CP Tordera]]
+|-
+|[[OK Liga masculina 1986-87|XVIII]]
+|1987
+|1
+|14
+|'''{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]'''
+|{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|{{bandera|Cataluña}} [[Club Esportiu Noia|CE Noia]]
+|{{bandera|Cataluña}} [[HC Piera]]
+|-
+|[[OK Liga masculina 1987-88|XIX]]
+|1988
+|1
+|14
+|{{bandera|Cataluña}} '''[[Club Esportiu Noia|CE Noia]]'''
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|{{bandera|Cataluña}} [[Igualada Hoquei Club|Igualada HC]]
+|{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|-
+|[[OK Liga masculina 1988-89|XX]]
+|1989
+|2
+|16
+|'''{{bandera|Cataluña}} [[Igualada Hoquei Club|Igualada HC]]'''
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|-
+|[[OK Liga masculina 1989-90|XXI]]
+|1990
+|2
+|16
+|'''{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]'''
+| {{bandera|Cataluña}} [[Igualada Hoquei Club|Igualada HC]]
+|{{bandera|Galicia}} [[Club A.A. Dominicos|CAA Dominicos]]
+|{{bandera|Cataluña}} [[Club Esportiu Noia|CE Noia]]
+|-
+|[[OK Liga masculina 1990-91|XXII]]
+|1991
+|2
+|16
+|{{bandera|Galicia}} '''[[Hockey Club Liceo|HC Liceo]]'''
+|{{bandera|Cataluña}} [[Igualada Hoquei Club|Igualada HC]]
+|{{bandera|Cataluña}} [[HC Piera]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|-
+|[[OK Liga masculina 1991-92|XXIII]]
+|1992
+|2
+|16
+|'''{{bandera|Cataluña}} [[Igualada Hoquei Club|Igualada HC]]'''
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|-
+|[[OK Liga masculina 1992-93|XXIV]]
+|1993
+|1
+|12
+|'''{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]'''
+|{{bandera|Cataluña}} [[Igualada Hoquei Club|Igualada HC]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|{{bandera|Cataluña}} [[Club Patí Flix|CP Flix]]
+|-
+|[[OK Liga masculina 1993-94|XXV]]
+|1994
+|1
+|12
+|'''{{bandera|Cataluña}} [[Igualada Hoquei Club|Igualada HC]]'''
+|{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|{{bandera|Cataluña}} [[Club Patí Tordera|CP Tordera]]
+|-
+|[[OK Liga masculina 1994-95|XXVI]]
+|1995
+|2
+|16
+|'''{{bandera|Cataluña}} [[Igualada Hoquei Club|Igualada HC]]'''
+|{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|-
+|[[OK Liga masculina 1995-96|XXVII]]
+|1996
+|2
+|16
+|'''{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|{{bandera|Cataluña}} [[Igualada Hoquei Club|Igualada HC]]
+|-
+|[[OK Liga masculina 1996-97|XXVIII]]
+|1997
+|2
+|16
+|'''{{bandera|Cataluña}} [[Igualada Hoquei Club|Igualada HC]]'''
+|{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|{{bandera|Cataluña}} [[Club Patí Vic|CP Vic]]
+|{{bandera|Cataluña}} [[Club Patí Vilafranca|CP Vilafranca]]
+|-
+|[[OK Liga masculina 1997-98|XXIX]]
+|1998
+|1
+|16
+|{{bandera|Cataluña}} '''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Cataluña}} [[Club Patí Vic|CP Vic]]
+|{{bandera|Cataluña}} [[Igualada Hoquei Club|Igualada HC]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|-
+|[[OK Liga masculina 1998-99|XXX]]
+|1999
+|1
+|16
+|'''{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|{{bandera|Cataluña}} [[Igualada Hoquei Club|Igualada HC]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|-
+|[[OK Liga masculina 1999-00|XXXI]]
+|2000
+|1
+|16
+|'''{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|{{bandera|Cataluña}} [[Igualada Hoquei Club|Igualada HC]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|-
+|[[OK Liga masculina 2000-01|XXXII]]
+|2001
+|1
+|16
+|'''{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Cataluña}} [[Club Patí Vic|CP Vic]]
+|{{bandera|Cataluña}} [[Club Esportiu Noia|CE Noia]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|-
+|[[OK Liga masculina 2001-02|XXXIII]]
+|2002
+|1
+|16
+|'''{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Cataluña}} [[Igualada Hoquei Club|Igualada HC]]
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|{{bandera|Cataluña}} [[Club Esportiu Noia|CE Noia]]
+|-
+|[[OK Liga masculina 2002-03|XXXIV]]
+|2003
+|1
+|16
+|'''{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Cataluña}} [[Club Esportiu Noia|CE Noia]]
+|{{bandera|Cataluña}} [[Club Patí Vic|CP Vic]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|-
+|[[OK Liga masculina 2003-04|XXXV]]
+|2004
+|1
+|16
+|'''{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Cataluña}} [[Igualada Hoquei Club|Igualada HC]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|-
+|[[OK Liga masculina 2004-05|XXXVI]]
+|2005
+|1
+|16
+|{{bandera|Cataluña}} '''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|{{bandera|Cataluña}} [[Club Esportiu Noia|CE Noia]]
+|{{bandera|Cataluña}} [[Club Patí Vic|CP Vic]]
+|-
+|[[OK Liga masculina 2005-06|XXXVII]]
+|2006
+|1
+|16
+|'''{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|{{bandera|Cataluña}} [[Club Patí Vic|CP Vic]]
+|{{bandera|Cataluña}} [[Igualada Hoquei Club|Igualada HC]]
+|-
+|[[OK Liga masculina 2006-07|XXXVIII]]
+|2007
+|1
+|16
+|'''{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|{{bandera|Cataluña}} [[Club Esportiu Noia|CE Noia]]
+|-
+|[[OK Liga masculina 2007-08|XXXIX]]
+|2008
+|1
+|16
+|'''{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|{{bandera|Cataluña}} [[Club Esportiu Noia|CE Noia]]
+|-
+|[[OK Liga masculina 2008-09|XL]]
+|2009
+|1
+|16
+|'''{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|{{bandera|Cataluña}} [[Club Patí Vic|CP Vic]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|-
+|[[OK Liga masculina 2009-10|XLI]]
+|2010
+|1
+|16
+|'''{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|{{bandera|Cataluña}} [[Club Patí Vic|CP Vic]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|-
+|[[OK Liga masculina 2010-11|XLII]]
+|2011
+|1
+|14
+|'''{{bandera|Cataluña}} [[Reus Deportiu]]'''
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|{{bandera|Cataluña}} [[Club Esportiu Noia|CE Noia]]
+|-
+|[[OK Liga masculina 2011-12|XLIII]]
+|2012
+|1
+|14
+|'''{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|{{bandera|Cataluña}} [[Club Esportiu Noia|CE Noia]]
+|{{bandera|Cataluña}} [[Igualada Hoquei Club|Igualada HC]]
+|-
+|[[OK Liga masculina 2012-13|XLIV]]
+|2013
+|1
+|16
+|'''{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]'''
+|{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|{{bandera|Cataluña}} [[CE Vendrell]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|-
+|[[OK Liga masculina 2013-14|XLV]]
+|2014
+|1
+|16
+|'''{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|{{bandera|Cataluña}} [[Club Patí Vic|CP Vic]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|-
+|[[OK Liga masculina 2014-15|XLVI]]
+|2015
+|1
+|16
+|'''{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|{{bandera|Cataluña}} [[CE Vendrell]]
+|{{bandera|Cataluña}} [[Club Patí Vic|CP Vic]]
+|-
+|[[OK Liga masculina 2015-16|XLVII]]
+|2016
+|1
+|16
+|'''{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Cataluña}} [[Club Patí Vic|CP Vic]]
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|-
+|[[OK Liga 2016-17|XLVIII]]
+|2017
+|1
+|16
+|'''{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|{{bandera|Cataluña}} [[Club Patí Vic|CP Vic]]
+|-
+|[[OK Liga 2017-18|XLIX]]
+|2018
+|1
+|16
+|{{bandera|Cataluña}} '''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|{{bandera|Cataluña}} [[Club Esportiu Noia|CE Noia]]
+|-
+|[[OK Liga 2018-19|L]]
+|2019
+|1
+|16
+|{{bandera|Cataluña}} '''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|{{bandera|Cataluña}} [[Club Esportiu Noia|CE Noia]]
+|-
+|[[OK Liga 2019-20|LI]]
+|2020
+|1
+|14
+|{{bandera|Cataluña}} '''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|{{bandera|Cataluña}} [[Club Esportiu Noia|CE Noia]]
+|{{bandera|Cataluña}} [[Reus Deportiu]] 
+|-
+|[[OK Liga 2020-21|LII]]
+|2021
+|1
+|16
+|{{bandera|Cataluña}} '''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|{{bandera|Cataluña}} [[Club  Hoquei Caldes|CH Caldes]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|-
+|[[OK Liga 2021-22|LIII]]
+|2022
+|1
+|14
+|'''{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]'''
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|{{bandera|Cataluña}} [[Club Esportiu Noia|CE Noia]]
+|-
+|[[OK Liga 2022-23|LIV]]
+|2023
+|1
+|14
+|{{bandera|Cataluña}} '''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|{{bandera|Cataluña}} [[Club Patí Calafell|CP Calafell]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|-
+|[[OK Liga 2023-24|LV]]
+|2024
+|1
+|14
+|{{bandera|Cataluña}} '''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Cataluña}} [[Club Esportiu Noia|CE Noia]]
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|-
+|[[OK Liga 2024-25|LVI]]
+|2025
+|1
+|14
+|{{bandera|Cataluña}} '''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]'''
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|{{bandera|Cataluña}} [[Reus Deportiu]]
+|{{bandera|Cataluña}} [[Club Patí Calafell|CP Calafell]]
+|-
+|[[OK Liga 2025-26|LVII]]
+|2026
+|1
+|14
+|{{bandera|Cataluña}} '''[[Igualada Hoquei Club|Igualada HC]]'''
+|{{bandera|Galicia}} [[Hockey Club Liceo|HC Liceo]]
+|{{bandera|Cataluña}} [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|{{bandera|Cataluña}} [[Club Patí Calafell|CP Calafell]]
+|}
+
+== Palmarés ==
+{| class="wikitable"
+!width=20%| Club
+!width=10%| Títulos
+!width=70%| Temporadas campeón
+|-
+| [[Fútbol Club Barcelona (hockey sobre patines)|F. C. Barcelona]] || 35 || 1973-74, 1976-77, 1977-78, 1978-79, 1979-80, 1980-81, 1981-82, 1983-84, 1984-85, 1995-96, 1997-98, 1998-99, 1999-00, 2000-01, 2001-02, 2002-03, 2003-04, 2004-05, 2005-06, 2006-07, 2007-08, 2008-09, 2009-10, 2011-12, 2013-14, 2014-15, 2015-16, 2016-17, 2017-18, 2018-19, 2019-20, 2020-21, 2022-23, 2023-24, 2024-25
+|-
+| [[Hockey Club Liceo|HC Liceo de La Coruña]] || 8 || 1982-83, 1985-86, 1986-87, 1989-90, 1990-91, 1992-93, 2012-13, 2021-22
+|-
+| [[Igualada HC]] || 6 || 1988-89, 1991-92, 1993-94, 1994-95, 1996-97, 2025-26
+|-
+| [[Reus Deportiu]] || 5 || 1969-70, 1970-71, 1971-72, 1972-73, 2010-11
+|-
+| [[CP Voltregà]] || 2 || 1974-75, 1975-76
+|-
+| [[CE Noia]] || 1 || 1987-88
+|}
+
+ 
+== Equipos participantes ==
+
+Relación de los equipos participantes en la OK Liga (anteriormente llamada División de Honor) a lo largo de su historia, indicando el año de su primera participación y el número de temporadas disputadas en esta categoría. Actualizado a la temporada 2026/27.
+
+{| class="wikitable sortable" style="font-size:90%;center;width:65%;text-align:center;"
+|-
+!width=25%|Club
+!width=20%|Localidad
+!width=3%|Debut
+!width=3%|Temp.
+|-
+| align="left" |[[Fútbol Club Barcelona (hockey sobre patines)|Fútbol Club Barcelona]]
+| align="left" |{{bandera|Cataluña}} [[Barcelona]]
+| align="left" |1969
+| align="right" |'''58'''
+|- 
+| align="left" |[[Reus Deportiu]]
+| align="left" |{{bandera|Cataluña}} [[Reus]]
+| align="left" |1969
+| align="right" |'''57'''
+|- 
+| align="left" |[[Club Esportiu Noia]]
+| align="left" |{{bandera|Cataluña}} [[San Sadurní de Noya]]
+| align="left" |1969
+| align="right" |'''57'''
+|-
+| align="left" |[[Club Patí Voltregà]]
+| align="left" |{{bandera|Cataluña}} [[San Hipólito de Voltregá]]
+| align="left" |1969
+| align="right" |'''56'''
+|-
+| align="left" |[[Igualada Hoquei Club]]
+| align="left" |{{bandera|Cataluña}} [[Igualada]]
+| align="left" |1969
+| align="right" |'''47'''
+|-
+| align="left" |[[CH Cerdanyola|Club d'Hoquei Cerdanyola]]
+| align="left" |{{bandera|Cataluña}} [[Sardañola del Vallés]]
+| align="left" |1969
+| align="right" |22
+|-
+| align="left" |[[HC Sentmenat|Hockey Club Sentmenat]]
+| align="left" |{{bandera|Cataluña}} [[Senmanat]]
+| align="left" |1969
+| align="right" |19
+|-
+| align="left" |[[Club Patí Vilanova|Club Patín Vilanova]]
+| align="left" |{{bandera|Cataluña}} [[Villanueva y Geltrú]]
+| align="left" |1969
+| align="right" |26
+|-
+| align="left" |[[CE Arenys de Munt]]
+| align="left" |{{bandera|Cataluña}} [[Arenys de Munt]]
+| align="left" |1969
+| align="right" |15
+|-
+| align="left" |[[Club Natació Reus Ploms]]
+| align="left" |{{bandera|Cataluña}} [[Reus]]
+| align="left" |1969
+| align="right" |13
+|-
+| align="left" |[[Club Hoquei Mataró]]
+| align="left" |{{bandera|Cataluña}} [[Mataró]]
+| align="left" |1969
+| align="right" |15
+|-
+| align="left" |[[CE Vendrell|Club d'Esports Vendrell]]
+| align="left" |{{bandera|Cataluña}} [[El Vendrell]]
+| align="left" |1969
+| align="right" |18
+|- 
+| align="left" |[[Real Club Deportivo Español]]
+| align="left" |{{bandera|Cataluña}} [[Barcelona]]
+| align="left" |1969
+| align="right" |3
+|-
+| align="left" |U.D. Coma Cros Salt
+| align="left" |{{bandera|Cataluña}} [[Salt]]
+| align="left" |1969
+| align="right" |1
+|-
+| align="left" |[[Club Patí Vic]]
+| align="left" |{{bandera|Cataluña}} [[Vich]]
+| align="left" |1970
+| align="right" |'''47'''
+|-
+| align="left" |Club Deportivo Femsa Madrid
+| align="left" |{{bandera|Comunidad de Madrid}} [[Madrid]]
+| align="left" |1970
+| align="right" |3
+|-
+| align="left" |Club Patín Calafell
+| align="left" |{{bandera|Cataluña}} [[Calafell]]
+| align="left" |1971
+| align="right" |19
+|-
+| align="left" |[[Club Atlético Montemar]]
+| align="left" |{{bandera|Comunidad Valenciana}} [[Alicante]]
+| align="left" |1971
+| align="right" |4
+|-
+| align="left" |[[Sferic Terrassa]]
+| align="left" |{{bandera|Cataluña}} [[Tarrasa]]
+| align="left" |1972
+| align="right" |8
+|-
+| align="left" |[[Club Hoquei Caldes]]
+| align="left" |{{bandera|Cataluña}} [[Caldas de Montbui]]
+| align="left" |1973
+| align="right" |18
+|-
+| align="left" |[[Club Patín Cibeles]]
+| align="left" |{{bandera|Asturias}} [[Oviedo]]
+| align="left" |1974
+| align="right" |20
+|-
+| align="left" |[[Centre d'Esports Sabadell Futbol Club|Centre d'Esports Sabadell]]
+| align="left" |{{bandera|Cataluña}} [[Sabadell]]
+| align="left" |1974
+| align="right" |1
+|-
+| align="left" |[[Club Patín Mieres]]
+| align="left" |{{bandera|Asturias}} [[Mieres]]
+| align="left" |1975
+| align="right" |4
+|-
+| align="left" |Club Patín Claret
+| align="left" |{{bandera|Andalucía}} [[Sevilla]]
+| align="left" |1975
+| align="right" |4
+|-
+| align="left" |[[Hockey Club Liceo]]
+| align="left" |{{bandera|Galicia}} [[La Coruña]]
+| align="left" |1979
+| align="right" |'''49'''
+|-
+| align="left" |[[Club Patí Tordera]]
+| align="left" |{{bandera|Cataluña}} [[Tordera]]
+| align="left" |1979
+| align="right" |'''27'''
+|-
+| align="left" |[[Club Patí Vilafranca]]
+| align="left" |{{bandera|Cataluña}} [[Villafranca del Panadés]]
+| align="left" |1979
+| align="right" |22
+|-
+| align="left" |[[Club Patín Alcobendas]]
+| align="left" |{{bandera|Comunidad de Madrid}} [[Alcobendas]]
+| align="left" |1980
+| align="right" |16
+|-
+| align="left" |Mollet Hoquei Club
+| align="left" |{{bandera|Cataluña}} [[Mollet del Vallès]]
+| align="left" |1980
+| align="right" |12
+|-
+| align="left" |[[Club A.A. Dominicos|C.A.A. Dominicos]]
+| align="left" |{{bandera|Galicia}} [[La Coruña]]
+| align="left" |1980
+| align="right" |10
+|-
+| align="left" |[[Real Club Jolaseta]]
+| align="left" |{{bandera|País Vasco}} [[Guecho]]
+| align="left" |1981
+| align="right" |1
+|-
+| align="left" |[[Club Patín Tenerife]]
+| align="left" |{{bandera|Canarias}} [[Santa Cruz de Tenerife]]
+| align="left" |1982
+| align="right" |13
+|-
+| align="left" |H.C. Ripoll
+| align="left" |{{bandera|Cataluña}} [[Ripoll]]
+| align="left" |1982
+| align="right" |2
+|-
+| align="left" |H.C. Piera
+| align="left" |{{bandera|Cataluña}} [[Piera]]
+| align="left" |1983
+| align="right" |13
+|-
+| align="left" |C.E. Molins de Rei
+| align="left" |{{bandera|Cataluña}} [[Molins de Rey]]
+| align="left" |1983
+| align="right" |1
+|-
+| align="left" |[[Club Hoquei Lloret]]
+| align="left" |{{bandera|Cataluña}} [[Lloret de Mar]]
+| align="left" |1986
+| align="right" |20
+|-
+| align="left" |[[Club Esportiu Noia]] B
+| align="left" |{{bandera|Cataluña}} [[San Sadurní de Noya]]
+| align="left" |1986
+| align="right" |1
+|-
+| align="left" |[[Oviedo Hockey Club|Club Patín Santo Domingo]]
+| align="left" |{{bandera|Asturias}} [[Oviedo]]
+| align="left" |1987
+| align="right" |3
+|-
+| align="left" |SHUM Maçanet
+| align="left" |{{bandera|Cataluña}} [[Massanet de la Selva]]
+| align="left" |1989
+| align="right" |20
+|-
+| align="left" |[[Blanes HCF|Blanes Hoquei Club Fundació]]
+| align="left" |{{bandera|Cataluña}} [[Blanes]]
+| align="left" |1989
+| align="right" |20
+|-
+| align="left" |Unión Deportiva Horta
+| align="left" |{{bandera|Cataluña}} [[Barcelona]]
+| align="left" |1989
+| align="right" |3
+|-
+| align="left" |Club Patí Flix
+| align="left" |{{bandera|Cataluña}} [[Flix]]
+| align="left" |1990
+| align="right" |11
+|-
+| align="left" |[[Club Patín Areces]]
+| align="left" |{{bandera|Asturias}} [[Grado]]
+| align="left" |1994
+| align="right" |5
+|-
+| align="left" |Club Hoquei Vila-Seca
+| align="left" |{{bandera|Cataluña}} [[Vilaseca]]
+| align="left" |1995
+| align="right" |4
+|-
+| align="left" |Club Patí Jonquerenc
+| align="left" |{{bandera|Cataluña}} [[La Junquera]]
+| align="left" |1998
+| align="right" |1
+|-
+| align="left" |Liceo La Paz
+| align="left" |{{bandera|Galicia}} [[La Coruña]]
+| align="left" |1998
+| align="right" |1
+|-
+| align="left" |[[Club Esportiu Lleida Llista Blava]]
+| align="left" |{{bandera|Cataluña}} [[Lérida]]
+| align="left" |2000
+| align="right" |24
+|-
+| align="left" |[[Grupo Excursionista y Deportivo Gerundense]]
+| align="left" |{{bandera|Cataluña}} [[Gerona]]
+| align="left" |2000
+| align="right" |3
+|-
+| align="left" |Club Patín Macarena
+| align="left" |{{bandera|Andalucía}} [[Sevilla]]
+| align="left" |2002
+| align="right" |1
+|-
+| align="left" |[[Patín Alcodiam Salesiano]]
+| align="left" |{{bandera|Comunidad Valenciana}} [[Alcoy]]
+| align="left" |2004
+| align="right" |19
+|-
+| align="left" |Vigo Stick Traviesas H.C.
+| align="left" |{{bandera|Galicia}} [[Vigo]]
+| align="left" |2004
+| align="right" |2
+|-
+| align="left" |Club Patí Subur Sitges
+| align="left" |{{bandera|Cataluña}} [[Sitges]]
+| align="left" |2008
+| align="right" |1
+|-
+| align="left" |[[Club Patín Cerceda]]
+| align="left" |{{bandera|Galicia}} [[Cerceda]]
+| align="left" |2009
+| align="right" |4
+|-
+| align="left" |Club Patí Monjos
+| align="left" |{{bandera|Cataluña}} [[Santa Margarita y Monjós]]
+| align="left" |2011
+| align="right" |1
+|-
+| align="left" |Club Hoquei Patins Sant Feliu
+| align="left" |{{bandera|Cataluña}} [[San Felíu de Codinas]]
+| align="left" |2012
+| align="right" |1
+|-
+| align="left" |[[Club Patí Manlleu]]
+| align="left" |{{bandera|Cataluña}} [[Manlleu]]
+| align="left" |2014
+| align="right" |3
+|-
+| align="left" |[[Girona Club de Hoquei]]
+| align="left" |{{bandera|Cataluña}} [[Gerona]]
+| align="left" |2016
+| align="right" |8
+|-
+| align="left" |[[Club Hoquei Palafrugell]]
+| align="left" |{{bandera|Cataluña}} [[Palafrugell]]
+| align="left" |2017
+| align="right" |4
+|-
+| align="left" |[[Asturhockey Club Patín]]
+| align="left" |{{bandera|Asturias}} [[Grado]]
+| align="left" |2017
+| align="right" |1
+|-
+| align="left" |Patí Hoquei Club Sant Cugat
+| align="left" |{{bandera|Cataluña}} [[San Cugat del Vallés]]
+| align="left" |2018
+| align="right" |3
+|-
+| align="left" |[[Club Patí Taradell]]
+| align="left" |{{bandera|Cataluña}} [[Taradell]]
+| align="left" |2019
+| align="right" |2
+|-
+| align="left" |[[Hoquei Club Sant Just]]
+| align="left" |{{bandera|Cataluña}} [[San Justo Desvern]]
+| align="left" |2023
+| align="right" |2
+|-
+| align="left" |Club Patín Rivas Las Lagunas
+| align="left" |{{bandera|Comunidad de Madrid}} [[Rivas-Vaciamadrid]]
+| align="left" |2023
+| align="right" |3
+|-
+| align="left" |[[Hoquei Club Alpicat]]
+| align="left" |{{bandera|Cataluña}} [[Alpicat]]
+| align="left" |2024
+| align="right" |1
+|}
+
+
+== Notas y referencias ==
+{{Listaref}}
+
+== Véase también ==
+*[[Copa del Rey de hockey patines]]
+*[[OK Liga Femenina]]
+
+== Enlaces externos ==
+* [http://www.okliga.com/ Web oficial de la OK Liga]
+* [https://www.fep.es/ Federación española de patinaje]
+
+{{Control de autoridades}}
+[[Categoría:OK Liga| ]]

@@ -290,6 +290,7 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 - **V5.96 — Todas as provas iguais**: Histórico só com a tabela das edições (saem as tabelas de títulos); Europa, América e Mundo sem a fila de botões das provas e com o cabeçalho também no Histórico; seleções com o continente no cabeçalho.
 - **V5.97 — Seleções antes de começar**: grupos como tabela a zeros e jogos já marcados com datas (o sorteio da carreira, iguais aos que se vão jogar).
 - **V5.98 — Histórico com nomes do jogo**: vencedores reais de antes do jogo com o nome, emblema e clique do clube do jogo; campeões da Suíça e de Inglaterra de volta por anos; cliques dentro de tabelas encolhidas voltam a funcionar. Falta (prévia `versoes/previa_historico.html`): histórico real das 1.ªs divisões e taças (V5.99 Portugal/Espanha, V6.00 Itália/França, V6.01 Alemanha/Suíça/Argentina) e divisões abaixo (V6.02).
+- **V5.99 — Histórico real de Portugal e Espanha**: Placard, OK Liga, Taça de Portugal, Supertaça António Livramento, Elite Cup, Copa del Rey e Supertaça de Espanha com todas as edições reais (Wikipédia) na mesma tabela da carreira, com emblema e clique. Falta: V6.00 Itália/França, V6.01 Alemanha/Suíça/Argentina, V6.02 divisões abaixo.
 
 ## Por fazer
 

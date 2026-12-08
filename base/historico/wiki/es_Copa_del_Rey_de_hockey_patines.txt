@@ -1,0 +1,791 @@
+{{Ficha de liga deportiva
+| titulo         = Copa de Su Majestad el Rey
+| temporada      = 
+| deporte        = Hockey sobre patines
+| fundación      = 1944
+| lema           =
+| equipos        = 8
+| país           = {{ESP}}
+| continente     = [[Europa]]
+| campeón        = [[Hockey Club Liceo]]
+| web            = [http://www.fep.es/ www.fep.es]
+| TV             = [[Teledeporte]]<br/>[[Esport3]]
+}}
+La '''Copa de S.M. el Rey de hockey sobre patines''' es una competición oficial de ámbito nacional de [[hockey sobre patines]], que se disputa anualmente, por sistema de eliminación directa, en [[España]].
+
+Creada en 1944 como '''Copa del Generalísimo''', es el torneo nacional de [[hockey sobre patines]] más antiguo que se disputa en [[España]] y, antes de la creación de la División de Honor Nacional, el ganador de la Copa era considerado, informalmente, el "Campeón de España" de hockey patines.  
+
+Desde 1999, la Copa del Rey se disputa con el formato actual de fase final con ocho contendientes en una sede neutral.
+
+El [[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]] es, con 26 trofeos conquistados, el equipo más laureado en esta competición.
+
+El campeón de la copa tiene derecho a disputar la "[[Supercopa de España de Hockey Patines|Supercopa de España]]" frente al campeón de [[OK Liga|liga]] y obtiene plaza para la [[Copa de la CERS]] de la siguiente temporada.
+
+== Palmarés ==
+{| class="wikitable sortable"
+|-
+!Edición
+!Año
+!Sede
+!Campeón
+!Subcampeón
+!Resultado
+
+|-
+| I <br><small>''[[Copa_del_Generalísimo_de_hockey_sobre_patines_1944|Detalles]]''</small>
+|1944
+|[[Barcelona]]
+|'''[[Real Club Deportivo Español#Sección de Hockey Patines|RCD Español]]
+|[[CH Cerdanyola]]
+|4-1
+
+|-
+| II <br><small>''[[Copa_del_Generalísimo_de_hockey_sobre_patines_1945|Detalles]]''</small>
+|1945
+|[[Reus]]
+|'''[[Unión Barcelona]]
+|[[Girona Club de Hoquei|Girona CH]]
+|2-1
+
+|-
+| III <br><small>''[[Copa_del_Generalísimo_de_hockey_sobre_patines_1946|Detalles]]''</small>
+|1946
+|[[Gerona]]
+|'''[[Club Natació Reus Ploms|CN Reus Ploms]]
+|[[Real Club Deportivo Español#Sección de Hockey Patines|RCD Español]]
+|6-3
+
+|-
+| IV <br><small>''[[Copa_del_Generalísimo_de_hockey_sobre_patines_1947|Detalles]]''</small>
+|1947
+|[[Barcelona]]
+|'''[[Real Club Deportivo Español#Sección de Hockey Patines|RCD Español]]
+|[[Grupo Excursionista y Deportivo Gerundense|GEiEG Girona]]
+|9-3
+
+|-
+| V <br><small>''[[Copa_del_Generalísimo_de_hockey_sobre_patines_1948|Detalles]]''</small>
+|1948
+|[[Reus]]
+|'''[[Real Club Deportivo Español#Sección de Hockey Patines|RCD Español]]
+|[[Club Patí]]
+|3-1
+
+|-
+| VI <br><small>''[[Copa_del_Generalísimo_de_hockey_sobre_patines_1949|Detalles]]''</small>
+|1949
+|[[Barcelona]]
+|'''[[Real Club Deportivo Español#Sección de Hockey Patines|RCD Español]]
+|[[Grupo Excursionista y Deportivo Gerundense|GEiEG Girona]]
+|6-0
+
+|-
+| VII <br><small>''[[Copa_del_Generalísimo_de_hockey_sobre_patines_1950|Detalles]]''</small>
+|1950
+|[[Barcelona]]
+|'''[[Club Patí]]
+|[[Reus Deportiu]]
+|5-2
+
+|-
+| VIII <br><small>''[[Copa_del_Generalísimo_de_hockey_sobre_patines_1951|Detalles]]''</small>
+|1951
+|[[Barcelona]]
+|'''[[Real Club Deportivo Español#Sección de Hockey Patines|RCD Español]]
+|[[Reus Deportiu]]
+|9-4
+
+|-
+| IX <br><small>''[[Copa_del_Generalísimo_de_hockey_sobre_patines_1952|Detalles]]''</small>
+|1952
+|[[Barcelona]]
+|'''[[Reus Deportiu]]
+|[[Real Club Deportivo Español#Sección de Hockey Patines|RCD Español]]
+|2-1
+
+|-
+| X <br><small>''[[Copa_del_Generalísimo_de_hockey_sobre_patines_1953|Detalles]]''</small>
+|1953
+|[[Barcelona]]
+|'''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|[[Real Club Deportivo Español#Sección de Hockey Patines|RCD Español]]
+|2-1
+
+|-
+| XI <br><small>''[[Copa_del_Generalísimo_de_hockey_sobre_patines_1954|Detalles]]''</small>
+|1954
+|[[Valencia]]
+|'''[[Real Club Deportivo Español#Sección de Hockey Patines|RCD Español]]
+|[[Reus Deportiu]]
+|2-1
+
+|-
+| XII <br><small>''[[Copa_del_Generalísimo_de_hockey_sobre_patines_1955|Detalles]]''</small>
+|1955
+|[[Madrid]]
+|'''[[Real Club Deportivo Español#Sección de Hockey Patines|RCD Español]]
+|[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|2-1
+
+|-
+| XIII <br><small>''[[Copa_del_Generalísimo_de_hockey_sobre_patines_1956|Detalles]]''</small>
+|1956
+|[[Barcelona]]
+|'''[[Real Club Deportivo Español#Sección de Hockey Patines|RCD Español]]
+|[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|2-1
+
+|-
+| XIV
+|1957
+|[[Salamanca]]
+|'''[[Real Club Deportivo Español#Sección de Hockey Patines|RCD Español]]
+|[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|4-1
+
+|-
+| XV
+|1958
+|[[Madrid]]
+|'''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|[[Real Club Deportivo Español#Sección de Hockey Patines|RCD Español]]
+|1-0
+
+|-
+| XVI
+|1959
+|[[San Hipólito de Voltregá]]
+|'''[[Arrahona de Sabadell]]
+|[[Club Patí Voltregà|CP Voltregà]]
+|''Sistema de liga''
+
+|-
+| XVII
+|1960
+|[[Barcelona]]
+|'''[[Club Patí Voltregà|CP Voltregà]]
+|[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|''Sistema de liga''
+
+|-
+| XVIII
+|1961
+|[[Salt]]
+|'''[[Real Club Deportivo Español#Sección de Hockey Patines|RCD Español]]
+|[[Igualada Hoquei Club|Igualada HC]]
+|''Sistema de liga''
+
+|-
+| XIX
+|1962
+|[[Palma de Mallorca]]
+|'''[[Real Club Deportivo Español#Sección de Hockey Patines|RCD Español]]
+|[[Club Patí Voltregà|CP Voltregà]]
+|''Sistema de liga''
+
+|-
+| XX
+|1963
+|[[Sardañola del Vallés]]
+|'''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|[[Club Patí Voltregà|CP Voltregà]]
+|''Sistema de liga''
+
+|-
+| XXI
+|1964
+|[[La Coruña]]
+|'''[[Club Patí Vilanova|CP Vilanova]]
+|[[Club Patí Voltregà|CP Voltregà]]
+|''Sistema de liga''
+
+|-
+| XXII
+|1965
+|[[Gerona]]
+|'''[[Club Patí Voltregà|CP Voltregà]]
+|[[Arrahona de Sabadell]]
+|2-0
+
+|-
+| XXIII
+|1966
+|[[Barcelona]]
+|'''[[Reus Deportiu]]
+|[[Club Patí Vilanova|CP Vilanova]]
+|1-0
+
+|-
+| XXIV
+|1967
+|[[Mataró]]
+|'''[[Club Hoquei Mataró|CH Mataró]]
+|[[Club Patí Vilanova|CP Vilanova]]
+|2-1
+
+|-
+| XXV
+|1968
+|[[Alicante]]
+|'''[[Club Patí Vilanova|CP Vilanova]]
+|[[Club Atlético Montemar|CA Montemar]] 
+|2-1
+
+|-
+| XXVI
+|1969
+|[[San Carlos de la Rápita]]
+|'''[[Club Patí Voltregà|CP Voltregà]]
+|[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|4-1
+
+|-
+| XXVII
+|1970
+|[[Barcelona]]
+|'''[[Reus Deportiu]]
+|[[Club Patí Voltregà|CP Voltregà]]
+|5-1
+
+|-
+| XXVIII
+|1971
+|[[Barcelona]]
+|'''[[Reus Deportiu]]
+|[[Club Esportiu Noia|CE Noia]]
+|4-1
+
+|-
+| XXIX
+|1972
+|[[Sabadell]]
+|'''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|[[Reus Deportiu]]
+|3-1
+
+|-
+| XXX
+|1973
+|[[Mieres]]
+|'''[[Reus Deportiu]]
+|[[CH Cerdanyola]]
+|5-4
+
+|-
+| XXXI
+|1974
+|[[Sevilla]]
+|'''[[Club Patí Voltregà|CP Voltregà]]
+|[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|4-2
+
+|-
+| XXXII
+|1975
+|[[Sabadell]]
+|'''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|[[Club Patí Voltregà|CP Voltregà]]
+|3-1
+
+|-
+| XXXIII
+|1976
+|[[Alcoy]]
+|'''[[Club Patí Vilanova|CP Vilanova]]
+|[[Club Patí Voltregà|CP Voltregà]]
+|5-5
+
+|-
+| XXXIV
+|1977
+|[[Murcia]]
+|'''[[Club Patí Voltregà|CP Voltregà]]
+|[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|7-2
+
+|-
+| XXXV
+|1978
+|[[Lloret de Mar]]
+|'''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|[[Club Patí Voltregà|CP Voltregà]]
+|5-4
+
+|-
+| XXXVI
+|1979
+|[[Alcobendas]]
+|'''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|[[Reus Deportiu]]
+|2-0
+
+|-
+| XXXVII
+|1980
+|[[Salamanca]]
+|'''[[Club Patín Cibeles|CP Cibeles]] 
+|[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|4-0
+
+|-
+| XXXVIII
+|1981
+|[[Vich]]
+|'''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|[[Club Patín Cibeles|CP Cibeles]]
+|4-2
+
+|-
+| XXXIX
+|1982
+|[[Alcoy]]
+|'''[[Hockey Club Liceo|HC Liceo]]
+|[[Reus Deportiu]]
+|8-5
+
+|-
+| XL
+|1983
+|[[Santa Cruz de Tenerife]]
+|'''[[Reus Deportiu]]
+| [[Hockey Club Liceo|HC Liceo]]
+|4-1
+
+|-
+| XLI
+|1984
+|[[La Coruña]]
+|''' [[Hockey Club Liceo|HC Liceo]]
+|[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|4-2
+
+|-
+| XLII
+|1985
+|[[Palma de Mallorca]]
+|'''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+| [[Hockey Club Liceo|HC Liceo]]
+|7-0
+
+|-
+| XLIII
+|1986
+|[[La Coruña]] / [[Barcelona]]
+|'''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+| [[Hockey Club Liceo|HC Liceo]]
+|3-3 / 5-2
+
+|-
+| XLIV
+|1987
+|[[Barcelona]] / [[La Coruña]]
+|'''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+| [[Hockey Club Liceo|HC Liceo]]
+|12-3 / 6-6
+
+|-
+| XLV
+|1988
+|[[Oviedo]]
+|''' [[Hockey Club Liceo|HC Liceo]]
+|[[Club Esportiu Noia|CE Noia]]
+|''El CE Noia no se presentó''
+|-
+| XLVI
+|1989
+|[[La Coruña]] / [[Igualada]]
+|''' [[Hockey Club Liceo|HC Liceo]]
+|[[Igualada Hoquei Club|Igualada HC]]
+| 7-7 / 4-3
+
+|-
+| XLVII
+|1990
+|[[Alcobendas]]
+| '''[[Club A.A. Dominicos|AA Dominicos]]'''
+|[[Reus Deportiu]]
+|2-1
+
+|-
+| XLVIII
+|1991
+|[[Oviedo]]
+|''' [[Hockey Club Liceo|HC Liceo]]
+|[[Club Patí Voltregà|CP Voltregà]]
+|5-1
+
+|-
+| XLIX
+|1992
+|[[Lloret de Mar]]
+|'''[[Igualada Hoquei Club|Igualada HC]]
+|[[Club Patí Voltregà|CP Voltregà]]
+|2-1
+
+|-
+| L
+|1993
+|[[Santiago de Compostela]]
+|'''[[Igualada Hoquei Club|Igualada HC]]
+|[[Club Patí Voltregà|CP Voltregà]]
+|6-3
+
+|-
+| LI
+|1994
+|[[San Sadurní de Noya]]
+|'''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+| [[Hockey Club Liceo|HC Liceo]]
+|5-3
+
+|-
+| LII
+|1995
+|[[Sardañola del Vallés]]
+|''' [[Hockey Club Liceo|HC Liceo]]
+|[[Club Patí Vic|CP Vic]]
+|5-2
+
+|-
+| LIII
+|1996
+|[[Sardañola del Vallés]]
+|''' [[Hockey Club Liceo|HC Liceo]]
+|[[Igualada Hoquei Club|Igualada HC]]
+|5-4
+
+|-
+| LIV
+|1997
+|[[Alcobendas]]
+|''' [[Hockey Club Liceo|HC Liceo]]
+|[[Igualada Hoquei Club|Igualada HC]]
+|9-3
+
+|-
+| LV
+|1998
+|[[Blanes]]
+|'''[[Club Esportiu Noia|CE Noia]]
+|[[Igualada Hoquei Club|Igualada HC]]
+|3-3
+
+|-
+| LVI
+|1999
+|[[Alcobendas]]
+|'''[[Club Patí Vic|CP Vic]]'''
+|[[Igualada Hoquei Club|Igualada HC]]
+|6-6
+
+|-
+| LVII
+|2000
+|[[Blanes]]
+|'''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|[[Club Patí Voltregà|CP Voltregà]]
+|3-3
+
+|-
+| LVIII
+|2001
+|[[San Sadurní de Noya]]
+|'''[[Blanes HCF]]'''
+|[[Club Patí Voltregà|CP Voltregà]]
+|3-2
+
+|-
+| LIX
+|2002
+|[[Vich]]
+|'''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|[[Igualada Hoquei Club|Igualada HC]]
+|3-1
+
+|-
+| LX
+|2003
+|[[Villanueva y Geltrú]]
+|'''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|[[Club Patí Vic|CP Vic]]
+|2-0
+
+|-
+| LXI
+|2004
+|[[Jerez de la Frontera]]
+|'''[[Hockey Club Liceo|HC Liceo]]
+|[[Igualada Hoquei Club|Igualada HC]]
+|2-0
+
+|-
+| LXII
+|2005
+|[[Reus]]
+|'''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|[[Club Patí Vic|CP Vic]]
+|2-0
+
+|-
+| LXIII <br><small>''[[Copa del Rey de hockey patines 2006|Detalles]]''</small>
+|2006
+|[[Lloret de Mar]]
+|'''[[Reus Deportiu]]
+|[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|3-2
+
+|-
+| LXIV <br><small>''[[Copa del Rey de hockey patines 2007|Detalles]]''</small>
+|2007 
+|[[Alcoy]]
+|'''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|[[Reus Deportiu]]
+|3-1
+
+|-
+| LXV <br><small>''[[Copa del Rey de hockey patines 2008|Detalles]]''</small>
+|2008
+|[[Igualada]]
+|'''[[CE Noia]]'''
+|[[CP Vic]]
+|2-2 <small>(p. 1-0)</small>
+
+|-
+| LXVI <br><small>''[[Copa del Rey de hockey patines 2009|Detalles]]''</small>
+|2009
+|[[La Coruña]]
+|'''[[Club Patí Vic|CP Vic]]'''
+|[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|2-1
+
+|-
+| LXVII <br><small>''[[Copa del Rey de hockey patines 2010|Detalles]]''</small>
+|2010
+|[[Lloret de Mar]]
+|'''[[Club Patí Vic|CP Vic]]'''
+|[[Club Patí Vilanova|CP Vilanova]]
+|4-2
+
+|-
+| LXVIII <br><small>''[[Copa del Rey de hockey patines 2011|Detalles]]''</small> 
+|2011
+|[[Blanes]]
+|'''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|[[Reus Deportiu]]
+|4-2
+
+|-
+| LXIX <br><small>''[[Copa del Rey de hockey patines 2012|Detalles]]''</small>
+|2012
+|[[Villanueva y Geltrú]]
+|'''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|[[CE Noia]]
+|3-2
+
+|-
+| LXX <br><small>''[[Copa del Rey de hockey patines 2013|Detalles]]''</small>
+|2013
+|[[Oviedo]]
+|'''[[CE Vendrell]]'''
+|[[Reus Deportiu]]
+|4-3
+
+|-
+| LXXI <br><small>''[[Copa del Rey de hockey patines 2014|Detalles]]''</small>
+|2014
+|[[Lérida]]
+|'''[[CE Vendrell]]'''
+|[[FC Barcelona]]
+|6-3
+
+|-
+| LXXII <br><small>''[[Copa del Rey de hockey patines 2015|Detalles]]''</small>
+|2015
+|[[Blanes]]
+|'''[[Club Patí Vic|CP Vic]]
+|[[FC Barcelona]]
+|2-1
+
+|-
+| LXXIII <br><small>''[[Copa del Rey de hockey patines 2016|Detalles]]''</small>
+|2016
+|[[Reus]]
+|'''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|[[Club Patí Vic|CP Vic]]
+|4-1
+
+|-
+| LXXIV <br><small>''[[Copa del Rey de hockey patines 2017|Detalles]]''</small>
+|2017
+|[[Alcobendas]]
+||'''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|[[Reus Deportiu]]
+|4-3
+
+|-8
+| LXXV <br><small>''[[Copa del Rey de hockey patines 2018|Detalles]]''</small>
+|2018
+|[[Lloret de Mar]]
+||'''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|[[Hockey Club Liceo|HC Liceo]]
+|2-1
+
+|-
+| LXXVI <br><small>''[[Copa del Rey de hockey patines 2019|Detalles]]''</small>
+|2019
+|[[Reus]]
+||'''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|[[Hockey Club Liceo|Deportivo Liceo]]
+|4-1
+
+|-
+| LXXVII <br><small>''[[Copa del Rey de hockey patines 2021|Detalles]]''</small>
+|2021
+|[[La Coruña]]
+||'''[[Hockey Club Liceo|Deportivo Liceo]]
+|[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|3-2
+
+|-
+| LXXVIII <br><small>''[[Copa del Rey de hockey patines 2022|Detalles]]''</small>
+|2022
+|[[Lérida]]
+||'''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|[[Reus Deportiu]]
+|4-0
+
+|-
+| LXXIX <br><small>''[[Copa del Rey de hockey patines 2023|Detalles]]''</small>
+|2023
+|[[Calafell]]
+||'''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|[[Hockey Club Liceo|Deportivo Liceo]]
+|4-2
+
+|-
+| LXXX <br><small>''[[Copa del Rey de hockey patines 2024|Detalles]]''</small>
+|2024
+|[[Calafell]]
+||'''[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|[[Hoquei Club Sant Just]]
+|6-0
+
+|-
+| LXXXI <br><small>''[[Copa del Rey de hockey patines 2025|Detalles]]''</small>
+|2025
+|[[Calafell]]
+||'''[[Reus Deportiu]]
+|[[Club Esportiu Lleida Llista Blava]]
+|5-4
+
+|-
+| LXXXII <br><small>''[[Copa del Rey de hockey patines 2026|Detalles]]''</small>
+|2026
+|[[San Sadurní de Noya]]
+||'''[[Hockey Club Liceo|Deportivo Liceo]]
+|[[Club Patí Calafell|CP Calafell]]
+|4-1
+
+|-
+| LXXXIII <br><small>''[[Copa del Rey de hockey patines 2027|Detalles]]''</small>
+|2027
+|[[Calafell]]
+||'''[[]]
+|[[]]
+| -
+|}
+
+== Títulos por equipo ==
+[[File:Copa del Rey de hockey patines.JPG|thumb|Premios concedidos a los ganadores de la Copa del Rey de hockey patines 2013, celebrada el 3 de marzo en Oviedo.]]
+[[File:Celebración del Moritz CE Vendrell ganador de la Copa del Rey 2013.JPG|thumb|Celebración del Moritz CE Vendrell ganador de la Copa del Rey 2013 celebrada el 3 de marzo en Oviedo.]]
+{| class="wikitable"
+|-
+!Equipo
+!Campeonatos ganados
+
+|-bgcolor="#EFEFEF"
+|[[Fútbol Club Barcelona (hockey sobre patines)|FC Barcelona]]
+|'''26''' (1953, 1958, 1963, 1972, 1975, 1978, 1979, 1981, 1985, 1986, 1987, 1994, 2000, 2002, 2003, 2005, 2007, 2011, 2012, 2016, 2017, 2018, 2019, 2022, 2023, 2024)
+
+|-
+|[[Real Club Deportivo Español|RCD Español]]
+|'''11''' (1944, 1947, 1948, 1949, 1951, 1954, 1955, 1956, 1957, 1961, 1962)
+
+|-
+|[[Hockey Club Liceo|HC Liceo]]
+|'''11''' (1982, 1984, 1988, 1989, 1991, 1995, 1996, 1997, 2004, 2021, 2026) 
+
+|-
+|[[Reus Deportiu]]
+|'''8''' (1952, 1966, 1970, 1971, 1973, 1983, 2006, 2025)
+
+|-
+|[[Club Patí Voltregà|CP Voltregà]]
+|'''5''' (1960, 1965, 1969, 1974, 1977)
+
+|-
+|[[Club Patí Vic|CP Vic]]
+|'''4''' (1999, 2009, 2010, 2015)
+
+|-
+|[[Club Patí Vilanova|CP Vilanova]]
+|'''3''' (1964, 1968, 1976)
+
+|-
+|[[Igualada Hoquei Club|Igualada HC]]
+|'''2''' (1992, 1993)
+
+|-
+|[[Club Esportiu Noia|CE Noia]]
+|'''2''' (1998, 2008)
+
+|-
+|[[CE Vendrell|Moritz CE Vendrell]]
+|'''2''' (2013, 2014)
+
+|-
+|[[Unión Barcelona]]
+|'''1''' (1945)
+
+|-
+|[[Club Natació Reus Ploms|CN Reus Ploms]]
+|'''1''' (1946)
+
+|-
+|[[Club Patín de Barcelona]]
+|'''1''' (1950)
+
+|-
+|[[Arrahona de Sabadell]]
+|'''1''' (1959)
+
+|-
+|[[Club Hoquei Mataró|CH Mataró]]
+|'''1''' (1967)
+
+|-
+|[[Club Patín Cibeles|Cibeles Oviedo]]
+|'''1''' (1980)
+
+|-
+|[[Club A.A. Dominicos|AA Dominicos]]
+|'''1''' (1990)
+
+|-
+|[[Blanes HCF]]
+|'''1''' (2001)
+
+|-
+|'''Total'''
+|'''82'''
+|}
+
+== Véase también ==
+* [[Copa de la Reina de hockey sobre patines]]
+
+==Enlaces externos==
+*[http://www.fep.es/website/index.asp Real Federación Española de Patinaje]
+*{{HoqueiPatins.cat|id=Copa_del_Rei}}
+
+{{Control de autoridades}}
+[[Categoría:Copa del Rey de hockey patines]]
