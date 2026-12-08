@@ -297,6 +297,7 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 - **V6.03 — Correção: Mundial de Clubes antes da fase de abertura**: o jogo do teu clube no Mundial (e noutras provas antes do fim de outubro: zonas da Superliga Argentina, Campeonato do Leste) repetia-se várias vezes e a Elite Cup, a Supertaça António Livramento e a Supertaça de Espanha ficavam jogadas logo nesse dia; agora cada jogo joga-se uma vez e as taças de abertura nas suas datas.
 - **V6.04 — Internacionalizações reais**: jogos e golos pela seleção A (zerozero, página «Jogadores» de cada seleção, 08/12/2026) em 331 jogadores do jogo, que depois somam as convocatórias e os golos das provas das seleções; quem não tinha nacionalidade na base fica com a da seleção. Fora: homónimos e jogadores com outra nacionalidade no jogo. Falta: as outras seleções além de Portugal só têm parte dos jogos no zerozero (os antigos faltam).
 - **V6.05 — Palmarés com os títulos reais**: Clube › Palmarés de cada clube mostra os títulos reais de antes do jogo (os mesmos do Histórico das provas: ligas, taças, Europa, América, Mundo) juntos com os da carreira, que continuam a somar.
+- **V6.06 — Títulos reais no teu clube e nas seleções**: o cabeçalho da Ficha do teu clube passa a somar os títulos reais; a página de cada seleção tem Palmarés (Vencedor/Vice/3.º por prova) e «Títulos» com os títulos reais de antes do jogo e os da carreira.
 
 ## Por fazer
 

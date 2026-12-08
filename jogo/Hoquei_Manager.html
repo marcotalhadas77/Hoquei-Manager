@@ -2748,6 +2748,7 @@ svg.flag.nat91:hover{outline:1px solid #ffd56e;outline-offset:1px}
 #app .fr87-bar>b+select+b{margin-left:14px}
 #app .fr87-bar #nt95Year{min-width:110px}
 .nt95-h{grid-template-columns:minmax(0,2fr) minmax(260px,1fr)}
+.nt606.pl-grid{grid-template-columns:1fr}
 </style>
 </head>
 <body><main>
@@ -7357,7 +7358,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 6.05</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 6.06</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -9865,7 +9866,7 @@ function clubTabsPage(id,own,extra={}){
   const hero='<section class="fx-hero ck-hero" style="--h:'+tint+'"><div class="fx-hero-id">'+crestBadge(id,84)+'<div><span class="fx-kicker">'+(own?'Clube':'Ficha do clube')+'</span><h2>'+esc(c.name)+'</h2>'+
     '<p class="ck-sub">'+flagIcon(countries[c.country])+' '+esc(countries[c.country])+(info[0]?' · '+esc(info[0]):'')+'</p><div class="hero-stars">'+clubStars(id)+'</div>'+sw+'</div></div>'+
     '<div class="fx-tiles"><div class="fx-tile"><b>'+(info[3]??'—')+'</b><small>Fundação</small></div><div class="fx-tile"><b>'+(rank?rank[0]+'.º':'—')+'</b><small>Ranking mundial</small></div>'+
-    '<div class="fx-tile"><b>'+(own?palm.length:palmaresData(id).reduce((n,m)=>n+m.w.length,0))+'</b><small>'+(own?'Títulos na carreira':'Títulos')+'</small></div>'+(own?'':'<button class="ck-back" data-act="club-back">Voltar</button>')+'</div></section>';
+    '<div class="fx-tile"><b>'+palmaresData(id).reduce((n,m)=>n+m.w.length,0)+'</b><small>'+'Títulos'+'</small></div>'+(own?'':'<button class="ck-back" data-act="club-back">Voltar</button>')+'</div></section>';
   let body;
   if(cur==='plantel'&&!own)body='<section class="fx-month ck-one"><header><span>Plantel</span><small>Clica no nome de um jogador para abrir o perfil</small></header><div class="ck-squad">'+(extra.squad??'')+'</div></section>';
   else if(cur==='pavilhao')body='<section class="fx-month ck-one"><header><span>Pavilhão principal</span></header><p class="ck-arena"><b>'+esc(arena?.name??'Por confirmar')+'</b></p>'+clubRows([
@@ -31750,7 +31751,7 @@ function nt91Page(c){
   const nav='<div class="pp-nav"><button data-nt91="back">← Seleções</button>'+NT91_SUBS.map(([k,v])=>'<button data-nt91-sub="'+k+'"'+(NT91.sub===k?' class="on" aria-pressed="true"':'')+'>'+v+'</button>').join('')+'</div>';
   const hero='<section class="fx-hero nt91-hero" style="--h:#2a4a6a"><div class="fx-hero-id"><span class="nt91-flag">'+flagIcon(c)+'</span><div><span class="fx-kicker">Seleções · '+esc(NT91_CONT[c]??'Mundo')+'</span>'+
     '<h2>Seleção '+esc(nt91De(c))+'</h2><p class="nt91-coach">Selecionador: <b>'+esc(nt91Coach(c))+'</b></p></div></div>'+
-    '<div class="fx-tiles">'+tile(games.length,'Jogos')+tile(tally.v,'Vitórias','v')+tile(tally.e,'Empates')+tile(tally.d,'Derrotas','d')+tile(titles.length,'Títulos')+'</div></section>';
+    '<div class="fx-tiles">'+tile(games.length,'Jogos')+tile(tally.v,'Vitórias','v')+tile(tally.e,'Empates')+tile(tally.d,'Derrotas','d')+tile(nt606Count(c),'Títulos')+'</div></section>';
   const tours=nt91Tours();
   if(!pick.ok&&!tours.some(T=>T.ro?.[c])){
     const {real}=nt91Pool(c);
@@ -31771,7 +31772,7 @@ function nt91Page(c){
     body='<div class="nt91-cols"><div>'+
       '<section class="fx-month"><header><span>Próxima prova</span></header>'+next+'</section>'+
       '<section class="fx-month"><header><span>Últimos jogos</span></header>'+nt91GamesTable(games.slice(-5).reverse(),c,true)+'</section>'+
-      '<section class="fx-month"><header><span>Palmarés</span><small>na carreira</small></header>'+(pal||'<p class="fx-empty">Ainda sem títulos na carreira.</p>')+'</section>'+
+      '<section class="fx-month"><header><span>Palmarés</span><small>Títulos reais de antes do jogo e da carreira</small></header>'+nt606Html(c)+'</section>'+
       '</div><div><section class="fx-month"><header><span>'+esc(sq.title)+'</span><small>'+sq.ro.length+' jogadores</small></header>'+nt91Rows(sq.ro,{short:true})+'</section></div></div>';
   }else if(sub==='conv'){
     const sq=nt91Squad(c);
@@ -32565,6 +32566,32 @@ palmaresData=(prev=>function(id){
     return [...by.values()].sort((a,b)=>b.w.length-a.w.length||b.v.length-a.v.length||b.t.length-a.t.length||a.label.localeCompare(b.label,'pt'));
   }catch(e){console.error(e);return out;}
 })(palmaresData);
+
+// ===== V6.06 · Palmarés das seleções com os títulos reais de antes do jogo =====
+function nt606Data(c){
+  const by=new Map();
+  const add=(label,pos,y)=>{if(!label||!y)return;let m=by.get(label);if(!m)by.set(label,m={label,w:[],v:[],t:[]});const l=[m.w,m.v,m.t][pos];if(!l.includes(y))l.push(y);};
+  for(const k of NT92_K)for(const x of (NT92_H[k]??[]).map(r=>r.split('|')))[x[2],x[3],x[4]].forEach((n,pos)=>{if(n===c)add(NT92_C[k].n,pos,String(x[0]));});
+  try{for(const T of nt91Tours()){
+    if(!T.done||!T.teams?.includes(c))continue;
+    const st=nt92Stage(T,c),pos=st==='Campeão'?0:st==='Finalista'||st==='2.º lugar'?1:st==='3.º lugar'?2:-1;
+    if(pos<0)continue;
+    add(T.cname,pos,String(T.k?.startsWith('old')?T.y+'/'+String(T.y+1).slice(-2):T.y));
+  }}catch(e){console.error(e);}
+  // pela importância da prova (Mundial, Intercontinental, Europeu, Pan-Americano, Africano, Montreux; provas antigas no fim)
+  const ord=l=>{const i=NT92_K.findIndex(k=>NT92_C[k].n===l);return i<0?99:i;};
+  return [...by.values()].sort((a,b)=>ord(a.label)-ord(b.label)||b.w.length-a.w.length||a.label.localeCompare(b.label,'pt'));
+}
+function nt606Count(c){return nt606Data(c).reduce((n,m)=>n+m.w.length,0);}
+function nt606Html(c){
+  const data=nt606Data(c);
+  if(!data.length)return '<p class="fx-empty">Ainda sem títulos nem pódios.</p>';
+  const yrs=l=>[...l].sort((a,b)=>pl605Key(a)-pl605Key(b)||a.localeCompare(b)).join(', ');
+  return '<div class="pl-grid nt606">'+data.map(m=>'<div class="pl-comp"><div class="pl-head"><b>'+esc(m.label)+'</b></div>'+
+    (m.w.length?'<div class="pl-row win"><span>Vencedor 🏆 <em>('+m.w.length+')</em></span><span>'+yrs(m.w)+'</span></div>':'')+
+    (m.v.length?'<div class="pl-row"><span>Vice <em>('+m.v.length+')</em></span><span>'+yrs(m.v)+'</span></div>':'')+
+    (m.t.length?'<div class="pl-row"><span>Terceiro lugar <em>('+m.t.length+')</em></span><span>'+yrs(m.t)+'</span></div>':'')+'</div>').join('')+'</div>';
+}
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
