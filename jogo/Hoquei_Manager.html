@@ -34904,17 +34904,26 @@ function nt24Teams(st){
 }
 // dias com jogos oficiais dos clubes da 1.ª divisão do país (campeonato, taças, Europa, Mundial de Clubes)
 function nt24Busy(c){
-  const key=c+'|'+state.year;let s=NT24.bz.get(key);if(s&&NT24.bz.st===state)return s;
-  if(NT24.bz.st!==state){NT24.bz.clear();NT24.bz.st=state;}
-  s=new Set();const ci=countries.indexOf(c);
+  const key=c+'|'+state.year+'|'+state.today;let s=NT24.bz.get(key);if(s&&NT24.bz.st===state)return s;
+  if(NT24.bz.st!==state||NT24.bz.size>400){NT24.bz.clear();NT24.bz.st=state;}
+  s=new Set();const ci=countries.indexOf(c),seen=new Set();
+  const club=id=>{
+    if(seen.has(id)||!clubs[id])return;seen.add(id);
+    try{for(const t of ld52Busy(id,state.year))s.add(t);}catch{}
+    NT92OFF=true;try{for(const t of ld53TeamDays(id))s.add(t);}catch{}finally{NT92OFF=false;}
+  };
+  // clubes da 1.ª divisão do país
   if(ci>=0)state.groups.forEach((g,gi)=>{
     let d=0;try{d=division(gi);}catch{}
     if(d!==1||!g?.length||clubs[g[0]]?.country!==ci)return;
-    for(const id of g){
-      try{for(const t of ld52Busy(id,state.year))s.add(t);}catch{}
-      NT92OFF=true;try{for(const t of ld53TeamDays(id))s.add(t);}catch{}finally{NT92OFF=false;}
-    }
+    for(const id of g)club(id);
   });
+  // clubes dos convocados, seja em que país for (ex.: italianos no Sporting e no FC Barcelona no Mundial de Clubes)
+  try{
+    const T=Object.values(state.nt92?.e??{}).find(E=>E.ro?.[c]&&E.fx.some(f=>f.A==null));
+    const ro=T?T.ro[c]:nt92Roster(c,state.today);
+    for(const x of ro??[])if(Number.isInteger(x.id)){const p=state.players[x.id];if(p&&!p.retired)club(p.team);}
+  }catch(e){console.error(e);}
   NT24.bz.set(key,s);return s;
 }
 function nt24Ven(c){
@@ -35120,6 +35129,51 @@ finishLive=(prev=>function(){
     try{render();}catch(e){console.error(e);}
   }
 })(finishLive);
+// ---- choques de calendário (análise da época 2026/27) ----
+const X624={noEu:false};
+eu75Days=(prev=>function(team){if(X624.noEu)return new Set();return prev(team);})(eu75Days);
+// Superliga Argentina nos anos de Mundial: as jornadas das zonas entre a véspera do Mundial e a final passam para quartas-feiras antes
+function x624Sz(k,year){
+  // devolve, por jornada, {j} = dia original da jornada j ou {t} = quarta-feira nova; null = nada muda
+  try{
+    if(!nt92On(state)||year%2)return null;
+    const o=state.it59?.[k],oo=o?(o.y===year?o:{...o,y:year}):{y:year};
+    const D=IT59_ML[k].D.map(x=>it59D(x,oo));
+    const w0=nt92Start('wm',year)-NT92_D,w1=nt92Start('wm',year)+6*NT92_D;
+    const nIn=D.filter(t=>t>=w0&&t<=w1).length;if(!nIn)return null;
+    let mw=[0,-1];try{const M=MW82_D.d.map(x=>it59D(x,{y:year}));mw=[M[0],M.at(-1)];}catch{}
+    const wed=[];
+    for(let t=w0-NT92_D;t>D[0]&&wed.length<nIn;t-=NT92_D)
+      if(new Date(t).getUTCDay()===3&&!(t>=mw[0]&&t<=mw[1])&&!D.includes(t))wed.push(t);
+    if(wed.length<nIn)return null;
+    return [...D.map((t,j)=>({j,t})).filter(x=>x.t<w0||x.t>w1),...wed.map(t=>({t}))].sort((a,b)=>a.t-b.t);
+  }catch(e){console.error(e);return null;}
+}
+// eliminatórias com várias mãos: se uma mão empurrada (dia europeu) cair em cima de outra, a eliminatória inteira passa uma semana
+it59FixDay=(prev=>function(f,year){
+  const d=prev.apply(this,arguments);
+  try{
+    if(d==null||!f||!Number.isInteger(f.round))return d;
+    if(year!==undefined&&year!==state?.year)return d;
+    const k=IT59_K[f.label];if(!k)return d;
+    if(IT59_ML[k]){
+      if(!AR69_SZ.includes(k))return d;
+      const M=x624Sz(k,year??state.year),m=M?.[f.round-1];if(!m)return d;
+      return m.j==null?m.t:m.j===f.round-1?d:prev.call(this,{...f,round:m.j+1},year);
+    }
+    const st=Math.floor(f.round/10)-1,s=IT59_S[k]?.[st];if(!s||s.DS||!(s.D?.length>=2))return d;
+    const g=f.round%10,n=s.D.length;if(g<1||g>n)return d;
+    const leg=i=>i===g?d:prev.call(this,{...f,round:(st+1)*10+i},year);
+    const L=[];for(let i=1;i<=n;i++)L.push(leg(i));
+    let bad=false;for(let i=1;i<n;i++)if(L[i]!=null&&L[i-1]!=null&&L[i]<=L[i-1])bad=true;
+    if(!bad)return d;
+    X624.noEu=true;const B=[];
+    try{for(let i=1;i<=n;i++)B.push(prev.call(this,{...f,round:(st+1)*10+i},year));}finally{X624.noEu=false;}
+    const A1=eu75Days(f.home),A2=eu75Days(f.away);
+    for(let w=1;w<=4;w++){const sh=w*7*DAY52;if(B.every(t=>t==null||!(A1.has(t+sh)||A2.has(t+sh))))return B[g-1]+sh;}
+    return B[g-1]+7*DAY52;
+  }catch(e){console.error(e);return d;}
+})(it59FixDay);
 // ---- páginas ----
 function nt24Of(c){return Object.values(state.nt24?.e??{}).filter(E=>E.teams.includes(c)).sort((a,b)=>a.fx[0].d-b.fx[0].d);}
 function nt24Alt(E,c){
