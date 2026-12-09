@@ -1,18 +1,88 @@
 {
   "_LEIA-ME": "Cores dos clubes escolhidas à mão (R, G, B), quando a cor tirada da camisola não é a certa. O nome tem de ser igual ao do clube no jogo.",
-  "Igualada HC": [4, 36, 107],
-  "ADJ Vila Praia": [28, 120, 190],
-  "CH Carvalhos": [25, 70, 165],
-  "APAC Tojal": [22, 62, 150],
-  "Portuguesa": [196, 30, 42],
-  "Sertãozinho HC": [200, 28, 40],
-  "UVT": [120, 26, 52],
-  "UVT Sub-23": [120, 26, 52],
-  "Arg. Juniors": [200, 30, 40],
-  "San Lorenzo": [28, 48, 125],
-  "GF Club": [40, 105, 195],
-  "Infinity": [22, 45, 120],
-  "Oriental Classic": [200, 30, 40],
-  "Rikkyo University": [95, 40, 135],
-  "Senshu University": [30, 115, 70]
+  "Igualada HC": [
+    4,
+    36,
+    107
+  ],
+  "ADJ Vila Praia": [
+    28,
+    120,
+    190
+  ],
+  "CH Carvalhos": [
+    25,
+    70,
+    165
+  ],
+  "APAC Tojal": [
+    22,
+    62,
+    150
+  ],
+  "Portuguesa": [
+    196,
+    30,
+    42
+  ],
+  "Sertãozinho HC": [
+    200,
+    28,
+    40
+  ],
+  "UVT": [
+    120,
+    26,
+    52
+  ],
+  "UVT Sub-23": [
+    120,
+    26,
+    52
+  ],
+  "Arg. Juniors": [
+    200,
+    30,
+    40
+  ],
+  "San Lorenzo": [
+    28,
+    48,
+    125
+  ],
+  "GF Club": [
+    40,
+    105,
+    195
+  ],
+  "Infinity": [
+    22,
+    45,
+    120
+  ],
+  "Oriental Classic": [
+    200,
+    30,
+    40
+  ],
+  "Rikkyo University": [
+    95,
+    40,
+    135
+  ],
+  "Senshu University": [
+    30,
+    115,
+    70
+  ],
+  "FC Barcelona": [
+    20,
+    70,
+    170
+  ],
+  "AE Física": [
+    200,
+    20,
+    30
+  ]
 }
