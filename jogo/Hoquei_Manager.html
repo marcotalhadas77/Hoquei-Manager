@@ -2994,6 +2994,22 @@ body.setup-mode .su23-bar{margin-top:8px!important;padding:6px 14px!important}
 body.setup-mode .su23-bar .su-start,body.setup-mode .su-prev .su-start{padding-top:10px!important;padding-bottom:10px!important}
 body.setup-mode .su23-big .flag{width:84px!important;height:56px!important}
 #app .x628-sw{margin:0 0 10px}
+
+/* ===== V6.29 · Ajustes nas seleções ===== */
+.su29-nm{display:flex;flex-direction:column;gap:3px;min-width:0}
+.su29-l1{display:flex;align-items:center;gap:12px}
+.su29-nm .ck-sub{margin:0!important}
+#app .nt23-ln{padding:0 14px}
+#app .nt23-b{margin-left:14px!important;margin-right:14px!important}
+#app .nt609.x629{display:block}
+#app .x629-top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(250px,300px) minmax(0,1fr);gap:12px;align-items:stretch;margin-bottom:12px}
+#app .x629-top>.fx-month{margin:0}
+#app .x629-kit .ck-kit{justify-content:center;flex:1}
+#app .x629-kit .ck-kit img{max-width:250px}
+#app .x629-kit .ck-kit-svg svg{max-width:220px}
+#app .x629 .nt609-next{padding-top:22px}
+#app .x629 .nt609-prof{padding:6px 14px 10px}
+#app .x629 .nt609-prof div{padding:4px 8px}
 </style>
 </head>
 <body><main>
@@ -7603,7 +7619,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 6.28</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 6.29</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -13098,7 +13114,7 @@ renderView=(prev=>function(){
   if(state?.sackOffers&&!state.unemployed){const uc=userCoach();state.unemployed={since:state.today,old:state.team,offers:state.sackOffers.map(t=>({team:t,day:state.today,expires:state.today+14*DAY})),refused:[]};state.sackOffers=null;if(uc&&uc.team!=null)closeStint(uc,'Despedido');}
   prev();
   try{
-    const u=unemp();if(!u||state.match)return;
+    const u=unemp();if(!u||state.match||!X629_UE)return;
     const box=document.querySelector('.app-content');if(!box||box.querySelector('.ue-panel'))return;
     const rep=Math.round(userCoach()?.rep??0);
     const el=document.createElement('section');el.className='fx-month ue-panel';
@@ -35921,7 +35937,7 @@ function u626Fit(){
   const ib=[...c.querySelectorAll('.nt23-page .ib-list,.nt23-page .ib-read')];
   if(ib.length){const o=over();for(const e of ib){const h=e.getBoundingClientRect().height;e.style.setProperty('height',Math.max(260,Math.floor(h-o-2))+'px','important');}if(over()<=0)return;}
   // Visão geral da seleção: camisola mais pequena
-  const kit=c.querySelector('.nt609-l .ck-kit img,.nt609-l .ck-kit svg');
+  const kit=c.querySelector('.nt609 .ck-kit img,.nt609 .ck-kit svg');
   if(kit){const o=over(),w=kit.getBoundingClientRect().width;kit.style.maxWidth=Math.max(140,Math.floor(w-o-2))+'px';if(over()<=0)return;}
   // páginas da seleção com várias listas umas por baixo das outras: lado a lado
   const pg=c.querySelector('.fx-page.nt91')||c.querySelector('.nt23-page');
@@ -36017,6 +36033,60 @@ window.addEventListener('click',e=>{
   else PH628.t=['tro','tr'].includes(b.dataset.ph628)?b.dataset.ph628:'hist';
   render();
 },true);
+
+// ===== V6.29 · Ajustes nas seleções =====
+// 1) ecrã de escolha: nome + estrelas numa linha, continente/federação (ou país/campeonato) por baixo
+setupScreen=(prev=>function(){
+  const h=prev();
+  try{
+    const t=document.createElement('template');t.innerHTML=h;
+    const p=t.content.querySelector('.su-prev');if(!p)return h;
+    const h3=p.querySelector(':scope>h3'),sub=p.querySelector(':scope>.ck-sub'),st=p.querySelector(':scope>.pp-stars');
+    if(!h3||!sub||!st)return h;
+    const w=document.createElement('div');w.className='su29-nm';const l1=document.createElement('div');l1.className='su29-l1';
+    h3.before(w);l1.append(h3,st);w.append(l1,sub);
+    return t.innerHTML;
+  }catch(e){console.error(e);return h;}
+})(setupScreen);
+// 2) só seleção / sem clube: o clube usado para arrancar não aparece na caixa de correio
+function x629Flags(h,all,old,c){
+  const t=document.createElement('template');t.innerHTML=h;
+  const byId=new Map(all.map(n=>[String(n.id),n]));
+  const isNt=n=>c&&n&&nt23IsNt(n)&&(n.team==null||n.team===old);
+  // notícias gerais marcadas com o clube de arranque (ex.: «Arrancou o mercado de verão») ficam sem emblema
+  const gen=n=>n&&!isNt(n)&&n.team===old&&!String(n.text??'').includes(club(old));
+  const fix=(el,n,big)=>{const cr=el.querySelector(big?':scope>header>.crest-badge':'.crest-badge');if(!cr)return;
+    if(isNt(n))cr.outerHTML='<span class="nt23-fl'+(big?' big':'')+'">'+flagIcon(c)+'</span>';
+    else if(gen(n))cr.outerHTML=big?'<i class="news-ico">'+((newsKinds[n.kind]??[])[1]??'•')+'</i>':'';};
+  for(const it of t.content.querySelectorAll('.ib-item[data-ibk^="n"]'))fix(it,byId.get(it.dataset.ibk.slice(1)),false);
+  for(const rd of t.content.querySelectorAll('.ib-read[data-ib-open]')){
+    const n=byId.get(rd.dataset.ibOpen);fix(rd,n,true);
+    if(isNt(n)){const sm=rd.querySelector(':scope>header small');if(sm)sm.innerHTML=sm.innerHTML.replace(' · O meu clube',' · Seleção '+esc(nt91De(c)));}
+  }
+  return t.innerHTML;
+}
+dailyFeed=(prev=>function(){
+  const u=state?unemp():null;
+  if(!u?.start23)return prev();
+  const all=state.dailyNews??[],old=u.old,c=nt21C(),nf=newsFilter,mf=newsFilters.mine;
+  state.dailyNews=all.filter(n=>!(n.mine&&!nt23IsNt(n)&&(n.team==null||n.team===old)));
+  delete newsFilters.mine;if(newsFilter==='mine')newsFilter='all';
+  try{
+    const h=prev();
+    try{return x629Flags(h,all,old,c);}catch(e){console.error(e);return h;}
+  }finally{state.dailyNews=all;newsFilters.mine=mf;newsFilter=nf==='mine'?'all':nf;}
+})(dailyFeed);
+// 3) a caixa «Sem clube» já não aparece no topo das páginas: convites e vagas no Centro de emprego
+var X629_UE=false;
+// 5) Visão geral da seleção: Perfil do país · Equipamento · Próximo jogo lado a lado, por baixo as 3 listas
+nt609Geral=function(c){
+  return '<div class="nt609 x629">'+
+    '<div class="x629-top">'+
+      '<section class="fx-month"><header><span>Perfil do país</span></header>'+nt609Profile(c)+'</section>'+
+      '<section class="fx-month x629-kit"><header><span>Equipamento</span><small>época '+state.year+'/'+String(state.year+1).slice(-2)+'</small></header>'+nt607Kit(c)+'</section>'+
+      '<section class="fx-month"><header><span>Próximo jogo</span></header>'+nt609Next(c)+'</section>'+
+    '</div>'+nt609Lists(c)+'</div>';
+};
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
