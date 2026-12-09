@@ -2866,9 +2866,6 @@ tr.f613-tot td{font-weight:800;border-top:1px solid #ffffff22}tr.f613-all td{col
 .su23-big svg,.su23-big img{width:130px;height:auto;display:block;margin:0 auto;border-radius:4px;box-shadow:0 4px 14px rgba(0,0,0,.5)}
 .su23-globe{font-size:1.6rem;line-height:1}
 .su23-globe.big{font-size:4rem}
-.su23-kit{margin:10px 0 0;text-align:center}
-.su23-kit img{width:140px;height:140px;object-fit:contain}
-.su23-kit figcaption{font-size:.8rem;opacity:.75}
 .su23-bar{display:flex;align-items:center;gap:12px;padding:10px 14px;margin-top:12px;border:1px solid rgba(255,213,110,.4);border-radius:12px;background:rgba(18,24,38,.9)}
 .su23-slot{display:flex;align-items:center;gap:10px;padding:6px 12px;border:1px solid rgba(255,255,255,.18);border-radius:10px;background:rgba(255,255,255,.03);color:inherit;min-width:240px;text-align:left;cursor:pointer}
 .su23-slot.on{border-color:#ffd56e}
@@ -2975,6 +2972,28 @@ tr.f613-tot td{font-weight:800;border-top:1px solid #ffffff22}tr.f613-all td{col
 #app .vs626-col{display:flex;flex-direction:column;gap:12px}
 #app .vs626-dec{padding:6px 14px;margin:0}
 #app .vs626-act{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:0 14px 14px}
+
+/* ===== V6.28 · ecrã de escolha sem descer; separadores dos históricos ===== */
+body.setup-mode .su-hero{padding-top:10px!important;padding-bottom:10px!important;min-height:0!important}
+body.setup-mode .su-hero h2{font-size:1.35rem!important;margin:2px 0!important}
+body.setup-mode .su-hero .ck-sub{margin:0!important}
+body.setup-mode .su23-modes{margin-top:8px!important}
+body.setup-mode .su23-mode{padding:8px 12px!important}
+body.setup-mode .su-sec,body.setup-mode .su-body{margin-top:8px!important}
+body.setup-mode .su-sec>header,body.setup-mode .su-preview>header{padding-top:8px!important;padding-bottom:8px!important}
+body.setup-mode .su-countries{padding:8px 14px!important;gap:6px!important}
+body.setup-mode .su-flag{padding:5px 10px!important}
+body.setup-mode .su-division{padding:0 14px 8px!important}
+body.setup-mode .su-clubs{padding:8px 14px 10px!important;gap:6px!important}
+body.setup-mode .su-club{padding:6px 10px!important}
+body.setup-mode .su-prev{padding:8px 14px!important;gap:12px!important}
+body.setup-mode .su-prev>.crest-badge{width:72px!important;height:72px!important}
+body.setup-mode .su-prev .ck-rows{padding:0!important;display:flex!important;gap:8px!important}
+body.setup-mode .su-prev .ck-rows>div{flex:1 1 auto;min-width:120px;padding:6px 10px!important;gap:2px!important}
+body.setup-mode .su23-bar{margin-top:8px!important;padding:6px 14px!important}
+body.setup-mode .su23-bar .su-start,body.setup-mode .su-prev .su-start{padding-top:10px!important;padding-bottom:10px!important}
+body.setup-mode .su23-big .flag{width:84px!important;height:56px!important}
+#app .x628-sw{margin:0 0 10px}
 </style>
 </head>
 <body><main>
@@ -7584,7 +7603,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 6.27</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 6.28</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -34508,7 +34527,6 @@ function su23Nations(withGo){
       '<p class="ck-sub">'+esc(NT91_CONT[c]??'Mundo')+' · '+esc(NT607_FED[c]??('Federação '+nt91De(c)))+'</p>'+starRow(d.stars)+
       clubRows([['Selecionador atual',NT20_REAL[c]?esc(NT20_REAL[c])+' <small class="muted">(sai se escolheres)</small>':'Escolhido no início da carreira'],['Objetivo da federação',esc(T.goal)],
         ['Próxima prova',esc(su23Next(c))],['Títulos',tit],['Melhores jogadores',d.top.length?esc(d.top.join(', ')):'Jogadores sem clube no jogo'],['Salário da federação',cash(T.wage)+' por mês']])+
-      (img?'<figure class="su23-kit"><img src="'+img+'" alt="Camisola principal da seleção '+esc(nt91De(c))+'"><figcaption>Equipamento principal</figcaption></figure>':'')+
       (withGo?'<button class="primary su-start" data-su23-go="1">Continuar ›</button>':'')+'</div></aside>';
   }
   return '<div class="su-body">'+list+prev+'</div>';
@@ -35961,6 +35979,44 @@ function vs626Review(){
       '</tbody></table></div>':'<p class="fx-empty">Sem jogadores até 21 anos.</p>')+'</section>';
   return '<div class="vs626-g">'+left+'<div class="vs626-col">'+ct+yg+'</div></div>';
 }
+
+// ===== V6.28 · Ecrã de escolha sem descer, separadores no histórico do treinador e do jogador =====
+function x628Secs(h){const t=document.createElement('template');t.innerHTML=h;
+  return [...t.content.querySelectorAll('section.fx-month')].map(s=>[s.querySelector(':scope>header>span')?.textContent.trim()??'',s]);}
+function x628Switch(attr,cur,L){return '<div class="fx-switch comp-switch x628-sw">'+L.map(([k,v])=>'<button data-'+attr+'="'+k+'"'+(cur===k?' class="on" aria-pressed="true"':'')+'>'+v+'</button>').join('')+'</div>';}
+// treinador: Histórico de trabalho · Seleções (sai «Entradas e saídas»); a página pode desenhar mais de um treinador, por isso volta ao 1.º separador só ao abrir outro perfil ou outra aba
+const CT628={t:'job'};
+ct25History=(prev=>function(c){
+  const h=prev(c);
+  try{
+    const S=x628Secs(h),pick=n=>S.find(x=>x[0]===n)?.[1];
+    const job=pick('Histórico de trabalho'),nt=pick('Seleções');if(!job||!nt)return h;
+    return x628Switch('ct628',CT628.t,[['job','Histórico de trabalho'],['nt','Seleções']])+(CT628.t==='nt'?nt:job).outerHTML;
+  }catch(e){console.error(e);return h;}
+})(ct25History);
+// jogador: Histórico · Troféus · Transferências
+const PH628={t:'hist',id:null};
+playerHistoryPage=(prev=>function(p){
+  const h=prev(p);
+  if(p?.id!==PH628.id){PH628.id=p?.id;PH628.t='hist';}
+  try{
+    const S=x628Secs(h),pick=n=>S.find(x=>x[0]===n)?.[1];
+    const hist=pick('Época a época'),tro=pick('Troféus'),tr=pick('Transferências'),dl=pick('Alterações ao contrato');
+    if(!hist)return h;
+    const L=[['hist','Histórico']].concat(tro?[['tro','Troféus']]:[],tr?[['tr','Transferências']]:[]);
+    if(!L.some(x=>x[0]===PH628.t))PH628.t='hist';
+    const body=PH628.t==='tro'?tro.outerHTML:PH628.t==='tr'?tr.outerHTML+(dl?dl.outerHTML:''):hist.outerHTML;
+    return '<div class="pp-hist">'+x628Switch('ph628',PH628.t,L)+body+'</div>';
+  }catch(e){console.error(e);return h;}
+})(playerHistoryPage);
+window.addEventListener('click',e=>{
+  if(e.target.closest?.('[data-coach],[data-ct25]'))CT628.t='job';
+  const b=e.target.closest?.('[data-ct628],[data-ph628]');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  if(b.dataset.ct628)CT628.t=b.dataset.ct628==='nt'?'nt':'job';
+  else PH628.t=['tro','tr'].includes(b.dataset.ph628)?b.dataset.ph628:'hist';
+  render();
+},true);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
