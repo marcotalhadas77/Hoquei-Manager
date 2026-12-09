@@ -7635,7 +7635,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 6.30</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 6.31</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -36209,6 +36209,29 @@ nt23Hook=(prev=>function(t,v){
   try{if(r&&v==='call'&&NT23.pg==='call'){NT23.pg='obs';render();}}catch(e){console.error(e);}
   return r;
 })(nt23Hook);
+
+// ===== V6.31 · Observação: aviso de jogadores do teu clube e sem botões no dia de jogo do clube =====
+function nt31Own(c){
+  try{
+    if(!nt23Dual())return 0;
+    const fam=owningClub(state.team),{ro}=nt30Roster(c);
+    return ro.filter(r=>{const p=Number.isInteger(r.id)?state.players[r.id]:null;return p&&clubs[p.team]&&owningClub(p.team)===fam;}).length;
+  }catch(e){console.error(e);return 0;}
+}
+nt23Obs=(prev=>function(c){
+  let h=prev(c);
+  try{
+    const n=nt31Own(c);
+    if(n>=6&&!h.includes('jogadores do '+esc(club(state.team))+' na lista'))
+      h=h.replace('<div class="scroll">','<p class="nt23-warn">Tens '+n+' jogadores do '+esc(club(state.team))+' na lista. Se houver no país jogadores do mesmo nível que ficam de fora, a imprensa e os adeptos vão criticar.</p><div class="scroll">');
+    if(nt23Dual()&&b86MatchToday()){
+      h=h.replace(/<button class="nt23-call[^"]*" data-nt23-call="\d+">[^<]*<\/button>/g,'')
+         .replace(/<span class="nt21-act">[\s\S]*?<\/span>/,'')
+         .replace('«Convocar» e «Dispensar» mudam logo a convocatória','hoje o '+esc(club(state.team))+' joga: volta amanhã para mudar a convocatória');
+    }
+  }catch(e){console.error(e);}
+  return h;
+})(nt23Obs);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
