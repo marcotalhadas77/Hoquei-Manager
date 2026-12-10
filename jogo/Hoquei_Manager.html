@@ -7715,7 +7715,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 6.40</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 6.41</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -38016,6 +38016,22 @@ function x640Label(){
     return 'Sem clube'+(uc?.first?' · '+coachName(uc):'');
   }catch{try{return club(state.team);}catch{return 'Hoquei Manager';}}
 }
+
+// ===== V6.41 · Parar com o empresário e com propostas =====
+function x641Is(n){
+  if(!n)return false;
+  if(n.kind==='agent')return true;
+  if(n.nt21inv||n.kind==='offer'&&n.mine)return true;
+  for(const k in n)if(k.startsWith('iv32'))return true;
+  return false;
+}
+function x641Top(){let m=0;for(const n of state?.dailyNews??[])if(Number.isFinite(n?.id)&&n.id>m&&x641Is(n))m=n.id;return m;}
+ixWatch=(prev=>function(){const w=prev();try{w.p41=x641Top();w.cj41=(state.coachJobOffers?.length??0)+(unemp()?.offers?.length??0);}catch{w.p41=0;w.cj41=0;}return w;})(ixWatch);
+ixShouldStop=(prev=>function(before){
+  try{if(state&&!state.match&&!state.matchSummary&&!titleOpen){const now=ixWatch();
+    if(now.p41>(before?.p41??Infinity)||now.cj41>(before?.cj41??Infinity))return true;}}catch{}
+  return prev(before);
+})(ixShouldStop);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
