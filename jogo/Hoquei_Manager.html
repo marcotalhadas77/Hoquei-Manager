@@ -5017,7 +5017,7 @@ async function storeCareer(kind='slot'){
   careerId??=careerIdNew();
   const data=JSON.stringify(state);
   const id=kind==='backup'?'backup:'+careerId+':'+state.year:careerId;
-  const metadata={id,kind,careerId,team:state.team,year:state.year,round:state.round,time:Date.now()};
+  const metadata={id,kind,careerId,team:state.team,lab:x640Label(),year:state.year,round:state.round,time:Date.now()};
   const db=await openCareerDatabase();
   await new Promise((resolve,reject)=>{
     const transaction=db.transaction(['metadata','careers'],'readwrite');
@@ -5143,7 +5143,7 @@ async function selectSavedCareer(id,kind){
 function careerMenu(){
   const entries=(kind,label)=>'<h3>'+label+'</h3>'+
     (careerEntries.some(e=>e.kind===kind)?careerEntries.filter(e=>e.kind===kind).map(e=>
-      '<div class="fixture bar"><span>'+esc(club(e.team))+' · '+e.year+'/'+String(e.year+1).slice(-2)+
+      '<div class="fixture bar"><span>'+esc(e.lab??club(e.team))+' · '+e.year+'/'+String(e.year+1).slice(-2)+
       ' · Ronda '+e.round+' · '+new Date(e.time).toLocaleString('pt-PT',{dateStyle:'short',timeStyle:'short'})+(e.id===careerId?' · Atual':'')+'</span>'+
       '<span class="actions"><button data-act="'+(kind==='backup'?'career-restore':'career-load')+'" data-save-id="'+esc(e.id)+'" '+(careerBusy?'disabled':'')+'>'+
       (kind==='backup'?'Abrir como nova carreira':'Retomar')+'</button> <button data-act="career-export" data-save-id="'+esc(e.id)+'" '+(careerBusy?'disabled':'')+'>Exportar</button></span></div>').join(''):
@@ -7704,7 +7704,7 @@ function outletsFor(team){return pressByCountry[clubs[team]?.country]??pressOutl
 function titleScreen(){
   const logo=document.querySelector('.game-brand img')?.getAttribute('src');
   const season=state?state.year+'/'+String(state.year+1).slice(-2):'';
-  const cont=state?'<button class="primary" data-act="title-continue">Continuar<small>'+esc(club(state.team))+' · Época '+season+' · '+cash(state.budget)+'</small></button>':
+  const cont=state?'<button class="primary" data-act="title-continue">Continuar<small>'+esc(x640Label())+' · Época '+season+(state.unemployed?'':' · '+cash(state.budget))+'</small></button>':
     booting?'<button disabled>A carregar a carreira…</button>':'';
   return '<section class="title-wrap">'+
     (logo?'<img class="title-logo" src="'+logo+'" alt="Hoquei Manager 2026/27" width="1120" height="460">':'<h1>Hoquei Manager 2026</h1>')+
@@ -7715,7 +7715,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 6.39</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 6.40</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -18417,7 +18417,7 @@ async function hmfAllowed(h){
   try{const o={mode:'readwrite'};if(!h.queryPermission)return true;if(await h.queryPermission(o)==='granted')return true;return await h.requestPermission(o)==='granted';}catch{return false;}
 }
 function hmfSuggested(){
-  try{const y=state.year;return (club(state.team)+' '+y+'-'+String(y+1).slice(-2)).replace(/[\\/:*?"<>|]/g,'');}catch{return 'Hoquei Manager';}
+  try{const y=state.year;return (x640Label().replace(/ · /g,' - ')+' '+y+'-'+String(y+1).slice(-2)).replace(/[\\/:*?"<>|]/g,'');}catch{return 'Hoquei Manager';}
 }
 async function hmfSaveAs(){
   if(!state)return;
@@ -38004,6 +38004,18 @@ u33Mail=(prev=>function(day){
   const keep=S.wk;S.wk=day;            // a anterior não volta a mandar o resumo
   try{prev(day);}finally{S.wk=keep;}
 })(u33Mail);
+
+// ===== V6.40 · Nome da carreira sem clube =====
+function x640Label(){
+  try{
+    if(!state)return '';
+    if(!state.unemployed)return club(state.team);
+    let nt=null;try{nt=nt21C();}catch{}
+    if(nt!=null&&countries[nt])return 'Seleção de '+countries[nt];
+    const uc=userCoach();
+    return 'Sem clube'+(uc?.first?' · '+coachName(uc):'');
+  }catch{try{return club(state.team);}catch{return 'Hoquei Manager';}}
+}
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
