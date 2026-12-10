@@ -7715,7 +7715,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 6.37</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 6.38</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -36839,7 +36839,6 @@ function u33Nav(){
   return '<nav class="side-nav u33-nav" aria-label="Treinador sem clube"><div class="side-club nt23-free"><span class="su23-globe">🌍</span><b>Sem clube</b></div>'+
     grp('Treinador',[b('Início','Início'),b(tabs[0],'Caixa de correio',badge(u33Unread())),b('Centro de emprego','Centro de emprego',cb),b('Segurança do emprego','Segurança do emprego'),b('Clubes preferidos','Clubes preferidos',badge(u33S().pf.length))])+
     grp('Carreira',[b('Treinador','Treinador')])+
-    grp('Mundo',[b('Ligas','Competições'),b('Taças','Taças'),b('Ranking Clubes','Ranking Clubes')])+
     '<button class="side-home" data-act="title">Menu principal</button></nav>';
 }
 sideNav=(prev=>function(){if(u33On()){try{return u33Nav();}catch(e){console.error(e);}}return prev();})(sideNav);
