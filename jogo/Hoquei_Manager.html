@@ -7748,7 +7748,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 6.42</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 6.43</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -38196,6 +38196,16 @@ renderView=(prev=>function(){
   }catch(e){console.error(e);}
 })(renderView);
 window.addEventListener('click',e=>{const b=e.target.closest?.('[data-t42-again]');if(!b)return;e.preventDefault();e.stopImmediatePropagation();const f=b.closest('.t42-fest');if(f)t42Play(f);},true);
+
+// ===== V6.43 · Sub-19 criadas logo no início =====
+function u43Ensure(){
+  if(!state?.u19?.on||state.match||titleOpen)return;
+  const S=state.u35;if(S&&S.y===state.year)return;
+  const T=state.u35??={y:null,c:{},h:{}};T.h??={};
+  T.y=state.year;T.c={};
+  for(let c=0;c<countries.length;c++){try{const C=u35Make(c);if(C)T.c[c]=C;}catch(e){console.error(e);}}
+}
+renderView=(prev=>function(){try{u43Ensure();}catch(e){console.error(e);}return prev();})(renderView);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
