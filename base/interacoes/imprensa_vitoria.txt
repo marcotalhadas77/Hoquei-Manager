@@ -1,92 +1,92 @@
 # Conferência de imprensa depois de uma vitória
-Mister, vitória importante frente ao {adv}. Que análise faz? | Uma vitória justa, fruto do trabalho. | Mostrámos quem manda neste campeonato. | Ganhámos, mas houve coisas que não gostei. | Três pontos. A análise fica para amanhã, com calma.
-O {jog} foi decisivo. Merece destaque? | Merece, tal como o grupo todo. | Foi o melhor em pista, de longe. | Fez o que lhe compete. Nada mais. | Prefiro falar da equipa. Ganhámos todos.
-A equipa sofreu no fim. Porquê? | Cansaço natural. O {adv} pressionou. | Sofremos? Controlámos sempre. | Relaxámos, e isso não pode acontecer. | Os jogos têm momentos. O que conta é o resultado.
+[liga] Mister, vitória importante frente ao {adv}. Que análise faz? | Uma vitória justa, fruto do trabalho. | Mostrámos quem manda neste campeonato. | Ganhámos, mas houve coisas que não gostei. | Três pontos. A análise fica para amanhã, com calma.
+[jog_decisivo @forma] O {jog} foi decisivo. Merece destaque? | Merece, tal como o grupo todo. | Foi o melhor em pista, de longe. | Fez o que lhe compete. Nada mais. | Prefiro falar da equipa. Ganhámos todos.
+[sofreu_fim] A equipa sofreu no fim. Porquê? | Cansaço natural. O {adv} pressionou. | Sofremos? Controlámos sempre. | Relaxámos, e isso não pode acontecer. | Os jogos têm momentos. O que conta é o resultado.
 Esta vitória dá confiança para o resto da época? | Dá tranquilidade para trabalhar. | Dá a certeza de que vamos longe. | Confiança a mais é perigosa. Pés no chão. | Vamos jogo a jogo. A época é longa.
-O {adv} queixou-se da arbitragem. Comenta? | Cada um tem a sua leitura. | Ganhámos porque fomos melhores. | Quem perde arranja sempre desculpas. | Não ouvi. Cada um fala do seu jogo.
+[adv_queixa @arbitro] O {adv} queixou-se da arbitragem. Comenta? | Cada um tem a sua leitura. | Ganhámos porque fomos melhores. | Quem perde arranja sempre desculpas. | Não ouvi. Cada um fala do seu jogo.
 Que dedicatória faz a esta vitória? | Aos adeptos, que nunca nos deixam. | A todos os que duvidaram de nós. | A ninguém. Era a nossa obrigação. | Aos jogadores, que trabalharam muito.
-Foi a melhor exibição da época? | Uma das mais conseguidas, sim. | De longe. E ainda há melhores para vir. | Não. Ainda vi muitos erros. | Não gosto de comparar exibições.
-A primeira parte foi fraca. O que disse ao intervalo? | Pedi calma e mais circulação. | Disse-lhes que eram melhores, e provaram. | Disse coisas que ficam no balneário. | O que se diz no balneário fica no balneário.
-O resultado é curto para o domínio que tiveram? | Podia ser mais largo, mas o importante são os pontos. | Devíamos ter marcado o dobro. | É curto porque falhámos demasiado. | O resultado é o que é. Ganhámos.
-O guarda-redes esteve enorme. Concorda? | Fez defesas importantes. | Foi o melhor guarda-redes que vi este ano. | Fez o trabalho dele. Para isso está cá. | Fez o trabalho dele, como os outros.
-Esta vitória tem sabor especial? | Todas sabem bem, esta um pouco mais. | Tem sabor a título. | Sabe a dever cumprido. | Todas as vitórias sabem bem.
-O {clube} está na luta pelo título? | Estamos a fazer o nosso caminho. | Estamos, e somos os principais candidatos. | Luta pelo título faz-se com regularidade, não com um jogo. | Falamos disso mais perto do fim.
-O que mudou desde a última derrota? | A atitude e a concentração. | Voltámos a ser nós próprios. | Algumas conversas duras no balneário. | Nada de especial. Continuámos a trabalhar.
-O {jog} marcou e foi substituído logo a seguir. Porquê? | Gestão de esforço. | Para receber a ovação que merecia. | Porque depois do golo desligou-se. | Decisão técnica. Não há mais nada.
-O {adv} jogou fechado. Foi difícil? | Exigiu paciência, que tivemos. | Nada é difícil para esta equipa. | Foi difícil porque não fomos rápidos a circular. | Já sabíamos como ia ser. Tivemos paciência.
-Os adeptos fizeram a festa. Que lhes diz? | Obrigado. Esta é também deles. | Habituem-se, vão ter muitas festas. | Que continuem a exigir. | Obrigado pelo apoio. Esta também é deles.
-A equipa ganhou com sofrimento. É sinal de caráter? | Mostra que estamos unidos. | Caráter de campeões. | Caráter é não precisar de sofrer. | Prefiro não fazer leituras. Ganhámos e chega.
+[jogou3] Foi a melhor exibição da época? | Uma das mais conseguidas, sim. | De longe. E ainda há melhores para vir. | Não. Ainda vi muitos erros. | Não gosto de comparar exibições.
+[1p_fraca] A primeira parte foi fraca. O que disse ao intervalo? | Pedi calma e mais circulação. | Disse-lhes que eram melhores, e provaram. | Disse coisas que ficam no balneário. | O que se diz no balneário fica no balneário.
+[curto] O resultado é curto para o domínio que tiveram? | Podia ser mais largo, mas o importante é ganhar. | Devíamos ter marcado o dobro. | É curto porque falhámos demasiado. | O resultado é o que é. Ganhámos.
+[gr_enorme] O guarda-redes esteve enorme. Concorda? | Fez defesas importantes. | Foi o melhor guarda-redes que vi este ano. | Fez o trabalho dele. Para isso está cá. | Fez o trabalho dele, como os outros.
+[grande] Esta vitória tem sabor especial? | Todas sabem bem, esta um pouco mais. | Tem sabor a título. | Sabe a dever cumprido. | Todas as vitórias sabem bem.
+[liga,candidato] O {clube} está na luta pelo título? | Estamos a fazer o nosso caminho. | Estamos, e somos os principais candidatos. | Luta pelo título faz-se com regularidade, não com um jogo. | Falamos disso mais perto do fim.
+[ult_d_antes] O que mudou desde a última derrota? | A atitude e a concentração. | Voltámos a ser nós próprios. | Algumas conversas duras no balneário. | Nada de especial. Continuámos a trabalhar.
+[marcou_saiu] O {jog} marcou e foi substituído logo a seguir. Porquê? | Gestão de esforço. | Para receber a ovação que merecia. | Porque depois do golo desligou-se. | Decisão técnica. Não há mais nada.
+[adv_fraco,curto] O {adv} jogou fechado. Foi difícil? | Exigiu paciência, que tivemos. | Nada é difícil para esta equipa. | Foi difícil porque não fomos rápidos a circular. | Já sabíamos como ia ser. Tivemos paciência.
+[casa] Os adeptos fizeram a festa. Que lhes diz? | Obrigado. Esta é também deles. | Habituem-se, vão ter muitas festas. | Que continuem a exigir. | Obrigado pelo apoio. Esta também é deles.
+[curto] A equipa ganhou com sofrimento. É sinal de caráter? | Mostra que estamos unidos. | Caráter de campeões. | Caráter é não precisar de sofrer. | Prefiro não fazer leituras. Ganhámos e chega.
 O que destaca na exibição coletiva? | A solidariedade defensiva. | Tudo. Fomos perfeitos. | Destaco a eficácia. O resto pode melhorar. | Destaco o espírito do grupo, e fico por aqui.
-Esta vitória cala os críticos? | Não jogamos para calar ninguém. | Cala, e vamos continuar a calá-los. | Os críticos voltam no próximo mau resultado. | Não jogamos para os críticos.
-A gestão do resultado no fim foi intencional? | Sim, quisemos controlar o ritmo. | Ganhámos sem precisar de acelerar. | Não. Foi falta de ambição. | Fizemos o que o jogo pedia.
-Os jovens estiveram bem. Vão ter mais minutos? | Mostraram que estão preparados. | Vão, e vão ser titulares em breve. | Têm de manter este nível em todos os treinos. | Os minutos dependem do que mostrarem no treino.
+[ult_d_antes] Esta vitória cala os críticos? | Não jogamos para calar ninguém. | Cala, e vamos continuar a calá-los. | Os críticos voltam no próximo mau resultado. | Não jogamos para os críticos.
+[curto] A gestão do resultado no fim foi intencional? | Sim, quisemos controlar o ritmo. | Ganhámos sem precisar de acelerar. | Não. Foi falta de ambição. | Fizemos o que o jogo pedia.
+[jovens_jogaram] Os jovens estiveram bem. Vão ter mais minutos? | Mostraram que estão preparados. | Vão, e vão ser titulares em breve. | Têm de manter este nível em todos os treinos. | Os minutos dependem do que mostrarem no treino.
 Pode dizer-se que foi uma vitória tática? | Foi uma vitória de equipa, com plano. | Foi uma lição tática ao {adv}. | Foi uma vitória de atitude, mais do que tática. | Chamem-lhe o que quiserem. Foi uma vitória.
-Que nota dá à arbitragem? | Esteve bem, sem influência. | Não precisámos de ajuda nenhuma. | Houve lances discutíveis, mas ganhámos. | Não comento arbitragens.
-O {jog} pediu para sair a meio. Lesão? | Uma pequena queixa. Vamos avaliar. | Nada de grave. Volta mais forte. | Vamos ver se é lesão ou cansaço. | Vamos ver amanhã com o departamento médico.
-Esta vitória é uma resposta aos rumores? | Respondemos sempre na pista. | Resposta clara e direta. | Rumores não me interessam, resultados sim. | Não ligo a rumores. Ligo ao trabalho.
-Quanto vale esta vitória na tabela? | Três pontos, preciosos. | Vale a liderança, em breve. | Vale pouco se não ganharmos o próximo. | Três pontos. As contas fazem-se no fim.
-Os golos de livre direto fizeram a diferença. Treinaram muito? | Treinamos todas as semanas. | Temos os melhores marcadores da liga. | Fizeram a diferença, mas há que marcar também em jogo corrido. | Treinamos tudo. Hoje entraram.
-Teve medo de perder a vantagem? | Confiei na equipa. | Nunca. Estávamos sempre por cima. | Tive, porque baixámos a intensidade. | Num jogo de hóquei nunca há vantagens seguras.
+[@arbitro] Que nota dá à arbitragem? | Esteve bem, sem influência. | Não precisámos de ajuda nenhuma. | Houve lances discutíveis, mas ganhámos. | Não comento arbitragens.
+[lesao_jogo @lesao] O {jog} pediu para sair a meio. Lesão? | Uma pequena queixa. Vamos avaliar. | Nada de grave. Volta mais forte. | Vamos ver se é lesão ou cansaço. | Vamos ver amanhã com o departamento médico.
+[rumores @rumor] Esta vitória é uma resposta aos rumores? | Respondemos sempre na pista. | Resposta clara e direta. | Rumores não me interessam, resultados sim. | Não ligo a rumores. Ligo ao trabalho.
+[liga] Quanto vale esta vitória na tabela? | Três pontos, preciosos. | Vale a liderança, em breve. | Vale pouco se não ganharmos o próximo. | Três pontos. As contas fazem-se no fim.
+[ld_golos] Os golos de livre direto fizeram a diferença. Treinaram muito? | Treinamos todas as semanas. | Temos os melhores marcadores da liga. | Fizeram a diferença, mas há que marcar também em jogo corrido. | Treinamos tudo. Hoje entraram.
+[curto] Teve medo de perder a vantagem? | Confiei na equipa. | Nunca. Estávamos sempre por cima. | Tive, porque baixámos a intensidade. | Num jogo de hóquei nunca há vantagens seguras.
 A equipa mostrou maturidade? | Mostrou, sobretudo nos momentos difíceis. | Maturidade de campeão. | Ainda falta maturidade para fechar os jogos mais cedo. | Estamos a crescer. Ainda há caminho.
-A vitória fora de casa tem mais valor? | Tem, pela dificuldade. | Ganhamos em todo o lado. | Fora é onde se vê quem quer ganhar. | Três pontos valem o mesmo em todo o lado.
-O {adv} merecia mais? | Lutou muito e merece respeito. | Não. Fomos claramente superiores. | Merecia, se tivesse marcado. | O resultado é o que conta. Respeito o adversário.
+[liga,fora] A vitória fora de casa tem mais valor? | Tem, pela dificuldade. | Ganhamos em todo o lado. | Fora é onde se vê quem quer ganhar. | Três pontos valem o mesmo em todo o lado.
+[curto] O {adv} merecia mais? | Lutou muito e merece respeito. | Não. Fomos claramente superiores. | Merecia, se tivesse marcado. | O resultado é o que conta. Respeito o adversário.
 O que vai dizer aos jogadores no balneário? | Parabéns e descansem. | Que são os melhores. | Que amanhã há treino às nove. | Isso fica entre mim e eles.
-O {clube} parece imparável. Concorda? | Vamos jogo a jogo. | Somos imparáveis. | Ninguém é imparável. Há que trabalhar. | Não gosto dessas palavras. Vamos jogo a jogo.
-Como explica a reviravolta? | Acreditámos até ao fim. | É o ADN desta equipa. | Explicação simples: deixámos de dormir. | Os jogadores nunca desistiram. É isso.
-Que mensagem para o próximo adversário? | Respeito, como sempre. | Que se preparem. | Que venham concentrados, porque nós vamos estar. | Respeito. Vamos preparar o jogo como sempre.
-Foi uma vitória com nota artística? | Tivemos bons momentos. | Hóquei de outro planeta. | Nota artística não conta pontos. | Não sei. Sei que ganhámos.
+[serie_v @serie_res] O {clube} parece imparável. Concorda? | Vamos jogo a jogo. | Somos imparáveis. | Ninguém é imparável. Há que trabalhar. | Não gosto dessas palavras. Vamos jogo a jogo.
+[reviravolta] Como explica a reviravolta? | Acreditámos até ao fim. | É o ADN desta equipa. | Explicação simples: deixámos de dormir. | Os jogadores nunca desistiram. É isso.
+[tem_prox] Que mensagem para o próximo adversário? | Respeito, como sempre. | Que se preparem. | Que venham concentrados, porque nós vamos estar. | Respeito. Vamos preparar o jogo como sempre.
+[goleada] Foi uma vitória com nota artística? | Tivemos bons momentos. | Hóquei de outro planeta. | Nota artística não ganha jogos. | Não sei. Sei que ganhámos.
 Os jogadores cumpriram o plano à risca? | Na grande maioria dos momentos. | Na perfeição. | Cumpriram até se distraírem. | Na maior parte do jogo, sim.
 Quem foi o melhor em pista? | O coletivo. | O {jog}, sem dúvida. | Ninguém fez um jogo perfeito. | Prefiro não destacar ninguém.
-A vitória por muitos golos surpreendeu? | O jogo foi-se abrindo naturalmente. | Não. Somos muito superiores. | Podíamos ter marcado mais. | Em hóquei acontece. Amanhã já não conta.
+[goleada] A vitória por muitos golos surpreendeu? | O jogo foi-se abrindo naturalmente. | Não. Somos muito superiores. | Podíamos ter marcado mais. | Em hóquei acontece. Amanhã já não conta.
 Esta vitória é para o presidente? | É para todo o clube. | É para quem acredita no projeto. | É para nós, que trabalhamos todos os dias. | A vitória é do clube todo.
-O {jog} estreou-se a marcar. O que lhe disse? | Parabéns, e que continue. | Que é o primeiro de muitos. | Que agora tem de marcar todas as semanas. | Isso fica entre nós.
+[estreia_golo] O {jog} estreou-se a marcar. O que lhe disse? | Parabéns, e que continue. | Que é o primeiro de muitos. | Que agora tem de marcar todas as semanas. | Isso fica entre nós.
 Viu algum ponto negativo? | Alguns, que vamos corrigir. | Nenhum. | Vários. A defesa esteve desatenta. | Há sempre coisas a corrigir. Vemos isso no treino.
 A equipa vai continuar a jogar assim? | Vamos manter a identidade. | Vai jogar ainda melhor. | Vai jogar como eu mandar. | Vamos continuar a trabalhar da mesma forma.
 Sente que o grupo está mais unido? | Está, e vê-se em pista. | Estamos mais unidos do que nunca. | Unidos estão quando ganham. Vamos ver nas derrotas. | O grupo sempre esteve unido.
-Como lidou com a pressão de ganhar? | Com tranquilidade. | A pressão dá-me energia. | Pressão é para quem não trabalha. | Pressão faz parte. Não penso muito nisso.
-A vitória apaga a má exibição da semana passada? | Ajuda, mas não esquecemos. | Apagada e esquecida. | Não apaga nada. Temos de ser regulares. | Uma coisa não tem nada a ver com a outra.
-O pavilhão estava cheio. Isso ajudou? | Muito. Os adeptos foram enormes. | Foram o nosso sexto jogador. | Ajudou, mas os jogadores é que jogam. | Os adeptos ajudam sempre.
-O que faltou para golear? | Eficácia nos remates. | Faltou o {adv} ir para casa mais cedo. | Faltou instinto assassino. | Ganhámos. Não penso no que podia ter sido.
-Houve um lance polémico no segundo golo. Comenta? | Não comento arbitragens. | O golo foi limpo. | Polémico foi o lance que não nos marcaram. | Não vi bem. O árbitro decidiu.
-Os jogadores estão cansados? | Fizeram um grande esforço. Vão descansar. | Cansados? Querem jogar já amanhã. | Cansado está quem não treina bem. | É normal nesta altura. Vamos recuperar.
+[grande] Como lidou com a pressão de ganhar? | Com tranquilidade. | A pressão dá-me energia. | Pressão é para quem não trabalha. | Pressão faz parte. Não penso muito nisso.
+[ult_d_antes] A vitória apaga a má exibição do último jogo? | Ajuda, mas não esquecemos. | Apagada e esquecida. | Não apaga nada. Temos de ser regulares. | Uma coisa não tem nada a ver com a outra.
+[casa,grande] O pavilhão estava cheio. Isso ajudou? | Muito. Os adeptos foram enormes. | Foram o nosso sexto jogador. | Ajudou, mas os jogadores é que jogam. | Os adeptos ajudam sempre.
+[adv_fraco,!goleada] O que faltou para golear? | Eficácia nos remates. | Faltou o {adv} ir para casa mais cedo. | Faltou instinto assassino. | Ganhámos. Não penso no que podia ter sido.
+[nunca] Houve um lance polémico no segundo golo. Comenta? | Não comento arbitragens. | O golo foi limpo. | Polémico foi o lance que não nos marcaram. | Não vi bem. O árbitro decidiu.
+[apertado] Os jogadores estão cansados? | Fizeram um grande esforço. Vão descansar. | Cansados? Querem jogar já amanhã. | Cansado está quem não treina bem. | É normal nesta altura. Vamos recuperar.
 Como avalia a resposta do banco? | Quem entrou ajudou muito. | O banco ganhava qualquer jogo. | Alguns entraram bem, outros não. | Todos os que entraram ajudaram.
 O {clube} vai festejar hoje? | Festejar com moderação e pensar no próximo. | Merecemos festejar. | Não há festas. Há treino amanhã. | Hoje descansamos. Amanhã há treino.
-Esta vitória é a melhor da época? | É uma das mais bonitas. | É, até à próxima. | Não. A melhor ainda está para vir. | Não faço comparações.
-Que conselho dá aos adeptos para o próximo jogo? | Que voltem a encher o pavilhão. | Que tragam a família para festejar. | Que continuem a exigir. | Que continuem a apoiar como hoje.
-Acha que o {adv} subestimou o {clube}? | Não creio. Foi um jogo sério. | Talvez. Mau para eles. | Se subestimaram, pagaram. | Isso é com eles.
-Conseguiu dormir antes deste jogo? | Dormi o suficiente. | Dormi como um campeão. | Não durmo antes dos jogos. Trabalho. | Dormi o suficiente. Obrigado.
+[grande,jogou3] Esta vitória é a melhor da época? | É uma das mais bonitas. | É, até à próxima. | Não. A melhor ainda está para vir. | Não faço comparações.
+[tem_prox] Que conselho dá aos adeptos para o próximo jogo? | Que voltem a encher o pavilhão. | Que tragam a família para festejar. | Que continuem a exigir. | Que continuem a apoiar como hoje.
+[surpresa_v] Acha que o {adv} subestimou o {clube}? | Não creio. Foi um jogo sério. | Talvez. Mau para eles. | Se subestimaram, pagaram. | Isso é com eles.
+[grande] Conseguiu dormir antes deste jogo? | Dormi o suficiente. | Dormi como um campeão. | Não durmo antes dos jogos. Trabalho. | Dormi o suficiente. Obrigado.
 Os jogadores deram tudo? | Deram tudo e mais um pouco. | Deram uma lição de entrega. | Alguns sim. Outros sabem que não. | Deram o que o jogo pedia.
-O que dizer ao {jog}, autor do golo da vitória? | Obrigado. Mas o golo é de todos. | Que é um herói. | Que tem de repetir no próximo jogo. | Que continue a trabalhar.
-A vitória deixa-o mais perto da renovação? | Isso não me preocupa agora. | Espero ficar muitos anos. | Renovação ganha-se com regularidade. | O meu contrato não é tema para hoje.
+[golo_vitoria] O que dizer ao {jog}, autor do golo da vitória? | Obrigado. Mas o golo é de todos. | Que é um herói. | Que tem de repetir no próximo jogo. | Que continue a trabalhar.
+[contrato_fim] A vitória deixa-o mais perto da renovação? | Isso não me preocupa agora. | Espero ficar muitos anos. | Renovação ganha-se com regularidade. | O meu contrato não é tema para hoje.
 Que comentário sobre a postura do {adv}? | Uma equipa digna e lutadora. | Lutaram, mas não chegou. | Postura agressiva, nada correta. | Não comento os outros.
-O que significa esta vitória para os jovens? | Uma grande experiência. | O início de grandes carreiras. | Significa que têm de continuar a trabalhar. | É mais um passo. Nada de exageros.
-Os jogadores fizeram uma homenagem no golo. A quem? | É um assunto do grupo. | A um adepto especial que está doente. | Prefiro que se foquem no jogo. | Isso é com eles. É um momento do grupo.
+[jovens_jogaram] O que significa esta vitória para os jovens? | Uma grande experiência. | O início de grandes carreiras. | Significa que têm de continuar a trabalhar. | É mais um passo. Nada de exageros.
+[nunca] Os jogadores fizeram uma homenagem no golo. A quem? | É um assunto do grupo. | A um adepto especial que está doente. | Prefiro que se foquem no jogo. | Isso é com eles. É um momento do grupo.
 O {clube} mereceu a vitória? | Mereceu, com trabalho. | Mereceu e por muitos. | Mereceu, mas sofreu sem necessidade. | Ganhou. É o que fica.
-Em que melhorou a equipa nos últimos jogos? | Na concentração defensiva. | Em tudo. | Na atitude, e ainda falta. | Em pormenores. Não vou entrar em detalhes.
-Como foi gerir o cansaço da semana? | Rodámos e correu bem. | Ninguém se cansou. | Profissionais não se queixam. | Com rotação e cuidado.
-O resultado mente? | O resultado é justo. | Mente, devia ser mais largo. | Mente nas facilidades que demos. | O resultado é o que fica.
-Fala-se de uma série de vitórias. Até onde pode ir? | Até onde o trabalho nos levar. | Até ao fim da época. | Acaba no dia em que relaxarmos. | Não penso em séries. Penso no próximo jogo.
-O {adv} jogou bem e mesmo assim perdeu. Explica? | Detalhes decidiram. | Fomos melhores nos momentos chave. | Eles foram pouco eficazes. Nós não. | Às vezes o hóquei é assim.
+[boa_fase @serie_res] Em que melhorou a equipa nos últimos jogos? | Na concentração defensiva. | Em tudo. | Na atitude, e ainda falta. | Em pormenores. Não vou entrar em detalhes.
+[apertado] Como foi gerir o cansaço da semana? | Rodámos e correu bem. | Ninguém se cansou. | Profissionais não se queixam. | Com rotação e cuidado.
+[curto] O resultado mente? | O resultado é justo. | Mente, devia ser mais largo. | Mente nas facilidades que demos. | O resultado é o que fica.
+[serie_v @serie_res] Fala-se de uma série de vitórias. Até onde pode ir? | Até onde o trabalho nos levar. | Até ao fim da época. | Acaba no dia em que relaxarmos. | Não penso em séries. Penso no próximo jogo.
+[curto] O {adv} jogou bem e mesmo assim perdeu. Explica? | Detalhes decidiram. | Fomos melhores nos momentos chave. | Eles foram pouco eficazes. Nós não. | Às vezes o hóquei é assim.
 Que aspeto do jogo mais o agradou? | A reação depois do golo sofrido. | Tudo. Foi perfeito. | Nada em especial. Era obrigação. | Gostei da atitude. O resto analisamos no treino.
-Esta vitória aumenta a pressão sobre os rivais? | Os rivais fazem o seu caminho. | Aumenta muito, e ainda bem. | Pressão só existe se continuarmos a ganhar. | Não olho para os outros.
-Como estão os jogadores lesionados no jogo? | Vamos avaliar amanhã. | Nada de grave. | Espero que não seja nada, mas o jogo foi duro. | Amanhã sabemos mais.
-Achou o {adv} cansado? | Não. Lutaram até ao fim. | Cansaram-se de correr atrás de nós. | Não interessa. Interessa o que fizemos. | Não sei. Preocupo-me com a minha equipa.
-A defesa a zona funcionou? | Funcionou bem. | Na perfeição. | Funcionou porque eles falharam. | Funcionou. Não vou dar pormenores.
+[liga,topo] Esta vitória aumenta a pressão sobre os rivais? | Os rivais fazem o seu caminho. | Aumenta muito, e ainda bem. | Pressão só existe se continuarmos a ganhar. | Não olho para os outros.
+[lesao_jogo @lesao] Como estão os jogadores lesionados no jogo? | Vamos avaliar amanhã. | Nada de grave. | Espero que não seja nada, mas o jogo foi duro. | Amanhã sabemos mais.
+[nunca] Achou o {adv} cansado? | Não. Lutaram até ao fim. | Cansaram-se de correr atrás de nós. | Não interessa. Interessa o que fizemos. | Não sei. Preocupo-me com a minha equipa.
+[tat_zona] A defesa à zona funcionou? | Funcionou bem. | Na perfeição. | Funcionou porque eles falharam. | Funcionou. Não vou dar pormenores.
 Foi um jogo duro fisicamente? | Muito, como esperávamos. | Duro para eles. | Duro, e houve faltas que não foram marcadas. | Foi um jogo de hóquei. É sempre duro.
 Qual a importância deste resultado no balneário? | Muita, dá confiança. | Enorme. O grupo está nas nuvens. | Nenhuma, se amanhã treinarmos mal. | Ajuda o ambiente. Mais nada.
-O {jog} fez assistências de luxo. Que lhe diz? | Que continue a jogar para a equipa. | Que é o melhor passador da liga. | Que também tem de rematar mais. | Que continue a trabalhar para a equipa.
+[assist2] O {jog} fez assistências de luxo. Que lhe diz? | Que continue a jogar para a equipa. | Que é o melhor passador da liga. | Que também tem de rematar mais. | Que continue a trabalhar para a equipa.
 O que pede aos jogadores para os próximos dias? | Descanso e recuperação. | Que desfrutem. | Foco total. | Descanso e trabalho. O habitual.
-Vencer sem o melhor jogador mostra o quê? | Que o grupo é forte. | Que temos o melhor plantel. | Que ninguém é insubstituível. | Que o grupo é mais importante do que qualquer um.
-Os golos sofridos preocupam? | Vamos analisar e corrigir. | Não preocupam. Marcamos sempre mais. | Muito. Sofremos golos ridículos. | Vamos rever no treino.
-Está mais perto de atingir o objetivo da época? | Estamos no bom caminho. | Muito perto. | Ainda longe. Há muito para jogar. | Ainda falta muito. Vamos jogo a jogo.
+[sem_melhor] Vencer sem o melhor jogador mostra o quê? | Que o grupo é forte. | Que temos o melhor plantel. | Que ninguém é insubstituível. | Que o grupo é mais importante do que qualquer um.
+[sofreu_muitos] Os golos sofridos preocupam? | Vamos analisar e corrigir. | Não preocupam. Marcamos sempre mais. | Muito. Sofremos golos ridículos. | Vamos rever no treino.
+[liga] Está mais perto de atingir o objetivo da época? | Estamos no bom caminho. | Muito perto. | Ainda longe. Há muito para jogar. | Ainda falta muito. Vamos jogo a jogo.
 O {clube} jogou com coração. Concorda? | Com coração e cabeça. | Com coração de campeão. | Coração é bom, mas faltou cabeça. | Prefiro não fazer frases. Foi uma boa vitória.
-Um jogador do {adv} disse que tiveram sorte. Comenta? | Cada um tem a sua opinião. | Sorte dá muito trabalho. | Que olhe para o marcador. | Cada um vê o jogo à sua maneira.
-Esta vitória foi um alívio? | Foi um momento bom. | Foi a confirmação do nosso valor. | Alívio é para quem tem medo. | Foi uma vitória. Mais nada.
+[adv_sorte] O treinador do {adv} disse que tiveram sorte. Comenta? | Cada um tem a sua opinião. | Sorte dá muito trabalho. | Que olhe para o marcador. | Cada um vê o jogo à sua maneira.
+[ult_d_antes] Esta vitória foi um alívio? | Foi um momento bom. | Foi a confirmação do nosso valor. | Alívio é para quem tem medo. | Foi uma vitória. Mais nada.
 Vai premiar os jogadores? | O prémio é a vitória. | Merecem tudo. | Os prémios são os previstos. Nada mais. | Isso fica entre mim e os jogadores.
-O que achou da exibição do {jog} na defesa? | Muito competente. | Imperial. | Teve alguns momentos de desconcentração. | Fez o trabalho dele, como todos.
+[nunca] O que achou da exibição do {jog} na defesa? | Muito competente. | Imperial. | Teve alguns momentos de desconcentração. | Fez o trabalho dele, como todos.
 Esta vitória serve de exemplo para a formação? | Mostra o caminho a seguir. | É o espelho do que queremos ser. | Exemplo é o trabalho diário, não um jogo. | Espero que sim. Mas isso é com a formação.
-Quando é que o {clube} perde? | Pode acontecer. Estamos preparados. | Não tão cedo. | No dia em que deixarmos de trabalhar. | Não sei. Espero que demore.
-Já pensa no próximo jogo? | A partir de amanhã. | Já. Vamos ganhar também. | Já estou a pensar nos erros de hoje. | Primeiro descansamos. Depois pensamos.
+[serie_v @serie_res] Quando é que o {clube} perde? | Pode acontecer. Estamos preparados. | Não tão cedo. | No dia em que deixarmos de trabalhar. | Não sei. Espero que demore.
+[tem_prox] Já pensa no próximo jogo? | A partir de amanhã. | Já. Vamos ganhar também. | Já estou a pensar nos erros de hoje. | Primeiro descansamos. Depois pensamos.
 Qual foi o momento chave do jogo? | O golo antes do intervalo. | O apito inicial. Ali percebemos que íamos ganhar. | O momento em que eles erraram e nós não. | Houve vários. Prefiro não destacar nenhum.
-A vitória teve um preço alto em lesões? | Vamos ver. Espero que não. | Nada que nos trave. | Teve, e algumas foram por imprudência. | Amanhã sabemos melhor.
-Como avalia a evolução da equipa? | Positiva, a crescer. | Fantástica. | Lenta, para o meu gosto. | Está a crescer. Ainda há caminho.
+[lesao_jogo @lesao] A vitória teve um preço alto em lesões? | Vamos ver. Espero que não. | Nada que nos trave. | Teve, e algumas foram por imprudência. | Amanhã sabemos melhor.
+[jogou3] Como avalia a evolução da equipa? | Positiva, a crescer. | Fantástica. | Lenta, para o meu gosto. | Está a crescer. Ainda há caminho.

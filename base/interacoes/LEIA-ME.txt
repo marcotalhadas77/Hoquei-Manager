@@ -17,3 +17,34 @@ Linhas começadas por # são ignoradas. Não pode haver perguntas repetidas.
 Desde a versão 3.97 só ficam aqui as perguntas das conferências de imprensa (imprensa_*), das palestras
 (palestra_*) e das reuniões pedidas à direção (direcao_*). Os acontecimentos ao acaso (balneário, adeptos,
 direção, pedidos genéricos de jogadores) foram substituídos por notícias com causa e consequência (patch v397).
+
+Condições das perguntas (versão 6.50)
+Antes de cada conferência o jogo monta a «ficha do momento» (prova, fase, altura da época, lugar, série,
+adversário, objetivo da direção). Uma pergunta pode começar por condições entre [ ]:
+  [liga,fim,perto_lider @titulo] Faltam {faltam_txt} e ...
+  a,b      = têm de ser verdade as duas
+  a/b      = basta uma
+  !a       = não pode ser verdade
+  @tema    = tema da pergunta (na mesma conferência não saem duas perguntas do mesmo tema)
+  nunca    = a pergunta não volta a sair
+Perguntas sem [ ] saem em qualquer altura. A 1.ª pergunta (o tema principal) é sempre a que melhor
+descreve o momento; uma pergunta com palavras {…} que o jogo não consegue preencher não sai.
+Numa conferência feita no próprio dia do jogo não saem perguntas nem respostas com «amanhã».
+
+Ficheiros novos:
+  imprensa_tema_antes.txt         perguntas de antevisão por situação (estreia, final, série, 2.ª mão, grupo, líder, descida…)
+  imprensa_tema_depois.txt        perguntas depois do jogo pelo que aconteceu (título, passou, eliminado, série, liderança…)
+  imprensa_tema_apresentacao.txt  apresentação do treinador (pré-época ou época a decorrer, objetivo, subida/descida, títulos)
+  imprensa_selecao.txt            conferência de antevisão dos jogos da tua seleção
+
+Algumas condições: liga, taca, super, europa, mundial, final, meia, ko, unico, ida, volta, serie, grupo,
+primeiro (1.º jogo oficial da época), inicio/meio/fim (altura da época), jogou/jogou3, lider, perto_lider,
+longe_lider, topo, zona_descida, perto_descida, abaixo_obj, candidato, casa/fora/neutro, rival, vinganca,
+adv_forte/adv_fraco, adv_detentor/nos_detentor, adv_div_baixo/adv_div_cima, equipa_b, hoje, v/e/d, goleada,
+reviravolta, hattrick, pen, prol, passou, eliminado, titulo, serie_ganha, lider_ganha, entrou_descida…
+
+Palavras com os dados do momento (exemplos): {prova} {a_prova} {na_prova} {da_prova} {Na_prova} {fase}
+{lugar} {pontos} {difl_txt} {do_lider} {faltam_txt} {obj} {obj_taca} {o_adv} {O_adv} {ao_adv} {do_adv}
+{adv_lugar} {h2h_res} {ida_res} {serie_res} {melhor_de} {res} {marcador} {o_prox} {prox_txt} {mercado_fim}.
+A maiúscula na 1.ª letra ({O_adv}, {Na_prova}) põe a palavra com maiúscula.
+Os artigos antes de {clube} e {adv} acertam-se sozinhos («a AD Valongo», «os Corujas»).
