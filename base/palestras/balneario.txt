@@ -1,0 +1,137 @@
+# Palestras para o grupo · momento | tipo | [condições] frase  (ver LEIA-ME.txt)
+
+# ---------- antes do jogo ----------
+antes | trofeu | [final] Espero que voltem com a taça.
+antes | trofeu | [final,titulo/candidato] Um jogo separa-nos do troféu. Não deixem nada lá dentro.
+antes | calma | [final] Sem pressão. Façam o que fizeram para chegar aqui.
+antes | coragem | [final] É uma final. Quem a joga com medo já perdeu.
+antes | divertir | [final] Uma final é para ser aproveitada. Divirtam-se lá dentro.
+antes | exigir | [final] Ninguém se lembra de quem perde finais. Quero tudo hoje.
+antes | confianca | [final] Respeito pel{o_adv}, mas a taça fica connosco.
+antes | vinganca | [vinganca] {O_adv} ganhou-nos da última vez. Hoje é a nossa vez.
+antes | vinganca | [ult_d,!vinganca] Perdemos o último jogo. Hoje é para responder em pista.
+antes | adeptos | [casa] Joguem pelos adeptos que vão encher o pavilhão.
+antes | adeptos | [fora] Há adeptos nossos a fazer quilómetros por nós. Deem-lhes uma alegria.
+antes | adeptos | [neutro] Joguem pelos adeptos que vieram connosco.
+antes | adeptos | [rival] É o dérbi. Este jogo é dos adeptos.
+antes | objetivo | [liga,perto_lider] Ganhando, ficamos mais perto do primeiro lugar.
+antes | objetivo | [liga,lider] Somos líderes. Hoje é para continuar lá em cima.
+antes | objetivo | [liga,zona_descida/perto_descida] Cada ponto conta para a manutenção. Hoje é um jogo de vida.
+antes | objetivo | [liga,fim] Estamos na reta final. Cada jogo vale o dobro.
+antes | objetivo | [liga,inicio] A época começa a desenhar-se agora. Quero uma boa entrada.
+antes | objetivo | [liga] A direção quer {obj}. Este jogo conta para isso.
+antes | objetivo | [ko,unico] É a eliminar. Quem ganhar segue em frente, não há segunda oportunidade.
+antes | objetivo | [grupo] Uma vitória hoje deixa-nos com o apuramento bem encaminhado.
+antes | aviso | [volta,ida_v] Trazemos vantagem da primeira mão. Ninguém pense que está feito.
+antes | aviso | [volta,ida_v] Um golo cedo deles muda tudo. Concentração nos primeiros minutos.
+antes | coragem | [volta,ida_d] Precisamos de dar a volta à eliminatória. Para isso é preciso coragem.
+antes | confianca | [volta,ida_e] Está tudo em aberto. Quem quiser mais passa.
+antes | exigir | [liga,perto_lider/lider] Um empate não nos serve.
+antes | exigir | [adv_fraco] Quero ver a mesma fome dos últimos jogos, seja qual for o adversário.
+antes | aviso | [adv_fraco] Ninguém nos vai oferecer nada. Respeito pel{o_adv}.
+antes | aviso | [adv_fraco,boa_fase] Se entrarmos a pensar que está ganho, vamos sofrer.
+antes | aviso | [adv_forma_boa] {O_adv} vem em boa fase. Atenção às transições deles.
+antes | aviso | [adv_lider] Vamos defrontar o líder. Um momento de desatenção e pagamos caro.
+antes | aviso | Atenção às bolas paradas. Hoje não podemos dar livres diretos de borla.
+antes | coragem | [adv_forte] Joguem sem medo. A pressão está do lado deles.
+antes | coragem | [fora,adv_forte] Pavilhão cheio contra nós. Usem isso para crescer.
+antes | confianca | [boa_fase] Estamos numa boa série. Não é hoje que paramos.
+antes | confianca | [maus_resultados/sem_ganhar] Os resultados não têm aparecido, mas acredito neste grupo.
+antes | confianca | Acredito em cada um de vocês. Somos capazes de ganhar a qualquer um.
+antes | calma | [maus_resultados/sem_ganhar] Calma. Façam o simples e as vitórias voltam.
+antes | calma | Sem pressão. Joguem o nosso jogo e o resultado aparece.
+antes | divertir | [adv_fraco] Joguem simples e divirtam-se lá dentro.
+antes | divertir | [particular] É um jogo de preparação. Quero ver o que trabalhámos, sem medo de errar.
+antes | exigir | [particular] É um particular, mas quero intensidade do primeiro ao último minuto.
+antes | exigir | Quero intensidade do primeiro ao último minuto. Ninguém se poupa.
+antes | elogio | [boa_fase] O trabalho desta semana foi muito bom. Levem isso para a pista.
+antes | capitao | {cap}, fala tu com eles antes de entrarmos.
+
+# ---------- intervalo ----------
+intervalo | calma | [a_perder,sofreu_fim_1p] Sofremos mesmo antes do intervalo. Esqueçam: está tudo em aberto.
+intervalo | calma | [a_perder,por1] Um golo e o jogo muda. Cabeça fria.
+intervalo | calma | [a_perder,por2] Calma. Ainda há vinte e cinco minutos e já demos a volta a piores.
+intervalo | calma | [empatado,sofreu_fim_1p] Sofremos no último minuto. Esqueçam: está tudo em aberto.
+intervalo | calma | [agg_frente] Calma: enquanto estivermos à frente na eliminatória, ela é nossa.
+intervalo | calma | [a_ganhar] Continuem a fazer o que estão a fazer. Sem pressas.
+intervalo | trofeu | [final] Faltam vinte e cinco minutos para levantarem a taça.
+intervalo | trofeu | [final,a_perder] Ainda há uma taça para ganhar. Ninguém baixa os braços.
+intervalo | exigir | [a_perder] Assim não chega. Quero outra atitude na segunda parte.
+intervalo | exigir | [menos_remates] Estamos a deixá-los rematar demais. Quero mais agressividade atrás.
+intervalo | exigir | [a_ganhar,por3,sofreu] Os golos sofridos também contam. Quero a baliza a zero na segunda parte.
+intervalo | exigir | [a_ganhar,por3,!sofreu] Ainda não sofremos. Quero acabar o jogo assim.
+intervalo | exigir | [agg_frente,a_perder] Ainda estamos à frente na eliminatória, mas assim não chega.
+intervalo | exigir | Quero mais! Mais pressão e mais vontade na segunda parte.
+intervalo | elogio | [a_ganhar] Grande primeira parte. Continuem assim.
+intervalo | elogio | [empatado,mais_remates] Estamos a jogar bem. Continuem e o golo aparece.
+intervalo | elogio | [a_perder,mais_remates] Estamos a jogar melhor do que o resultado diz. Continuem.
+intervalo | confianca | [a_perder] Acredito em vocês. Ainda dá para virar isto.
+intervalo | confianca | [empatado] Estão a cansar-se. É agora que se ganha o jogo.
+intervalo | confianca | [agg_atras] Um golo nosso e a eliminatória volta a estar em aberto.
+intervalo | confianca | [a_ganhar,por1] Estamos melhores. Mais um golo e o jogo fica nosso.
+intervalo | aviso | [a_ganhar,por3] O jogo está bem encaminhado. Mas não quero desleixo.
+intervalo | aviso | [a_ganhar,por1/por2] Ainda não ganhámos nada. Um momento de desatenção e deitamos tudo a perder.
+intervalo | aviso | [vermelho_1p] Cuidado com os cartões. Não podemos jogar com menos um outra vez.
+intervalo | aviso | [fora] O pavilhão está a empurrá-los. Mantenham a cabeça fria.
+intervalo | aviso | Eles estão a crescer no jogo. Atenção máxima atrás.
+intervalo | coragem | [a_perder,por2] Estamos a jogar com medo. Para a frente!
+intervalo | coragem | [agg_atras] Precisamos de golos. Arrisquem, quero-vos lá à frente.
+intervalo | adeptos | [casa,!a_ganhar] Os nossos adeptos estão connosco. Não os deixem ir embora assim.
+intervalo | adeptos | [rival,!a_ganhar] É o dérbi. Os adeptos não perdoam uma segunda parte assim.
+intervalo | adeptos | [neutro/fora] Os nossos adeptos estão a empurrar. Deem-lhes uma alegria.
+intervalo | desilusao | [a_perder,por2] Estou desiludido. Isto não é o {clube}.
+intervalo | desilusao | [empatado,adv_fraco] Estou desiludido. Contra este adversário não podemos estar assim.
+intervalo | desilusao | [a_perder,menos_remates] Numa partida destas não se pode dar tanto espaço.
+intervalo | divertir | [a_ganhar,por3] Divirtam-se na segunda parte, mas sempre a sério.
+intervalo | objetivo | [liga,perto_lider/lider] Este resultado conta para o título. Não o deixem escapar.
+intervalo | objetivo | [liga,zona_descida/perto_descida] Estes pontos são de ouro para a manutenção.
+intervalo | capitao | {cap}, fala tu com eles.
+
+# ---------- fim do jogo ----------
+fim | elogio | [titulo] Campeões! Esta taça é vossa.
+fim | elogio | [titulo] Aproveitem esta noite. Merecem.
+fim | consolo | [titulo] Obrigado a cada um. Aos que jogaram e aos que não jogaram.
+fim | exigir | [titulo,muitos_sofridos/sofreu_muitos] Ganhámos, mas sofrer tantos golos numa final não pode voltar a acontecer.
+fim | objetivo | [titulo] Isto é só o começo. Agora quero mais.
+fim | consolo | [final_perdida] Perder uma final dói. Mas chegar aqui já diz muito de vocês.
+fim | desilusao | [final_perdida] Chegámos à final para a ganhar. Hoje falhámos.
+fim | consolo | [eliminado] Eliminados. Hoje dói, amanhã levantamos a cabeça.
+fim | desilusao | [eliminado,perdeu_vantagem] Deitámos fora uma vantagem. Não pode acontecer.
+fim | objetivo | [eliminado] Esta prova acabou. Agora quero tudo no campeonato.
+fim | elogio | [passou] Estamos na próxima fase. Bom trabalho.
+fim | aviso | [passou] Passámos, mas a próxima ronda vai ser mais difícil.
+fim | elogio | [reviravolta,v] Estar a perder e dar a volta diz muito deste grupo.
+fim | elogio | [reviravolta,e] Um empate depois de estar a perder. Isso diz muito deste grupo.
+fim | elogio | [v,goleada] Assim é que se trabalha. Grande exibição.
+fim | elogio | [v,surpresa_v] Ninguém acreditava em nós. Vocês acreditaram.
+fim | elogio | [v] Boa vitória. Mereceram.
+fim | elogio | [e] Um ponto contra um adversário difícil. Lutaram até ao fim.
+fim | elogio | [d] Lutaram até ao fim. Não tenho nada a apontar ao esforço.
+fim | calma | [v,boa_fase] Pés no chão. Ainda não ganhámos nada.
+fim | calma | [v] Desfrutem, mas amanhã já pensamos no próximo jogo.
+fim | calma | [d] Ninguém perde a cabeça. Analisamos e seguimos em frente.
+fim | calma | [e] Ainda há muitos jogos. Nada está decidido.
+fim | exigir | [v,sofreu_fim] Sofremos nos minutos finais. Não gostei.
+fim | exigir | [e/d] Há coisas que hoje não podem voltar a acontecer.
+fim | exigir | [d] Não quero ouvir desculpas. Fomos piores.
+fim | exigir | [v] Ganhámos, mas quero mais concentração do primeiro ao último minuto.
+fim | desilusao | [d,adv_fraco] Perder com este adversário não é aceitável.
+fim | desilusao | [d,goleada_d] Isto foi uma vergonha. Não volta a acontecer.
+fim | desilusao | [e,adv_fraco] Um empate não chega. Esperava mais de vocês.
+fim | desilusao | [d] Estou desiludido com a atitude.
+fim | consolo | [d] Hoje não correu bem. Levantem a cabeça, há mais jogos.
+fim | consolo | [d,adv_forte] Perdemos com uma grande equipa. Fizeram o que podiam.
+fim | confianca | [e/d,liga] Ainda há muitas jornadas. Este grupo vai dar a volta.
+fim | confianca | [d] Acredito neste grupo. Vamos dar a volta.
+fim | objetivo | [liga,lider_ganha] Somos líderes. Agora é para ficar lá em cima.
+fim | objetivo | [liga,lider_perdida] Perdemos a liderança. Temos de a ir buscar já no próximo jogo.
+fim | objetivo | [liga,entrou_descida] Estamos na zona de descida. A partir de amanhã, cada treino conta.
+fim | objetivo | [liga,saiu_descida] Saímos da zona de descida. Agora é não voltar lá.
+fim | objetivo | [v,liga] Descansem. No próximo jogo não há margem.
+fim | divertir | [v,particular] Bom teste. Era isto que queria ver.
+fim | exigir | [d,particular] É um particular, mas não gostei do que vi.
+fim | adeptos | [v,casa] Ouviram os adeptos? É por eles que fazemos isto.
+fim | adeptos | [d,casa] Os adeptos mereciam outra coisa hoje.
+fim | adeptos | [v,rival] Ganhar o dérbi. Os adeptos vão lembrar-se disto durante muito tempo.
+fim | desilusao | [d,rival] Perder o dérbi dói mais. Lembrem-se desta sensação.
+fim | capitao | {cap}, fala tu com eles.

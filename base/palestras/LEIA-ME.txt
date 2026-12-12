@@ -1,0 +1,42 @@
+Palestras do balneário do Hoquei Manager (versão 6.51).
+
+Há duas listas:
+  balneario.txt   frases para o grupo (toda a equipa, cinco inicial ou suplentes)
+  jogador.txt     frases para um só jogador (carregar no cartão do jogador)
+
+Cada linha: momento | tipo | [condições] frase
+  momento = antes (antes do jogo), intervalo, fim (depois do jogo)
+  tipo    = o que a frase faz no balneário:
+            calma (acalmar)       divertir (tirar a pressão)   exigir        aviso (avisar)
+            confianca             coragem                      adeptos       trofeu (o que está em jogo)
+            vinganca (desforra)   elogio                       consolo       desilusao
+            objetivo              capitao (dar a palavra ao capitão)
+Linhas começadas por # são ignoradas.
+
+Condições (as mesmas das perguntas da imprensa, ver base/interacoes/LEIA-ME.txt):
+  [final,rival]   têm de ser verdade as duas
+  [lider/perto_lider]   basta uma
+  [!casa]         não pode ser verdade
+Frases sem [ ] saem sempre. Saem primeiro as frases com mais condições cumpridas (as que melhor descrevem
+o momento), uma por tipo, até 7 frases para o grupo e 5 para um jogador.
+
+Condições do jogo (iguais às da imprensa): liga, taca, super, europa, mundial, final, meia, ko, unico, ida,
+volta, serie, grupo, rival, casa, fora, neutro, inicio, meio, fim, primeiro, lider, perto_lider, longe_lider,
+zona_descida, perto_descida, candidato, adv_forte, adv_fraco, adv_lider, adv_detentor, adv_forma_boa,
+boa_fase, maus_resultados, sem_ganhar, vinganca, ult_v, ult_e, ult_d, ida_v, ida_e, ida_d, titulo, passou,
+eliminado, final_perdida, goleada, goleada_d, reviravolta, perdeu_vantagem, sofreu_fim, surpresa_v,
+surpresa_d, lider_ganha, lider_perdida, entrou_descida, saiu_descida, pen, prol, v, e, d (resultado no fim),
+particular (jogo particular).
+Só ao intervalo: a_ganhar, a_perder, empatado, por1 (diferença de um golo), por2 (dois ou mais), por3 (três
+ou mais), sem_golos, sofreu (já sofremos pelo menos um golo), sofreu_fim_1p (sofremos nos últimos minutos da 1.ª parte), marcou_fim_1p, mais_remates,
+menos_remates, vermelho_1p, agg_frente, agg_atras, agg_empate (2.ª mão: eliminatória a ganhar/perder/empatada).
+
+Condições do jogador (só em jogador.txt): gr, campo, avancado, defesa, cinco, banco, capitao, lider, jovem,
+veterano, motivado, focado, confiante, sereno, ansioso, descontraido, frustrado, desmotivado, furioso, em_forma,
+sem_forma, jogou, nao_jogou, nota_alta, nota_baixa, marcou, bisou, hattrick, azul, vermelho, melhor,
+sofreu_muitos (guarda-redes com muitos golos sofridos), defesas (guarda-redes com muitas defesas).
+
+Palavras trocadas pelo jogo: {adv}, {o_adv}, {do_adv}, {ao_adv}, {clube}, {prova}, {na_prova}, {jornada},
+{lugar}, {pontos}, {obj} (objetivo da direção), {cap} (o capitão), {golos} (golos do jogador, por extenso).
+Uma frase com palavras {…} que o jogo não consegue preencher não sai.
+Sem piadas: o utilizador quer realismo. Dizer «em pista», não «em campo».

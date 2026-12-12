@@ -1,0 +1,55 @@
+# Palestras para um jogador · momento | tipo | [condições] frase  (ver LEIA-ME.txt)
+
+# ---------- antes do jogo ----------
+antes | aviso | [gr,cinco] Eles rematam muito de longe. Atenção às recargas.
+antes | aviso | [gr,cinco,adv_forte] Hoje vais ter muito trabalho. Confio em ti.
+antes | calma | [ansioso] Confio em ti. Joga como nos treinos.
+antes | calma | [ansioso,jovem] Esquece quem está na bancada. Joga o teu jogo.
+antes | exigir | [descontraido] Não quero ver-te a jogar a meio gás.
+antes | confianca | [desmotivado] Vais ter a tua oportunidade. Preciso de ti.
+antes | confianca | [banco] Prepara-te. Vais ser importante na segunda parte.
+antes | elogio | [em_forma] Estás num grande momento. Continua.
+antes | exigir | [sem_forma,cinco] Sei que não estás no teu melhor. Hoje quero ver-te a responder.
+antes | capitao | [capitao] Fala tu com eles antes de entrarmos.
+antes | coragem | [jovem] Se entrares, quero-te sem medo.
+antes | aviso | [avancado] Eles vão fechar o meio. Procura o remate de longe.
+antes | aviso | [defesa] Atenção às transições deles. Não subas ao mesmo tempo que o outro defesa.
+antes | aviso | [defesa,adv_forma_boa] O ataque deles está em grande forma. Preciso de ti atento atrás.
+antes | trofeu | [final,veterano] Já ganhaste muito. Mostra-lhes como se joga uma final.
+antes | vinganca | [vinganca,cinco] Da última vez perdemos com eles. Hoje quero-te a fazer a diferença.
+antes | exigir | Espero muito de ti hoje.
+antes | confianca | [lider] O grupo olha para ti. Puxa por eles.
+
+# ---------- intervalo ----------
+intervalo | confianca | [nao_jogou,banco] Vais entrar na segunda parte. Prepara-te.
+intervalo | calma | [nao_jogou,jovem] Quando entrares, joga simples.
+intervalo | elogio | [hattrick] Três golos. Continua assim.
+intervalo | elogio | [bisou,!hattrick] Já marcaste {golos}. Vai ao próximo.
+intervalo | elogio | [nota_alta,!bisou] Grande primeira parte. Continua assim.
+intervalo | elogio | [gr,defesas] Estás a segurar-nos. Continua.
+intervalo | exigir | [nota_baixa] Espero mais de ti na segunda parte.
+intervalo | consolo | [frustrado] Esquece o que correu mal. O próximo lance é teu.
+intervalo | aviso | [azul] Cuidado: já levaste um azul. Não te deixes provocar.
+intervalo | consolo | [gr,cinco,!defesas] Não tiveste culpa nos golos. Cabeça levantada.
+intervalo | exigir | [avancado,jogou,!marcou] Preciso de golos teus. Remata mais.
+intervalo | aviso | [defesa,jogou] Estão a ganhar-nos as bolas nas costas. Fecha melhor.
+intervalo | capitao | [capitao] Fala tu com o grupo. Precisam de ti.
+intervalo | calma | [ansioso] Respira. Estás a fazer bem, joga simples.
+
+# ---------- fim do jogo ----------
+fim | elogio | [melhor] Foste o melhor em pista. Obrigado.
+fim | consolo | [nao_jogou] Hoje não jogaste, mas o teu momento vai chegar.
+fim | exigir | [nota_baixa] Hoje não estiveste ao teu nível. Amanhã falamos.
+fim | consolo | [nota_baixa] Toda a gente tem um jogo mau. Levanta a cabeça.
+fim | desilusao | [vermelho] O vermelho custou-nos caro. Tens de te controlar.
+fim | elogio | [hattrick,!melhor] Três golos. Grande jogo.
+fim | elogio | [bisou,!hattrick,!melhor] Mais {golos} golos. Grande jogo.
+fim | elogio | [marcou,!bisou,!melhor] Bom golo. Continua.
+fim | elogio | [jogou,!nota_baixa,!melhor] Bom trabalho hoje.
+fim | elogio | [gr,defesas] Grandes defesas. Seguraste-nos.
+fim | consolo | [gr,sofreu_muitos] Não te culpo pelos golos. A defesa tem de te ajudar mais.
+fim | elogio | [jovem,jogou] Gostei de te ver. Continua a trabalhar assim.
+fim | exigir | [avancado,jogou,!marcou] Tiveste oportunidades. Quero-te mais decidido em frente à baliza.
+fim | consolo | [frustrado,!nota_baixa] Sei que estás frustrado. Hoje deste tudo.
+fim | calma | [furioso] Acalma-te. Amanhã falamos com calma.
+fim | capitao | [capitao] Obrigado, capitão. Ajuda-me a manter o grupo unido.
