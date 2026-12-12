@@ -40,3 +40,6 @@ Palavras trocadas pelo jogo: {adv}, {o_adv}, {do_adv}, {ao_adv}, {clube}, {prova
 {lugar}, {pontos}, {obj} (objetivo da direção), {cap} (o capitão), {golos} (golos do jogador, por extenso).
 Uma frase com palavras {…} que o jogo não consegue preencher não sai.
 Sem piadas: o utilizador quer realismo. Dizer «em pista», não «em campo».
+
+Seleção (V6.52): nos jogos da tua seleção vale a condição «selecao» (e as da conferência da seleção: grupo, grupo1, ko, final,
+rival, adv_forte, adv_fraco, anfitriao, particular). Para uma frase só dos clubes, põe «!selecao».

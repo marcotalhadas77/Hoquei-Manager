@@ -79,7 +79,8 @@ intervalo | coragem | [agg_atras] Precisamos de golos. Arrisquem, quero-vos lá 
 intervalo | adeptos | [casa,!a_ganhar] Os nossos adeptos estão connosco. Não os deixem ir embora assim.
 intervalo | adeptos | [rival,!a_ganhar] É o dérbi. Os adeptos não perdoam uma segunda parte assim.
 intervalo | adeptos | [neutro/fora] Os nossos adeptos estão a empurrar. Deem-lhes uma alegria.
-intervalo | desilusao | [a_perder,por2] Estou desiludido. Isto não é o {clube}.
+intervalo | desilusao | [a_perder,por2,!selecao] Estou desiludido. Isto não é o {clube}.
+intervalo | desilusao | [a_perder,por2,selecao] Estou desiludido. Esta camisola obriga a muito mais.
 intervalo | desilusao | [empatado,adv_fraco] Estou desiludido. Contra este adversário não podemos estar assim.
 intervalo | desilusao | [a_perder,menos_remates] Numa partida destas não se pode dar tanto espaço.
 intervalo | divertir | [a_ganhar,por3] Divirtam-se na segunda parte, mas sempre a sério.
@@ -97,7 +98,8 @@ fim | consolo | [final_perdida] Perder uma final dói. Mas chegar aqui já diz m
 fim | desilusao | [final_perdida] Chegámos à final para a ganhar. Hoje falhámos.
 fim | consolo | [eliminado] Eliminados. Hoje dói, amanhã levantamos a cabeça.
 fim | desilusao | [eliminado,perdeu_vantagem] Deitámos fora uma vantagem. Não pode acontecer.
-fim | objetivo | [eliminado] Esta prova acabou. Agora quero tudo no campeonato.
+fim | objetivo | [eliminado,!selecao] Esta prova acabou. Agora quero tudo no campeonato.
+fim | objetivo | [eliminado,selecao] O título fugiu. Ainda há jogos e quero acabar o torneio com dignidade.
 fim | elogio | [passou] Estamos na próxima fase. Bom trabalho.
 fim | aviso | [passou] Passámos, mas a próxima ronda vai ser mais difícil.
 fim | elogio | [reviravolta,v] Estar a perder e dar a volta diz muito deste grupo.
@@ -135,3 +137,19 @@ fim | adeptos | [d,casa] Os adeptos mereciam outra coisa hoje.
 fim | adeptos | [v,rival] Ganhar o dérbi. Os adeptos vão lembrar-se disto durante muito tempo.
 fim | desilusao | [d,rival] Perder o dérbi dói mais. Lembrem-se desta sensação.
 fim | capitao | {cap}, fala tu com eles.
+
+# Seleção (V6.52): só nos jogos da tua seleção
+antes | adeptos | [selecao,!particular] Hoje jogam por um país inteiro. Lembrem-se disso.
+antes | trofeu | [selecao,final] Uma final pela seleção. É para isto que jogamos hóquei.
+antes | objetivo | [selecao,grupo1] É a estreia {na_prova}. Entrem fortes desde o primeiro minuto.
+antes | aviso | [selecao,ko] A partir daqui, quem perde vai para casa. Nada de erros.
+antes | divertir | [selecao,particular] É preparação. Quero ver as nossas ideias em pista, não me preocupa o resultado.
+antes | capitao | [selecao] {cap}, és o capitão da seleção. Fala com eles.
+intervalo | adeptos | [selecao,a_perder] O país está a ver. Mostrem quem somos na segunda parte.
+intervalo | confianca | [selecao,empatado,ko] Está tudo em aberto. Quem acreditar mais passa.
+fim | elogio | [selecao,v,!particular] Deixaram o país orgulhoso. Obrigado.
+fim | elogio | [selecao,titulo] Campeões pelo vosso país. Nunca se esqueçam desta noite.
+fim | desilusao | [selecao,d,!particular] Vestir esta camisola obriga a mais. Amanhã treinamos.
+fim | consolo | [selecao,eliminado] Hoje dói. Mas saíram daqui de cabeça erguida pelo vosso país.
+fim | objetivo | [selecao,particular] Foi um bom teste. A prova é que conta.
+

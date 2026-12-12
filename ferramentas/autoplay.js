@@ -4,6 +4,7 @@
 // V4.11: os testes automáticos ignoram o bloqueio «Deve responder»
 // V4.83: no ecrã do jogo (sem «Lance seguinte») o teste avança o jogo minuto a minuto com lvStep
 // V6.51: depois do jogo carrega em «Continuar» do balneário, responde à conferência e sai da folha do jogo
+// V6.52: jogos da seleção — passos antes do jogo (Continuar/Começar) e depois (balneário, conferência, folha)
 window.__ibBypass=true;
 window.autoStep=function(n){
   const errs=[];
@@ -12,7 +13,7 @@ window.autoStep=function(n){
     const vis=[...document.querySelectorAll('button')].filter(x=>x.offsetParent&&!x.disabled);
     // V6.51: depois do jogo — balneário, conferência (janela própria) e folha do jogo
     const pick=vis.find(x=>x.dataset.cf51)||vis.find(x=>x.dataset.ixAns&&x.closest('.pcx51'))||
-      vis.find(x=>x.dataset.d51&&x.dataset.d51!=='skip')||
+      vis.find(x=>x.dataset.d51&&x.dataset.d51!=='skip')||vis.find(x=>/^(next|folha|close|go|nextstep)$/.test(x.dataset.nt51||''))||
       vis.find(x=>/^(chance|so-|et-|direct|shot|pen|live-talk)/.test(x.dataset.act||''))||
       vis.find(x=>x.dataset.act==='live-step')||vis.find(x=>x.dataset.act==='live-action')||
       vis.find(x=>x.id==='closeSummary')||vis.find(x=>x.id==='pmStart')||vis.find(x=>x.id==='advanceDay');
