@@ -313,6 +313,8 @@ Lista do que já está feito e do que falta. Atualizada a cada versão.
 
 ## Por fazer
 
+**Decidido a 12/12/2026 pelo utilizador: as datas estimadas ficam como estão** (play-off do Placard, Itália, Mundial de Clubes, N3 de França, Alemanha, Angola, Japão, Colômbia, Argentina, taças americanas). Não voltar a propor trocá-las; só se o utilizador as mandar.
+
 1. **WSE Champions League — formato real.** Feito na V5.79 (fase de liga, play-in e Final Eight).
 2. **Itália — datas estimadas.** As datas do play-off, play-out, Final Six e Supercoppa vêm do regulamento (não há calendário publicado); trocam-se quando saírem as reais.
 3. **Datas reais do play-off do Placard** (as da OK Liga passaram às reais na V5.85), se as encontrares (hoje são estimadas).
