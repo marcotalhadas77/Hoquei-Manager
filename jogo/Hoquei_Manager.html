@@ -3675,6 +3675,12 @@ body.nt51-post #advanceDay,body.nt51-post #todayChip{display:none!important}
 #app .vt55-box li.n::before{content:'− ';color:#ff8f8f;font-weight:800}
 #app .vt55-box .vt55-e{margin:8px 0 0;font-size:.8rem;color:#ff8f8f;font-weight:700}
 #app .ppx-wrap .ppx-side[data-fr]>*,#app .ppx-wrap .ppx-main[data-fr]>*{flex-shrink:0}
+
+/* ===== V6.58 · conferência passa sozinha à pergunta seguinte ===== */
+.pcx51 .nx58{clear:both;display:flex;align-items:center;gap:10px;margin:10px 2px 0;color:#c9d1de;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;animation:pcx51u .3s ease-out}
+.pcx51 .nx58 i{flex:1;height:3px;border-radius:3px;background:#ffffff1f;overflow:hidden}
+.pcx51 .nx58 em{display:block;height:100%;width:0;background:#ffd56e;animation:nx58f var(--d,3000ms) linear forwards}
+@keyframes nx58f{to{width:100%}}
 </style>
 </head>
 <body><main>
@@ -8227,7 +8233,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 6.57</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 6.58</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -41708,7 +41714,7 @@ function cf51Room(sess){
   }else if(mode==='ans'){
     const i=n-1,it=sess.items[i],row=IX_BANK[it.cat][it.i],cq={...ctx,...(it.x??{})},x=R[i],pk=cf51Pick(sess,i),J=pc23Journalist(sess,i),last=sess.done;
     q=jr(i)+'<p class="qq">'+esc(fill(row[0],cq))+'</p><div class="ans now">'+it.ord.map((tone,pos)=>'<button type="button" class="an '+(pos===pk?'pick':'off')+'" disabled><b>'+(D51_TONE[tone]??'')+'</b>«'+esc(fill(row[1+tone],cq))+'»</button>').join('')+'</div>'+
-      '<p class="reac"><b>'+esc(J.name)+':</b> '+esc(fill(x.t,ctx))+'</p><button type="button" class="nx" data-cf51="next">'+(last?'Terminar a conferência ›':'Pergunta seguinte ›')+'</button>';
+      '<p class="reac"><b>'+esc(J.name)+':</b> '+esc(fill(x.t,ctx))+'</p><div class="nx58" aria-hidden="true"><span>'+(last?'Fim da conferência…':'Pergunta seguinte…')+'</span><i><em></em></i></div>';
   }else{
     q='<div class="endc"><h3>FIM DA CONFERÊNCIA</h3><p>Os jornalistas arrumam os gravadores. A seguir: a folha do jogo, com a estatística e a análise desta conferência.</p><button type="button" class="nx" data-cf51="folha">Avançar ▶</button></div>';
   }
@@ -41724,7 +41730,7 @@ function cf51Run(){
   const x=document.querySelector('.pcx51');if(!x){cf51Clear();return;}
   cf51Clear();
   if(!CF51.inn){CF51.inn=true;CF51.T.push(setTimeout(()=>x.classList.add('enter'),40));CF51.T.push(setTimeout(()=>cf51Flash(18),700));}
-  if(CF51.flash){const k=CF51.flash;CF51.flash=0;cf51Flash(k%2?12:8);}
+  CF51.flash=0;
   const ty=x.querySelector('.qq .ty[data-full]'),ans=x.querySelector('.ans.wait');
   if(ty&&ans){
     const sess=ixFind(CF51.sid),i=sess?.step;if(i!=null)CF51.typed[i]=1;
@@ -41861,6 +41867,7 @@ renderView=(prev=>function(){
   try{d51Render();}catch(e){console.error(e);}
   try{bl51Apply();}catch(e){console.error(e);}
   try{cf51Run();}catch(e){console.error(e);}
+  try{cf58Auto();}catch(e){console.error(e);}
 })(renderView);
 
 // ===== V6.52 · Todas as conferências na sala animada · dia de jogo da seleção =====
@@ -41918,7 +41925,7 @@ function cf52Room(sess){
   }else if(mode==='ans'){
     const i=n-1,it=sess.items[i],row=IX_BANK[it.cat][it.i],cq={...ctx,...(it.x??{})},x=R[i],pk=cf51Pick(sess,i),J=pc23Journalist(sess,i),last=sess.done;
     q=jr(i)+'<p class="qq">'+esc(fill(row[0],cq))+'</p><div class="ans now">'+it.ord.map((tone,pos)=>'<button type="button" class="an '+(pos===pk?'pick':'off')+'" disabled><b>'+(D51_TONE[tone]??'')+'</b>«'+esc(fill(row[1+tone],cq))+'»</button>').join('')+'</div>'+
-      '<p class="reac"><b>'+esc(J.name)+':</b> '+esc(fill(x.t,ctx))+'</p><button type="button" class="nx" data-cf51="next">'+(last?'Terminar a conferência ›':'Pergunta seguinte ›')+'</button>';
+      '<p class="reac"><b>'+esc(J.name)+':</b> '+esc(fill(x.t,ctx))+'</p><div class="nx58" aria-hidden="true"><span>'+(last?'Fim da conferência…':'Pergunta seguinte…')+'</span><i><em></em></i></div>';
   }else if(I.flow){
     q='<div class="endc"><h3>FIM DA CONFERÊNCIA</h3><p>Os jornalistas arrumam os gravadores. A seguir: a folha do jogo, com a estatística e a análise desta conferência.</p><button type="button" class="nx" data-cf51="folha">Avançar ▶</button></div>';
   }else{
@@ -43772,6 +43779,22 @@ function tr57MoveText(team,from,c,comp){
 function cvNews(team,text,from){
   if(tr57Mine(team))return pushNews({kind:'board',mine:false,team,text});
   if(from!=null&&tr57Mine(from))pushNews({kind:'board',mine:false,team:from,text});
+}
+
+// ===== V6.58 · Conferências que passam sozinhas à pergunta seguinte =====
+// tempo da reação no ecrã: ≈ 3 s, um pouco mais nas reações compridas (máx. 4,5 s)
+const CF58={base:2400,perChar:12,max:4500};
+function cf58Next(sid){
+  sid??=CF51.sid;if(sid==null||CF51.sid!==sid)return;
+  const s=ixFind(sid),n=s?.results?.length??0;if(!s||n<=CF51.ack)return;
+  CF51.ack=n;render();
+}
+function cf58Auto(){
+  const nx=document.querySelector('.pcx51 .pcx-q .nx58');if(!nx)return;
+  const reac=nx.parentElement?.querySelector('.reac')?.textContent??'';
+  const ms=Math.min(CF58.max,CF58.base+reac.length*CF58.perChar),sid=CF51.sid;
+  nx.style.setProperty('--d',ms+'ms');
+  CF51.T.push(setTimeout(()=>{try{cf58Next(sid);}catch(e){console.error(e);}},ms));
 }
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====

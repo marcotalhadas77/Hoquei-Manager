@@ -5,11 +5,14 @@
 // V4.83: no ecrã do jogo (sem «Lance seguinte») o teste avança o jogo minuto a minuto com lvStep
 // V6.51: depois do jogo carrega em «Continuar» do balneário, responde à conferência e sai da folha do jogo
 // V6.52: jogos da seleção — passos antes do jogo (Continuar/Começar) e depois (balneário, conferência, folha)
+// V6.58: conferências sem «Pergunta seguinte» — o teste chama cf58Next
 window.__ibBypass=true;
 window.autoStep=function(n){
   const errs=[];
   for(let i=0;i<n;i++){
     if(typeof state!=='undefined'&&state&&state.match&&document.querySelector('.lv2')&&typeof lvStep==='function'){LV.paused=true;try{lvStep(state.match)}catch(e){errs.push(e.message)}continue;}
+    // V6.58: a conferência passa sozinha à pergunta seguinte (com tempo); no teste passa logo
+    if(document.querySelector('.pcx51 .nx58')&&typeof cf58Next==='function'){try{cf58Next()}catch(e){errs.push(e.message)}continue;}
     const vis=[...document.querySelectorAll('button')].filter(x=>x.offsetParent&&!x.disabled);
     // V6.51: depois do jogo — balneário, conferência (janela própria) e folha do jogo
     const pick=vis.find(x=>x.dataset.cf51)||vis.find(x=>x.dataset.ixAns&&x.closest('.pcx51'))||
