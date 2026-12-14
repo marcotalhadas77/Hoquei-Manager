@@ -36,6 +36,9 @@ Ficheiros novos:
   imprensa_tema_depois.txt        perguntas depois do jogo pelo que aconteceu (título, passou, eliminado, série, liderança…)
   imprensa_tema_apresentacao.txt  apresentação do treinador (pré-época ou época a decorrer, objetivo, subida/descida, títulos)
   imprensa_selecao.txt            conferência de antevisão dos jogos da tua seleção
+  imprensa_apresentacao.txt       apresentação do treinador: as 4 perguntas depois da 1.ª, por temas (versão 6.66):
+                                  @ti, @anterior, @estilo, @plantel, @meio, @adeptos, @rival, @formacao, @pavilhao,
+                                  @direcao, @historia (as condições e palavras novas estão no início do ficheiro)
 
 Algumas condições: liga, taca, super, europa, mundial, final, meia, ko, unico, ida, volta, serie, grupo,
 primeiro (1.º jogo oficial da época), inicio/meio/fim (altura da época), jogou/jogou3, lider, perto_lider,
