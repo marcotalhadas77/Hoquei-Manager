@@ -8414,7 +8414,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 6.77</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 6.78</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -45322,7 +45322,7 @@ function m3dWant(L){
   const live=state?.match;
   if(M3D.st!=='ready'||M3D.busy||!live||live!==M3D.match||!m3dOn()||document.hidden)return false;
   if(live.et||live.so||!L?.ev||!L.st)return false;
-  const e=L.ev;if(e.type==='direct'||e.pen||e.direct)return false;
+  const e=L.ev;if(e.type!=='direct'&&(e.pen||e.direct))return false;
   const sp=lvSpeed();if(sp===8||(sp===4&&L.outc!=='golo'))return false;
   for(const side of [L.st.A,L.st.D]){const gk=side.filter(q=>q.p?.role==='GR').length;if(gk>1||side.length-gk>4)return false;}
   return true;
@@ -45474,6 +45474,39 @@ m3dClub=(prev=>async function(id,full,P){
   }catch(e){console.error(e);}
   return r;
 })(m3dClub);
+
+// ===== V6.78 · livres diretos e penáltis em 3D =====
+// os outros na área do outro meio-campo e o marcador parado à espera do apito (só na cópia do lance que vai para o 3D)
+const M3FK_SLOT=[[4.7,6.6],[7.1,6.6],[4.7,8.9],[7.1,8.9],[4.7,11.1],[7.1,11.1],[4.7,13.4],[7.1,13.4]];
+function m3dFk(R){
+  const sh=R.acts.find(a=>a.k==='shot')?.f,k=6,w=k*R.dt;
+  // os que não intervêm: dentro da área de baliza do outro meio-campo (regra), pela ordem da largura
+  const others=R.ents.filter(e=>!e.gk&&e.pid!==sh).sort((a,b)=>a.y[0]-b.y[0]||a.x[0]-b.x[0]);
+  others.forEach((e,j)=>{const q=M3FK_SLOT[j%8];e.x=e.x.map(()=>q[0]);e.y=e.y.map(()=>q[1]);});
+  for(const e of R.ents){e.x.unshift(...Array(k).fill(e.x[0]));e.y.unshift(...Array(k).fill(e.y[0]));}
+  for(const a of R.acts){a.t0+=w;a.t1+=w;}
+  R.acts.unshift({k:'wait',t0:0,t1:w,w:.9});
+  R.lines=(R.lines||[]).map(([t,x])=>[t+w,x]);
+  R.n+=k;R.fk=1;
+  return R;
+}
+// pista 2D: a mesma regra (os que não intervêm dentro da área de baliza do outro meio-campo)
+p2Build=(prev=>function(live,e){
+  const L=prev(live,e);
+  try{
+    if(L&&e?.type==='direct'&&L.st){
+      const sh=L.acts?.find(a=>a.k==='shot')?.f;
+      const others=[...L.st.A,...L.st.D].filter(q=>q.p&&q.p.role!=='GR'&&q.p!==sh).sort((a,b)=>a.y-b.y||a.x-b.x);
+      others.forEach((q,j)=>{const s=M3FK_SLOT[j%8];q.x=s[0];q.y=s[1];});
+    }
+  }catch(err){console.error(err);}
+  return L;
+})(p2Build);
+m3dRec=(prev=>function(L){
+  const R=prev(L);
+  try{if(R&&L?.ev?.type==='direct'&&R.acts?.length)m3dFk(R);}catch(e){console.error(e);}
+  return R;
+})(m3dRec);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
@@ -58356,10 +58389,11 @@ M3.load=R=>{
  const pos2=(pid,t)=>{const e=R.ents.find(x=>x.pid===pid);if(!e)return null;const f=clamp(t/R.dt,0,R.n-1),i=Math.min(R.n-2,Math.floor(f)),u=f-i;return [e.x[i]+(e.x[i+1]-e.x[i])*u,e.y[i]+(e.y[i+1]-e.y[i])*u];};
  const SEG=[],T3=[],H3=[];let c3=0;const seg=(t0,t1,d)=>{SEG.push({t0,t1,a:c3,b:c3+Math.max(0,d)});c3+=Math.max(0,d);};
  R.acts.forEach((a,j)=>{const n=R.acts[j+1],dur=Math.max(0,a.t1-a.t0),base=dur*TS,s0=c3;
-  if(a.k==='move'){const hold=n&&n.k==='shot'&&n.f===a.o&&!n.lob,dl=hold?Math.min(.15,dur/3):0;seg(a.t0,a.t1-dl,(dur-dl)*TS);if(hold){H3[j]=c3;seg(a.t1-dl,a.t1,dl*TS+M3.HOLD);}}
+  if(a.k==='move'){const hold=n&&n.k==='shot'&&n.f===a.o&&!n.lob&&!R.fk,dl=hold?Math.min(.15,dur/3):0;seg(a.t0,a.t1-dl,(dur-dl)*TS);if(hold){H3[j]=c3;seg(a.t1-dl,a.t1,dl*TS+M3.HOLD);}}
   else if(a.k==='pass'){const p=pos2(a.f,a.t0),q=pos2(a.to,a.t1);let d=0;
    if(p&&q)d=a.via?Math.hypot(a.via.x-p[0],a.via.y-p[1])+Math.hypot(q[0]-a.via.x,q[1]-a.via.y):Math.hypot(q[0]-p[0],q[1]-p[1]);const pv=clamp(M3.PV+d*.25,M3.PV,14);seg(a.t0,a.t1,Math.min(Math.max(base,d/pv,.4),Math.max(d/7,.45)));}
   else if(a.k==='shot'){const p=pos2(a.f,a.t0),g=a.tg||{x:38.4,y:10},d=p?Math.hypot(g.x-p[0],g.y-p[1]):6;seg(a.t0,a.t1,a.lob?Math.max(base,.85):clamp(d/M3.SV,.24,.8));}
+  else if(a.k==='wait')seg(a.t0,a.t1,a.w!=null?a.w:base);   // livres e penáltis: o marcador espera pelo apito
   else seg(a.t0,a.t1,base);
   T3.push([s0,c3]);});
  const LS=SEG[SEG.length-1];
@@ -58406,6 +58440,9 @@ M3.load=R=>{
  if(last&&last.k==='shot'){const t1=last.t1;
   if(R.outc==='golo'){WIN=R.att;GOAL_T=t1;const z=last.to[2];EV.push({k:'net',t0:t1,t1:t1+.2,to:[AD*17.98,last.to[1]*.85,z*1.08]});
    M3REST=[AD*17.86,z*.7];EV.push({k:'rest',t0:t1+.2,t1:99});tail=4.4;}
+  else if(R.outc==='defesa'&&R.fk){const P=R.after?[X(R.after.x),Zc(R.after.y)]:[AD*13.5,rr(-2.5,2.5)];
+   // livre direto ou penálti defendido: os outros estão longe, na área do outro meio-campo; a bola fica solta junto à baliza
+   EV.push({k:'loose',t0:t1,t1:t1+.9,to:P,by:null});EV.push({k:'stop',t0:t1+.9,t1:99});tail=2.1;}
   else if(R.outc==='defesa'){const P=R.after?[X(R.after.x),Zc(R.after.y)]:[AD*13.5,rr(-2.5,2.5)];
    let by=null,bd=1e9,bq=null;for(const id of [...M3.AH,...M3.AA]){const p=BYID[id];if(p.hid||p.gk||p.team===R.att)continue;const e=eOf(p.pid),q=e?at(e,Rend):p.start,d=Math.hypot(q[0]-P[0],q[1]-P[1]);if(d<bd){bd=d;by=id;bq=q;}}
    // o defesa vai buscar a bola a patinar (≈6,5 m/s), sem ser puxado de repente até ela
@@ -58420,10 +58457,12 @@ M3.load=R=>{
  EV.forEach((e,i)=>{e.i=i;e.team=e.id?BYID[e.id].team:undefined;});
  // caminho de quem leva a bola: suavizado nas curvas e seguido à letra (M3EX), a entrar devagar quando recebe a bola
  // quem leva a bola patina a velocidade certa (sem os acelerões de cada troço da pista 2D) até travar para rematar
- for(const e of EV)if(e.k==='carry'&&e.path.length>2){const P=e.path,tb=e.hs!=null?e.hs:P[P.length-1][0];let n1=P.findIndex(q=>q[0]>=tb-1e-6);if(n1<0)n1=P.length-1;if(n1<2)continue;
-  const L=[0];for(let i=1;i<=n1;i++)L.push(L[i-1]+Math.hypot(P[i][1]-P[i-1][1],P[i][2]-P[i-1][2]));const tot=L[n1],ta=P[0][0],tz=P[n1][0];if(tot<.3||tz-ta<.2)continue;
-  const Q=[];for(let i=1;i<n1;i++){const sT=tot*(P[i][0]-ta)/(tz-ta);let k=1;while(k<n1&&L[k]<sT)k++;const u=(sT-L[k-1])/((L[k]-L[k-1])||1);Q.push([P[i][0],P[k-1][1]+(P[k][1]-P[k-1][1])*u,P[k-1][2]+(P[k][2]-P[k-1][2])*u]);}
-  for(let i=1;i<n1;i++)P[i]=Q[i-1];}
+ for(const e of EV)if(e.k==='carry'&&e.path.length>2){const P=e.path,tb=e.hs!=null?e.hs:P[P.length-1][0];let n1=P.findIndex(q=>q[0]>=tb-1e-6);if(n1<0)n1=P.length-1;
+  // parado no início (à espera do apito nos livres): a corrida só começa quando ele arranca
+  let i0=0;while(i0+1<n1&&Math.hypot(P[i0+1][1]-P[0][1],P[i0+1][2]-P[0][2])<.02)i0++;if(n1-i0<2)continue;
+  const L=[0];for(let i=i0+1;i<=n1;i++)L.push(L[L.length-1]+Math.hypot(P[i][1]-P[i-1][1],P[i][2]-P[i-1][2]));const tot=L[n1-i0],ta=P[i0][0],tz=P[n1][0];if(tot<.3||tz-ta<.2)continue;
+  const Q=[];for(let i=i0+1;i<n1;i++){const sT=tot*(P[i][0]-ta)/(tz-ta);let k=1;while(k<n1-i0&&L[k]<sT)k++;const u=(sT-L[k-1])/((L[k]-L[k-1])||1),A=P[i0+k-1],B=P[i0+k];Q.push([P[i][0],A[1]+(B[1]-A[1])*u,A[2]+(B[2]-A[2])*u]);}
+  for(let i=i0+1;i<n1;i++)P[i]=Q[i-i0-1];}
  for(const e of EV)if(e.k==='carry'){let P=e.path;for(let k=0;k<2;k++)P=P.map((q,i)=>i===0||i===P.length-1?q:[q[0],P[i-1][1]*.25+q[1]*.5+P[i+1][1]*.25,P[i-1][2]*.25+q[2]*.5+P[i+1][2]*.25]);e.path=P;e.f=trk(P);}
  // quem recebe a bola vai até ao caminho a patinar (no máximo um pouco mais depressa do que o caminho), sem esticões;
  // s = onde estava no passo anterior, para a velocidade não se somar de um passo para o outro
