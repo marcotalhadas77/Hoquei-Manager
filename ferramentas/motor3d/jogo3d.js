@@ -42,7 +42,8 @@ M3.load=R=>{
   for(let i=Math.max(1,Math.ceil(a.t0/R.dt));i*R.dt<=a.t1&&i<R.n;i++){const v=Math.hypot(e.x[i]-e.x[i-1],e.y[i]-e.y[i-1]);if(v/R.dt<40)d+=v;}
   vcar=Math.max(vcar,d/(a.t1-a.t0));}
  if(!vcar)for(const e of R.ents){if(e.gk)continue;for(let i=3;i<R.n;i+=3){if(i*R.dt<.15)continue;const v=Math.hypot(e.x[i]-e.x[i-3],e.y[i]-e.y[i-3])/(3*R.dt);if(v<40&&v>vmax)vmax=v;}}
- const TS=M3.TS=vcar?clamp(vcar/6.5,1.25,2.8):clamp(vmax/8.5,1.8,2.8),Rend=(R.n-1)*R.dt;
+ // lances reais (V6.80): os tempos já são os do vídeo, passam ao ritmo real e sem a travagem antes do remate
+ const TS=M3.TS=R.lr80?1:vcar?clamp(vcar/6.5,1.25,2.8):clamp(vmax/8.5,1.8,2.8),Rend=(R.n-1)*R.dt;
  const at=(e,t)=>{const f=clamp(t/R.dt,0,R.n-1),i=Math.min(R.n-2,Math.floor(f)),u=f-i;return [X(e.x[i]+(e.x[i+1]-e.x[i])*u),Zc(e.y[i]+(e.y[i+1]-e.y[i])*u)];};
  // sem o salto dos defesas e do guarda-redes no primeiro instante da pista 2D
  const atK=(e,t)=>at(e,Math.max(t,.12));
@@ -50,7 +51,8 @@ M3.load=R=>{
  const pos2=(pid,t)=>{const e=R.ents.find(x=>x.pid===pid);if(!e)return null;const f=clamp(t/R.dt,0,R.n-1),i=Math.min(R.n-2,Math.floor(f)),u=f-i;return [e.x[i]+(e.x[i+1]-e.x[i])*u,e.y[i]+(e.y[i+1]-e.y[i])*u];};
  const SEG=[],T3=[],H3=[];let c3=0;const seg=(t0,t1,d)=>{SEG.push({t0,t1,a:c3,b:c3+Math.max(0,d)});c3+=Math.max(0,d);};
  R.acts.forEach((a,j)=>{const n=R.acts[j+1],dur=Math.max(0,a.t1-a.t0),base=dur*TS,s0=c3;
-  if(a.k==='move'){const hold=n&&n.k==='shot'&&n.f===a.o&&!n.lob&&!R.fk,dl=hold?Math.min(.15,dur/3):0;seg(a.t0,a.t1-dl,(dur-dl)*TS);if(hold){H3[j]=c3;seg(a.t1-dl,a.t1,dl*TS+M3.HOLD);}}
+  if(a.k==='move'){const hold=n&&n.k==='shot'&&n.f===a.o&&!n.lob&&!R.fk&&!R.lr80,dl=hold?Math.min(.15,dur/3):0;seg(a.t0,a.t1-dl,(dur-dl)*TS);if(hold){H3[j]=c3;seg(a.t1-dl,a.t1,dl*TS+M3.HOLD);}}
+  else if(a.k==='pass'&&(a.loose||a.f==null))seg(a.t0,a.t1,clamp(base,.35,1.3));   // bola que sobra (lances reais, V6.80)
   else if(a.k==='pass'){const p=pos2(a.f,a.t0),q=pos2(a.to,a.t1);let d=0;
    if(p&&q)d=a.via?Math.hypot(a.via.x-p[0],a.via.y-p[1])+Math.hypot(q[0]-a.via.x,q[1]-a.via.y):Math.hypot(q[0]-p[0],q[1]-p[1]);const pv=clamp(M3.PV+d*.25,M3.PV,14);seg(a.t0,a.t1,Math.min(Math.max(base,d/pv,.4),Math.max(d/7,.45)));}
   else if(a.k==='shot'){const p=pos2(a.f,a.t0),g=a.tg||{x:38.4,y:10},d=p?Math.hypot(g.x-p[0],g.y-p[1]):6;seg(a.t0,a.t1,a.lob?Math.max(base,.85):clamp(d/M3.SV,.24,.8));}
@@ -84,14 +86,20 @@ M3.load=R=>{
   if(a.k==='move'){const id=pOf(a.o),e=eOf(a.o);if(!id||!e)continue;const path=[];for(let u=t0;u<t1-.001;u+=.08)path.push([u,...at(e,inv(u))]);path.push([t1,...at(e,a.t1)]);
    const pv=EV[EV.length-1];if(pv&&pv.k==='carry'&&pv.id===id&&Math.abs(pv.t1-t0)<.03){pv.path.push(...path.slice(1));pv.t1=t1;if(H3[j]!=null)pv.hs=H3[j];}
    else EV.push({k:'carry',id,t0,t1,path,hs:H3[j]});}
+  else if(a.k==='pass'&&(a.loose||a.f==null)){const to=pOf(a.to),et=eOf(a.to);const dest=et?at(et,a.t1):[0,0];
+   // bola que sobra depois de uma defesa (lances reais, V6.80): ninguém a passa, ressalta e vai ter com quem a apanha
+   if(a.via){const tm=(t0+t1)/2;EV.push({k:'loose',t0,t1:tm,to:[X(a.via.x),Zc(a.via.y)],by:null});EV.push({k:'loose',t0:tm,t1,to:dest,by:to});}
+   else EV.push({k:'loose',t0,t1,to:dest,by:to});}
   else if(a.k==='pass'){const id=pOf(a.f),to=pOf(a.to),et=eOf(a.to);const dest=et?at(et,a.t1):[0,0];
    if(a.via){const tm=(t0+t1)/2;EV.push({k:'pass',id,to:null,t0,t1:tm,dest:[X(a.via.x),Zc(a.via.y)]});EV.push({k:'loose',t0:tm,t1,to:dest,by:to});}
    else EV.push({k:'pass',id,to,t0,t1,dest});}
   else if(a.k==='shot'){const id=pOf(a.f);const tz=a.tg?Zc(a.tg.y):0;const arc=a.lob?1.25:.12,pw=a.near?.6:1;let to;
-   if(R.outc==='golo')to=[AD*17.38,a.lob?.5:a.low?.07:rr(.14,.55),clamp(tz,-.7,.7)];
-   else if(R.outc==='defesa'){to=[AD*16.45,rr(.25,.6),clamp(tz,-.8,.8)];if(gkDef)SAVES.push({id:gkDef,t:t1});}
+   // remate pelo meio do lance (lances reais, V6.80): tem o seu desfecho (defendido); o último tem o do lance
+   const out=a.out||R.outc;
+   if(out==='golo')to=[AD*17.38,a.lob?.5:a.low?.07:rr(.14,.55),clamp(tz,-.7,.7)];
+   else if(out==='defesa'){to=[AD*16.45,rr(.25,.6),clamp(tz,-.8,.8)];if(gkDef)SAVES.push({id:gkDef,t:t1});}
    else{const sd=tz>=0?1:-1;to=a.post?[AD*17.25,rr(.3,.6),sd*.84]:[AD*17.3,rr(.15,.55),sd*rr(1.05,1.6)];}
-   EV.push({k:'shot',id,t0,t1,to,p:pw,arc,goal:R.outc==='golo'?1:0});}}
+   EV.push({k:'shot',id,t0,t1,to,p:pw,arc,goal:out==='golo'?1:0});}}
  if(!EV.length)EV.push({k:'stop',t0:0,t1:99});
  // a bola começa no stick de quem a tem
  if(EV[0].k==='carry'){EV[0].path.unshift([T0,...EV[0].path[0].slice(1)]);EV[0].t0=T0;}
