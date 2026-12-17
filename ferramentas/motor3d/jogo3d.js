@@ -163,12 +163,14 @@ M3.load=R=>{
  return {TS,tEnd:M3.tEnd,goal:WIN>=0,goalT:GOAL_T};};
 // marcador do 3D: o resultado e o relógio do lance (o golo conta a partir do momento em que entra)
 hud=(prev=>function(t,rep){prev(t,rep);const R=M3.R;if(!R)return;const g=WIN>=0&&(rep||t>=GOAL_T);
+ // desempate por penáltis: o resultado do jogo fica parado e o relógio dá lugar aos penáltis marcados (PEN 2–1)
+ if(R.so){$('sc').textContent=R.sc[0]+' – '+R.sc[1];$('clk').textContent='PEN '+(R.so[0]+(g&&WIN===1?1:0))+'–'+(R.so[1]+(g&&WIN===0?1:0));return;}
  const a=R.sc[0]+(g&&WIN===1?1:0),b=R.sc[1]+(g&&WIN===0?1:0);$('sc').textContent=a+' – '+b;
  const s=Math.round(R.min*60+M3.inv(Math.max(0,rep?Math.min(t,GOAL_T):t)));$('clk').textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');})(hud);
 // ---- passar o lance: lance inteiro na câmara TV e, nos golos, a repetição em câmara lenta ----
 M3.st=null;
 M3.play=o=>new Promise(res=>{o=o||{};const segs=[{a:-.3,b:M3.tEnd,r:1}];
- if(WIN>=0&&o.rep!==false)segs.push({a:Math.max(-.3,GOAL_T-2.6),b:GOAL_T+.9,r:.5,rep:1});
+ if(WIN>=0&&o.rep!==false&&!(M3.R&&M3.R.noRep))segs.push({a:Math.max(-.3,GOAL_T-2.6),b:GOAL_T+.9,r:.5,rep:1});
  VIEW.k='all';VIEW.z=1;M3.st={segs,c:0,seg:-1,res,last:performance.now()};requestAnimationFrame(M3.loop);});
 M3.loop=now=>{const S=M3.st;if(!S)return;const dt=Math.min(.05,(now-S.last)/1000);S.last=now;S.c+=dt;
  let c=S.c,i=0;const Q=S.segs;while(i<Q.length&&c>(Q[i].b-Q[i].a)/Q[i].r){c-=(Q[i].b-Q[i].a)/Q[i].r;i++;}
