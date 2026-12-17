@@ -34,6 +34,10 @@ def _base(s, pav):
     s = once(s, 'g.beginPath();g.arc(X(gx),Y(0),1.5*S,s>0?Math.PI/2:-Math.PI/2,s>0?Math.PI*1.5:Math.PI/2);g.stroke();',
              '{const gc=(1-.7225)/2,gr=1-gc,ga=Math.atan2(.85,gc);g.beginPath();g.arc(X(gx-s*gc),Y(0),gr*S,s>0?ga:ga-Math.PI,s>0?2*Math.PI-ga:Math.PI-ga);g.stroke();}',
              'área do guarda-redes')
+    s = once(s, "const I={scp:await img(IMG.scp),fcp:await img(IMG.fcp),aze:await img(IMG.aze)};$('i1').src=IMG.fcp;",
+             "const I={scp:await img(IMG.scp),fcp:await img(IMG.fcp),aze:await img(IMG.aze)};I.hcp=IMG.hcp&&IMG.hcp!==IMG.fcp?await img(IMG.hcp):I.fcp;$('i1').src=IMG.hcp||IMG.fcp;", 'emblema da equipa da casa')
+    s = once(s, "CREST.fcp=ct(I.fcp);", "CREST.fcp=ct(I.hcp);", 'emblema nas camisolas')
+    s = _bandeiras(s)
     s = once(s, 'lg(I.fcp,0,0,4.6,0,.85);', "PAV.cfit(g,I.fcp,X(0),Y(0),PAV.CR*S,4.6*S,.85);", 'emblema do centro')
     s = once(s, 'for(const l of LAMPS)l.visible=cam.e[1]<16.5;', 'for(const l of LAMPS)l.visible=cam.e[1]<(l.userData.vy||16.5);', 'teto')
     s = once(s, "const c=[b[0]*.5,.6,0];return {e:[c[0]+Math.cos(FREE.yaw)*Math.cos(FREE.pit)*FREE.d,Math.sin(FREE.pit)*FREE.d+.3,Math.sin(FREE.yaw)*Math.cos(FREE.pit)*FREE.d],c,f:36};}",
@@ -73,9 +77,41 @@ def _pav(s):
              'cores do visitante')
     s = once(s, "const HOME=['#1d3fa6','#1d3fa6','#2a52c8','#f0f0f0','#e8e8e8','#14204a'],AWAY=['#0b6b35','#0f8a45','#f0f0f0','#0b6b35'],OTH=",
              "const P0={'FC Porto':['#1d3fa6','#1d3fa6','#2a52c8','#f0f0f0','#e8e8e8','#14204a'],'Sporting':['#0b6b35','#0f8a45','#f0f0f0','#0b6b35']},"
-             "HOME=PAV.simplePal(PAV.club,P0),AWAY=PAV.simplePal(PAV.awayClub,P0),OTH=", 'adeptos simples')
+             "HOME=PAV.simplePal(PAV.team||PAV.club,P0),AWAY=PAV.simplePal(PAV.awayClub,P0),OTH=", 'adeptos simples')
     s = once(s, "if(i)i.style.background=A===SCP?'#0b7a3b':'#1238b0';}", "if(i)i.style.background=PAV.away.k;}", 'marcador do visitante')
     s = once(s, "if(H!==FCP)put(H,hid);if(A!==SCP)put(A,aid);", "put(H,hid);put(A,aid);", 'jogadores')
+    # --- campo neutro (V6.76): PAV.club = dono do pavilhão (CFG.qs), PAV.team = equipa da casa (CFG.home) ---
+    # o pavilhão (bancadas, paredes, letras nas cadeiras, chão, publicidade do país) é do dono; camisolas, marcador,
+    # bancos, bandeiras e adeptos são das equipas que jogam. Sem CFG.home fica tudo como antes.
+    s = once(s, "const H=PAV.club,SCP=", "const V=PAV.club,H=PAV.team=(CFG.home!=null&&PAVD.clubs[CFG.home])||PAV.club,SCP=", 'equipa da casa')
+    s = once(s, "IMG.fcp=PAV.crestSrc(H);IMG.scp=PAV.crestSrc(A);",
+             "PAV.vh=V===H?PAV.home:{c1:tone(V),c2:ink(tone(V)),ini:V.ini||'',k:PAV.main(V)};"
+             "IMG.fcp=V.nocrest?'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=':PAV.crestSrc(V);"
+             "IMG.hcp=PAV.crestSrc(H);IMG.scp=PAV.crestSrc(A);", 'emblemas do pavilhão e da equipa')
+    s = once(s, "const L=(PAVD.sp[H.co]||[]).slice();let hs=0;for(const ch of H.n)",
+             "const L=(PAVD.sp[V.co]||PAVD.sp[H.co]||[]).slice();let hs=0;for(const ch of V.n)", 'publicidade do pavilhão')
+    s = once(s, "PAV.lg=H.lg||'';", "PAV.lg=CFG.comp||V.lg||H.lg||'';", 'prova nas placas')
+    s = once(s, "if(a==='scp'||a==='fcp'){g.fillStyle='#fff';g.fillRect(x,0,w,256);const im=I[a];",
+             "if(a==='scp'||a==='fcp'){g.fillStyle='#fff';g.fillRect(x,0,w,256);const im=a==='fcp'?I.hcp||I.fcp:I[a];", 'placas com os emblemas')
+    s = once(s, "[...PAV.home.ini].forEach((ch,k)=>mg.fillText(ch,MW*(k+.5)/PAV.home.ini.length,MH*.55));",
+             "[...PAV.vh.ini].forEach((ch,k)=>mg.fillText(ch,MW*(k+.5)/PAV.vh.ini.length,MH*.55));", 'letras nas cadeiras')
+    s = once(s, "c1=new THREE.Color(PAV.home.c1),c2=new THREE.Color(PAV.home.c2)", "c1=new THREE.Color(PAV.vh.c1),c2=new THREE.Color(PAV.vh.c2)", 'cadeiras')
+    s = once(s, "PAV.wallTex(PAV.home)", "PAV.wallTex(PAV.vh)", 'paredes')
+    s = once(s, "new THREE.Color(PAV.home.c1).lerp(new THREE.Color('#1b1d22'),.8)", "new THREE.Color(PAV.vh.c1).lerp(new THREE.Color('#1b1d22'),.8)", 'cantos')
+    s = once(s, "const dm=new THREE.Object3D(),c1=new THREE.Color(PAV.home.c1),", "const dm=new THREE.Object3D(),c1=new THREE.Color(PAV.vh.c1),", 'vigas')
+    s = _bandeiras(s)
+    s = once(s, "tex=T(cv),H=PAV.club,A=PAV.awayClub,hs=", "tex=T(cv),H=PAV.team||PAV.club,A=PAV.awayClub,hs=", 'marcador do OC Barcelos')
+    s = once(s, "tex=T(cv),H=PAV.club,A=PAV.awayClub;let last=''", "tex=T(cv),H=PAV.team||PAV.club,A=PAV.awayClub;let last=''", 'marcador do FC Porto')
+    s = once(s, "board(PAV.club,I.fcp,-1);", "board(PAV.team||PAV.club,I.hcp||I.fcp,-1);", 'marcadores do Benfica')
+    s = once(s, "imgFit(g,I.fcp,110,190,120,120);", "imgFit(g,I.hcp||I.fcp,110,190,120,120);", 'marcador do HC Braga')
+    return s
+
+
+def _bandeiras(s):
+    # bandeiras dos adeptos: cores e emblema de cada equipa (a prévia tinha sempre o azul do FC Porto e o verde do Sporting)
+    s = once(s, "gx.fillStyle='#1238b0';gx.fillRect(0,0,256,160);", "gx.fillStyle=PAV.home.k;gx.fillRect(0,0,256,160);", 'bandeiras da casa')
+    s = once(s, "gx.fillStyle='#0b6b35';for(let i=0;i<5;i++)gx.fillRect(0,i*32,256,16);", "gx.fillStyle=PAV.away.k;for(let i=0;i<5;i++)gx.fillRect(0,i*32,256,16);", 'bandeiras do visitante')
+    s = once(s, "const im=home?I.fcp:I.scp;", "const im=home?(I.hcp||I.fcp):I.scp;", 'emblema nas bandeiras')
     return s
 
 
@@ -93,8 +129,11 @@ def _bonecos(s):
     s = once(s, "const w=o.team===1?win(t,g,g+5.5+o.d*2,.3):win(t,g+.3,g+4.5,.4),k=o.team===1?'sclap':'sdis';",
              "const wt=WIN<0?1:WIN,w=o.team===wt?win(t,g,g+5.5+o.d*2,.3):win(t,g+.3,g+4.5,.4),k=o.team===wt?'sclap':'sdis';", 'suplentes')
     s = once(s, "if(!/publico=antigo/.test(location.search))await FANS.init();", "await FANS.init();", 'público')
+    # campo neutro: os adeptos de cada equipa ficam numa metade do pavilhão (casa do lado do banco da casa, x < 0)
+    s = once(s, "const side=q.side>.9?1:q.side<.05?0:.3;",
+             "let side=q.side>.9?1:q.side<.05?0:.3;if(CFG.neutral&&side!==.3)side=q.m.elements[12]<0?1:0;", 'adeptos em campo neutro')
     s = once(s, "FANS.OTH=['#1a1a1a',",
-             "{const O={'FC Porto':FANS.HOME,'Sporting':FANS.AWAY};FANS.HOME=O[PAV.fam(PAV.club)]||PAV.fansPal(PAV.club);"
+             "{const O={'FC Porto':FANS.HOME,'Sporting':FANS.AWAY},TH=PAV.team||PAV.club;FANS.HOME=O[PAV.fam(TH)]||PAV.fansPal(TH);"
              "FANS.AWAY=O[PAV.fam(PAV.awayClub)]||PAV.fansPal(PAV.awayClub);}\nFANS.OTH=['#1a1a1a',", 'adeptos com as cores dos clubes')
     return s
 
