@@ -28,13 +28,38 @@ pose=(prev=>function(p,t){const o=p.o;
 // posição de um boneco no caminho que lhe foi dado (antes de simular), para os festejos
 function basePos0(id,t){const k=(KO[id]||[])[0];if(k)return k.f(clamp(t,k.a,k.b));return BYID[id].start;}
 M3.R=null;M3.tEnd=0;M3.TS=1;
+// ritmo (V6.75): pausa antes do remate (s), velocidade da bola nos passes (curtos; os longos vão até 14) e nos remates (m/s), preparação do remate (s)
+M3.HOLD=.3;M3.PV=8;M3.SV=15;M3.WU=.42;M3.inv=t=>t;
 M3.load=R=>{
  M3.R=R;const AD=R.att===1?1:-1;
  const X=x=>AD*(x-20),Zc=y=>y-10;
- // velocidade: o lance da pista 2D passa para segundos de 3D (patinador até ≈8,5 m/s)
- let vmax=0;for(const e of R.ents)for(let i=3;i<R.n;i+=3){const v=Math.hypot(e.x[i]-e.x[i-3],e.y[i]-e.y[i-3])/(3*R.dt);if(v>vmax)vmax=v;}
- const TS=M3.TS=clamp(vmax/8.5,1,1.6),Rend=(R.n-1)*R.dt;
+ // velocidade: o lance da pista 2D passa para segundos de 3D ao ritmo real (patinador mais rápido ≈8,5 m/s; não contam o guarda-redes,
+ // o primeiro instante nem os saltos da pista 2D, que antes deixavam o lance sempre no mais depressa)
+ // o ritmo é o de quem leva a bola (média do troço mais rápido ≈6,5 m/s, um contra-ataque a sério);
+ // se ninguém conduz a bola, o do patinador mais rápido
+ let vcar=0,vmax=0;
+ for(const a of R.acts){if(a.k!=='move'||a.t1-a.t0<.2)continue;const e=R.ents.find(x=>x.pid===a.o);if(!e)continue;let d=0;
+  for(let i=Math.max(1,Math.ceil(a.t0/R.dt));i*R.dt<=a.t1&&i<R.n;i++){const v=Math.hypot(e.x[i]-e.x[i-1],e.y[i]-e.y[i-1]);if(v/R.dt<40)d+=v;}
+  vcar=Math.max(vcar,d/(a.t1-a.t0));}
+ if(!vcar)for(const e of R.ents){if(e.gk)continue;for(let i=3;i<R.n;i+=3){if(i*R.dt<.15)continue;const v=Math.hypot(e.x[i]-e.x[i-3],e.y[i]-e.y[i-3])/(3*R.dt);if(v<40&&v>vmax)vmax=v;}}
+ const TS=M3.TS=vcar?clamp(vcar/6.5,1.25,2.8):clamp(vmax/8.5,1.8,2.8),Rend=(R.n-1)*R.dt;
  const at=(e,t)=>{const f=clamp(t/R.dt,0,R.n-1),i=Math.min(R.n-2,Math.floor(f)),u=f-i;return [X(e.x[i]+(e.x[i+1]-e.x[i])*u),Zc(e.y[i]+(e.y[i+1]-e.y[i])*u)];};
+ // sem o salto dos defesas e do guarda-redes no primeiro instante da pista 2D
+ const atK=(e,t)=>at(e,Math.max(t,.12));
+ // tempo do 2D → tempo do 3D, ação a ação: passes e remates à velocidade da bola, travagem antes do remate
+ const pos2=(pid,t)=>{const e=R.ents.find(x=>x.pid===pid);if(!e)return null;const f=clamp(t/R.dt,0,R.n-1),i=Math.min(R.n-2,Math.floor(f)),u=f-i;return [e.x[i]+(e.x[i+1]-e.x[i])*u,e.y[i]+(e.y[i+1]-e.y[i])*u];};
+ const SEG=[],T3=[],H3=[];let c3=0;const seg=(t0,t1,d)=>{SEG.push({t0,t1,a:c3,b:c3+Math.max(0,d)});c3+=Math.max(0,d);};
+ R.acts.forEach((a,j)=>{const n=R.acts[j+1],dur=Math.max(0,a.t1-a.t0),base=dur*TS,s0=c3;
+  if(a.k==='move'){const hold=n&&n.k==='shot'&&n.f===a.o&&!n.lob,dl=hold?Math.min(.15,dur/3):0;seg(a.t0,a.t1-dl,(dur-dl)*TS);if(hold){H3[j]=c3;seg(a.t1-dl,a.t1,dl*TS+M3.HOLD);}}
+  else if(a.k==='pass'){const p=pos2(a.f,a.t0),q=pos2(a.to,a.t1);let d=0;
+   if(p&&q)d=a.via?Math.hypot(a.via.x-p[0],a.via.y-p[1])+Math.hypot(q[0]-a.via.x,q[1]-a.via.y):Math.hypot(q[0]-p[0],q[1]-p[1]);const pv=clamp(M3.PV+d*.25,M3.PV,14);seg(a.t0,a.t1,Math.min(Math.max(base,d/pv,.4),Math.max(d/7,.45)));}
+  else if(a.k==='shot'){const p=pos2(a.f,a.t0),g=a.tg||{x:38.4,y:10},d=p?Math.hypot(g.x-p[0],g.y-p[1]):6;seg(a.t0,a.t1,a.lob?Math.max(base,.85):clamp(d/M3.SV,.24,.8));}
+  else seg(a.t0,a.t1,base);
+  T3.push([s0,c3]);});
+ const LS=SEG[SEG.length-1];
+ const fwd=t=>{if(!LS||t<=0)return Math.max(0,t)*TS;for(const q of SEG)if(q.t1>q.t0&&t>=q.t0-1e-9&&t<=q.t1+1e-9)return q.a+(q.b-q.a)*(t-q.t0)/(q.t1-q.t0);return t>LS.t1?LS.b+(t-LS.t1)*TS:t*TS;};
+ const inv=M3.inv=u=>{if(!LS||u<=0)return Math.max(0,u)/TS;for(const q of SEG)if(u<=q.b)return q.b>q.a&&q.t1>q.t0?q.t0+(q.t1-q.t0)*(u-q.a)/(q.b-q.a):q.t0;return LS.t1+(u-LS.b)/TS;};
+ const R3=fwd(Rend);
  // ---- quem é quem: cada jogador do lance num boneco (o mesmo boneco enquanto o jogador continuar em pista) ----
  const MAP={};
  const asg=(team,ids)=>{const es=R.ents.filter(e=>e.team===team),gk=es.find(e=>e.gk)||null,fs=es.filter(e=>!e.gk),free=ids.slice(1),left=[];
@@ -44,7 +69,7 @@ M3.load=R=>{
  const ACT={};
  for(const id of [...M3.AH,...M3.AA]){const p=BYID[id],e=MAP[id];p.cel=0;
   if(!e){p.hid=true;p.start=[(p.team?-1:1)*19.2,(p.gk?-1:1)*9.3];continue;}
-  p.hid=false;ACT[e.pid]=id;p.start=at(e,0);
+  p.hid=false;ACT[e.pid]=id;p.start=atK(e,0);
   if(p.pid!==e.pid||p.name!==e.name||p.num!==e.num){p.pid=e.pid;p.name=e.name;p.num=e.num;p.chg=1;}}
  for(const team of [1,0]){const ids=team?M3.AH:M3.AA,S=ids.map(id=>PAV.last(BYID[id].name||'').toUpperCase());
   ids.forEach((id,i)=>{const p=BYID[id];if(p.hid)return;const sur=S.filter(x=>x===S[i]).length>1&&String(p.name).includes(' ')?String(p.name)[0].toUpperCase()+'. '+S[i]:S[i];
@@ -54,10 +79,10 @@ M3.load=R=>{
  EV.length=0;SAVES.length=0;LINES.length=0;for(const k in KO)delete KO[k];for(const k in SLOW)delete SLOW[k];
  WIN=-1;GOAL_T=1e9;T0=-.4;let tLast=0;const gkDef=pOf((R.ents.find(e=>e.gk&&e.team!==R.att)||{}).pid);
  const rr=(a,b)=>a+Math.random()*(b-a);
- for(const a of R.acts){const t0=a.t0*TS,t1=a.t1*TS;tLast=t1;
-  if(a.k==='move'){const id=pOf(a.o),e=eOf(a.o);if(!id||!e)continue;const path=[];for(let t=a.t0;t<a.t1-.001;t+=.1)path.push([t*TS,...at(e,t)]);path.push([t1,...at(e,a.t1)]);
-   const pv=EV[EV.length-1];if(pv&&pv.k==='carry'&&pv.id===id&&Math.abs(pv.t1-t0)<.03){pv.path.push(...path.slice(1));pv.t1=t1;}
-   else EV.push({k:'carry',id,t0,t1,path});}
+ for(let j=0;j<R.acts.length;j++){const a=R.acts[j],[t0,t1]=T3[j];tLast=t1;
+  if(a.k==='move'){const id=pOf(a.o),e=eOf(a.o);if(!id||!e)continue;const path=[];for(let u=t0;u<t1-.001;u+=.08)path.push([u,...at(e,inv(u))]);path.push([t1,...at(e,a.t1)]);
+   const pv=EV[EV.length-1];if(pv&&pv.k==='carry'&&pv.id===id&&Math.abs(pv.t1-t0)<.03){pv.path.push(...path.slice(1));pv.t1=t1;if(H3[j]!=null)pv.hs=H3[j];}
+   else EV.push({k:'carry',id,t0,t1,path,hs:H3[j]});}
   else if(a.k==='pass'){const id=pOf(a.f),to=pOf(a.to),et=eOf(a.to);const dest=et?at(et,a.t1):[0,0];
    if(a.via){const tm=(t0+t1)/2;EV.push({k:'pass',id,to:null,t0,t1:tm,dest:[X(a.via.x),Zc(a.via.y)]});EV.push({k:'loose',t0:tm,t1,to:dest,by:to});}
    else EV.push({k:'pass',id,to,t0,t1,dest});}
@@ -76,26 +101,37 @@ M3.load=R=>{
   if(R.outc==='golo'){WIN=R.att;GOAL_T=t1;const z=last.to[2];EV.push({k:'net',t0:t1,t1:t1+.2,to:[AD*17.98,last.to[1]*.85,z*1.08]});
    M3REST=[AD*17.86,z*.7];EV.push({k:'rest',t0:t1+.2,t1:99});tail=4.4;}
   else if(R.outc==='defesa'){const P=R.after?[X(R.after.x),Zc(R.after.y)]:[AD*13.5,rr(-2.5,2.5)];
-   let by=null,bd=1e9;for(const id of [...M3.AH,...M3.AA]){const p=BYID[id];if(p.hid||p.gk||p.team===R.att)continue;const e=eOf(p.pid),q=e?at(e,Rend):p.start,d=Math.hypot(q[0]-P[0],q[1]-P[1]);if(d<bd){bd=d;by=id;}}
-   EV.push({k:'loose',t0:t1,t1:t1+.55,to:P,by});
-   if(by){const P2=[P[0]-AD*2.6,P[1]*.6];EV.push({k:'carry',id:by,t0:t1+.55,t1:t1+1.6,path:[[t1+.55,P[0]-AD*.5,P[1]],[t1+1.6,...P2]]});by0[by]=[t1+.55,P,P2];}
-   EV.push({k:'stop',t0:t1+1.6,t1:99});tail=2.1;}
+   let by=null,bd=1e9,bq=null;for(const id of [...M3.AH,...M3.AA]){const p=BYID[id];if(p.hid||p.gk||p.team===R.att)continue;const e=eOf(p.pid),q=e?at(e,Rend):p.start,d=Math.hypot(q[0]-P[0],q[1]-P[1]);if(d<bd){bd=d;by=id;bq=q;}}
+   // o defesa vai buscar a bola a patinar (≈6,5 m/s), sem ser puxado de repente até ela
+   const tl=clamp(bd/6.5,.55,1.6);
+   EV.push({k:'loose',t0:t1,t1:t1+tl,to:P,by});
+   if(by){const P2=[P[0]-AD*2.6,P[1]*.6];EV.push({k:'carry',id:by,t0:t1+tl,t1:t1+tl+1.05,path:[[t1+tl,P[0]-AD*.5,P[1]],[t1+tl+1.05,...P2]]});by0[by]=[t1,bq,t1+tl,P,P2];}
+   EV.push({k:'stop',t0:t1+tl+1.05,t1:99});tail=tl+1.55;}
   else{const z=last.to[2],s=z>=0?1:-1;
    EV.push({k:'loose',t0:t1,t1:t1+.6,to:Math.abs(z)<.9?[AD*14.2,s*rr(2,3.5)]:[AD*19.15,s*rr(1.8,2.8)],by:null});
    EV.push({k:'stop',t0:t1+.6,t1:99});tail=1.9;}}
  else EV.push({k:'stop',t0:tLast,t1:99});
  EV.forEach((e,i)=>{e.i=i;e.team=e.id?BYID[e.id].team:undefined;});
  // caminho de quem leva a bola: suavizado nas curvas e seguido à letra (M3EX), a entrar devagar quando recebe a bola
+ // quem leva a bola patina a velocidade certa (sem os acelerões de cada troço da pista 2D) até travar para rematar
+ for(const e of EV)if(e.k==='carry'&&e.path.length>2){const P=e.path,tb=e.hs!=null?e.hs:P[P.length-1][0];let n1=P.findIndex(q=>q[0]>=tb-1e-6);if(n1<0)n1=P.length-1;if(n1<2)continue;
+  const L=[0];for(let i=1;i<=n1;i++)L.push(L[i-1]+Math.hypot(P[i][1]-P[i-1][1],P[i][2]-P[i-1][2]));const tot=L[n1],ta=P[0][0],tz=P[n1][0];if(tot<.3||tz-ta<.2)continue;
+  const Q=[];for(let i=1;i<n1;i++){const sT=tot*(P[i][0]-ta)/(tz-ta);let k=1;while(k<n1&&L[k]<sT)k++;const u=(sT-L[k-1])/((L[k]-L[k-1])||1);Q.push([P[i][0],P[k-1][1]+(P[k][1]-P[k-1][1])*u,P[k-1][2]+(P[k][2]-P[k-1][2])*u]);}
+  for(let i=1;i<n1;i++)P[i]=Q[i-1];}
  for(const e of EV)if(e.k==='carry'){let P=e.path;for(let k=0;k<2;k++)P=P.map((q,i)=>i===0||i===P.length-1?q:[q[0],P[i-1][1]*.25+q[1]*.5+P[i+1][1]*.25,P[i-1][2]*.25+q[2]*.5+P[i+1][2]*.25]);e.path=P;e.f=trk(P);}
- M3EX=(p,t,e,s)=>{if(e.k!=='carry'||e.id!==p.id||!e.f)return null;const P=e.f(t);if(e.t0<=T0+.001)return P;const w=sm(clamp((t-e.t0)/.3,0,1));return [s.x+(P[0]-s.x)*w,s.z+(P[1]-s.z)*w];};
- SWING.length=0;for(const e of EV)if(e.k==='pass'||e.k==='shot')SWING.push({id:e.id,ws:e.t0-(e.k==='shot'?.24:.16),st:e.t0,fe:e.t0+(e.k==='shot'?.2:.14),p:e.k==='shot'?(e.p||1):.42});
+ // quem recebe a bola vai até ao caminho a patinar (no máximo um pouco mais depressa do que o caminho), sem esticões;
+ // s = onde estava no passo anterior, para a velocidade não se somar de um passo para o outro
+ M3EX=(p,t,e,s)=>{if(e.k!=='carry'||e.id!==p.id||!e.f)return null;const P=e.f(t);if(e.t0<=T0+.001)return P;
+  const Q=e.f(t-DT),ps=Math.hypot(P[0]-Q[0],P[1]-Q[1])/DT,m=Math.max(7.5,ps*1.25+1)*DT,dx=P[0]-s.x,dz=P[1]-s.z,d=Math.hypot(dx,dz);
+  return d<=m?P:[s.x+dx/d*m,s.z+dz/d*m];};
+ SWING.length=0;for(const e of EV)if(e.k==='pass'||e.k==='shot')SWING.push({id:e.id,ws:e.t0-(e.k==='shot'?M3.WU:.2),st:e.t0,fe:e.t0+(e.k==='shot'?.26:.16),p:e.k==='shot'?(e.p||1):.42});
  CARRY.length=0;for(const e of EV)if(e.k==='carry')CARRY.push([e.id,e.t0,e.t1]);
  M3.tEnd=tLast+tail;T1=M3.tEnd+.6;N=Math.round((T1-T0)/DT)+1;
  // ---- caminhos de quem não tem a bola: os da pista 2D; depois do lance ficam onde estão ----
  for(const id of [...M3.AH,...M3.AA]){const p=BYID[id];if(p.gk)continue;
   if(p.hid){KO[id]=[{a:T0,b:T1,f:trk([[T0,...p.start],[T1,...p.start]])}];continue;}
-  const e=eOf(p.pid),K=[[T0,...p.start]];for(let t=0;t<Rend;t+=.1)K.push([t*TS,...at(e,t)]);const lp=at(e,Rend);K.push([Rend*TS+.001,...lp],[T1,...lp]);
-  if(by0[id]){const [ta,P,P2]=by0[id];KO[id]=[{a:T0,b:ta,f:trk(K)},{a:ta,b:T1,f:trk([[ta,P[0]-AD*.5,P[1]],[ta+1.05,...P2],[T1,...P2]])}];}
+  const e=eOf(p.pid),K=[[T0,...p.start]];for(let u=0;u<R3;u+=.1)K.push([u,...atK(e,inv(u))]);const lp=at(e,Rend);K.push([R3+.001,...lp],[T1,...lp]);
+  if(by0[id]){const [ts,q0,ta,P,P2]=by0[id];KO[id]=[{a:T0,b:ts,f:trk(K)},{a:ts,b:T1,f:trk([[ts,...q0],[ta,P[0]-AD*.5,P[1]],[ta+1.05,...P2],[T1,...P2]])}];}
   else KO[id]=[{a:T0,b:T1,f:trk(K)}];}
  // ---- golo: os da equipa que marcou juntam-se ao marcador junto à tabela; os outros param ----
  if(WIN>=0){const sc=last.id,spos=basePos0(sc,GOAL_T);
@@ -106,7 +142,7 @@ M3.load=R=>{
    KO[id]=[{a:T0,b:GOAL_T+.15,f:KO[id][0].f},{a:GOAL_T+.15,b:T1,f:trk([[GOAL_T+.15,...q],[ta,...T],[T1+.01,...T]])}];}
   for(const id of (WIN?M3.AA:M3.AH)){const p=BYID[id];if(p.gk||p.hid)continue;const q=basePos0(id,GOAL_T+.3);
    KO[id]=[{a:T0,b:GOAL_T+.3,f:KO[id][0].f},{a:GOAL_T+.3,b:T1,f:trk([[GOAL_T+.3,...q],[GOAL_T+2,q[0]-AD*.8,q[1]*.9],[T1+.01,q[0]-AD*1.1,q[1]*.85]])}];}}
- for(const [t,x] of R.lines||[])LINES.push([t*TS,x]);if(R.fin)LINES.push([(last&&last.k==='shot'?last.t1:tLast)+.02,R.fin]);
+ for(const [t,x] of R.lines||[])LINES.push([fwd(t),x]);if(R.fin)LINES.push([(last&&last.k==='shot'?last.t1:tLast)+.02,R.fin]);
  CROWDU.uWS.value=WIN===0?0:1;
  // ---- simular e acertar o resto (árbitros, treinadores, rede) ----
  simulate();
@@ -122,7 +158,7 @@ M3.load=R=>{
 // marcador do 3D: o resultado e o relógio do lance (o golo conta a partir do momento em que entra)
 hud=(prev=>function(t,rep){prev(t,rep);const R=M3.R;if(!R)return;const g=WIN>=0&&(rep||t>=GOAL_T);
  const a=R.sc[0]+(g&&WIN===1?1:0),b=R.sc[1]+(g&&WIN===0?1:0);$('sc').textContent=a+' – '+b;
- const s=Math.round(R.min*60+Math.max(0,rep?Math.min(t,GOAL_T):t)/M3.TS);$('clk').textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');})(hud);
+ const s=Math.round(R.min*60+M3.inv(Math.max(0,rep?Math.min(t,GOAL_T):t)));$('clk').textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');})(hud);
 // ---- passar o lance: lance inteiro na câmara TV e, nos golos, a repetição em câmara lenta ----
 M3.st=null;
 M3.play=o=>new Promise(res=>{o=o||{};const segs=[{a:-.3,b:M3.tEnd,r:1}];
@@ -141,7 +177,7 @@ M3.busy=()=>!!M3.st;
 M3.warm=()=>{try{frame(.5,camAt('all',.5));}catch(e){console.error(e);}};
 M3.resize=()=>{try{resize();}catch(e){}};
 // para os testes: o que o lance carregado tem (quem é quem, bola, festejos)
-M3.dbg=()=>({WIN,GOAL_T,T0,T1,ids:[...M3.AH,...M3.AA],ball:t=>ballRaw(t),pos:(id,t)=>basePos(BYID[id],t),p:id=>{const q=BYID[id];return {team:q.team,gk:!!q.gk,hid:!!q.hid,cel:q.cel,name:q.name,num:q.num,sur:q.sur};},TEAM:[{...TEAM[0]},{...TEAM[1]}],ev:EV.map(e=>e.k+':'+(e.id||'')+':'+e.t0.toFixed(2)+'-'+e.t1.toFixed(2))});
+M3.dbg=()=>({fans:[FANS.HOME,FANS.AWAY],ev2:EV.map(e=>({k:e.k,t0:e.t0,t1:e.t1,id:e.id})),SW:SWING.slice(),WIN,GOAL_T,T0,T1,ids:[...M3.AH,...M3.AA],ball:t=>ballRaw(t),pos:(id,t)=>basePos(BYID[id],t),p:id=>{const q=BYID[id];return {team:q.team,gk:!!q.gk,hid:!!q.hid,cel:q.cel,name:q.name,num:q.num,sur:q.sur};},TEAM:[{...TEAM[0]},{...TEAM[1]}],ev:EV.map(e=>e.k+':'+(e.id||'')+':'+e.t0.toFixed(2)+'-'+e.t1.toFixed(2))});
 M3.snap=(t,k)=>{frame(t,camAt(k||'all',t));hud(t,false);return cv.toDataURL('image/jpeg',.85);};
 M3.dispose=()=>{M3.st=null;for(const [t,f,o] of M3L)removeEventListener(t,f,o);M3L.length=0;
  try{SC.traverse(o=>{if(o.geometry)o.geometry.dispose();const m=o.material;if(m)(Array.isArray(m)?m:[m]).forEach(x=>{for(const k in x){const v=x[k];if(v&&v.isTexture)v.dispose();}x.dispose();});});}catch(e){}

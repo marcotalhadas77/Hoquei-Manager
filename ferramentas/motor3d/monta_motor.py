@@ -49,7 +49,7 @@ def _base(s, pav):
     s = once(s, "poss=u>.35&&nx.team!=null?nx.team:EV[e.i-1].team;}", "poss=u>.35&&nx&&nx.team!=null?nx.team:(EV[e.i-1]||{}).team;}", 'posse')
     # quem leva a bola segue o caminho do lance do jogo (M3EX), para o remate sair do sítio certo
     s = once(s, 's.x=clamp(s.x+s.vx*DT,-19.4,19.4);s.z=clamp(s.z+s.vz*DT,-9.45,9.45);',
-             's.x=clamp(s.x+s.vx*DT,-19.4,19.4);s.z=clamp(s.z+s.vz*DT,-9.45,9.45);if(M3EX){const X2=M3EX(p,t,e,s);if(X2){const ox=i?p.tr[i*2-2]:X2[0],oz=i?p.tr[i*2-1]:X2[1];s.x=X2[0];s.z=X2[1];s.vx=(s.x-ox)/DT;s.vz=(s.z-oz)/DT;}}', 'condução exata')
+             's.x=clamp(s.x+s.vx*DT,-19.4,19.4);s.z=clamp(s.z+s.vz*DT,-9.45,9.45);if(M3EX){const ox=i?p.tr[i*2-2]:s.x,oz=i?p.tr[i*2-1]:s.z,X2=M3EX(p,t,e,{x:ox,z:oz});if(X2){s.x=X2[0];s.z=X2[1];s.vx=(s.x-ox)/DT;s.vz=(s.z-oz)/DT;}}', 'condução exata')
     s = once(s, 'if(p.team===0&&!p.gk&&t>GOAL_T+.6)', 'if(WIN>=0&&p.team===1-WIN&&!p.gk&&t>GOAL_T+.6)', 'cabeça em baixo')
     s = once(s, 'const CROWDU={uTime:{value:0},uJump:{value:0}};', 'const CROWDU={uTime:{value:0},uJump:{value:0},uWS:{value:1}};', 'CROWDU')
     # o arranque não começa a animação nem tira o «a montar»: avisa o jogo (M3.ok / M3.fail)
@@ -64,7 +64,16 @@ def _pav(s):
     s = once(s, "const A=PAV.fam(H)==='Sporting'||(PAV.fam(H)!=='FC Porto'&&PAV.near(PAV.main(H),130,45,.25))?FCP:SCP;PAV.awayClub=A;",
              "const A=PAVD.clubs[CFG.away];PAV.awayClub=A;", 'visitante')
     s = once(s, "PAV.away={c1:tone(A),c2:'#ffffff',ini:A.ini,k:A===SCP?'#0b6b35':'#1238b0'};",
-             "PAV.away={c1:tone(A),c2:ink(tone(A)),ini:A.ini,k:A===SCP?'#0b6b35':A===FCP?'#1238b0':PAV.main(A)};", 'cores do visitante')
+             "PAV.away={c1:tone(A),c2:ink(tone(A)),ini:A.ini,k:A===SCP?'#0b6b35':A===FCP?'#1238b0':PAV.main(A)};"
+             # adeptos com as cores de cada clube (a prévia tinha sempre os do FC Porto na casa e os do Sporting fora)
+             "PAV.fansPal=c=>{const k=c.kit||{},M=PAV.main(c),st=(k.p==='v'||k.p==='h')&&(!k.b||PAV.light(k.b))?(k.p==='v'?2:1):0;"
+             "const two=[k.a,k.b,k.s].filter(h=>h&&!PAV.light(h)&&PAV.dist(h,M)>170)[0];"
+             "return [[M,0,.42],[two||'#e9e9e9',0,.18],[PAV.mix(M,'#000000',.45),0,.12],[M,st,.28]];};"
+             "PAV.simplePal=(c,o)=>{const f=PAV.fam(c);if(o[f])return o[f];const M=PAV.main(c);return [M,M,PAV.mix(M,'#ffffff',.18),'#f0f0f0','#e8e8e8',PAV.mix(M,'#000000',.45)];};",
+             'cores do visitante')
+    s = once(s, "const HOME=['#1d3fa6','#1d3fa6','#2a52c8','#f0f0f0','#e8e8e8','#14204a'],AWAY=['#0b6b35','#0f8a45','#f0f0f0','#0b6b35'],OTH=",
+             "const P0={'FC Porto':['#1d3fa6','#1d3fa6','#2a52c8','#f0f0f0','#e8e8e8','#14204a'],'Sporting':['#0b6b35','#0f8a45','#f0f0f0','#0b6b35']},"
+             "HOME=PAV.simplePal(PAV.club,P0),AWAY=PAV.simplePal(PAV.awayClub,P0),OTH=", 'adeptos simples')
     s = once(s, "if(i)i.style.background=A===SCP?'#0b7a3b':'#1238b0';}", "if(i)i.style.background=PAV.away.k;}", 'marcador do visitante')
     s = once(s, "if(H!==FCP)put(H,hid);if(A!==SCP)put(A,aid);", "put(H,hid);put(A,aid);", 'jogadores')
     return s
@@ -84,6 +93,9 @@ def _bonecos(s):
     s = once(s, "const w=o.team===1?win(t,g,g+5.5+o.d*2,.3):win(t,g+.3,g+4.5,.4),k=o.team===1?'sclap':'sdis';",
              "const wt=WIN<0?1:WIN,w=o.team===wt?win(t,g,g+5.5+o.d*2,.3):win(t,g+.3,g+4.5,.4),k=o.team===wt?'sclap':'sdis';", 'suplentes')
     s = once(s, "if(!/publico=antigo/.test(location.search))await FANS.init();", "await FANS.init();", 'público')
+    s = once(s, "FANS.OTH=['#1a1a1a',",
+             "{const O={'FC Porto':FANS.HOME,'Sporting':FANS.AWAY};FANS.HOME=O[PAV.fam(PAV.club)]||PAV.fansPal(PAV.club);"
+             "FANS.AWAY=O[PAV.fam(PAV.awayClub)]||PAV.fansPal(PAV.awayClub);}\nFANS.OTH=['#1a1a1a',", 'adeptos com as cores dos clubes')
     return s
 
 
