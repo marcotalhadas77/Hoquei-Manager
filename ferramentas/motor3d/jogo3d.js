@@ -30,6 +30,105 @@ function basePos0(id,t){const k=(KO[id]||[])[0];if(k)return k.f(clamp(t,k.a,k.b)
 M3.R=null;M3.tEnd=0;M3.TS=1;
 // ritmo (V6.75): pausa antes do remate (s), velocidade da bola nos passes (curtos; os longos vão até 14) e nos remates (m/s), preparação do remate (s)
 M3.HOLD=.3;M3.PV=8;M3.SV=15;M3.WU=.42;M3.inv=t=>t;
+// ===================== V6.81 · festejos variados =====================
+// O jogo diz o contexto do golo (R.cel): t = normal · grande (empate ou vantagem nos últimos minutos, prolongamento, hat-trick) ·
+// calmo (já ganhava por 3 ou mais) · vamos (continua a perder por 2 ou mais); so = desempate (dec = decide, win = quem ganha);
+// sid = quem marcou. Cada jogador tem o seu festejo preferido (tirado do id), que sai 2 vezes em 3; o resto é ao acaso.
+M3.hash=s=>{let h=2166136261;for(const c of String(s))h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0;};
+M3.CR=['canto','joelhos','adeptos','canto','joelhos','banco'];   // caminho do marcador
+M3.CG=['victory','rally','fist','victory','rally'];               // gesto do marcador
+M3.CT=['victory','fist','sclap','cclap','hug','hug','rally'];      // colegas ('hug' = abraço, sem animação; sclap/cclap = aplaudir)
+M3.CB=['victory','victory','rally','hug','hug','sclap'];           // colegas num golo grande
+M3.CL=['defeat','defeat','cdis','none'];                          // quem sofreu
+M3.celStyle=R=>{const C=R.cel||{},r=Math.random,pick=a=>a[Math.floor(r()*a.length)];
+ const sh=R.acts.filter(a=>a.k==='shot').pop(),h=M3.hash(C.sid!=null?C.sid:sh?sh.f:'x');
+ if(R.outc!=='golo')return C.so&&C.dec&&C.win===1-R.att?{st:'defesa',route:'gr',tail:5.6,gkG:'victory',so:1,h}:null;
+ const st=C.so?(C.dec?'grande':'pen'):(C.t||'normal');let route;
+ if(C.so)route=C.dec?'pilha':'pen';else if(st==='vamos')route='meio';else if(st==='calmo')route='calmo';
+ else{route=r()<.67?M3.CR[h%M3.CR.length]:pick(M3.CR);if(st==='grande'&&route==='canto')route=r()<.5?'joelhos':'adeptos';}
+ const gest=st==='calmo'||st==='pen'?'fist':st==='vamos'?'rally':route==='adeptos'&&r()<.6?'rally':M3.CG[(h>>>5)%M3.CG.length];
+ let tail={normal:4.4,grande:5.6,calmo:3.6,vamos:3.4,pen:2.8}[st]||4.4;if(route==='banco'||route==='adeptos')tail=Math.max(tail,5.4);
+ return {st,route,gest,tail,gkG:{grande:'victory',normal:'rally',calmo:'fist',pen:'fist'}[st]||null,free:route==='meio'||route==='calmo'||route==='pen',so:!!C.so,h};};
+// junto dos adeptos: os da casa na bancada do outro lado da pista; os de fora (e os de cada metade em campo neutro) onde estão sentados
+M3.fanSpot=(team,AD)=>{const far=[AD*8.5,-8.55];if(typeof FANS==='undefined'||!FANS.seats||(team===1&&!CFG.neutral))return far;
+ let n=0,x=0,z=0;for(const s of FANS.seats)if(s.side===(team?1:0)&&s.c){x+=s.c.x;z+=s.c.z;n++;}
+ if(n<20)return far;x/=n;z/=n;return [clamp(x,-14,14),(Math.abs(z)<2?-1:Math.sign(z))*8.55];};
+// caminhos depois do golo (S = estilo; o marcador, os colegas e quem sofreu)
+M3.celPaths=(S,last,AD)=>{
+ const r=Math.random,rr=(a,b)=>a+r()*(b-a),pick=a=>a[Math.floor(r()*a.length)];
+ const W=WIN?M3.AH:M3.AA,Lo=WIN?M3.AA:M3.AH,t0=GOAL_T+.15;
+ const sc=S.st==='defesa'?W[0]:last.id;S.sc=sc;S.g={};S.d={};S.l={};S.knee=null;
+ const set=(id,ta,pts)=>{const q=basePos0(id,ta),f0=KO[id][0].f;let pv=ta;const P=pts.map(p=>{const t=Math.min(T1-.02,Math.max(pv+.05,p[0]));pv=t;return [t,p[1],p[2]];});
+  const E=P[P.length-1];KO[id]=[{a:T0,b:ta,f:f0},{a:ta,b:T1,f:trk([[ta,...q],...P,[T1+.01,E[1],E[2]]])}];};
+ const ok=id=>{const p=BYID[id];return !!(p&&!p.gk&&!p.hid&&KO[id]);};
+ const sp=basePos0(sc,GOAL_T),side=sp[1]>=0?1:-1,R=S.route;
+ // ponto de encontro
+ let M=null;
+ if(R==='canto')M=[AD*13.6,side*7.55];
+ else if(R==='joelhos')M=[AD*12.4,side*6.2];
+ else if(R==='adeptos')M=M3.fanSpot(WIN,AD);
+ else if(R==='banco')M=[(WIN?-1:1)*6.5,8.35];
+ else if(R==='pilha')M=[AD*4.5,rr(-1.5,1.5)];
+ else if(R==='gr')M=[sp[0]-AD*1.3,sp[1]*.5];
+ // o marcador
+ if(S.st!=='defesa'&&ok(sc)){const q=basePos0(sc,t0);
+  if(R==='joelhos'){const d=Math.hypot(M[0]-q[0],M[1]-q[1])||1,u=Math.max(0,(d-3.4)/d),P1=[q[0]+(M[0]-q[0])*u,q[1]+(M[1]-q[1])*u];
+   const ts=t0+Math.max(.3,d*u/7.2);set(sc,t0,[[ts,...P1],[ts+1.1,...M]]);S.knee={id:sc,t0:ts-.12};}   // desliza de joelhos os últimos 3 m
+  else if(R==='meio')set(sc,t0,[[T1,-AD*1.2,q[1]*.3]]);                                                      // volta logo para o meio
+  else if(R==='calmo'){M=[q[0]-AD*3.2,q[1]*.65];set(sc,t0,[[t0+1.8,...M],[T1,q[0]-AD*5,q[1]*.5]]);}
+  else if(R==='pen')set(sc,t0,[[T1,AD*5,q[1]*.4]]);
+  else{const d=Math.hypot(M[0]-q[0],M[1]-q[1]);set(sc,t0,[[t0+.1+d/(R==='pilha'?6:6.6),...M]]);}
+  BYID[sc].cel=R==='meio'?0:1;}
+ // os colegas
+ const mates=W.filter(id=>id!==sc&&ok(id)),c0=M||sp;
+ mates.sort((a,b)=>{const qa=basePos0(a,t0),qb=basePos0(b,t0);return Math.hypot(qa[0]-c0[0],qa[1]-c0[1])-Math.hypot(qb[0]-c0[0],qb[1]-c0[1]);});
+ const L0=M?Math.hypot(M[0],M[1])||1:1,inw=M?[-M[0]/L0,-M[1]/L0]:[0,0],perp=[-inw[1],inw[0]];
+ const offs=S.knee?[[.9,.25],[-.9,.25],[0,1],[.6,1.5],[-.6,1.5]]:[[0,1],[1.05,.55],[-1.05,.55],[.55,1.7],[-.55,1.7]];
+ const big=S.st==='grande'||R==='pilha'||R==='gr';let k=0;
+ for(const id of mates){const p=BYID[id],q=basePos0(id,t0);S.d[id]=rr(0,.7);
+  if(R==='meio'){S.g[id]=r()<.6?pick(['sclap','cclap']):'none';set(id,t0,[[T1,-AD*rr(2.5,7),q[1]*.7]]);continue;}
+  if(R==='pen'){p.cel=1;S.g[id]=pick(['victory','fist','sclap','rally']);continue;}   // desempate: ficam na área do outro meio-campo
+  if(R==='calmo'){if(k<2){const o=offs[1+k++],T=[M[0]+perp[0]*o[0]*.8+AD*.4,M[1]+perp[1]*o[0]*.8],d=Math.hypot(T[0]-q[0],T[1]-q[1]);
+    set(id,t0,[[Math.max(t0+1.4,t0+.3+d/6.5),...T],[T1,T[0]-AD*2.5,T[1]*.7]]);p.cel=1;S.g[id]='hug';}
+   else{set(id,t0,[[T1,q[0]-AD*rr(3,6),q[1]*.7]]);S.g[id]=r()<.5?'sclap':'none';}continue;}
+  p.cel=1;const o=offs[k++%offs.length],T=[M[0]+inw[0]*o[1]+perp[0]*o[0],M[1]+inw[1]*o[1]+perp[1]*o[0]];
+  const d=Math.hypot(T[0]-q[0],T[1]-q[1]);set(id,t0,[[t0+.45+d/(big?7.2:6.2),...T]]);
+  S.g[id]=pick(big?M3.CB:M3.CT);}
+ // quem sofreu: o mais perto do meio vai logo para a saída de bola; os outros param, desanimados ou não
+ const los=Lo.filter(ok).sort((a,b)=>Math.abs(basePos0(a,t0)[0])-Math.abs(basePos0(b,t0)[0]));let first=true;
+ for(const id of los){const p=BYID[id],q=basePos0(id,GOAL_T+.3);S.d[id]=rr(0,.8);
+  if(S.so){S.l[id]=S.st==='pen'?'none':pick(['defeat','defeat','cdis']);if(S.l[id]==='none')p.up=1;continue;}
+  if(S.st==='vamos'){S.l[id]='none';p.up=1;set(id,GOAL_T+.3,[[T1,q[0]+AD*rr(1,3),q[1]*.8]]);continue;}
+  if(first){first=false;S.l[id]='none';p.up=1;set(id,GOAL_T+.3,[[GOAL_T+1.2,q[0]-AD*.4,q[1]],[T1,AD*rr(.5,1),rr(-.5,.5)]]);continue;}
+  S.l[id]=pick(M3.CL);if(S.l[id]==='none')p.up=1;
+  set(id,GOAL_T+.3,[[GOAL_T+2,q[0]-AD*.8,q[1]*.9],[T1,q[0]-AD*1.1,q[1]*.85]]);}};
+// animações que a prévia não usava nos jogadores (aplaudir sentado/do treinador, desaprovar): feitas na primeira vez
+// (as dos adeptos — cheer, scheer, stclap — foram feitas para outro boneco e dobram os jogadores: não se usam)
+M3.clip=(k,gk)=>{const ck=gk?k+'_gk':k;if(MX.CLIP[ck])return k;const src=MXB[k];if(!src)return gk?'rally':'fist';
+ const c=MX.fbx(src).animations[0];let keep=t=>t.name.endsWith('.quaternion');
+ if(gk){const g=PL.find(p=>p.gk&&p.o&&p.o.bl),n=new Set(g?g.o.bl.map(b=>b.name):[]);keep=t=>t.name.endsWith('.quaternion')&&n.has(t.name.split('.')[0]);}
+ c.tracks=c.tracks.filter(keep);MX.CLIP[ck]=c;return k;};
+// de joelhos: o corpo inteiro na posição de joelhos (pernas e anca), por cima da postura de patinar
+M3.kneel=(p,t,k)=>{const o=p.o,bl=o.bl;let c=MX.CLIP.kneel_full;
+ if(!c){c=MX.fbx(MXB.kneelidle).animations[0];const n=new Set(bl.map(b=>b.name));c.tracks=c.tracks.filter(x=>n.has(x.name.split('.')[0]));MX.CLIP.kneel_full=c;}
+ for(let i=0;i<bl.length;i++){o.sq[i].copy(bl[i].quaternion);o.sp[i].copy(bl[i].position);}
+ let a=o.act.kneel_full;if(!a)a=o.act.kneel_full=o.mixer.clipAction(c);
+ o.mixer.stopAllAction();a.play();a.time=.5;o.mixer.update(0);o.cur=null;
+ const H=o.B.pelvis;H.position.x=H.userData.p0.x;H.position.z=H.userData.p0.z;
+ const q=new THREE.Quaternion(),v=new THREE.Vector3();
+ for(let i=0;i<bl.length;i++){const b=bl[i];q.copy(b.quaternion);v.copy(b.position);b.quaternion.copy(o.sq[i]).slerp(q,k);b.position.copy(o.sp[i]).lerp(v,k);}
+ o.root.updateMatrixWorld(true);};
+MX.after=(prev=>(p,t)=>{const S=M3.CS;if(S&&S.knee&&S.knee.id===p.id&&WIN>=0&&t>S.knee.t0&&p.o&&p.o.mx)M3.kneel(p,t,sm((t-S.knee.t0)/.35));prev(p,t);})(MX.after);
+// o gesto de cada um (com o estilo do golo); sem estilo fica como antes
+MX.plan=(prev=>(p,t)=>{const S=M3.CS;if(!S||WIN<0||p.ref||t<GOAL_T+.25)return prev(p,t);
+ const v=velOf(p,t),spd=Math.hypot(v[0],v[1]),sl=sm((2.6-spd)/1.2);
+ if(p.gk){if(p.team!==WIN)return S.st==='pen'||S.st==='vamos'||S.st==='calmo'?null:prev(p,t);
+  if(!S.gkG)return null;const t0=GOAL_T+(S.st==='defesa'?.3:.6),w=sm((t-t0)/.6);return w>0?{c:M3.clip(S.gkG,1),tc:t-t0+.2,w}:null;}
+ if(p.team===WIN){const g=p.id===S.sc?S.gest:S.g[p.id];if(!g||g==='hug'||g==='none')return null;
+  const kn=S.knee&&S.knee.id===p.id,t0=p.id===S.sc?(kn?S.knee.t0+.3:GOAL_T+(S.st==='pen'?.35:.9)):GOAL_T+1.1+(S.d[p.id]||0);
+  const w=sm((t-t0)/.5)*(kn||S.free?1:sl);return w>0?{c:M3.clip(g),tc:t-t0,w}:null;}
+ const g=S.l[p.id];if(!g||g==='none')return null;if(g==='defeat')return prev(p,t);
+ const t0=GOAL_T+.9+(S.d[p.id]||0),w=sm((t-t0)/.8)*sl;return w>0?{c:M3.clip(g),tc:t-t0,w,once:1}:null;})(MX.plan);
 M3.load=R=>{
  M3.R=R;const AD=R.att===1?1:-1;
  const X=x=>AD*(x-20),Zc=y=>y-10;
@@ -70,7 +169,7 @@ M3.load=R=>{
   for(const e of left){const k=free.shift();if(k)MAP[k]=e;}for(const k of free)MAP[k]=null;};
  asg(1,M3.AH);asg(0,M3.AA);
  const ACT={};
- for(const id of [...M3.AH,...M3.AA]){const p=BYID[id],e=MAP[id];p.cel=0;
+ for(const id of [...M3.AH,...M3.AA]){const p=BYID[id],e=MAP[id];p.cel=0;p.up=0;
   if(!e){p.hid=true;p.start=[(p.team?-1:1)*19.2,(p.gk?-1:1)*9.3];continue;}
   p.hid=false;ACT[e.pid]=id;p.start=atK(e,0);
   if(p.pid!==e.pid||p.name!==e.name||p.num!==e.num){p.pid=e.pid;p.name=e.name;p.num=e.num;p.chg=1;}}
@@ -105,10 +204,12 @@ M3.load=R=>{
  if(EV[0].k==='carry'){EV[0].path.unshift([T0,...EV[0].path[0].slice(1)]);EV[0].t0=T0;}
  {const e=EV.find(x=>x.id),p=e?BYID[e.id]:null;M3B0=p?[p.start[0]+AD*.6,.036,p.start[1]]:[0,.036,0];}
  // ---- desfecho ----
+ // festejos (V6.81): o estilo depende do golo (o jogo diz o contexto em R.cel)
+ const CS=M3.CS=M3.celStyle(R);M3.ng=0;
  let tail=1.8;const last=EV[EV.length-1];const by0={};
  if(last&&last.k==='shot'){const t1=last.t1;
   if(R.outc==='golo'){WIN=R.att;GOAL_T=t1;const z=last.to[2];EV.push({k:'net',t0:t1,t1:t1+.2,to:[AD*17.98,last.to[1]*.85,z*1.08]});
-   M3REST=[AD*17.86,z*.7];EV.push({k:'rest',t0:t1+.2,t1:99});tail=4.4;}
+   M3REST=[AD*17.86,z*.7];EV.push({k:'rest',t0:t1+.2,t1:99});tail=CS?CS.tail:4.4;}
   else if(R.outc==='defesa'&&R.fk){const P=R.after?[X(R.after.x),Zc(R.after.y)]:[AD*13.5,rr(-2.5,2.5)];
    // livre direto ou penálti defendido: os outros estão longe, na área do outro meio-campo; a bola fica solta junto à baliza
    EV.push({k:'loose',t0:t1,t1:t1+.9,to:P,by:null});EV.push({k:'stop',t0:t1+.9,t1:99});tail=2.1;}
@@ -123,6 +224,8 @@ M3.load=R=>{
    EV.push({k:'loose',t0:t1,t1:t1+.6,to:Math.abs(z)<.9?[AD*14.2,s*rr(2,3.5)]:[AD*19.15,s*rr(1.8,2.8)],by:null});
    EV.push({k:'stop',t0:t1+.6,t1:99});tail=1.9;}}
  else EV.push({k:'stop',t0:tLast,t1:99});
+ // desempate decidido por uma defesa (ou remate falhado): festeja a equipa do guarda-redes, sem golo no marcador (M3.ng)
+ if(CS&&CS.st==='defesa'&&last&&last.k==='shot'){WIN=1-R.att;GOAL_T=last.t1;M3.ng=1;tail=CS.tail;}
  EV.forEach((e,i)=>{e.i=i;e.team=e.id?BYID[e.id].team:undefined;});
  // caminho de quem leva a bola: suavizado nas curvas e seguido à letra (M3EX), a entrar devagar quando recebe a bola
  // quem leva a bola patina a velocidade certa (sem os acelerões de cada troço da pista 2D) até travar para rematar
@@ -147,15 +250,8 @@ M3.load=R=>{
   const e=eOf(p.pid),K=[[T0,...p.start]];for(let u=0;u<R3;u+=.1)K.push([u,...atK(e,inv(u))]);const lp=at(e,Rend);K.push([R3+.001,...lp],[T1,...lp]);
   if(by0[id]){const [ts,q0,ta,P,P2]=by0[id];KO[id]=[{a:T0,b:ts,f:trk(K)},{a:ts,b:T1,f:trk([[ts,...q0],[ta,P[0]-AD*.5,P[1]],[ta+1.05,...P2],[T1,...P2]])}];}
   else KO[id]=[{a:T0,b:T1,f:trk(K)}];}
- // ---- golo: os da equipa que marcou juntam-se ao marcador junto à tabela; os outros param ----
- if(WIN>=0){const sc=last.id,spos=basePos0(sc,GOAL_T);
-  const M=[AD*13.6,(spos[1]>=0?1:-1)*7.55];let k=0;
-  for(const id of (WIN?M3.AH:M3.AA)){const p=BYID[id];if(p.gk||p.hid)continue;p.cel=1;
-   const q=basePos0(id,GOAL_T+.15),off=id===sc?[0,0]:[[-.8,-.5],[.7,-.6],[-.2,-1.1],[.9,.4]][k++%4],T=[M[0]+off[0]*AD,M[1]-Math.sign(M[1])*Math.abs(off[1])];
-   const d=Math.hypot(T[0]-q[0],T[1]-q[1]),ta=Math.min(T1-.1,GOAL_T+.15+(id===sc?.1:.5)+d/6.2);
-   KO[id]=[{a:T0,b:GOAL_T+.15,f:KO[id][0].f},{a:GOAL_T+.15,b:T1,f:trk([[GOAL_T+.15,...q],[ta,...T],[T1+.01,...T]])}];}
-  for(const id of (WIN?M3.AA:M3.AH)){const p=BYID[id];if(p.gk||p.hid)continue;const q=basePos0(id,GOAL_T+.3);
-   KO[id]=[{a:T0,b:GOAL_T+.3,f:KO[id][0].f},{a:GOAL_T+.3,b:T1,f:trk([[GOAL_T+.3,...q],[GOAL_T+2,q[0]-AD*.8,q[1]*.9],[T1+.01,q[0]-AD*1.1,q[1]*.85]])}];}}
+ // ---- golo: festejos variados (V6.81) — caminho e gesto do marcador, colegas, quem sofreu ----
+ if(WIN>=0&&CS)M3.celPaths(CS,last,AD);
  for(const [t,x] of R.lines||[])LINES.push([fwd(t),x]);if(R.fin)LINES.push([(last&&last.k==='shot'?last.t1:tLast)+.02,R.fin]);
  CROWDU.uWS.value=WIN===0?0:1;
  // ---- simular e acertar o resto (árbitros, treinadores, rede) ----
@@ -163,14 +259,14 @@ M3.load=R=>{
  for(const p of PL)if(p.ref&&p.o&&p.o.full){p.o.tr=P5.track(p);p.o.lt=null;p.o.yaw=null;p.o.lb=null;}
  P5.stop15=0;for(const o of P5.coach||[]){o.lt=null;o.yaw=null;}
  for(const n of P5.nets||[])if(n.dirty){n.geo.attributes.position.array.set(n.rest);n.geo.attributes.position.needsUpdate=true;n.dirty=false;}
- P5.hit=null;if(WIN>=0&&P5.nets){let th=GOAL_T,best=-1;for(let t=GOAL_T-.2;t<GOAL_T+1.2;t+=.01){const b=ballRaw(t),d=Math.abs(b[0])-17.3;if(d>best){best=d;th=t;}}
+ P5.hit=null;if(WIN>=0&&!M3.ng&&P5.nets){let th=GOAL_T,best=-1;for(let t=GOAL_T-.2;t<GOAL_T+1.2;t+=.01){const b=ballRaw(t),d=Math.abs(b[0])-17.3;if(d>best){best=d;th=t;}}
   const hb=ballRaw(th);P5.hit={t:th,net:P5.nets.find(n=>Math.sign(hb[0])===n.s),p:[hb[0]-Math.sign(hb[0])*17.3,hb[1],hb[2]]};}
  for(const p of PL)if(p.o&&p.o.mx){p.o.cur=null;try{p.o.mixer.stopAllAction();}catch(e){}}
  // marcador e aviso de golo
- const gb=M3S('#goal .n b'),gs=M3S('#goal .n small');if(gb)gb.textContent=R.gWho||'';if(gs)gs.textContent=R.gSub||'';
+ const gb=M3S('#goal .n b'),gs=M3S('#goal .n small'),gg=M3S('#goal .g');if(gb)gb.textContent=R.gWho||'';if(gs)gs.textContent=R.gSub||'';if(gg)gg.textContent=R.gBig||'GOLO!';
  return {TS,tEnd:M3.tEnd,goal:WIN>=0,goalT:GOAL_T};};
 // marcador do 3D: o resultado e o relógio do lance (o golo conta a partir do momento em que entra)
-hud=(prev=>function(t,rep){prev(t,rep);const R=M3.R;if(!R)return;const g=WIN>=0&&(rep||t>=GOAL_T);
+hud=(prev=>function(t,rep){prev(t,rep);const R=M3.R;if(!R)return;const g=WIN>=0&&!M3.ng&&(rep||t>=GOAL_T);
  // desempate por penáltis: o resultado do jogo fica parado e o relógio dá lugar aos penáltis marcados (PEN 2–1)
  if(R.so){$('sc').textContent=R.sc[0]+' – '+R.sc[1];$('clk').textContent='PEN '+(R.so[0]+(g&&WIN===1?1:0))+'–'+(R.so[1]+(g&&WIN===0?1:0));return;}
  const a=R.sc[0]+(g&&WIN===1?1:0),b=R.sc[1]+(g&&WIN===0?1:0);$('sc').textContent=a+' – '+b;
@@ -194,7 +290,7 @@ M3.warm=()=>{try{frame(.5,camAt('all',.5));}catch(e){console.error(e);}};
 M3.resize=()=>{try{resize();}catch(e){}};
 // para os testes: o que o lance carregado tem (quem é quem, bola, festejos)
 M3.dbg=()=>({fans:[FANS.HOME,FANS.AWAY],ev2:EV.map(e=>({k:e.k,t0:e.t0,t1:e.t1,id:e.id})),SW:SWING.slice(),WIN,GOAL_T,T0,T1,ids:[...M3.AH,...M3.AA],ball:t=>ballRaw(t),pos:(id,t)=>basePos(BYID[id],t),p:id=>{const q=BYID[id];return {team:q.team,gk:!!q.gk,hid:!!q.hid,cel:q.cel,name:q.name,num:q.num,sur:q.sur};},TEAM:[{...TEAM[0]},{...TEAM[1]}],ev:EV.map(e=>e.k+':'+(e.id||'')+':'+e.t0.toFixed(2)+'-'+e.t1.toFixed(2))});
-M3.snap=(t,k)=>{frame(t,camAt(k||'all',t));hud(t,false);return cv.toDataURL('image/jpeg',.85);};
+M3.snap=(t,k)=>{frame(t,typeof k==='object'?k:camAt(k||'all',t));hud(t,false);return cv.toDataURL('image/jpeg',.85);};
 M3.dispose=()=>{M3.st=null;for(const [t,f,o] of M3L)removeEventListener(t,f,o);M3L.length=0;
  try{SC.traverse(o=>{if(o.geometry)o.geometry.dispose();const m=o.material;if(m)(Array.isArray(m)?m:[m]).forEach(x=>{for(const k in x){const v=x[k];if(v&&v.isTexture)v.dispose();}x.dispose();});});}catch(e){}
  try{for(const k in PP){const v=PP[k];if(v&&v.isWebGLRenderTarget)v.dispose();}}catch(e){}

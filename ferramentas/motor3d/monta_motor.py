@@ -54,7 +54,7 @@ def _base(s, pav):
     # quem leva a bola segue o caminho do lance do jogo (M3EX), para o remate sair do sítio certo
     s = once(s, 's.x=clamp(s.x+s.vx*DT,-19.4,19.4);s.z=clamp(s.z+s.vz*DT,-9.45,9.45);',
              's.x=clamp(s.x+s.vx*DT,-19.4,19.4);s.z=clamp(s.z+s.vz*DT,-9.45,9.45);if(M3EX){const ox=i?p.tr[i*2-2]:s.x,oz=i?p.tr[i*2-1]:s.z,X2=M3EX(p,t,e,{x:ox,z:oz});if(X2){s.x=X2[0];s.z=X2[1];s.vx=(s.x-ox)/DT;s.vz=(s.z-oz)/DT;}}', 'condução exata')
-    s = once(s, 'if(p.team===0&&!p.gk&&t>GOAL_T+.6)', 'if(WIN>=0&&p.team===1-WIN&&!p.gk&&t>GOAL_T+.6)', 'cabeça em baixo')
+    s = once(s, 'if(p.team===0&&!p.gk&&t>GOAL_T+.6)', 'if(WIN>=0&&p.team===1-WIN&&!p.gk&&!p.up&&t>GOAL_T+.6)', 'cabeça em baixo')
     s = once(s, 'const CROWDU={uTime:{value:0},uJump:{value:0}};', 'const CROWDU={uTime:{value:0},uJump:{value:0},uWS:{value:1}};', 'CROWDU')
     # o arranque não começa a animação nem tira o «a montar»: avisa o jogo (M3.ok / M3.fail)
     s = once(s, "window.READY=1;await window.MXDONE;$('load').remove();requestAnimationFrame(loop);",
