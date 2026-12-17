@@ -1,0 +1,29 @@
+Lances reais copiados dos resumos do canal Som D'hoquei (YouTube, @somdhoquei), a pedido do utilizador
+(17/12/2026: «200 lances», «o mais realistas possíveis»). Só se tiram os movimentos (posições, passes, tempos),
+nenhuma imagem. Cada linha de catalogo.jsonl é um lance; videos.json diz que vídeos já foram vistos.
+
+Pista: 40 m (x) × 20 m (y), como a pista 2D do jogo. A equipa que ataca ataca sempre para x = 40
+(baliza atacada em x = 37,3, y = 10; a sua baliza em x = 2,7). Área 9 × 5,4 m (x 31,9–37,3, y 5,5–14,5),
+ponto do penálti x = 31,9, ponto do livre direto x = 29,9, meio-campo x = 20. Lado da câmara = y 20.
+Posições em metros, estimadas pelas linhas da pista (erro de 1–2 m).
+
+Campos de cada lance:
+  id      L001, L002…
+  v, t    vídeo do YouTube e segundo onde o lance começa (https://www.youtube.com/watch?v=<v>&t=<t>)
+  jogo, liga, min   casa–fora, campeonato, parte e relógio do marcador quando se vê
+  quem    "casa" ou "fora" (quem ataca)
+  tipo    ao = ataque organizado · ca = contra-ataque / transição · ar = ataque rápido · ld = livre direto ·
+          pen = penálti · pp = superioridade numérica · ip = inferioridade · bp = outra bola parada ·
+          rec = recuperação lá à frente · gr = guarda-redes adversário fora (5 contra 4)
+  sub     pormenor: tras (por trás da baliza), lateral, fundo (penetração pela linha de fundo), tabela, 2x1,
+          1x0 (isolado), circ (circulação), ind (jogada individual), meia (remate de meia distância)…
+  desf    golo · defesa · fora · poste · corte
+  rem     batido · enrolado · arrastado · colado · pranchado · desvio · picadinha · recarga · bomba · finta
+  dur     segundos do 1.º momento ao remate
+  k       momentos (de ~0,5 em ~0,5 s ou quando muda algo): t (s), b (quem tem a bola: 0–3 atacante,
+          -1 bola solta, "d0"…"d3" defesa), A = 4 jogadores de campo que atacam [[x,y]…],
+          D = 4 que defendem, bola [x,y] quando se vê
+  ev      acontecimentos: {"t":2.5,"p":[0,2]} passe do 0 para o 2 · {"t":5,"r":2,"z":"pl"} remate do 2
+          (z = alvo: pl poste longe, pc poste perto, ba baixo, al alto, ce centro)
+  gr      guarda-redes: posição e reação (saída, mancha, defesa com o pé, com a luva…)
+  nota    o que se vê, em palavras
