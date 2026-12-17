@@ -27,3 +27,8 @@ Campos de cada lance:
           (z = alvo: pl poste longe, pc poste perto, ba baixo, al alto, ce centro)
   gr      guarda-redes: posição e reação (saída, mancha, defesa com o pé, com a luva…)
   nota    o que se vê, em palavras
+  ausA, ausD  jogadores que não estão em pista (cartão azul): índices de A ou D; a posição guardada é [20, 20]
+              (banco) e não se desenha. Ex.: superioridade 4 contra 3 = "ausD": [3]
+  ev extra  {"t":..,"r":1,"def":0} = remate travado pelo defesa 0 · {"t":..,"pd":[0,3]} = passe entre defesas ·
+            {"t":0.6,"apito":1} = apito · {"t":..,"roubo":1} = roubo de bola
+  desf fora/poste  depois do remate há momentos com "bola" a mostrar o caminho (ao lado, na tabela de fundo, no ferro)

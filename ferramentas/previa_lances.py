@@ -121,8 +121,8 @@ function gk(l,tt){const b=(tt>0?ballRaw(l,tt):null)||[30,10];return [36.6-(b[0]>
 let _br=0;function ballRaw(l,tt){if(_br)return null;_br=1;try{return ball(l,tt);}finally{_br=0;}}
 function dot(x,y,c,r,ring,label){g.beginPath();g.arc(X(x),Y(y),r,0,7);g.fillStyle=c;g.fill();g.lineWidth=2;g.strokeStyle='rgba(0,0,0,.6)';g.stroke();if(ring){g.beginPath();g.arc(X(x),Y(y),r+5,0,7);g.strokeStyle='#ffd56e';g.lineWidth=3;g.stroke();}if(label){g.fillStyle='#fff';g.font='bold 12px Segoe UI';g.textAlign='center';g.fillText(label,X(x),Y(y)+4);}}
 function draw(){rink();if(!cur)return;const l=cur,tt=t;const c=carrier(l,tt),sh=(l.ev||[]).find(e=>e.r!=null);
- for(let i=0;i<4;i++){const p=pos(l,tt,'D',i);dot(p[0],p[1],'#5aa7ff',13,typeof c==='string'&&c==='d'+i,'');}
- for(let i=0;i<4;i++){const p=pos(l,tt,'A',i);dot(p[0],p[1],'#ff8a3d',13,c===i&&!(sh&&tt>=sh.t),String(i+1));}
+ for(let i=0;i<4;i++){if((l.ausD||[]).includes(i))continue;const p=pos(l,tt,'D',i);dot(p[0],p[1],'#5aa7ff',13,typeof c==='string'&&c==='d'+i,'');}
+ for(let i=0;i<4;i++){if((l.ausA||[]).includes(i))continue;const p=pos(l,tt,'A',i);dot(p[0],p[1],'#ff8a3d',13,c===i&&!(sh&&tt>=sh.t),String(i+1));}
  const gp=gk(l,tt);dot(gp[0],gp[1],'#9b59ff',14,false,'GR');dot(3.2,10,'#ff8a3d',12,false,'GR');
  const b=ball(l,tt);if(b){g.beginPath();g.arc(X(b[0]),Y(b[1]),6,0,7);g.fillStyle='#fff';g.fill();g.strokeStyle='#000';g.lineWidth=1.5;g.stroke();}
  const ap=(l.ev||[]).find(e=>e.apito&&tt>=e.t&&tt<e.t+1);if(ap){g.fillStyle='#ffd56e';g.font='bold 22px Segoe UI';g.textAlign='left';g.fillText('Apito!',X(1),Y(1.6));}
@@ -131,7 +131,7 @@ function draw(){rink();if(!cur)return;const l=cur,tt=t;const c=carrier(l,tt),sh=
  document.getElementById('tm').textContent=tt.toFixed(1).replace('.',',')+' s';document.getElementById('rg').value=Math.round(1000*tt/tEnd(l));}
 function sel(l){cur=l;t=0;play=false;document.getElementById('pl').textContent='▶ Ver lance';
  document.getElementById('tt').textContent=(TIPOS[l.tipo]||l.tipo)+(l.sub?' · '+(SUBS[l.sub]||l.sub):'')+' — '+(DESF[l.desf]||l.desf);
- document.getElementById('mt').textContent=l.id+' · '+l.jogo+' · '+l.liga+(l.min?' · '+l.min:'')+' · ataca '+(l.quem==='casa'?'a equipa da casa':'a equipa de fora');
+ document.getElementById('mt').textContent=l.id+' · '+l.jogo+' · '+l.liga+(l.min?' · '+l.min:'')+' · ataca '+(l.quem==='casa'?'a equipa da casa':'a equipa de fora')+((l.ausA||l.ausD)?' · '+(4-(l.ausA||[]).length)+' contra '+(4-(l.ausD||[]).length):'');
  const a=document.getElementById('yt');a.href='https://www.youtube.com/watch?v='+l.v+'&t='+Math.max(0,Math.floor(l.t))+'s';
  document.getElementById('nt').textContent=l.nota||'';document.getElementById('gr').textContent=l.gr||'';
  for(const li of document.querySelectorAll('li'))li.classList.toggle('on',li.dataset.id===l.id);draw();}
