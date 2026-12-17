@@ -1,0 +1,149 @@
+// ===================== V6.73 · lances do jogo em 3D (fase 1) =====================
+// O jogo grava o lance da pista 2D (posições de todos, passes, remates, desfecho) e entrega-o aqui (M3.load).
+// O lance passa para os acontecimentos da prévia (EV: condução, passe, remate, bola solta, rede) e para caminhos
+// (KO) de cada jogador; a simulação da prévia (simulate) dá-lhes andamento de patinador e os bonecos fazem o resto.
+// Equipas: 1 = casa (TEAM[1], ataca para a direita, +x), 0 = visitante (TEAM[0]). WIN = equipa que marcou (-1 = sem golo).
+const M3={};
+M3.ready=new Promise((a,b)=>{M3.ok=a;M3.fail=b;});M3.ready.catch(()=>{});
+M3.AH=['p1','p5','p3','p11','p7'];M3.AA=['s1','s6','s4','s11','s8'];
+Object.assign(MX.ANIM,{s4:'rally',s6:'fist',s8:'victory',s11:'fist'});
+VIEW.k='all';VIEW.z=1;
+// equipamento alternativo do visitante quando as cores chocam (o jogo diz quando: CFG.clash)
+if(CFG.clash){const M=PAV.main(PAV.awayClub),hl=PAV.light(TEAM[1].a)||PAV.lum(TEAM[1].a)>.55,W='#f2f2f0',K='#1b1f27';
+ const ink=PAV.lum(M)>.6?'#111111':M;
+ Object.assign(TEAM[0],hl?{shirt:'s',a:K,b:K,slv:M,shorts:K,sock:K,sock2:M,num:PAV.lum(M)<.25?W:M,ns:K,tr1:K,tr2:W}
+  :{shirt:'s',a:W,b:W,slv:M,shorts:M,sock:M,sock2:W,num:ink,ns:W,tr1:M,tr2:W});}
+// adeptos: quando marca o visitante, festejam os do visitante e os da casa ficam desagradados
+{const _st=FANS.state;FANS.state=(s,t,C)=>{if(WIN===0&&(s.side===1||s.side===0)){const q=Object.create(s);q.side=1-s.side;return _st(q,t,C);}return _st(s,t,C);};}
+// número e nome nas costas de um boneco (quando muda o jogador que ele faz)
+M3.tex=p=>{const o=p.o;if(!o||!o.root)return;const t=TEAM[p.team],f=p.gk?'#111':t.num,s=p.gk?'#fff':t.ns;
+ const seen=new Set();o.root.traverse(m=>{if(!m.isMesh)return;const U=m.material&&m.material.userData&&m.material.userData.U;if(!U||!U.uNum||seen.has(U))return;seen.add(U);
+  const old=[U.uNum.value,U.uName.value];U.uNum.value=T_(numTex(String(p.num||''),f,s));U.uName.value=T_(nameTex(p.sur||'',f,s));
+  for(const x of old)if(x&&x.dispose)x.dispose();});};
+// bonecos que não entram no lance (equipa com menos jogadores em pista): escondidos
+pose=(prev=>function(p,t){const o=p.o;
+ if(p.hid){if(o){if(o.grp)o.grp.visible=false;if(o.stick)o.stick.visible=false;if(o.blob)o.blob.visible=false;}return;}
+ if(o&&o.grp&&!o.grp.visible){o.grp.visible=true;if(o.stick)o.stick.visible=true;if(o.blob)o.blob.visible=true;}
+ prev(p,t);})(pose);
+// posição de um boneco no caminho que lhe foi dado (antes de simular), para os festejos
+function basePos0(id,t){const k=(KO[id]||[])[0];if(k)return k.f(clamp(t,k.a,k.b));return BYID[id].start;}
+M3.R=null;M3.tEnd=0;M3.TS=1;
+M3.load=R=>{
+ M3.R=R;const AD=R.att===1?1:-1;
+ const X=x=>AD*(x-20),Zc=y=>y-10;
+ // velocidade: o lance da pista 2D passa para segundos de 3D (patinador até ≈8,5 m/s)
+ let vmax=0;for(const e of R.ents)for(let i=3;i<R.n;i+=3){const v=Math.hypot(e.x[i]-e.x[i-3],e.y[i]-e.y[i-3])/(3*R.dt);if(v>vmax)vmax=v;}
+ const TS=M3.TS=clamp(vmax/8.5,1,1.6),Rend=(R.n-1)*R.dt;
+ const at=(e,t)=>{const f=clamp(t/R.dt,0,R.n-1),i=Math.min(R.n-2,Math.floor(f)),u=f-i;return [X(e.x[i]+(e.x[i+1]-e.x[i])*u),Zc(e.y[i]+(e.y[i+1]-e.y[i])*u)];};
+ // ---- quem é quem: cada jogador do lance num boneco (o mesmo boneco enquanto o jogador continuar em pista) ----
+ const MAP={};
+ const asg=(team,ids)=>{const es=R.ents.filter(e=>e.team===team),gk=es.find(e=>e.gk)||null,fs=es.filter(e=>!e.gk),free=ids.slice(1),left=[];
+  MAP[ids[0]]=gk;for(const e of fs){const k=free.find(id=>BYID[id].pid===e.pid);if(k){MAP[k]=e;free.splice(free.indexOf(k),1);}else left.push(e);}
+  for(const e of left){const k=free.shift();if(k)MAP[k]=e;}for(const k of free)MAP[k]=null;};
+ asg(1,M3.AH);asg(0,M3.AA);
+ const ACT={};
+ for(const id of [...M3.AH,...M3.AA]){const p=BYID[id],e=MAP[id];p.cel=0;
+  if(!e){p.hid=true;p.start=[(p.team?-1:1)*19.2,(p.gk?-1:1)*9.3];continue;}
+  p.hid=false;ACT[e.pid]=id;p.start=at(e,0);
+  if(p.pid!==e.pid||p.name!==e.name||p.num!==e.num){p.pid=e.pid;p.name=e.name;p.num=e.num;p.chg=1;}}
+ for(const team of [1,0]){const ids=team?M3.AH:M3.AA,S=ids.map(id=>PAV.last(BYID[id].name||'').toUpperCase());
+  ids.forEach((id,i)=>{const p=BYID[id];if(p.hid)return;const sur=S.filter(x=>x===S[i]).length>1&&String(p.name).includes(' ')?String(p.name)[0].toUpperCase()+'. '+S[i]:S[i];
+   if(p.sur!==sur){p.sur=sur;p.chg=1;}if(p.chg){p.chg=0;M3.tex(p);}});}
+ const pOf=pid=>pid!=null&&ACT[pid]?ACT[pid]:null,eOf=pid=>R.ents.find(e=>e.pid===pid);
+ // ---- acontecimentos da bola ----
+ EV.length=0;SAVES.length=0;LINES.length=0;for(const k in KO)delete KO[k];for(const k in SLOW)delete SLOW[k];
+ WIN=-1;GOAL_T=1e9;T0=-.4;let tLast=0;const gkDef=pOf((R.ents.find(e=>e.gk&&e.team!==R.att)||{}).pid);
+ const rr=(a,b)=>a+Math.random()*(b-a);
+ for(const a of R.acts){const t0=a.t0*TS,t1=a.t1*TS;tLast=t1;
+  if(a.k==='move'){const id=pOf(a.o),e=eOf(a.o);if(!id||!e)continue;const path=[];for(let t=a.t0;t<a.t1-.001;t+=.1)path.push([t*TS,...at(e,t)]);path.push([t1,...at(e,a.t1)]);
+   const pv=EV[EV.length-1];if(pv&&pv.k==='carry'&&pv.id===id&&Math.abs(pv.t1-t0)<.03){pv.path.push(...path.slice(1));pv.t1=t1;}
+   else EV.push({k:'carry',id,t0,t1,path});}
+  else if(a.k==='pass'){const id=pOf(a.f),to=pOf(a.to),et=eOf(a.to);const dest=et?at(et,a.t1):[0,0];
+   if(a.via){const tm=(t0+t1)/2;EV.push({k:'pass',id,to:null,t0,t1:tm,dest:[X(a.via.x),Zc(a.via.y)]});EV.push({k:'loose',t0:tm,t1,to:dest,by:to});}
+   else EV.push({k:'pass',id,to,t0,t1,dest});}
+  else if(a.k==='shot'){const id=pOf(a.f);const tz=a.tg?Zc(a.tg.y):0;const arc=a.lob?1.25:.12,pw=a.near?.6:1;let to;
+   if(R.outc==='golo')to=[AD*17.38,a.lob?.5:a.low?.07:rr(.14,.55),clamp(tz,-.7,.7)];
+   else if(R.outc==='defesa'){to=[AD*16.45,rr(.25,.6),clamp(tz,-.8,.8)];if(gkDef)SAVES.push({id:gkDef,t:t1});}
+   else{const sd=tz>=0?1:-1;to=a.post?[AD*17.25,rr(.3,.6),sd*.84]:[AD*17.3,rr(.15,.55),sd*rr(1.05,1.6)];}
+   EV.push({k:'shot',id,t0,t1,to,p:pw,arc,goal:R.outc==='golo'?1:0});}}
+ if(!EV.length)EV.push({k:'stop',t0:0,t1:99});
+ // a bola começa no stick de quem a tem
+ if(EV[0].k==='carry'){EV[0].path.unshift([T0,...EV[0].path[0].slice(1)]);EV[0].t0=T0;}
+ {const e=EV.find(x=>x.id),p=e?BYID[e.id]:null;M3B0=p?[p.start[0]+AD*.6,.036,p.start[1]]:[0,.036,0];}
+ // ---- desfecho ----
+ let tail=1.8;const last=EV[EV.length-1];const by0={};
+ if(last&&last.k==='shot'){const t1=last.t1;
+  if(R.outc==='golo'){WIN=R.att;GOAL_T=t1;const z=last.to[2];EV.push({k:'net',t0:t1,t1:t1+.2,to:[AD*17.98,last.to[1]*.85,z*1.08]});
+   M3REST=[AD*17.86,z*.7];EV.push({k:'rest',t0:t1+.2,t1:99});tail=4.4;}
+  else if(R.outc==='defesa'){const P=R.after?[X(R.after.x),Zc(R.after.y)]:[AD*13.5,rr(-2.5,2.5)];
+   let by=null,bd=1e9;for(const id of [...M3.AH,...M3.AA]){const p=BYID[id];if(p.hid||p.gk||p.team===R.att)continue;const e=eOf(p.pid),q=e?at(e,Rend):p.start,d=Math.hypot(q[0]-P[0],q[1]-P[1]);if(d<bd){bd=d;by=id;}}
+   EV.push({k:'loose',t0:t1,t1:t1+.55,to:P,by});
+   if(by){const P2=[P[0]-AD*2.6,P[1]*.6];EV.push({k:'carry',id:by,t0:t1+.55,t1:t1+1.6,path:[[t1+.55,P[0]-AD*.5,P[1]],[t1+1.6,...P2]]});by0[by]=[t1+.55,P,P2];}
+   EV.push({k:'stop',t0:t1+1.6,t1:99});tail=2.1;}
+  else{const z=last.to[2],s=z>=0?1:-1;
+   EV.push({k:'loose',t0:t1,t1:t1+.6,to:Math.abs(z)<.9?[AD*14.2,s*rr(2,3.5)]:[AD*19.15,s*rr(1.8,2.8)],by:null});
+   EV.push({k:'stop',t0:t1+.6,t1:99});tail=1.9;}}
+ else EV.push({k:'stop',t0:tLast,t1:99});
+ EV.forEach((e,i)=>{e.i=i;e.team=e.id?BYID[e.id].team:undefined;});
+ // caminho de quem leva a bola: suavizado nas curvas e seguido à letra (M3EX), a entrar devagar quando recebe a bola
+ for(const e of EV)if(e.k==='carry'){let P=e.path;for(let k=0;k<2;k++)P=P.map((q,i)=>i===0||i===P.length-1?q:[q[0],P[i-1][1]*.25+q[1]*.5+P[i+1][1]*.25,P[i-1][2]*.25+q[2]*.5+P[i+1][2]*.25]);e.path=P;e.f=trk(P);}
+ M3EX=(p,t,e,s)=>{if(e.k!=='carry'||e.id!==p.id||!e.f)return null;const P=e.f(t);if(e.t0<=T0+.001)return P;const w=sm(clamp((t-e.t0)/.3,0,1));return [s.x+(P[0]-s.x)*w,s.z+(P[1]-s.z)*w];};
+ SWING.length=0;for(const e of EV)if(e.k==='pass'||e.k==='shot')SWING.push({id:e.id,ws:e.t0-(e.k==='shot'?.24:.16),st:e.t0,fe:e.t0+(e.k==='shot'?.2:.14),p:e.k==='shot'?(e.p||1):.42});
+ CARRY.length=0;for(const e of EV)if(e.k==='carry')CARRY.push([e.id,e.t0,e.t1]);
+ M3.tEnd=tLast+tail;T1=M3.tEnd+.6;N=Math.round((T1-T0)/DT)+1;
+ // ---- caminhos de quem não tem a bola: os da pista 2D; depois do lance ficam onde estão ----
+ for(const id of [...M3.AH,...M3.AA]){const p=BYID[id];if(p.gk)continue;
+  if(p.hid){KO[id]=[{a:T0,b:T1,f:trk([[T0,...p.start],[T1,...p.start]])}];continue;}
+  const e=eOf(p.pid),K=[[T0,...p.start]];for(let t=0;t<Rend;t+=.1)K.push([t*TS,...at(e,t)]);const lp=at(e,Rend);K.push([Rend*TS+.001,...lp],[T1,...lp]);
+  if(by0[id]){const [ta,P,P2]=by0[id];KO[id]=[{a:T0,b:ta,f:trk(K)},{a:ta,b:T1,f:trk([[ta,P[0]-AD*.5,P[1]],[ta+1.05,...P2],[T1,...P2]])}];}
+  else KO[id]=[{a:T0,b:T1,f:trk(K)}];}
+ // ---- golo: os da equipa que marcou juntam-se ao marcador junto à tabela; os outros param ----
+ if(WIN>=0){const sc=last.id,spos=basePos0(sc,GOAL_T);
+  const M=[AD*13.6,(spos[1]>=0?1:-1)*7.55];let k=0;
+  for(const id of (WIN?M3.AH:M3.AA)){const p=BYID[id];if(p.gk||p.hid)continue;p.cel=1;
+   const q=basePos0(id,GOAL_T+.15),off=id===sc?[0,0]:[[-.8,-.5],[.7,-.6],[-.2,-1.1],[.9,.4]][k++%4],T=[M[0]+off[0]*AD,M[1]-Math.sign(M[1])*Math.abs(off[1])];
+   const d=Math.hypot(T[0]-q[0],T[1]-q[1]),ta=Math.min(T1-.1,GOAL_T+.15+(id===sc?.1:.5)+d/6.2);
+   KO[id]=[{a:T0,b:GOAL_T+.15,f:KO[id][0].f},{a:GOAL_T+.15,b:T1,f:trk([[GOAL_T+.15,...q],[ta,...T],[T1+.01,...T]])}];}
+  for(const id of (WIN?M3.AA:M3.AH)){const p=BYID[id];if(p.gk||p.hid)continue;const q=basePos0(id,GOAL_T+.3);
+   KO[id]=[{a:T0,b:GOAL_T+.3,f:KO[id][0].f},{a:GOAL_T+.3,b:T1,f:trk([[GOAL_T+.3,...q],[GOAL_T+2,q[0]-AD*.8,q[1]*.9],[T1+.01,q[0]-AD*1.1,q[1]*.85]])}];}}
+ for(const [t,x] of R.lines||[])LINES.push([t*TS,x]);if(R.fin)LINES.push([(last&&last.k==='shot'?last.t1:tLast)+.02,R.fin]);
+ CROWDU.uWS.value=WIN===0?0:1;
+ // ---- simular e acertar o resto (árbitros, treinadores, rede) ----
+ simulate();
+ for(const p of PL)if(p.ref&&p.o&&p.o.full){p.o.tr=P5.track(p);p.o.lt=null;p.o.yaw=null;p.o.lb=null;}
+ P5.stop15=0;for(const o of P5.coach||[]){o.lt=null;o.yaw=null;}
+ for(const n of P5.nets||[])if(n.dirty){n.geo.attributes.position.array.set(n.rest);n.geo.attributes.position.needsUpdate=true;n.dirty=false;}
+ P5.hit=null;if(WIN>=0&&P5.nets){let th=GOAL_T,best=-1;for(let t=GOAL_T-.2;t<GOAL_T+1.2;t+=.01){const b=ballRaw(t),d=Math.abs(b[0])-17.3;if(d>best){best=d;th=t;}}
+  const hb=ballRaw(th);P5.hit={t:th,net:P5.nets.find(n=>Math.sign(hb[0])===n.s),p:[hb[0]-Math.sign(hb[0])*17.3,hb[1],hb[2]]};}
+ for(const p of PL)if(p.o&&p.o.mx){p.o.cur=null;try{p.o.mixer.stopAllAction();}catch(e){}}
+ // marcador e aviso de golo
+ const gb=M3S('#goal .n b'),gs=M3S('#goal .n small');if(gb)gb.textContent=R.gWho||'';if(gs)gs.textContent=R.gSub||'';
+ return {TS,tEnd:M3.tEnd,goal:WIN>=0,goalT:GOAL_T};};
+// marcador do 3D: o resultado e o relógio do lance (o golo conta a partir do momento em que entra)
+hud=(prev=>function(t,rep){prev(t,rep);const R=M3.R;if(!R)return;const g=WIN>=0&&(rep||t>=GOAL_T);
+ const a=R.sc[0]+(g&&WIN===1?1:0),b=R.sc[1]+(g&&WIN===0?1:0);$('sc').textContent=a+' – '+b;
+ const s=Math.round(R.min*60+Math.max(0,rep?Math.min(t,GOAL_T):t)/M3.TS);$('clk').textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');})(hud);
+// ---- passar o lance: lance inteiro na câmara TV e, nos golos, a repetição em câmara lenta ----
+M3.st=null;
+M3.play=o=>new Promise(res=>{o=o||{};const segs=[{a:-.3,b:M3.tEnd,r:1}];
+ if(WIN>=0&&o.rep!==false)segs.push({a:Math.max(-.3,GOAL_T-2.6),b:GOAL_T+.9,r:.5,rep:1});
+ VIEW.k='all';VIEW.z=1;M3.st={segs,c:0,seg:-1,res,last:performance.now()};requestAnimationFrame(M3.loop);});
+M3.loop=now=>{const S=M3.st;if(!S)return;const dt=Math.min(.05,(now-S.last)/1000);S.last=now;S.c+=dt;
+ let c=S.c,i=0;const Q=S.segs;while(i<Q.length&&c>(Q[i].b-Q[i].a)/Q[i].r){c-=(Q[i].b-Q[i].a)/Q[i].r;i++;}
+ if(i>=Q.length){M3.stop();return;}
+ const q=Q[i],t=q.a+c*q.r;
+ if(i!==S.seg){if(S.seg>=0){$('flash').classList.add('on');requestAnimationFrame(()=>requestAnimationFrame(()=>$('flash').classList.remove('on')));}S.seg=i;}
+ try{frame(t,camAt(q.rep?'rep':'all',t));hud(t,!!q.rep);}catch(e){console.error(e);M3.stop();return;}
+ requestAnimationFrame(M3.loop);};
+M3.stop=()=>{const S=M3.st;if(!S)return;M3.st=null;const nm=$('nm');if(nm)nm.style.opacity=0;S.res();};
+M3.busy=()=>!!M3.st;
+// imagem escondida para os programas da placa gráfica ficarem feitos antes do 1.º lance
+M3.warm=()=>{try{frame(.5,camAt('all',.5));}catch(e){console.error(e);}};
+M3.resize=()=>{try{resize();}catch(e){}};
+// para os testes: o que o lance carregado tem (quem é quem, bola, festejos)
+M3.dbg=()=>({WIN,GOAL_T,T0,T1,ids:[...M3.AH,...M3.AA],ball:t=>ballRaw(t),pos:(id,t)=>basePos(BYID[id],t),p:id=>{const q=BYID[id];return {team:q.team,gk:!!q.gk,hid:!!q.hid,cel:q.cel,name:q.name,num:q.num,sur:q.sur};},TEAM:[{...TEAM[0]},{...TEAM[1]}],ev:EV.map(e=>e.k+':'+(e.id||'')+':'+e.t0.toFixed(2)+'-'+e.t1.toFixed(2))});
+M3.snap=(t,k)=>{frame(t,camAt(k||'all',t));hud(t,false);return cv.toDataURL('image/jpeg',.85);};
+M3.dispose=()=>{M3.st=null;for(const [t,f,o] of M3L)removeEventListener(t,f,o);M3L.length=0;
+ try{SC.traverse(o=>{if(o.geometry)o.geometry.dispose();const m=o.material;if(m)(Array.isArray(m)?m:[m]).forEach(x=>{for(const k in x){const v=x[k];if(v&&v.isTexture)v.dispose();}x.dispose();});});}catch(e){}
+ try{for(const k in PP){const v=PP[k];if(v&&v.isWebGLRenderTarget)v.dispose();}}catch(e){}
+ try{R.dispose();R.forceContextLoss();}catch(e){}};
