@@ -196,10 +196,12 @@ M3.load=R=>{
    // remate pelo meio do lance (lances reais, V6.80): tem o seu desfecho (defendido); o último tem o do lance
    const out=a.out||R.outc;
    if(out==='golo')to=[AD*17.38,a.lob?.5:a.low?.07:rr(.14,.55),clamp(tz,-.7,.7)];
-   else if(out==='defesa'){to=[AD*16.45,rr(.25,.6),clamp(tz,-.8,.8)];if(gkDef)SAVES.push({id:gkDef,t:t1});}
+   else if(out==='defesa'){to=[AD*16.45,rr(.25,.6),clamp(tz,-.8,.8)];}
    else{const sd=tz>=0?1:-1;to=a.post?[AD*17.25,rr(.3,.6),sd*.84]:[AD*17.3,rr(.15,.55),sd*rr(1.05,1.6)];}
-   EV.push({k:'shot',id,t0,t1,to,p:pw,arc,goal:out==='golo'?1:0});}}
+   EV.push({k:'shot',id,t0,t1,to,p:pw,arc,goal:out==='golo'?1:0,out,lob:!!a.lob,low:!!a.low,near:!!a.near,post:!!a.post});}}
  if(!EV.length)EV.push({k:'stop',t0:0,t1:99});
+ // guarda-redes (V6.82): cada remate tem a sua reação (deitar-se, luva, mancha, picadinha) e a bola vai para onde ele não chega
+ M3.GKR=[];if(gkDef)EV.forEach((e,i)=>{if(e.k==='shot')M3.gkPlan(e,EV[i-1],gkDef,AD,!!(R.fk||R.so),R);});
  // a bola começa no stick de quem a tem
  if(EV[0].k==='carry'){EV[0].path.unshift([T0,...EV[0].path[0].slice(1)]);EV[0].t0=T0;}
  {const e=EV.find(x=>x.id),p=e?BYID[e.id]:null;M3B0=p?[p.start[0]+AD*.6,.036,p.start[1]]:[0,.036,0];}
@@ -289,7 +291,59 @@ M3.busy=()=>!!M3.st;
 M3.warm=()=>{try{frame(.5,camAt('all',.5));}catch(e){console.error(e);}};
 M3.resize=()=>{try{resize();}catch(e){}};
 // para os testes: o que o lance carregado tem (quem é quem, bola, festejos)
-M3.dbg=()=>({fans:[FANS.HOME,FANS.AWAY],ev2:EV.map(e=>({k:e.k,t0:e.t0,t1:e.t1,id:e.id})),SW:SWING.slice(),WIN,GOAL_T,T0,T1,ids:[...M3.AH,...M3.AA],ball:t=>ballRaw(t),pos:(id,t)=>basePos(BYID[id],t),p:id=>{const q=BYID[id];return {team:q.team,gk:!!q.gk,hid:!!q.hid,cel:q.cel,name:q.name,num:q.num,sur:q.sur};},TEAM:[{...TEAM[0]},{...TEAM[1]}],ev:EV.map(e=>e.k+':'+(e.id||'')+':'+e.t0.toFixed(2)+'-'+e.t1.toFixed(2))});
+M3.dbg=()=>({gkr:(M3.GKR||[]).map(g=>({...g})),shots:EV.filter(e=>e.k==='shot').map(e=>({t0:e.t0,t1:e.t1,to:e.to.slice(),out:e.out,lob:e.lob})),fans:[FANS.HOME,FANS.AWAY],ev2:EV.map(e=>({k:e.k,t0:e.t0,t1:e.t1,id:e.id})),SW:SWING.slice(),WIN,GOAL_T,T0,T1,ids:[...M3.AH,...M3.AA],ball:t=>ballRaw(t),pos:(id,t)=>basePos(BYID[id],t),p:id=>{const q=BYID[id];return {team:q.team,gk:!!q.gk,hid:!!q.hid,cel:q.cel,name:q.name,num:q.num,sur:q.sur};},TEAM:[{...TEAM[0]},{...TEAM[1]}],ev:EV.map(e=>e.k+':'+(e.id||'')+':'+e.t0.toFixed(2)+'-'+e.t1.toFixed(2))});
+// ===== V6.82 · guarda-redes: reage a cada remate (deita-se para o lado, luva, mancha, picadinha) =====
+// Antes ficava parado ao meio e a bola entrava ao lado dele (nos penáltis parecia desviar-se). Agora cada remate tem
+// uma reação e a bola vai para onde ele não chega (golo) ou para onde ele está (defesa).
+M3.GKR=[];
+// e = remate, pv = acontecimento anterior (de onde sai a bola), gid = guarda-redes que defende, fk = livre direto ou penálti
+M3.gkPlan=(e,pv,gid,AD,fk,R)=>{const rr=(a,b)=>a+Math.random()*(b-a);
+ const fr=pv?(pv.k==='carry'?pv.path[pv.path.length-1].slice(1):(pv.dest||pv.to||[0,0])):[0,0];
+ const gz=clamp((fr[1]||0)*.25,-.65,.65),to=e.to,out=e.out;   // gz = onde o guarda-redes está (acompanha a bola)
+ const side=Math.abs(to[2]-gz)>.12?Math.sign(to[2]-gz):(Math.random()<.5?-1:1);
+ let k=null,s=side,ts=e.t0+.07,sv=0;const near=e.near&&!fk&&e.t1-e.t0<.3;   // de muito perto: sem tempo para se atirar
+ if(out==='golo'){
+  if(e.lob){k='picada';ts=e.t0+.12;sv=1;}                                                   // picadinha: levanta-se e a bola passa por cima
+  else if(near){k='nada';sv=1;ts=e.t1-.15;to[2]=clamp(gz+side*rr(.42,.7),-.72,.72);}   // de muito perto: só um reflexo, tarde
+  else{const r=Math.random();
+   if(fk?r<.55:r<.25){k='estica';s=-side;ts=fk?e.t0-.05:Math.max(e.t0+.04,e.t1-.42);to[2]=clamp(gz+side*rr(.38,.62),-.72,.72);to[1]=rr(.12,.6);}   // atira-se para o lado errado
+   else if(fk||r<.7){k='estica';ts=Math.max(e.t0+.1,e.t1-.36);to[2]=side*rr(.58,.74);to[1]=rr(.68,.9);}         // atira-se bem, mas a bola vai ao ângulo
+   else{k='luva';sv=1;ts=e.t0+.08;to[2]=side*rr(.62,.74);to[1]=rr(.05,.13);}}}               // vai com a luva, a bola entra rasteira
+ else if(out==='defesa'){to[0]=AD*16.45;
+  if(e.lob){k='luva';sv=1;to[1]=rr(.78,.95);to[2]=clamp(gz+side*rr(0,.3),-.8,.8);}
+  else if(near){k='mancha';sv=1;to[1]=rr(.15,.5);to[2]=clamp(gz+side*rr(0,.25),-.8,.8);}
+  else{const r=Math.random();
+   if(r<(fk?.7:.45)){k='estica';ts=Math.max(e.t0+.02,e.t1-.34);to[1]=rr(.05,.22);to[2]=clamp(gz+side*rr(.55,.9),-.8,.8);}   // deita-se e defende com o corpo
+   else if(r<(fk?.82:.75)){k='luva';sv=1;to[1]=rr(.55,.85);to[2]=clamp(gz+side*rr(.25,.6),-.8,.8);}                         // defesa alta com a luva
+   else{k='mancha';sv=1;to[1]=rr(.15,.45);to[2]=clamp(gz+side*rr(0,.25),-.8,.8);}}}                                          // fecha-se e a bola bate-lhe no corpo
+ else if(Math.random()<.55){k='estica';ts=Math.max(e.t0+.1,e.t1-.3);s=Math.sign(to[2])||side;}                  // ao lado ou ao poste: vai ao chão tarde
+ if(!k)return;
+ if(sv)SAVES.push({id:gid,t:e.t1});
+ const P={estica:[1.38,.06,.3],luva:[.32,.18,.22],mancha:[0,0,.2],picada:[0,0,.25],nada:[.6,.05,.16]}[k];
+ M3.GKR.push({id:gid,k,s,ts,tc:e.t1,A:P[0],sl:P[1],td:P[2],out});};
+M3.gkAt=(p,t)=>{let g=null;for(const x of M3.GKR)if(x.id===p.id&&t>=x.ts-.01)g=x;return g;};
+pose=(prev=>function(p,t){const o=p.o;
+ if(!p.gk||!o||!o.mx||p.hid)return prev(p,t);
+ o.grp.rotation.x=0;o.grp.rotation.z=0;prev(p,t);
+ const g=MX.ok?M3.gkAt(p,t):null;if(!g)return;
+ // levanta-se: depressa se a equipa dele festeja (defesa decisiva), devagar se sofreu golo
+ const win=WIN>=0&&WIN===p.team,gl=g.out==='golo';
+ const tu=g.tc+(win?.25:gl?.95:g.k==='estica'?.6:.45),te=tu+(g.k==='estica'?.6:.35);
+ const u=sm((t-g.ts)/g.td)*(1-sm((t-tu)/(te-tu)));if(u<=0)return;
+ const yaw=Math.PI/2-o.grp.rotation.y,F=new V3(Math.cos(yaw),0,Math.sin(yaw)),Rt=new V3(-F.z,0,F.x),sR=Math.sign(Rt.z*g.s)||1;
+ // deitado: o braço da luva fica esticado por cima da cabeça (antes de rodar o corpo; depois fica junto ao chão)
+ if(g.k==='estica'){const B=o.B,base=wp(o.grp);
+  const T=base.clone().add(Rt.clone().multiplyScalar(sR*.42)).add(F.clone().multiplyScalar(.2)).add(new V3(0,1.3,0));
+  const pole=base.clone().add(Rt.clone().multiplyScalar(sR*.2)).add(F.clone().multiplyScalar(-.4)).add(new V3(0,1.1,0));
+  ik2(B.upperarm_l,B.lowerarm_l,B.hand_l,wp(B.hand_l).lerp(T,u),pole);}
+ // o corpo roda de lado à volta do joelho desse lado e escorrega para a bola
+ const a=sR*g.A*u,px=-sR*.2;
+ const qY=new Q4().setFromAxisAngle(new V3(0,1,0),Math.PI/2-yaw),qR=new Q4().setFromAxisAngle(new V3(0,0,1),a);
+ const off=new V3(px*(1-Math.cos(a)),-px*Math.sin(a),0).applyQuaternion(qY);
+ o.grp.quaternion.copy(qY).multiply(qR);o.grp.position.add(off).add(Rt.clone().multiplyScalar(sR*g.sl*u));o.grp.updateMatrixWorld(true);
+ if(o.rel&&o.stick){const M=o.B.hand_r.matrixWorld.clone().multiply(o.rel),P=new V3(),Q=new Q4(),S=new V3();M.decompose(P,Q,S);o.stick.position.copy(P);o.stick.quaternion.copy(Q);o.stick.updateMatrixWorld(true);}
+ if(o.blob)o.blob.position.set(o.grp.position.x,.004,o.grp.position.z);
+})(pose);
 M3.snap=(t,k)=>{frame(t,typeof k==='object'?k:camAt(k||'all',t));hud(t,false);return cv.toDataURL('image/jpeg',.85);};
 M3.dispose=()=>{M3.st=null;for(const [t,f,o] of M3L)removeEventListener(t,f,o);M3L.length=0;
  try{SC.traverse(o=>{if(o.geometry)o.geometry.dispose();const m=o.material;if(m)(Array.isArray(m)?m:[m]).forEach(x=>{for(const k in x){const v=x[k];if(v&&v.isTexture)v.dispose();}x.dispose();});});}catch(e){}
