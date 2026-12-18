@@ -8414,7 +8414,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 6.84</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 6.85</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -55207,13 +55207,13 @@ const LINES=[[-1,'Facundo Bridge sai a jogar pelo Sporting'],[2.2,'Passe para No
  [7.4,'Rampulla remata de meia distância…'],[7.75,'Grande defesa de Xavi Malián!'],[8.3,'Hélder Nunes recupera e lança o contra-ataque'],[10.6,'Passe longo para Gonçalo Alves — dois contra um!'],
  [13.4,'Gonçalo Alves serve Rafa…'],[14.05,'Rafa remata de primeira…'],[14.33,'Xano Edo defende, a bola fica viva…'],[14.9,'Recarga de Gonçalo Alves…'],[15.12,'GOLO! Gonçalo Alves faz o 3–2 para o FC Porto!']];
 // ---------- simulação: posições de todos, centésimo a centésimo ----------
-const DT=.01;let T0=-.6,T1=24,N=Math.round((T1-T0)/DT)+1,BT,M3B0=[8.6,.036,-2.6],M3REST=[17.86,-.38],WIN=1,M3EX=null,M3DRB=null;
+const DT=.01;let T0=-.6,T1=24,N=Math.round((T1-T0)/DT)+1,BT,M3B0=[8.6,.036,-2.6],M3REST=[17.86,-.38],WIN=1,M3EX=null,M3DRB=null,M3PRI=null,M3STK=null;
 function simulate(){
  const S={};for(const p of PL){S[p.id]={x:p.start[0],z:p.start[1],vx:0,vz:0};p.tr=new Float32Array(N*2);p.asg=null;}
  BT=new Float32Array(N*3);
  let ball=M3B0.slice(),cur=null;const asg={0:null,1:null},asgT={0:-9,1:-9};
  const stick=(id,t)=>{const s=S[id];const sp=Math.hypot(s.vx,s.vz);const y=sp>.15?Math.atan2(s.vz,s.vx):(BYID[id].team===1?0:Math.PI);
-  const F=[Math.cos(y),Math.sin(y)],Rr=[-F[1],F[0]],w=Math.sin(t*7.5+BYID[id].num)*.2+(M3DRB?M3DRB(id,t):0);return [s.x+F[0]*.62+Rr[0]*(.12+w),.036,s.z+F[1]*.62+Rr[1]*(.12+w)];};
+  const K3=M3STK?M3STK(id,t,y):null,y3=K3?K3[0]:y,k3=K3?K3[1]:0,F=[Math.cos(y3),Math.sin(y3)],Rr=[-F[1],F[0]],w=(Math.sin(t*7.5+BYID[id].num)*.2+(M3DRB?M3DRB(id,t):0))*(1-k3),fo=.62-.12*k3,so=.12+.08*k3;return [s.x+F[0]*fo+Rr[0]*(so+w),.036,s.z+F[1]*fo+Rr[1]*(so+w)];};
  for(let i=0;i<N;i++){const t=T0+i*DT;const e=evAt(t);
   if(e!==cur){e.b0=ball.slice();cur=e;}
   const u=clamp((t-e.t0)/((e.t1-e.t0)||1),0,1);
@@ -55237,6 +55237,7 @@ function simulate(){
   for(const p of PL){const s=S[p.id];let T=null,k=2.1,v=7;
    const ko=(KO[p.id]||[]).find(o=>t>=o.a&&t<=o.b);
    if(e.k==='carry'&&e.id===p.id){T=trk(e.path)(Math.min(t+.12,e.t1+.12));k=6;v=9;}
+   else if(recv[p.id]&&M3PRI&&M3PRI(p.id,t)){T=M3PRI(p.id,t);k=4;v=8.5;}
    else if(recv[p.id]){const D=recv[p.id];const dx=D[0]-s.x,dz=D[1]-s.z,dd=Math.hypot(dx,dz)||1;T=dd>.62?[D[0]-dx/dd*.6,D[1]-dz/dd*.6]:[s.x,s.z];k=4;v=8.5;}
    else if((e.k==='shot')&&e.id===p.id){T=[s.x+s.vx*.15,s.z+s.vz*.15];k=2;v=4;}
    else if(ko){T=ko.f(Math.min(t+.15,ko.b));k=3.2;v=8;}
@@ -58724,6 +58725,8 @@ function basePos0(id,t){const k=(KO[id]||[])[0];if(k)return k.f(clamp(t,k.a,k.b)
 M3.R=null;M3.tEnd=0;M3.TS=1;
 // ritmo (V6.75): pausa antes do remate (s), velocidade da bola nos passes (curtos; os longos vão até 14) e nos remates (m/s), preparação do remate (s)
 M3.HOLD=.3;M3.PV=8;M3.SV=15;M3.WU=.42;M3.inv=t=>t;
+// remates de primeira (V6.85): receção até M3.PRIC s antes do remate conta como «de primeira»; M3.WUP = preparação do remate (s)
+M3.PRIC=.4;M3.WUP=.55;
 // ===================== V6.81 · festejos variados =====================
 // O jogo diz o contexto do golo (R.cel): t = normal · grande (empate ou vantagem nos últimos minutos, prolongamento, hat-trick) ·
 // calmo (já ganhava por 3 ou mais) · vamos (continua a perder por 2 ou mais); so = desempate (dec = decide, win = quem ganha);
@@ -58894,6 +58897,17 @@ M3.load=R=>{
    else{const sd=tz>=0?1:-1;to=a.post?[AD*17.25,rr(.3,.6),sd*.84]:[AD*17.3,rr(.15,.55),sd*rr(1.05,1.6)];}
    EV.push({k:'shot',id,t0,t1,to,p:pw,arc,goal:out==='golo'?1:0,out,lob:!!a.lob,low:!!a.low,near:!!a.near,post:!!a.post});}}
  if(!EV.length)EV.push({k:'stop',t0:0,t1:99});
+ // ===== V6.85 · remates de primeira: quem recebe o passe e remata logo já está virado para a baliza com o stick atrás,
+ // a bola não pára (a receção curta até M3.PRIC deixa de existir) e vai direta à pá do stick no instante do remate =====
+ M3.PRI=[];if(!R.fk&&!R.so)for(let i=1;i<EV.length;i++){const S=EV[i];if(S.k!=='shot'||S.lob||!S.id)continue;let P=EV[i-1],C=null;
+  if(P.k==='carry'&&P.id===S.id&&P.t1-P.t0<=M3.PRIC&&i>=2&&EV[i-2].k==='pass'&&EV[i-2].to===S.id){C=P;P=EV[i-2];}
+  if(P.k!=='pass'||P.to!==S.id||!P.dest)continue;
+  const Q=C?C.path[C.path.length-1].slice(1):P.dest.slice();   // onde está o corpo quando bate na bola (o do lance do jogo)
+  let fx=S.to[0]-Q[0],fz=S.to[2]-Q[1];const L=Math.hypot(fx,fz)||1;fx/=L;fz/=L;
+  if(C){EV.splice(i-1,1);i--;P.t1=S.t0;}
+  // a bola acaba na pá do stick: à frente (F × 0,5) e à direita (Rt × 0,2) de quem remata virado para a baliza
+  P.dest=[Q[0]+fx*.5-fz*.2,Q[1]+fz*.5+fx*.2];P.pri=1;S.pri={Q,y:Math.atan2(fz,fx)};M3.PRI.push({id:S.id,a:P.t0-1.4,a2:P.t0-1,b:P.t1,Q,P,S});}
+ M3PRI=null;
  // guarda-redes (V6.82): cada remate tem a sua reação (deitar-se, luva, mancha, picadinha) e a bola vai para onde ele não chega
  M3.GKR=[];if(gkDef)EV.forEach((e,i)=>{if(e.k==='shot')M3.gkPlan(e,EV[i-1],gkDef,AD,!!(R.fk||R.so),R);});
  // a bola começa no stick de quem a tem
@@ -58945,8 +58959,28 @@ M3.load=R=>{
  M3EX=(p,t,e,s)=>{if(e.k!=='carry'||e.id!==p.id||!e.f)return null;const P=e.f(t);if(e.t0<=T0+.001)return P;
   if(!e.o3||t<e.o3.t-1e-6){const P0=e.f(t),dx=s.x-P0[0],dz=s.z-P0[1],d=Math.hypot(dx,dz);e.o3={t,dx,dz,tau:clamp(d/1.1,.3,.7)};}
   const w=1-sm((t-e.o3.t)/e.o3.tau);return w<=0?P:[P[0]+e.o3.dx*w,P[1]+e.o3.dz*w];};
- SWING.length=0;for(const e of EV)if(e.k==='pass'||e.k==='shot')SWING.push({id:e.id,ws:e.t0-(e.k==='shot'?M3.WU:.2),st:e.t0,fe:e.t0+(e.k==='shot'?.26:.16),p:e.k==='shot'?(e.p||1):.42});
+ // (V6.85) quem remata de primeira vai para o seu caminho do lance do jogo e segue-o à letra no último segundo antes do
+ // remate (antes ia para um ponto e nos contra-ataques chegava tarde: a bola passava-lhe ao lado)
+ // (caminho alisado: o da pista 2D tem pequenos saltos de ponto para ponto)
+ if(M3.PRI.length){const ex=M3EX,trk0=(id,t)=>{const k=(KO[id]||[]).find(q=>t>=q.a&&t<=q.b);return k?k.f(t):null;},
+  trkAt=M3.trkS=(id,t)=>{let x=0,z=0;const W=[1,2,3,2,1];for(let k=-2;k<=2;k++){const P=trk0(id,t+k*.08);if(!P)return trk0(id,t);x+=P[0]*W[k+2];z+=P[1]*W[k+2];}return [x/9,z/9];};
+  M3PRI=(id,t)=>{for(const o of M3.PRI)if(o.id===id&&t>=o.a&&t<=o.b)return trkAt(id,Math.min(t+.12,o.b));return null;};
+  // a entrada no caminho respeita onde está e a velocidade que traz (sem esticões): a diferença desaparece em 0,45–0,9 s
+  M3EX=(p,t,e,s)=>{const r=ex(p,t,e,s);if(r)return r;const o=M3.PRI.find(q=>q.id===p.id&&t>=q.a2-.05&&t<=q.b);if(!o)return null;
+   if(t<o.a2){o.ps=[s.x,s.z,t];return null;}const P=trkAt(p.id,t);if(!P)return null;
+   if(!o.o3||t<o.o3.t-1e-6){const dx=s.x-P[0],dz=s.z-P[1],A=trkAt(p.id,t-.02)||P,B=trkAt(p.id,t+.02)||P;let vx=(B[0]-A[0])/.04,vz=(B[1]-A[1])/.04;
+    if(o.ps&&t-o.ps[2]>1e-4){vx=(s.x-o.ps[0])/(t-o.ps[2])-vx;vz=(s.z-o.ps[1])/(t-o.ps[2])-vz;}else{vx=0;vz=0;}
+    o.o3={t,dx,dz,vx,vz,tau:clamp(Math.hypot(dx,dz)/1.1+.3,.45,.9)};}
+   const u=t-o.o3.t,w=1-sm(u/o.o3.tau);return w<=0?P:[P[0]+(o.o3.dx+o.o3.vx*u)*w,P[1]+(o.o3.dz+o.o3.vz*u)*w];};}
+ SWING.length=0;for(const e of EV)if(e.k==='pass'||e.k==='shot')SWING.push({id:e.id,ws:e.t0-(e.k==='shot'?(e.pri?M3.WUP:M3.WU):.2),st:e.t0,fe:e.t0+(e.k==='shot'?.26:.16),p:e.k==='shot'?(e.p||1):.42});
  CARRY.length=0;for(const e of EV)if(e.k==='carry')CARRY.push([e.id,e.t0,e.t1]);
+ // (V6.85) quem remata fica virado para onde vai a bola enquanto prepara o remate e bate na bola
+ M3.SHY=EV.filter(e=>e.k==='shot'&&e.id).map(e=>{const pv=EV[EV.indexOf(e)-1],c=!e.pri&&pv&&pv.k==='carry'&&pv.id===e.id&&pv.path&&pv.path.length;
+  const Q=c?pv.path[pv.path.length-1]:null;   // depois de conduzir: vira-se a partir de onde acaba a condução
+  return {id:e.id,ws:e.t0-(e.pri?M3.WUP:M3.WU),st:e.t0,fe:e.t0+.26,to:e.to,y:e.pri?e.pri.y:c?Math.atan2(e.to[2]-Q[2],e.to[0]-Q[1]):null,pri:!!e.pri,c:!!c};});
+ // a bola que leva no stick acompanha a viragem (no fim da preparação está à frente, na pá do stick do remate)
+ M3STK=(id,t,y)=>{if(M3.TURN!==2)return null;const s=M3.SHY.find(o=>o.c&&o.id===id&&t>=o.ws-.15&&t<=o.st+.02);if(!s)return null;
+  const u=sm((t-s.ws+.15)/(s.st-s.ws+.15));let d=s.y-y;while(d>Math.PI)d-=2*Math.PI;while(d<-Math.PI)d+=2*Math.PI;return [y+d*u,u];};
  M3.tEnd=tLast+tail;T1=M3.tEnd+.6;N=Math.round((T1-T0)/DT)+1;
  // ---- caminhos de quem não tem a bola: os da pista 2D; depois do lance ficam onde estão ----
  for(const id of [...M3.AH,...M3.AA]){const p=BYID[id];if(p.gk)continue;
@@ -58959,6 +58993,9 @@ M3.load=R=>{
  for(const [t,x] of R.lines||[])LINES.push([fwd(t),x]);if(R.fin)LINES.push([(last&&last.k==='shot'?last.t1:tLast)+.02,R.fin]);
  M3.dribles();
  CROWDU.uWS.value=WIN===0?0:1;
+ // (V6.85) remates de primeira: a bola vai à pá do stick no sítio onde o corpo vai estar (caminho alisado) e o corpo vira-se para o alvo
+ for(const o of M3.PRI||[]){const Q=M3.trkS(o.id,o.b);if(!Q)continue;let fx=o.S.to[0]-Q[0],fz=o.S.to[2]-Q[1];const L=Math.hypot(fx,fz)||1;fx/=L;fz/=L;
+  o.Q=Q;o.P.dest=[Q[0]+fx*.5-fz*.2,Q[1]+fz*.5+fx*.2];o.S.pri.y=Math.atan2(fz,fx);const h=(M3.SHY||[]).find(q=>q.id===o.id&&Math.abs(q.st-o.S.t0)<1e-6);if(h)h.y=o.S.pri.y;}
  // ---- simular e acertar o resto (árbitros, treinadores, rede) ----
  simulate();
  for(const p of PL)if(p.ref&&p.o&&p.o.full){p.o.tr=P5.track(p);p.o.lt=null;p.o.yaw=null;p.o.lb=null;}
@@ -59147,6 +59184,17 @@ MX.gkPose=(prev=>(p,t)=>{const o=p.o;if(!MX.CLIP.kneel&&MXB.kneel){const n=new S
  M3.handTo(o,'r',sd.clone().cross(U).normalize().multiplyScalar(Math.sign(sd.clone().cross(U).dot(F))||1).add(new V3(0,-.5,0)),F.clone().add(Rt.clone().multiplyScalar(.45)));
  const look=new V3(b[0],b[1],b[2]).sub(wp(B.Head)),la=Math.atan2(look.dot(Rt),look.dot(F));
  bend(B.neck_01,U.clone(),-clamp(la,-1,1)*.45);bend(B.Head,U.clone(),-clamp(la,-1,1)*.35);})(MX.gkPose);
+// para os testes: pá do stick (depois de um snap) e para onde está virado cada um
+M3.dbg=(f=>()=>({...f(),blade:id=>{const o=BYID[id].o;return o&&o.stick?o.stick.position.toArray():null;},yaw:(id,t)=>yawOf(BYID[id],t),pri:(M3.PRI||[]).map(o=>({...o}))}))(M3.dbg);
+// ===== V6.85 · remates de primeira (e todos os remates): o corpo vira-se para onde vai a bola =====
+// antes ficava virado para a bola que vinha do passe e a bola saía para o lado; agora, da preparação até depois de bater,
+// fica virado para o alvo (o stick do remate está desenhado à frente do corpo) e depois volta ao que fazia
+M3.TURN=2;   // 0 = desligado, 1 = só os de primeira, 2 = todos os remates
+yawRaw=(prev=>function(p,t){const r=prev(p,t);const L=M3.SHY;if(!L||!L.length||p.gk||!M3.TURN)return r;
+ // de primeira: vira-se mais cedo, para estar pronto (virado e com o stick atrás) quando a bola chega
+ const s=L.find(o=>o.id===p.id&&t>=o.ws-(o.pri?.35:.15)&&t<=o.fe+.45);if(!s||(M3.TURN===1&&!s.pri))return r;const a0=s.ws-(s.pri?.35:.15),a1=s.pri?s.ws+.15:s.st;
+ if(s.y==null){const q=basePos(p,s.st);s.y=Math.atan2(s.to[2]-q[1],s.to[0]-q[0]);}
+const w=t<a1?sm((t-a0)/(a1-a0)):t<=s.fe?1:1-sm((t-s.fe)/.45);let d=s.y-r;while(d>Math.PI)d-=2*Math.PI;while(d<-Math.PI)d+=2*Math.PI;return r+d*w;})(yawRaw);
 // ===== V6.83 · fintas: a bola vai de um lado para o outro no stick, o corpo inclina e quem defende vai para o lado errado =====
 // M3.DRB = [{id (quem leva a bola), def (quem é enganado), tc (momento em que passa), s (lado da finta, à direita = +1), a}]
 // fintas ao guarda-redes vêm do jogo (a.fake → M3.FK, em M3.gkPlan); dribles em jogo corrido: quem leva a bola passa perto
