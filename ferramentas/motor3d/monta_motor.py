@@ -86,6 +86,8 @@ def _pav(s):
              # adeptos com as cores de cada clube (a prévia tinha sempre os do FC Porto na casa e os do Sporting fora)
              "PAV.fansPal=c=>{const k=c.kit||{},M=PAV.main(c),st=(k.p==='v'||k.p==='h')&&(!k.b||PAV.light(k.b))?(k.p==='v'?2:1):0;"
              "const two=[k.a,k.b,k.s].filter(h=>h&&!PAV.light(h)&&PAV.dist(h,M)>170)[0];"
+             # seleções (V6.87): a 2.ª cor do país (verde de Portugal, amarelo de Espanha) entra a sério na mistura
+             "if(c.f2&&PAV.dist(c.f2,M)>120)return [[M,0,.36],[c.f2,0,.3],[PAV.mix(M,'#000000',.45),0,.1],[M,st,.24]];"
              "return [[M,0,.42],[two||'#e9e9e9',0,.18],[PAV.mix(M,'#000000',.45),0,.12],[M,st,.28]];};"
              "PAV.simplePal=(c,o)=>{const f=PAV.fam(c);if(o[f])return o[f];const M=PAV.main(c);return [M,M,PAV.mix(M,'#ffffff',.18),'#f0f0f0','#e8e8e8',PAV.mix(M,'#000000',.45)];};",
              'cores do visitante')

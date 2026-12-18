@@ -46,7 +46,7 @@ M3.CB=['victory','victory','rally','hug','hug','sclap'];           // colegas nu
 M3.CL=['defeat','defeat','cdis','none'];                          // quem sofreu
 M3.celStyle=R=>{const C=R.cel||{},r=Math.random,pick=a=>a[Math.floor(r()*a.length)];
  const sh=R.acts.filter(a=>a.k==='shot').pop(),h=M3.hash(C.sid!=null?C.sid:sh?sh.f:'x');
- if(R.outc!=='golo')return C.so&&C.dec&&C.win===1-R.att?{st:'defesa',route:'gr',tail:5.6,gkG:'victory',so:1,h}:null;
+ if(R.outc!=='golo')return C.so&&C.dec&&C.win===1-R.att?{st:'defesa',route:'gr',tail:6.4,gkG:'rally',so:1,h}:null;
  const st=C.so?(C.dec?'grande':'pen'):(C.t||'normal');let route;
  if(C.so)route=C.dec?'pilha':'pen';else if(st==='vamos')route='meio';else if(st==='calmo')route='calmo';
  else{route=r()<.67?M3.CR[h%M3.CR.length]:pick(M3.CR);if(st==='grande'&&route==='canto')route=r()<.5?'joelhos':'adeptos';}
@@ -73,7 +73,8 @@ M3.celPaths=(S,last,AD)=>{
  else if(R==='adeptos')M=M3.fanSpot(WIN,AD);
  else if(R==='banco')M=[(WIN?-1:1)*6.5,8.35];
  else if(R==='pilha')M=[AD*4.5,rr(-1.5,1.5)];
- else if(R==='gr')M=[sp[0]-AD*1.3,sp[1]*.5];
+ else if(R==='gr'){M=[sp[0]-AD*3,sp[1]*.4];   // V6.87: o guarda-redes levanta-se e avança 3 m; os colegas vêm ter com ele
+  const ta=GOAL_T+.75;KO[sc]=[{a:ta,b:T1,f:trk([[ta,...sp],[ta+1.5,...M],[T1+.01,...M]])}];if(BYID[sc])BYID[sc].cel=1;}
  // o marcador
  if(S.st!=='defesa'&&ok(sc)){const q=basePos0(sc,t0);
   if(R==='joelhos'){const d=Math.hypot(M[0]-q[0],M[1]-q[1])||1,u=Math.max(0,(d-3.4)/d),P1=[q[0]+(M[0]-q[0])*u,q[1]+(M[1]-q[1])*u];
@@ -96,7 +97,7 @@ M3.celPaths=(S,last,AD)=>{
     set(id,t0,[[Math.max(t0+1.4,t0+.3+d/6.5),...T],[T1,T[0]-AD*2.5,T[1]*.7]]);p.cel=1;S.g[id]='hug';}
    else{set(id,t0,[[T1,q[0]-AD*rr(3,6),q[1]*.7]]);S.g[id]=r()<.5?'sclap':'none';}continue;}
   p.cel=1;const o=offs[k++%offs.length],T=[M[0]+inw[0]*o[1]+perp[0]*o[0],M[1]+inw[1]*o[1]+perp[1]*o[0]];
-  const d=Math.hypot(T[0]-q[0],T[1]-q[1]);set(id,t0,[[t0+.45+d/(big?7.2:6.2),...T]]);
+  const d=Math.hypot(T[0]-q[0],T[1]-q[1]);set(id,t0,[[t0+.45+d/(R==='gr'?8.6:big?7.2:6.2),...T]]);
   S.g[id]=pick(big?M3.CB:M3.CT);}
  // quem sofreu: o mais perto do meio vai logo para a saída de bola; os outros param, desanimados ou não
  const los=Lo.filter(ok).sort((a,b)=>Math.abs(basePos0(a,t0)[0])-Math.abs(basePos0(b,t0)[0]));let first=true;
@@ -467,6 +468,8 @@ M3.handTo=(o,s,fW,nW)=>{const A=M3.gkAx(o)[s],h=o.B['hand_'+s];
  h.quaternion.copy(h.parent.getWorldQuaternion(new Q4()).invert().multiply(Qw));h.updateMatrixWorld(true);};
 actionOf=(prev=>function(p,t){const a=prev(p,t);if(!p.gk||!a||!a.stick||!(p.o&&p.o.mx&&MX.CLIP.kneel))return a;
  const G=M3.GKN;a.stick={b:G.blade.slice(),t:G.grip.slice(),bl:0};return a;})(actionOf);
+// V6.87: na defesa decisiva do desempate o guarda-redes que defendeu levanta-se (antes ficava de joelhos a festejar)
+M3.gkUp=(p,t)=>{const S=M3.CS;if(!S||S.st!=='defesa'||WIN<0||p.team!==WIN||p.id!==S.sc)return 0;return sm((t-GOAL_T-.45)/.6);};
 MX.gkPose=(prev=>(p,t)=>{const o=p.o;if(!MX.CLIP.kneel&&MXB.kneel){const n=new Set(o.bl.map(b=>b.name)),c=MX.fbx(MXB.kneel).animations[0];
   c.tracks=c.tracks.filter(x=>n.has(x.name.split('.')[0]));MX.CLIP.kneel=c;}
  if(!MX.CLIP.kneel)return prev(p,t);
@@ -475,7 +478,7 @@ MX.gkPose=(prev=>(p,t)=>{const o=p.o;if(!MX.CLIP.kneel&&MXB.kneel){const n=new S
  const c=MX.CLIP.kneel;let a=o.act.kneel;if(!a)a=o.act.kneel=o.mixer.clipAction(c);
  o.mixer.stopAllAction();a.play();a.time=(t+(p.team?0:1.7))%c.duration;o.mixer.update(0);o.cur=null;
  const H=B.pelvis;H.position.x=H.userData.p0.x;H.position.z=H.userData.p0.z;// sem andar: o jogo é que põe o guarda-redes no sítio
- const k=sm(sv*1.15);for(let i=0;i<bl.length;i++){const b=bl[i];b.quaternion.slerp(o.sq[i],k);b.position.lerp(o.sp[i],k);}
+ const k=Math.max(sm(sv*1.15),M3.gkUp(p,t));for(let i=0;i<bl.length;i++){const b=bl[i];b.quaternion.slerp(o.sq[i],k);b.position.lerp(o.sp[i],k);}
  pl.updateMatrixWorld(true);
  const yaw=yawOf(p,t),F=new V3(Math.cos(yaw),0,Math.sin(yaw)),Rt=new V3(-F.z,0,F.x),Lf=Rt.clone().negate(),U=new V3(0,1,0),base=wp(o.grp);
  // tronco para a frente (menos quando vai à bola) e a cabeça a compensar para continuar a ver o jogo
