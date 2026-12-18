@@ -140,6 +140,14 @@ def _bonecos(s):
     s = once(s, "FANS.OTH=['#1a1a1a',",
              "{const O={'FC Porto':FANS.HOME,'Sporting':FANS.AWAY},TH=PAV.team||PAV.club;FANS.HOME=O[PAV.fam(TH)]||PAV.fansPal(TH);"
              "FANS.AWAY=O[PAV.fam(PAV.awayClub)]||PAV.fansPal(PAV.awayClub);}\nFANS.OTH=['#1a1a1a',", 'adeptos com as cores dos clubes')
+    # guarda-redes novo (18/12/2026, Tripo + Mixamo): zonas de cor pela altura dele em pose em T; o queixo do capacete
+    # (branco, ao meio, acima de 1,435 m e mais à frente do que a gola da camisola) não leva a cor da camisola
+    s = once(s, "const MXG={uG:{value:new THREE.Vector4(.97,.76,.05,.58)},uTop:{value:1.53}};",
+             "const MXG={uG:{value:new THREE.Vector4(.86,.76,.05,.485)},uTop:{value:1.53},uCh:{value:new THREE.Vector3(.1,1.435,.105)}};", 'guarda-redes novo: zonas')
+    s = once(s, "uniform float uWr,uDbg,uTop;uniform vec4 uG,uNumR,uNameR,uCrestR;')",
+             "uniform float uWr,uDbg,uTop;uniform vec3 uCh;uniform vec4 uG,uNumR,uNameR,uCrestR;')", 'guarda-redes novo: queixo (uniforme)')
+    s = once(s, "zSh=step(uG.x,y)*step(y,uTop)*(1.-zGl),",
+             "zSh=step(uG.x,y)*step(y,uTop)*(1.-zGl)*(1.-step(ax,uCh.x)*step(uCh.y,y)*step(uCh.z,vB.z)),", 'guarda-redes novo: queixo')
     return s
 
 

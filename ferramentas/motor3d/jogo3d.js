@@ -301,6 +301,8 @@ M3.loop=now=>{const S=M3.st;if(!S)return;const dt=clamp((now-S.last)/1000,0,.05)
 M3.stop=()=>{const S=M3.st;if(!S)return;M3.st=null;const nm=$('nm');if(nm)nm.style.opacity=0;S.res();};
 M3.busy=()=>!!M3.st;
 // imagem escondida para os programas da placa gráfica ficarem feitos antes do 1.º lance
+// para os testes e afinações: zonas de cor dos bonecos (MXZ jogadores, MXG guarda-redes) e bonecos (MX)
+M3.U={MXG,MXZ,MX};
 M3.warm=()=>{try{frame(.5,camAt('all',.5));}catch(e){console.error(e);}};
 M3.resize=()=>{try{resize();}catch(e){}};
 // para os testes: o que o lance carregado tem (quem é quem, bola, festejos)
@@ -314,32 +316,67 @@ M3.gkPlan=(e,pv,gid,AD,fk,R)=>{const rr=(a,b)=>a+Math.random()*(b-a);
  const fr=pv?(pv.k==='carry'?pv.path[pv.path.length-1].slice(1):(pv.dest||pv.to||[0,0])):[0,0];
  const gz=clamp((fr[1]||0)*.25,-.65,.65),to=e.to,out=e.out;   // gz = onde o guarda-redes está (acompanha a bola)
  const side=Math.abs(to[2]-gz)>.12?Math.sign(to[2]-gz):(Math.random()<.5?-1:1);
- let k=null,s=side,ts=e.t0+.07,sv=0;const near=e.near&&!fk&&e.t1-e.t0<.3;   // de muito perto: sem tempo para se atirar
+ let k=null,s=side,ts=e.t0+.07,sv=0;const near=e.near&&!fk&&e.t1-e.t0<.3;   // de muito perto: sem tempo para ir ao chão
+ // 18/12/2026 (vídeo Sporting 2–4 FC Porto): os guarda-redes não deitam o corpo; atiram as caneleiras para o lado ('lado',
+ // sentados na anca, tronco direito), abrem a perna até ao poste ('abre'), sobem a luva ('luva') ou fecham-se ('mancha')
+ const dropT=()=>Math.max(e.t0+.04,e.t1-.34);
  if(out==='golo'){
   if(e.lob){k='picada';ts=e.t0+.12;sv=1;}                                                   // picadinha: levanta-se e a bola passa por cima
   else if(near){k='nada';sv=1;ts=e.t1-.15;to[2]=clamp(gz+side*rr(.42,.7),-.72,.72);}   // de muito perto: só um reflexo, tarde
   else{const r=Math.random();
-   if(fk?r<.55:r<.25){k='estica';s=-side;ts=fk?e.t0-.05:Math.max(e.t0+.04,e.t1-.42);to[2]=clamp(gz+side*rr(.38,.62),-.72,.72);to[1]=rr(.12,.6);}   // atira-se para o lado errado
-   else if(fk||r<.7){k='estica';ts=Math.max(e.t0+.1,e.t1-.36);to[2]=side*rr(.58,.74);to[1]=rr(.68,.9);}         // atira-se bem, mas a bola vai ao ângulo
-   else{k='luva';sv=1;ts=e.t0+.08;to[2]=side*rr(.62,.74);to[1]=rr(.05,.13);}}}               // vai com a luva, a bola entra rasteira
+   if(fk?r<.5:r<.3){k='lado';s=-side;ts=fk?e.t0-.05:dropT();to[2]=clamp(gz+side*rr(.38,.62),-.72,.72);to[1]=rr(.08,.55);}   // caneleiras para o lado errado: a bola entra do outro
+   else if(fk?r<.78:r<.58){k='lado';ts=dropT();to[2]=side*rr(.6,.74);to[1]=rr(.74,.9);}                                    // vai bem ao chão, mas a bola entra por cima, ao ângulo
+   else if(r<.8){k='abre';ts=dropT();to[2]=clamp(gz+side*rr(.1,.24),-.72,.72);to[1]=rr(.04,.08);}                         // abre a perna e a bola passa entre as pernas
+   else{k='luva';sv=1;ts=e.t0+.08;to[2]=side*rr(.62,.74);to[1]=rr(.05,.13);}}}                                              // vai com a luva, a bola entra rasteira
  else if(out==='defesa'){to[0]=AD*16.45;
   if(e.lob){k='luva';sv=1;to[1]=rr(.78,.95);to[2]=clamp(gz+side*rr(0,.3),-.8,.8);}
   else if(near){k='mancha';sv=1;to[1]=rr(.15,.5);to[2]=clamp(gz+side*rr(0,.25),-.8,.8);}
   else{const r=Math.random();
-   if(r<(fk?.7:.45)){k='estica';ts=Math.max(e.t0+.02,e.t1-.34);to[1]=rr(.05,.22);to[2]=clamp(gz+side*rr(.55,.9),-.8,.8);}   // deita-se e defende com o corpo
-   else if(r<(fk?.82:.75)){k='luva';sv=1;to[1]=rr(.55,.85);to[2]=clamp(gz+side*rr(.25,.6),-.8,.8);}                         // defesa alta com a luva
-   else{k='mancha';sv=1;to[1]=rr(.15,.45);to[2]=clamp(gz+side*rr(0,.25),-.8,.8);}}}                                          // fecha-se e a bola bate-lhe no corpo
- else if(Math.random()<.55){k='estica';ts=Math.max(e.t0+.1,e.t1-.3);s=Math.sign(to[2])||side;}                  // ao lado ou ao poste: vai ao chão tarde
+   if(r<(fk?.5:.4)){k='lado';ts=dropT();to[1]=rr(.06,.3);to[2]=clamp(gz+side*rr(.45,.8),-.8,.8);}                         // caneleiras para o lado: a bola bate nas caneleiras
+   else if(r<(fk?.72:.6)){k='abre';ts=dropT();to[1]=rr(.04,.14);to[2]=clamp(gz+side*rr(.5,.85),-.8,.8);}                  // abre a perna até ao poste
+   else if(r<(fk?.86:.82)){k='luva';sv=1;to[1]=rr(.55,.85);to[2]=clamp(gz+side*rr(.25,.6),-.8,.8);}                        // defesa alta com a luva, de joelhos
+   else{k='mancha';sv=1;to[1]=rr(.15,.45);to[2]=clamp(gz+side*rr(0,.25),-.8,.8);}}}                                        // fecha-se e a bola bate-lhe no corpo
+ else if(Math.random()<.55){k=Math.random()<.6?'lado':'abre';ts=Math.max(e.t0+.1,e.t1-.3);s=Math.sign(to[2])||side;}   // ao lado ou ao poste: vai ao chão tarde
  // finta ao guarda-redes (V6.83): no golo ele vai para o lado da finta e a bola entra do outro; na defesa não se deixa enganar
  const fm=M3.FK.find(f=>f.id===e.id&&f.t1<=e.t0+.08&&f.t1>e.t0-1.5);
  if(fm&&!e.lob){const fs=Math.sign(fm.z-gz)||1,tc=fm.t1-Math.min(.42,(fm.t1-fm.t0)*.45);sv=0;M3.DRB.push({id:e.id,def:gid,tc,w:[AD*16.4,fm.z],a:.4});
-  if(out==='golo'){k='estica';s=fs;ts=tc-.24;to[2]=clamp(-fs*rr(.35,.62),-.72,.72);to[1]=rr(.06,.35);}
-  else if(out==='defesa'){k='estica';s=-fs;ts=Math.max(e.t0-.08,e.t1-.32);to[1]=rr(.05,.2);to[2]=clamp(-fs*rr(.45,.8),-.8,.8);}
-  else{k='estica';s=fs;ts=tc-.24;}}
+  if(out==='golo'){k='lado';s=fs;ts=tc-.24;to[2]=clamp(-fs*rr(.35,.62),-.72,.72);to[1]=rr(.06,.35);}
+  else if(out==='defesa'){k='lado';s=-fs;ts=Math.max(e.t0-.08,e.t1-.32);to[1]=rr(.05,.2);to[2]=clamp(-fs*rr(.45,.8),-.8,.8);}
+  else{k='lado';s=fs;ts=tc-.24;}}
  if(!k)return;
  if(sv)SAVES.push({id:gid,t:e.t1});
- const P={estica:[1.38,.06,.3],luva:[.32,.18,.22],mancha:[0,0,.2],picada:[0,0,.25],nada:[.6,.05,.16]}[k];
+ const P={lado:[0,0,.3],abre:[0,0,.28],estica:[1.38,.06,.3],luva:[.14,.06,.22],mancha:[0,0,.2],picada:[0,0,.25],nada:[.6,.05,.16]}[k];
  M3.GKR.push({id:gid,k,s,ts,tc:e.t1,A:P[0],sl:P[1],td:P[2],out});};
+// deitado, o stick não pode entrar no chão: roda à volta da mão até a ponta ficar no chão
+M3.stickFloor=o=>{const st=o.stick,B=st.position.clone(),H=wp(o.B.hand_r);if(B.y>=.03)return;const d=H.clone().sub(B),L=d.length(),dy=H.y-.03;
+ const hz=new V3(B.x-H.x,0,B.z-H.z),hl=hz.length();if(hl<1e-4)hz.set(1,0,0);else hz.divideScalar(hl);
+ const NB=dy>=L?H.clone().add(new V3(0,-L,0)):H.clone().add(hz.multiplyScalar(Math.sqrt(L*L-dy*dy))).add(new V3(0,-dy,0));
+ st.quaternion.premultiply(new Q4().setFromUnitVectors(d.normalize(),H.clone().sub(NB).normalize()));st.position.copy(NB);st.updateMatrixWorld(true);};
+// caneleiras para o lado ('lado'): senta-se na anca do lado da bola, as duas pernas deitadas no chão uma em cima da outra
+// ao longo da linha da baliza, tronco direito, luva no alto junto ao poste; abrir a perna ('abre'): a perna do lado da bola
+// estica-se no chão até ao poste, a outra fica de joelhos. u = 0 (de joelhos) … 1 (no chão)
+M3.GKL={lado:{pel:[.14,-.04,.16],ro:.4,lean:.1,f1:[1.02,.06,.09],f2:[.92,.12,.27]},abre:{pel:[.2,0,.28],ro:.12,lean:.05,f1:[1.05,.14,.08]}};
+M3.gkLegs=(o,g,u,F,Rt,sR)=>{const B=o.B,U=new V3(0,1,0),base=wp(o.grp),C=M3.GKL[g.k],lado=g.k==='lado';
+ const toW=v=>base.clone().add(Rt.clone().multiplyScalar(v[0])).add(F.clone().multiplyScalar(v[1])).add(new V3(0,v[2],0));
+ const S=sR>0?'r':'l',O=sR>0?'l':'r';
+ const f0={l:wp(B.foot_l),r:wp(B.foot_r)},k0={l:wp(B.calf_l),r:wp(B.calf_r)};
+ const pel=B.pelvis,P0=wp(pel),P1=toW([sR*C.pel[0],C.pel[1],C.pel[2]]),PW=P0.clone().lerp(P1,u),dP=PW.clone().sub(P0);
+ const pl=PW.clone();pel.parent.worldToLocal(pl);pel.position.copy(pl);pel.updateMatrixWorld(true);
+ bend(pel,F.clone(),-sR*C.ro*u);
+ const sp=sR*(C.ro-C.lean)*u*.5;bend(B.spine_01,F.clone(),sp);bend(B.spine_02,F.clone(),sp);
+ const leg=(L,T,pole)=>ik2(B['thigh_'+L],B['calf_'+L],B['foot_'+L],T,pole);
+ if(lado){
+  leg(S,f0[S].clone().add(dP).lerp(toW([sR*C.f1[0],C.f1[1],C.f1[2]]),u),k0[S].clone().add(dP).lerp(toW([sR*.5,1.2,.3]),u));
+  leg(O,f0[O].clone().add(dP).lerp(toW([sR*C.f2[0],C.f2[1],C.f2[2]]),u),k0[O].clone().add(dP).lerp(toW([sR*.5,1.2,.55]),u));}
+ else{leg(S,f0[S].clone().add(dP).lerp(toW([sR*C.f1[0],C.f1[1],C.f1[2]]),u),k0[S].clone().add(dP).lerp(toW([sR*.5,.6,1.2]),u));
+  leg(O,f0[O],k0[O].clone().add(dP).add(F.clone().multiplyScalar(.3)));}
+ // luva: do lado dela sobe junto ao poste até à altura da bola (nos golos por cima fica curta); do outro lado fica no alto, aberta
+ const b=ballRaw(g.tc),bh=b[1],high=g.out==='golo'&&bh>.6;
+ const gl=sR<0?[sR*.78,.22,clamp(high?bh-.3:bh+.1,.3,.85)]:[-.55,.25,.82];
+ const h=B.hand_l,q0=h.quaternion.clone();
+ ik2(B.upperarm_l,B.lowerarm_l,h,wp(h).lerp(toW(gl),u),toW([-.95,-.3,.6]));
+ const q1=h.quaternion.clone();M3.handTo(o,'l',U.clone().multiplyScalar(.8).add(Rt.clone().multiplyScalar(-.35)),F.clone());
+ h.quaternion.slerpQuaternions(q1,h.quaternion.clone(),u);h.updateMatrixWorld(true);};
 M3.gkAt=(p,t)=>{let g=null;for(const x of M3.GKR)if(x.id===p.id&&t>=x.ts-.01)g=x;return g;};
 pose=(prev=>function(p,t){const o=p.o;
  if(!p.gk||!o||!o.mx||p.hid)return prev(p,t);
@@ -347,9 +384,12 @@ pose=(prev=>function(p,t){const o=p.o;
  const g=MX.ok?M3.gkAt(p,t):null;if(!g)return;
  // levanta-se: depressa se a equipa dele festeja (defesa decisiva), devagar se sofreu golo
  const win=WIN>=0&&WIN===p.team,gl=g.out==='golo';
- const tu=g.tc+(win?.25:gl?.95:g.k==='estica'?.6:.45),te=tu+(g.k==='estica'?.6:.35);
+ const chao=g.k==='estica'||g.k==='lado'||g.k==='abre',tu=g.tc+(win?.25:gl?.95:chao?.6:.45),te=tu+(chao?.6:.35);
  const u=sm((t-g.ts)/g.td)*(1-sm((t-tu)/(te-tu)));if(u<=0)return;
  const yaw=Math.PI/2-o.grp.rotation.y,F=new V3(Math.cos(yaw),0,Math.sin(yaw)),Rt=new V3(-F.z,0,F.x),sR=Math.sign(Rt.z*g.s)||1;
+ if(g.k==='lado'||g.k==='abre'){M3.gkLegs(o,g,u,F,Rt,sR);
+  if(o.rel&&o.stick){const M=o.B.hand_r.matrixWorld.clone().multiply(o.rel),P=new V3(),Q=new Q4(),S=new V3();M.decompose(P,Q,S);o.stick.position.copy(P);o.stick.quaternion.copy(Q);o.stick.updateMatrixWorld(true);M3.stickFloor(o);}
+  return;}
  // deitado: o braço da luva fica esticado por cima da cabeça (antes de rodar o corpo; depois fica junto ao chão)
  if(g.k==='estica'){const B=o.B,base=wp(o.grp);
   const T=base.clone().add(Rt.clone().multiplyScalar(sR*.42)).add(F.clone().multiplyScalar(.2)).add(new V3(0,1.3,0));
@@ -360,9 +400,59 @@ pose=(prev=>function(p,t){const o=p.o;
  const qY=new Q4().setFromAxisAngle(new V3(0,1,0),Math.PI/2-yaw),qR=new Q4().setFromAxisAngle(new V3(0,0,1),a);
  const off=new V3(px*(1-Math.cos(a)),-px*Math.sin(a),0).applyQuaternion(qY);
  o.grp.quaternion.copy(qY).multiply(qR);o.grp.position.add(off).add(Rt.clone().multiplyScalar(sR*g.sl*u));o.grp.updateMatrixWorld(true);
- if(o.rel&&o.stick){const M=o.B.hand_r.matrixWorld.clone().multiply(o.rel),P=new V3(),Q=new Q4(),S=new V3();M.decompose(P,Q,S);o.stick.position.copy(P);o.stick.quaternion.copy(Q);o.stick.updateMatrixWorld(true);}
+ if(o.rel&&o.stick){const M=o.B.hand_r.matrixWorld.clone().multiply(o.rel),P=new V3(),Q=new Q4(),S=new V3();M.decompose(P,Q,S);o.stick.position.copy(P);o.stick.quaternion.copy(Q);o.stick.updateMatrixWorld(true);M3.stickFloor(o);}
  if(o.blob)o.blob.position.set(o.grp.position.x,.004,o.grp.position.z);
 })(pose);
+// ===== guarda-redes novo (18/12/2026, Tripo + Mixamo): de joelhos pela animação «Kneeling», tronco inclinado para a frente,
+// luva livre aberta ao lado (a placa virada para a bola) e stick deitado no chão a tapar o espaço entre as caneleiras =====
+// M3.GKN: lean = inclinação do tronco (rad); glove = luva livre; blade/grip = ponta do stick e mão do stick ([lado, frente, altura], m)
+M3.GKN={lean:.25,glove:[-.56,.3,.52],blade:[-.2,.42,.03],grip:[.44,.16,.34]};
+// o boneco tem buracos pequenos nos olhos: com as duas faces desenhadas (as de dentro escuras) vê-se o olho escuro e não o fundo
+MX.gkMat=(f=>(map,p)=>{const m=f(map,p),ob=m.onBeforeCompile;m.side=THREE.DoubleSide;
+ m.onBeforeCompile=s=>{ob(s);s.fragmentShader=s.fragmentShader.replace('#include <roughnessmap_fragment>','if(!gl_FrontFacing)diffuseColor.rgb*=.05;\n#include <roughnessmap_fragment>');};return m;})(MX.gkMat);
+// eixos da mão em pose em T: direção dos dedos (f) e frente da placa da luva (n), no referencial do osso
+M3.gkAx=o=>{if(o.gkAx)return o.gkAx;const sv=o.bl.map(b=>[b.quaternion.clone(),b.position.clone()]);
+ for(const b of o.bl){b.quaternion.copy(b.userData.q0);b.position.copy(b.userData.p0);}o.root.updateMatrixWorld(true);
+ const fw=new V3(0,0,1).applyQuaternion(o.root.getWorldQuaternion(new Q4())),ax={};
+ for(const s of ['l','r']){const h=o.B['hand_'+s],Qi=h.getWorldQuaternion(new Q4()).invert();
+  ax[s]={f:wp(o.B['middle_01_'+s]).sub(wp(h)).normalize().applyQuaternion(Qi),n:fw.clone().applyQuaternion(Qi)};}
+ o.bl.forEach((b,i)=>{b.quaternion.copy(sv[i][0]);b.position.copy(sv[i][1]);});o.root.updateMatrixWorld(true);return o.gkAx=ax;};
+M3.handTo=(o,s,fW,nW)=>{const A=M3.gkAx(o)[s],h=o.B['hand_'+s];
+ const bas=(f,n)=>{f=f.clone().normalize();n=n.clone().sub(f.clone().multiplyScalar(n.dot(f))).normalize();
+  return new Q4().setFromRotationMatrix(new THREE.Matrix4().makeBasis(f,n,f.clone().cross(n)));};
+ const Qw=bas(fW,nW).multiply(bas(A.f,A.n).invert());
+ h.quaternion.copy(h.parent.getWorldQuaternion(new Q4()).invert().multiply(Qw));h.updateMatrixWorld(true);};
+actionOf=(prev=>function(p,t){const a=prev(p,t);if(!p.gk||!a||!a.stick||!(p.o&&p.o.mx&&MX.CLIP.kneel))return a;
+ const G=M3.GKN;a.stick={b:G.blade.slice(),t:G.grip.slice(),bl:0};return a;})(actionOf);
+MX.gkPose=(prev=>(p,t)=>{const o=p.o;if(!MX.CLIP.kneel&&MXB.kneel){const n=new Set(o.bl.map(b=>b.name)),c=MX.fbx(MXB.kneel).animations[0];
+  c.tracks=c.tracks.filter(x=>n.has(x.name.split('.')[0]));MX.CLIP.kneel=c;}
+ if(!MX.CLIP.kneel)return prev(p,t);
+ const B=o.B,bl=o.bl,pl=o.root,G=M3.GKN,sv=saveAmt(p,t);
+ for(let i=0;i<bl.length;i++){o.sq[i].copy(bl[i].quaternion);o.sp[i].copy(bl[i].position);}
+ const c=MX.CLIP.kneel;let a=o.act.kneel;if(!a)a=o.act.kneel=o.mixer.clipAction(c);
+ o.mixer.stopAllAction();a.play();a.time=(t+(p.team?0:1.7))%c.duration;o.mixer.update(0);o.cur=null;
+ const H=B.pelvis;H.position.x=H.userData.p0.x;H.position.z=H.userData.p0.z;// sem andar: o jogo é que põe o guarda-redes no sítio
+ const k=sm(sv*1.15);for(let i=0;i<bl.length;i++){const b=bl[i];b.quaternion.slerp(o.sq[i],k);b.position.lerp(o.sp[i],k);}
+ pl.updateMatrixWorld(true);
+ const yaw=yawOf(p,t),F=new V3(Math.cos(yaw),0,Math.sin(yaw)),Rt=new V3(-F.z,0,F.x),Lf=Rt.clone().negate(),U=new V3(0,1,0),base=wp(o.grp);
+ // tronco para a frente (menos quando vai à bola) e a cabeça a compensar para continuar a ver o jogo
+ const ln=G.lean*(1-k);bend(B.spine_01,Lf.clone(),ln*.3);bend(B.spine_02,Lf.clone(),ln*.4);bend(B.spine_03,Lf.clone(),ln*.3);
+ bend(B.neck_01,Lf.clone(),-ln*.45);bend(B.Head,Lf.clone(),-ln*.3);pl.updateMatrixWorld(true);
+ const toW=v=>base.clone().add(Rt.clone().multiplyScalar(v[0])).add(F.clone().multiplyScalar(v[1])).add(new V3(0,v[2],0));
+ const armTo=(sd,T,pole)=>{const L=sd>0?'l':'r';ik2(B['upperarm_'+L],B['lowerarm_'+L],B['hand_'+L],T,pole);};
+ // mão do stick: no sítio do stick (o stick já foi posto pela ponta e pela mão)
+ armTo(-1,toW(G.grip),toW([.95,-.25,.55]));
+ // luva livre: aberta ao lado; numa defesa vai à bola
+ const o0=toW([0,0,0]),b=ballRaw(t),bx=(b[0]-o0.x)*Rt.x+(b[2]-o0.z)*Rt.z,by=(b[0]-o0.x)*F.x+(b[2]-o0.z)*F.z;
+ const reach=[clamp(bx,-1,-.25),clamp(by,.2,.6),clamp(b[1]+.15,.35,1.3)],gp=lerp(G.glove,reach,sv);
+ armTo(1,toW(gp),toW([-.95,-.15,.55]));
+ // placas das luvas viradas para a bola: luva livre com os dedos para cima, a do stick com os dedos à volta do stick
+ const hb=new V3(b[0],b[1],b[2]).sub(wp(B.hand_l));hb.y=0;const nL=F.clone().lerp(hb.lengthSq()>1e-6?hb.normalize():F,.5*sv+.2).normalize();
+ M3.handTo(o,'l',U.clone().multiplyScalar(.85).add(Lf.clone().multiplyScalar(.3)).add(F.clone().multiplyScalar(.15)),nL);
+ const sd=new V3(0,1,0).applyQuaternion(o.stick.quaternion);
+ M3.handTo(o,'r',sd.clone().cross(U).normalize().multiplyScalar(Math.sign(sd.clone().cross(U).dot(F))||1).add(new V3(0,-.5,0)),F.clone().add(Rt.clone().multiplyScalar(.45)));
+ const look=new V3(b[0],b[1],b[2]).sub(wp(B.Head)),la=Math.atan2(look.dot(Rt),look.dot(F));
+ bend(B.neck_01,U.clone(),-clamp(la,-1,1)*.45);bend(B.Head,U.clone(),-clamp(la,-1,1)*.35);})(MX.gkPose);
 // ===== V6.83 · fintas: a bola vai de um lado para o outro no stick, o corpo inclina e quem defende vai para o lado errado =====
 // M3.DRB = [{id (quem leva a bola), def (quem é enganado), tc (momento em que passa), s (lado da finta, à direita = +1), a}]
 // fintas ao guarda-redes vêm do jogo (a.fake → M3.FK, em M3.gkPlan); dribles em jogo corrido: quem leva a bola passa perto
