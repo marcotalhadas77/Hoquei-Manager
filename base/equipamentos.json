@@ -1,0 +1,709 @@
+{
+ "jogo": "Hoquei Manager",
+ "tipo": "equipamentos",
+ "versao": 1,
+ "editor": "6.89",
+ "gravado": "2026-12-18T22:59:43.857Z",
+ "kits": {
+  "cl:Benfica": {
+   "m": {
+    "d": "lisa",
+    "a": "#d10d0d",
+    "b": "#ffffff",
+    "mangas": null,
+    "gola": {
+     "c": "#ffffff",
+     "f": "redonda",
+     "w": "media"
+    },
+    "ombros": {
+     "n": 3,
+     "modo": "ombro",
+     "c": "#ffffff"
+    },
+    "punho": null,
+    "faixa": {
+     "dir": "d",
+     "w": "media"
+    },
+    "rw": "med",
+    "lg": "fina",
+    "mp": "meio",
+    "inv": 0,
+    "pe": {
+     "n": 0,
+     "c": [
+      "#f2c200",
+      "#1b3f9c",
+      "#ffffff"
+     ],
+     "w": "media",
+     "f": "volta"
+    },
+    "num": "#ffffff",
+    "nome": null,
+    "numC": null,
+    "costas": "igual",
+    "numS": "simples",
+    "numZ": "medio",
+    "cx": {
+     "f": "nao",
+     "r": "quadrada",
+     "c": "#ffffff"
+    },
+    "cal": {
+     "c": "#ffffff",
+     "risca": {
+      "n": 0,
+      "c": "#d10d0d"
+     },
+     "bainha": "#d10d0d",
+     "num": true,
+     "numC": null,
+     "emb": true
+    },
+    "mei": {
+     "c": "#d10d0d",
+     "cano": "#ffffff",
+     "riscas": {
+      "n": 0,
+      "c": "#ffffff"
+     }
+    },
+    "joe": null
+   },
+   "alt": {
+    "d": "lisa",
+    "a": "#ffffff",
+    "b": "#d10d0d",
+    "mangas": null,
+    "gola": {
+     "c": "#d10d0d",
+     "f": "redonda",
+     "w": "media"
+    },
+    "ombros": {
+     "n": 0,
+     "modo": "ombro",
+     "c": "#ffffff"
+    },
+    "punho": null,
+    "faixa": {
+     "dir": "d",
+     "w": "media"
+    },
+    "rw": "med",
+    "lg": "fina",
+    "mp": "meio",
+    "inv": 0,
+    "pe": {
+     "n": 0,
+     "c": [
+      "#f2c200",
+      "#1b3f9c",
+      "#ffffff"
+     ],
+     "w": "media",
+     "f": "volta"
+    },
+    "num": "#141414",
+    "nome": null,
+    "numC": null,
+    "costas": "igual",
+    "numS": "simples",
+    "numZ": "medio",
+    "cx": {
+     "f": "nao",
+     "r": "quadrada",
+     "c": "#ffffff"
+    },
+    "cal": {
+     "c": "#ffffff",
+     "risca": {
+      "n": 0,
+      "c": "#ffffff"
+     },
+     "bainha": null,
+     "num": false,
+     "numC": null,
+     "emb": true
+    },
+    "mei": {
+     "c": "#ffffff",
+     "cano": null,
+     "riscas": {
+      "n": 0,
+      "c": "#ffffff"
+     }
+    },
+    "joe": null
+   },
+   "gk": {
+    "cam": "#f2b21b",
+    "cal": "#111111",
+    "can": "#f2b21b",
+    "num": "#111111"
+   }
+  },
+  "cl:Sporting": {
+   "m": {
+    "d": "listas",
+    "a": "#02381f",
+    "b": "#e1e3e2",
+    "mangas": null,
+    "gola": {
+     "c": null,
+     "f": "redonda",
+     "w": "media"
+    },
+    "ombros": {
+     "n": 0,
+     "modo": "ombro",
+     "c": "#ffffff"
+    },
+    "punho": null,
+    "faixa": {
+     "dir": "d",
+     "w": "media"
+    },
+    "rw": "med",
+    "lg": "fina",
+    "mp": "meio",
+    "inv": 0,
+    "pe": {
+     "n": 0,
+     "c": [
+      "#f2c200",
+      "#1b3f9c",
+      "#ffffff"
+     ],
+     "w": "media",
+     "f": "volta"
+    },
+    "num": "#111111",
+    "nome": "#111111",
+    "numC": "#ffffff",
+    "costas": "igual",
+    "numS": "duplo",
+    "numZ": "grande",
+    "cx": {
+     "f": "tudo",
+     "r": "quadrada",
+     "c": "#ffffff"
+    },
+    "cal": {
+     "c": "#02381f",
+     "risca": {
+      "n": 0,
+      "c": "#ffffff"
+     },
+     "bainha": null,
+     "num": false,
+     "numC": null,
+     "emb": true
+    },
+    "mei": {
+     "c": "#02381f",
+     "cano": null,
+     "riscas": {
+      "n": 0,
+      "c": "#ffffff"
+     }
+    },
+    "joe": null
+   },
+   "alt": {
+    "d": "lisa",
+    "a": "#ffffff",
+    "b": "#02381f",
+    "mangas": null,
+    "gola": {
+     "c": "#02381f",
+     "f": "redonda",
+     "w": "media"
+    },
+    "ombros": {
+     "n": 0,
+     "modo": "ombro",
+     "c": "#ffffff"
+    },
+    "punho": null,
+    "faixa": {
+     "dir": "d",
+     "w": "media"
+    },
+    "rw": "med",
+    "lg": "fina",
+    "mp": "meio",
+    "inv": 0,
+    "pe": {
+     "n": 0,
+     "c": [
+      "#f2c200",
+      "#1b3f9c",
+      "#ffffff"
+     ],
+     "w": "media",
+     "f": "volta"
+    },
+    "num": "#141414",
+    "nome": null,
+    "numC": null,
+    "costas": "igual",
+    "numS": "simples",
+    "numZ": "medio",
+    "cx": {
+     "f": "nao",
+     "r": "quadrada",
+     "c": "#e1e3e2"
+    },
+    "cal": {
+     "c": "#ffffff",
+     "risca": {
+      "n": 0,
+      "c": "#ffffff"
+     },
+     "bainha": null,
+     "num": false,
+     "numC": null,
+     "emb": true
+    },
+    "mei": {
+     "c": "#ffffff",
+     "cano": null,
+     "riscas": {
+      "n": 0,
+      "c": "#ffffff"
+     }
+    },
+    "joe": null
+   },
+   "gk": {
+    "cam": "#f2b21b",
+    "cal": "#111111",
+    "can": "#f2b21b",
+    "num": "#111111"
+   }
+  },
+  "cl:OC Barcelos": {
+   "m": {
+    "d": "lisa",
+    "a": "#e7e9ec",
+    "b": "#273a7b",
+    "mangas": null,
+    "gola": {
+     "c": null,
+     "f": "redonda",
+     "w": "media"
+    },
+    "ombros": {
+     "n": 0,
+     "modo": "ombro",
+     "c": "#ffffff"
+    },
+    "punho": null,
+    "faixa": {
+     "dir": "d",
+     "w": "media"
+    },
+    "rw": "med",
+    "lg": "fina",
+    "mp": "meio",
+    "inv": 0,
+    "pe": {
+     "n": 2,
+     "c": [
+      "#f2c200",
+      "#1b3f9c",
+      "#ffffff"
+     ],
+     "w": "media",
+     "f": "volta"
+    },
+    "num": "#141414",
+    "nome": null,
+    "numC": null,
+    "costas": "igual",
+    "numS": "simples",
+    "numZ": "medio",
+    "cx": {
+     "f": "nao",
+     "r": "quadrada",
+     "c": "#ffffff"
+    },
+    "cal": {
+     "c": "#111111",
+     "risca": {
+      "n": 0,
+      "c": "#ffffff"
+     },
+     "bainha": null,
+     "num": false,
+     "numC": null,
+     "emb": true
+    },
+    "mei": {
+     "c": "#e7e9ec",
+     "cano": null,
+     "riscas": {
+      "n": 0,
+      "c": "#ffffff"
+     }
+    },
+    "joe": null
+   },
+   "alt": {
+    "d": "lisa",
+    "a": "#1b2a5a",
+    "b": "#e7e9ec",
+    "mangas": null,
+    "gola": {
+     "c": "#e7e9ec",
+     "f": "redonda",
+     "w": "media"
+    },
+    "ombros": {
+     "n": 0,
+     "modo": "ombro",
+     "c": "#ffffff"
+    },
+    "punho": null,
+    "faixa": {
+     "dir": "d",
+     "w": "media"
+    },
+    "rw": "med",
+    "lg": "fina",
+    "mp": "meio",
+    "inv": 0,
+    "pe": {
+     "n": 0,
+     "c": [
+      "#f2c200",
+      "#1b3f9c",
+      "#ffffff"
+     ],
+     "w": "media",
+     "f": "volta"
+    },
+    "num": "#ffffff",
+    "nome": null,
+    "numC": null,
+    "costas": "igual",
+    "numS": "simples",
+    "numZ": "medio",
+    "cx": {
+     "f": "nao",
+     "r": "quadrada",
+     "c": "#ffffff"
+    },
+    "cal": {
+     "c": "#1b2a5a",
+     "risca": {
+      "n": 0,
+      "c": "#ffffff"
+     },
+     "bainha": null,
+     "num": false,
+     "numC": null,
+     "emb": true
+    },
+    "mei": {
+     "c": "#1b2a5a",
+     "cano": null,
+     "riscas": {
+      "n": 0,
+      "c": "#ffffff"
+     }
+    },
+    "joe": null
+   },
+   "gk": {
+    "cam": "#1d6b3a",
+    "cal": "#111111",
+    "can": "#1d6b3a",
+    "num": "#111111"
+   }
+  },
+  "cl:Juventude Pacense": {
+   "m": {
+    "d": "meio",
+    "a": "#efd305",
+    "b": "#0e4e0c",
+    "mangas": null,
+    "gola": {
+     "c": null,
+     "f": "redonda",
+     "w": "media"
+    },
+    "ombros": {
+     "n": 0,
+     "modo": "ombro",
+     "c": "#ffffff"
+    },
+    "punho": null,
+    "faixa": {
+     "dir": "d",
+     "w": "media"
+    },
+    "rw": "est",
+    "lg": "fina",
+    "mp": "esq",
+    "inv": 0,
+    "pe": {
+     "n": 0,
+     "c": [
+      "#f2c200",
+      "#1b3f9c",
+      "#ffffff"
+     ],
+     "w": "media",
+     "f": "volta"
+    },
+    "num": "#141414",
+    "nome": null,
+    "numC": null,
+    "costas": "igual",
+    "numS": "simples",
+    "numZ": "medio",
+    "cx": {
+     "f": "nao",
+     "r": "quadrada",
+     "c": "#efd305"
+    },
+    "cal": {
+     "c": "#111111",
+     "risca": {
+      "n": 0,
+      "c": "#ffffff"
+     },
+     "bainha": null,
+     "num": false,
+     "numC": null,
+     "emb": true
+    },
+    "mei": {
+     "c": "#efd305",
+     "cano": null,
+     "riscas": {
+      "n": 0,
+      "c": "#ffffff"
+     }
+    },
+    "joe": null
+   },
+   "alt": {
+    "d": "lisa",
+    "a": "#1b2a5a",
+    "b": "#efd305",
+    "mangas": null,
+    "gola": {
+     "c": "#efd305",
+     "f": "redonda",
+     "w": "media"
+    },
+    "ombros": {
+     "n": 0,
+     "modo": "ombro",
+     "c": "#ffffff"
+    },
+    "punho": null,
+    "faixa": {
+     "dir": "d",
+     "w": "media"
+    },
+    "rw": "med",
+    "lg": "fina",
+    "mp": "meio",
+    "inv": 0,
+    "pe": {
+     "n": 0,
+     "c": [
+      "#f2c200",
+      "#1b3f9c",
+      "#ffffff"
+     ],
+     "w": "media",
+     "f": "volta"
+    },
+    "num": "#ffffff",
+    "nome": null,
+    "numC": null,
+    "costas": "igual",
+    "numS": "simples",
+    "numZ": "medio",
+    "cx": {
+     "f": "nao",
+     "r": "quadrada",
+     "c": "#efd305"
+    },
+    "cal": {
+     "c": "#1b2a5a",
+     "risca": {
+      "n": 0,
+      "c": "#ffffff"
+     },
+     "bainha": null,
+     "num": false,
+     "numC": null,
+     "emb": true
+    },
+    "mei": {
+     "c": "#1b2a5a",
+     "cano": null,
+     "riscas": {
+      "n": 0,
+      "c": "#ffffff"
+     }
+    },
+    "joe": null
+   },
+   "gk": {
+    "cam": "#1d6b3a",
+    "cal": "#111111",
+    "can": "#1d6b3a",
+    "num": "#111111"
+   }
+  },
+  "nt:Portugal": {
+   "m": {
+    "d": "lisa",
+    "a": "#c8102e",
+    "b": "#046a38",
+    "mangas": null,
+    "gola": {
+     "c": "#046a38",
+     "f": "redonda",
+     "w": "media"
+    },
+    "ombros": {
+     "n": 1,
+     "modo": "ombro",
+     "c": "#046a38"
+    },
+    "punho": "#046a38",
+    "faixa": {
+     "dir": "d",
+     "w": "media"
+    },
+    "rw": "med",
+    "lg": "fina",
+    "mp": "meio",
+    "inv": 0,
+    "pe": {
+     "n": 0,
+     "c": [
+      "#f2c200",
+      "#1b3f9c",
+      "#ffffff"
+     ],
+     "w": "media",
+     "f": "volta"
+    },
+    "num": "#ffe900",
+    "nome": null,
+    "numC": null,
+    "costas": "igual",
+    "numS": "simples",
+    "numZ": "medio",
+    "cx": {
+     "f": "nao",
+     "r": "quadrada",
+     "c": "#ffffff"
+    },
+    "cal": {
+     "c": "#046a38",
+     "risca": {
+      "n": 1,
+      "c": "#c8102e"
+     },
+     "bainha": null,
+     "num": false,
+     "numC": null,
+     "emb": true
+    },
+    "mei": {
+     "c": "#c8102e",
+     "cano": "#046a38",
+     "riscas": {
+      "n": 0,
+      "c": "#ffffff"
+     }
+    },
+    "joe": null
+   },
+   "alt": {
+    "d": "lisa",
+    "a": "#ffffff",
+    "b": "#c8102e",
+    "mangas": null,
+    "gola": {
+     "c": "#c8102e",
+     "f": "redonda",
+     "w": "media"
+    },
+    "ombros": {
+     "n": 0,
+     "modo": "ombro",
+     "c": "#ffffff"
+    },
+    "punho": null,
+    "faixa": {
+     "dir": "d",
+     "w": "media"
+    },
+    "rw": "med",
+    "lg": "fina",
+    "mp": "meio",
+    "inv": 0,
+    "pe": {
+     "n": 0,
+     "c": [
+      "#f2c200",
+      "#1b3f9c",
+      "#ffffff"
+     ],
+     "w": "media",
+     "f": "volta"
+    },
+    "num": "#c8102e",
+    "nome": null,
+    "numC": null,
+    "costas": "igual",
+    "numS": "simples",
+    "numZ": "medio",
+    "cx": {
+     "f": "nao",
+     "r": "quadrada",
+     "c": "#ffffff"
+    },
+    "cal": {
+     "c": "#ffffff",
+     "risca": {
+      "n": 1,
+      "c": "#c8102e"
+     },
+     "bainha": null,
+     "num": false,
+     "numC": null,
+     "emb": true
+    },
+    "mei": {
+     "c": "#ffffff",
+     "cano": "#c8102e",
+     "riscas": {
+      "n": 0,
+      "c": "#ffffff"
+     }
+    },
+    "joe": null
+   },
+   "gk": {
+    "cam": "#f2b21b",
+    "cal": "#111111",
+    "can": "#f2b21b",
+    "num": "#111111"
+   }
+  }
+ }
+}

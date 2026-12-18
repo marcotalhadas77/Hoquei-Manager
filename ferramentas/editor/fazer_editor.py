@@ -6,9 +6,12 @@ e o boneco 3D pintado por zonas (ferramentas/editor/ed3d.js).
 
 O editor grava sozinho no navegador (localStorage) e «Exportar» cria equipamentos.json, que depois entra no jogo.
 
-Uso:  python ferramentas/editor/fazer_editor.py            -> versoes/Editor_equipamentos.html + cópia no Ambiente de Trabalho
+Uso:  python ferramentas/editor/fazer_editor.py            -> versoes/Editor_equipamentos.html + versoes/Editor de equipamentos.exe
+                                                            (ícone editor.ico, lançador EditorEquipamentos.cs como o do jogo)
+                                                            + o .exe copiado para o Ambiente de Trabalho
+      --sem-exe  só o HTML;  --sem-copia  não copia para o Ambiente de Trabalho
 """
-import json, os, shutil, sys
+import json, os, shutil, subprocess, sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(os.path.dirname(AQUI))
@@ -259,7 +262,8 @@ document.addEventListener('input',e=>{const t=e.target;if(t.dataset.col){set(t.d
 let tt;function toast(m,ms){const x=$('toast');x.textContent=m;x.style.display='block';clearTimeout(tt);tt=setTimeout(()=>x.style.display='none',ms||4200);}
 // ---------- exportar / importar ----------
 const PL=n=>n===1?'1 equipamento acertado':n+' equipamentos acertados';
-function ficheiro(){const kits={};for(const [k,v] of Object.entries(SAVED))if(BY[k])kits[k]=v;
+// cada equipamento acertado vai completo (o jogo não tem de adivinhar o que falta)
+function ficheiro(){const kits={};for(const k of Object.keys(SAVED))if(BY[k]&&stOf(k)==='m')kits[k]=kitOf(k);
  return JSON.stringify({jogo:'Hoquei Manager',tipo:'equipamentos',versao:1,editor:VERSAO,gravado:new Date().toISOString(),kits},null,1);}
 async function exportar(){const txt=ficheiro(),n=Object.values(JSON.parse(txt).kits).filter(v=>!v.same).length;
  if(typeof showSaveFilePicker==='function'){try{const h=await showSaveFilePicker({suggestedName:'equipamentos.json',types:[{description:'Equipamentos do Hoquei Manager',accept:{'application/json':['.json']}}]});
@@ -282,8 +286,17 @@ H = H.replace('__VERSAO__', VERSAO).replace('__ED3D__', ED3D)
 H = H.replace('__MODS__', MODS).replace('__LIB__', LIB)
 open(OUT, 'w', encoding='utf-8').write(H)
 print('ok', OUT, round(os.path.getsize(OUT) / 1024 / 1024, 1), 'MB')
+EXE = None
+if '--sem-exe' not in sys.argv:
+    # executável com o ícone da camisola: guarda o editor numa pasta da aplicação e abre-o numa janela do Edge
+    CSC = os.path.join(os.environ.get('WINDIR', r'C:\Windows'), 'Microsoft.NET', 'Framework64', 'v4.0.30319', 'csc.exe')
+    EXE = os.path.join(os.path.dirname(OUT), 'Editor de equipamentos.exe')
+    subprocess.run([CSC, '/nologo', '/codepage:65001', '/optimize+', '/target:winexe',
+                    '/win32icon:' + os.path.join(AQUI, 'editor.ico'), f'/resource:{OUT},editor.html',
+                    '/reference:System.Windows.Forms.dll', '/out:' + EXE, os.path.join(AQUI, 'EditorEquipamentos.cs')], check=True)
+    print('ok', EXE)
 if '--sem-copia' not in sys.argv:
     dt = os.path.join(os.path.expanduser('~'), 'Desktop')
     if os.path.isdir(dt):
-        shutil.copyfile(OUT, os.path.join(dt, 'Editor de equipamentos.html'))
+        shutil.copyfile(EXE or OUT, os.path.join(dt, 'Editor de equipamentos.exe' if EXE else 'Editor de equipamentos.html'))
         print('copiado para o Ambiente de Trabalho')

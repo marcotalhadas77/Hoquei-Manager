@@ -159,6 +159,11 @@ def _bonecos(s):
              "uniform float uWr,uDbg,uTop;uniform vec3 uCh;uniform vec4 uG,uNumR,uNameR,uCrestR;')", 'guarda-redes novo: queixo (uniforme)')
     s = once(s, "zSh=step(uG.x,y)*step(y,uTop)*(1.-zGl),",
              "zSh=step(uG.x,y)*step(y,uTop)*(1.-zGl)*(1.-step(ax,uCh.x)*step(uCh.y,y)*step(uCh.z,vB.z)),", 'guarda-redes novo: queixo')
+    # V6.90: cores das camisolas com a conversão sRGB (antes as camisolas escuras saíam mais claras do que são)
+    s = once(s, "MX.kitMat=(map,p)=>{const t=TEAM[p.team],C=c=>({value:new THREE.Color(c)});",
+             "MX.kitMat=(map,p)=>{const t=TEAM[p.team],C=c=>({value:new THREE.Color(c).convertSRGBToLinear()});", 'cores sRGB (jogadores)')
+    s = once(s, "MX.gkMat=(map,p)=>{const g=GKC[p.team],t=TEAM[p.team],C=c=>({value:new THREE.Color(c)});",
+             "MX.gkMat=(map,p)=>{const g=GKC[p.team],t=TEAM[p.team],C=c=>({value:new THREE.Color(c).convertSRGBToLinear()});", 'cores sRGB (guarda-redes)')
     return s
 
 
@@ -179,7 +184,8 @@ def montar():
     ordem = ler(AQUI, 'pav', 'ordem.txt').split()
     pav = '\n'.join(ler(AQUI, 'pav', n + '.js').rstrip() for n in ordem)
     base = _base(ler(AQUI, 'motor_base.js'), _pav(pav))
-    corpo = base + '\n' + _bonecos(ler(AQUI, 'bonecos.js')) + '\n' + ler(AQUI, 'jogo3d.js')
+    # V6.90: equip.js (equipamentos do editor) depois dos bonecos e antes do jogo3d.js; EQ3.after() depois do jogo3d.js
+    corpo = base + '\n' + _bonecos(ler(AQUI, 'bonecos.js')) + '\n' + ler(AQUI, 'equip.js') + '\n' + ler(AQUI, 'jogo3d.js') + '\nEQ3.after();\n'
     corpo = _global(corpo)
     motor = ('function m3dBoot(CFG){\n'
              'const ROOT=CFG.root,W3={},M3L=[];\n'
