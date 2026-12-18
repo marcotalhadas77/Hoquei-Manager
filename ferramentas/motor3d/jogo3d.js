@@ -178,11 +178,11 @@ M3.load=R=>{
    if(p.sur!==sur){p.sur=sur;p.chg=1;}if(p.chg){p.chg=0;M3.tex(p);}});}
  const pOf=pid=>pid!=null&&ACT[pid]?ACT[pid]:null,eOf=pid=>R.ents.find(e=>e.pid===pid);
  // ---- acontecimentos da bola ----
- EV.length=0;SAVES.length=0;LINES.length=0;for(const k in KO)delete KO[k];for(const k in SLOW)delete SLOW[k];
+ EV.length=0;SAVES.length=0;LINES.length=0;M3.FK=[];M3.DRB=[];for(const k in KO)delete KO[k];for(const k in SLOW)delete SLOW[k];
  WIN=-1;GOAL_T=1e9;T0=-.4;let tLast=0;const gkDef=pOf((R.ents.find(e=>e.gk&&e.team!==R.att)||{}).pid);
  const rr=(a,b)=>a+Math.random()*(b-a);
  for(let j=0;j<R.acts.length;j++){const a=R.acts[j],[t0,t1]=T3[j];tLast=t1;
-  if(a.k==='move'){const id=pOf(a.o),e=eOf(a.o);if(!id||!e)continue;const path=[];for(let u=t0;u<t1-.001;u+=.08)path.push([u,...at(e,inv(u))]);path.push([t1,...at(e,a.t1)]);
+  if(a.k==='move'){const id=pOf(a.o),e=eOf(a.o);if(!id||!e)continue;if(a.fake!=null)M3.FK.push({id,t0,t1,z:Zc(a.fake)});const path=[],af=j===0?atK:at;for(let u=t0;u<t1-.001;u+=.08)path.push([u,...af(e,inv(u))]);path.push([t1,...at(e,a.t1)]);
    const pv=EV[EV.length-1];if(pv&&pv.k==='carry'&&pv.id===id&&Math.abs(pv.t1-t0)<.03){pv.path.push(...path.slice(1));pv.t1=t1;if(H3[j]!=null)pv.hs=H3[j];}
    else EV.push({k:'carry',id,t0,t1,path,hs:H3[j]});}
   else if(a.k==='pass'&&(a.loose||a.f==null)){const to=pOf(a.to),et=eOf(a.to);const dest=et?at(et,a.t1):[0,0];
@@ -203,7 +203,15 @@ M3.load=R=>{
  // guarda-redes (V6.82): cada remate tem a sua reação (deitar-se, luva, mancha, picadinha) e a bola vai para onde ele não chega
  M3.GKR=[];if(gkDef)EV.forEach((e,i)=>{if(e.k==='shot')M3.gkPlan(e,EV[i-1],gkDef,AD,!!(R.fk||R.so),R);});
  // a bola começa no stick de quem a tem
- if(EV[0].k==='carry'){EV[0].path.unshift([T0,...EV[0].path[0].slice(1)]);EV[0].t0=T0;}
+ // (V6.83) em jogo corrido quem tem a bola já vem a patinar quando o lance abre (antes estava parado e arrancava de repente);
+ // nos livres diretos e penáltis fica parado à espera do apito
+ if(EV[0].k==='carry'){const P=EV[0].path,q0=P[0];let st=q0.slice(1);
+  if(!R.fk&&!R.so&&R.acts[0]&&R.acts[0].k!=='wait'){const qk=P.find(q=>q[0]>=q0[0]+.4)||P[P.length-1],dt=qk[0]-q0[0];
+   if(dt>.1){let vx=(qk[1]-q0[1])/dt,vz=(qk[2]-q0[2])/dt;const v=Math.hypot(vx,vz),k=v>4.5?4.5/v:1;vx*=k;vz*=k;
+    // pontos de 0,08 em 0,08 s, como o resto do caminho (o alisamento junta vizinhos e dobrava o caminho aqui)
+    const pts=[];for(let u=q0[0]-.08;u>T0-1e-6;u-=.08){const b=q0[0]-u;pts.unshift([u,clamp(q0[1]-vx*b,-19.2,19.2),clamp(q0[2]-vz*b,-9.3,9.3)]);}
+    if(pts.length){if(pts[0][0]>T0+1e-6)pts.unshift([T0,...pts[0].slice(1)]);else pts[0][0]=T0;st=pts[0].slice(1);P.unshift(...pts);BYID[EV[0].id].start=st;EV[0].t0=T0;}}}
+  if(EV[0].t0>T0){P.unshift([T0,...st]);EV[0].t0=T0;}}
  {const e=EV.find(x=>x.id),p=e?BYID[e.id]:null;M3B0=p?[p.start[0]+AD*.6,.036,p.start[1]]:[0,.036,0];}
  // ---- desfecho ----
  // festejos (V6.81): o estilo depende do golo (o jogo diz o contexto em R.cel)
@@ -238,11 +246,11 @@ M3.load=R=>{
   const Q=[];for(let i=i0+1;i<n1;i++){const sT=tot*(P[i][0]-ta)/(tz-ta);let k=1;while(k<n1-i0&&L[k]<sT)k++;const u=(sT-L[k-1])/((L[k]-L[k-1])||1),A=P[i0+k-1],B=P[i0+k];Q.push([P[i][0],A[1]+(B[1]-A[1])*u,A[2]+(B[2]-A[2])*u]);}
   for(let i=i0+1;i<n1;i++)P[i]=Q[i-i0-1];}
  for(const e of EV)if(e.k==='carry'){let P=e.path;for(let k=0;k<2;k++)P=P.map((q,i)=>i===0||i===P.length-1?q:[q[0],P[i-1][1]*.25+q[1]*.5+P[i+1][1]*.25,P[i-1][2]*.25+q[2]*.5+P[i+1][2]*.25]);e.path=P;e.f=trk(P);}
- // quem recebe a bola vai até ao caminho a patinar (no máximo um pouco mais depressa do que o caminho), sem esticões;
- // s = onde estava no passo anterior, para a velocidade não se somar de um passo para o outro
+ // quem recebe a bola vai até ao caminho a patinar, sem esticões (V6.83: antes ia a 7,5 m/s logo no 1.º instante e
+ // parecia dar um salto): a diferença entre onde está e o caminho desaparece aos poucos (0,3–0,7 s, com arranque suave)
  M3EX=(p,t,e,s)=>{if(e.k!=='carry'||e.id!==p.id||!e.f)return null;const P=e.f(t);if(e.t0<=T0+.001)return P;
-  const Q=e.f(t-DT),ps=Math.hypot(P[0]-Q[0],P[1]-Q[1])/DT,m=Math.max(7.5,ps*1.25+1)*DT,dx=P[0]-s.x,dz=P[1]-s.z,d=Math.hypot(dx,dz);
-  return d<=m?P:[s.x+dx/d*m,s.z+dz/d*m];};
+  if(!e.o3||t<e.o3.t-1e-6){const P0=e.f(t),dx=s.x-P0[0],dz=s.z-P0[1],d=Math.hypot(dx,dz);e.o3={t,dx,dz,tau:clamp(d/1.1,.3,.7)};}
+  const w=1-sm((t-e.o3.t)/e.o3.tau);return w<=0?P:[P[0]+e.o3.dx*w,P[1]+e.o3.dz*w];};
  SWING.length=0;for(const e of EV)if(e.k==='pass'||e.k==='shot')SWING.push({id:e.id,ws:e.t0-(e.k==='shot'?M3.WU:.2),st:e.t0,fe:e.t0+(e.k==='shot'?.26:.16),p:e.k==='shot'?(e.p||1):.42});
  CARRY.length=0;for(const e of EV)if(e.k==='carry')CARRY.push([e.id,e.t0,e.t1]);
  M3.tEnd=tLast+tail;T1=M3.tEnd+.6;N=Math.round((T1-T0)/DT)+1;
@@ -255,6 +263,7 @@ M3.load=R=>{
  // ---- golo: festejos variados (V6.81) — caminho e gesto do marcador, colegas, quem sofreu ----
  if(WIN>=0&&CS)M3.celPaths(CS,last,AD);
  for(const [t,x] of R.lines||[])LINES.push([fwd(t),x]);if(R.fin)LINES.push([(last&&last.k==='shot'?last.t1:tLast)+.02,R.fin]);
+ M3.dribles();
  CROWDU.uWS.value=WIN===0?0:1;
  // ---- simular e acertar o resto (árbitros, treinadores, rede) ----
  simulate();
@@ -275,14 +284,18 @@ hud=(prev=>function(t,rep){prev(t,rep);const R=M3.R;if(!R)return;const g=WIN>=0&
  const s=Math.round(R.min*60+M3.inv(Math.max(0,rep?Math.min(t,GOAL_T):t)));$('clk').textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');})(hud);
 // ---- passar o lance: lance inteiro na câmara TV e, nos golos, a repetição em câmara lenta ----
 M3.st=null;
-M3.play=o=>new Promise(res=>{o=o||{};const segs=[{a:-.3,b:M3.tEnd,r:1}];
+// (V6.83) a jogada passa um pouco mais devagar do que o tempo real (M3.RATE), para se ver bem quem passa e quem remata;
+// o festejo e a repetição ficam como estavam, e o relógio do jogo não muda
+M3.RATE=.85;
+M3.play=o=>new Promise(res=>{o=o||{};const r=o.rate||M3.RATE||1,g=WIN>=0?Math.min(M3.tEnd,GOAL_T+.3):M3.tEnd;
+ const segs=g<M3.tEnd-.01?[{a:-.3,b:g,r},{a:g,b:M3.tEnd,r:1}]:[{a:-.3,b:M3.tEnd,r}];
  if(WIN>=0&&o.rep!==false&&!(M3.R&&M3.R.noRep))segs.push({a:Math.max(-.3,GOAL_T-2.6),b:GOAL_T+.9,r:.5,rep:1});
  VIEW.k='all';VIEW.z=1;M3.st={segs,c:0,seg:-1,res,last:performance.now()};requestAnimationFrame(M3.loop);});
-M3.loop=now=>{const S=M3.st;if(!S)return;const dt=Math.min(.05,(now-S.last)/1000);S.last=now;S.c+=dt;
+M3.loop=now=>{const S=M3.st;if(!S)return;const dt=clamp((now-S.last)/1000,0,.05);S.last=Math.max(S.last,now);S.c+=dt;
  let c=S.c,i=0;const Q=S.segs;while(i<Q.length&&c>(Q[i].b-Q[i].a)/Q[i].r){c-=(Q[i].b-Q[i].a)/Q[i].r;i++;}
  if(i>=Q.length){M3.stop();return;}
  const q=Q[i],t=q.a+c*q.r;
- if(i!==S.seg){if(S.seg>=0){$('flash').classList.add('on');requestAnimationFrame(()=>requestAnimationFrame(()=>$('flash').classList.remove('on')));}S.seg=i;}
+ if(i!==S.seg){if(S.seg>=0&&q.rep){$('flash').classList.add('on');requestAnimationFrame(()=>requestAnimationFrame(()=>$('flash').classList.remove('on')));}S.seg=i;}
  try{frame(t,camAt(q.rep?'rep':'all',t));hud(t,!!q.rep);}catch(e){console.error(e);M3.stop();return;}
  requestAnimationFrame(M3.loop);};
 M3.stop=()=>{const S=M3.st;if(!S)return;M3.st=null;const nm=$('nm');if(nm)nm.style.opacity=0;S.res();};
@@ -291,7 +304,7 @@ M3.busy=()=>!!M3.st;
 M3.warm=()=>{try{frame(.5,camAt('all',.5));}catch(e){console.error(e);}};
 M3.resize=()=>{try{resize();}catch(e){}};
 // para os testes: o que o lance carregado tem (quem é quem, bola, festejos)
-M3.dbg=()=>({gkr:(M3.GKR||[]).map(g=>({...g})),shots:EV.filter(e=>e.k==='shot').map(e=>({t0:e.t0,t1:e.t1,to:e.to.slice(),out:e.out,lob:e.lob})),fans:[FANS.HOME,FANS.AWAY],ev2:EV.map(e=>({k:e.k,t0:e.t0,t1:e.t1,id:e.id})),SW:SWING.slice(),WIN,GOAL_T,T0,T1,ids:[...M3.AH,...M3.AA],ball:t=>ballRaw(t),pos:(id,t)=>basePos(BYID[id],t),p:id=>{const q=BYID[id];return {team:q.team,gk:!!q.gk,hid:!!q.hid,cel:q.cel,name:q.name,num:q.num,sur:q.sur};},TEAM:[{...TEAM[0]},{...TEAM[1]}],ev:EV.map(e=>e.k+':'+(e.id||'')+':'+e.t0.toFixed(2)+'-'+e.t1.toFixed(2))});
+M3.dbg=()=>({drb:(M3.DRB||[]).map(d=>({...d})),fk:(M3.FK||[]).slice(),gkr:(M3.GKR||[]).map(g=>({...g})),shots:EV.filter(e=>e.k==='shot').map(e=>({t0:e.t0,t1:e.t1,to:e.to.slice(),out:e.out,lob:e.lob})),fans:[FANS.HOME,FANS.AWAY],ev2:EV.map(e=>({k:e.k,t0:e.t0,t1:e.t1,id:e.id})),SW:SWING.slice(),WIN,GOAL_T,T0,T1,ids:[...M3.AH,...M3.AA],ball:t=>ballRaw(t),pos:(id,t)=>basePos(BYID[id],t),p:id=>{const q=BYID[id];return {team:q.team,gk:!!q.gk,hid:!!q.hid,cel:q.cel,name:q.name,num:q.num,sur:q.sur};},TEAM:[{...TEAM[0]},{...TEAM[1]}],ev:EV.map(e=>e.k+':'+(e.id||'')+':'+e.t0.toFixed(2)+'-'+e.t1.toFixed(2))});
 // ===== V6.82 · guarda-redes: reage a cada remate (deita-se para o lado, luva, mancha, picadinha) =====
 // Antes ficava parado ao meio e a bola entrava ao lado dele (nos penáltis parecia desviar-se). Agora cada remate tem
 // uma reação e a bola vai para onde ele não chega (golo) ou para onde ele está (defesa).
@@ -317,6 +330,12 @@ M3.gkPlan=(e,pv,gid,AD,fk,R)=>{const rr=(a,b)=>a+Math.random()*(b-a);
    else if(r<(fk?.82:.75)){k='luva';sv=1;to[1]=rr(.55,.85);to[2]=clamp(gz+side*rr(.25,.6),-.8,.8);}                         // defesa alta com a luva
    else{k='mancha';sv=1;to[1]=rr(.15,.45);to[2]=clamp(gz+side*rr(0,.25),-.8,.8);}}}                                          // fecha-se e a bola bate-lhe no corpo
  else if(Math.random()<.55){k='estica';ts=Math.max(e.t0+.1,e.t1-.3);s=Math.sign(to[2])||side;}                  // ao lado ou ao poste: vai ao chão tarde
+ // finta ao guarda-redes (V6.83): no golo ele vai para o lado da finta e a bola entra do outro; na defesa não se deixa enganar
+ const fm=M3.FK.find(f=>f.id===e.id&&f.t1<=e.t0+.08&&f.t1>e.t0-1.5);
+ if(fm&&!e.lob){const fs=Math.sign(fm.z-gz)||1,tc=fm.t1-Math.min(.42,(fm.t1-fm.t0)*.45);sv=0;M3.DRB.push({id:e.id,def:gid,tc,w:[AD*16.4,fm.z],a:.4});
+  if(out==='golo'){k='estica';s=fs;ts=tc-.24;to[2]=clamp(-fs*rr(.35,.62),-.72,.72);to[1]=rr(.06,.35);}
+  else if(out==='defesa'){k='estica';s=-fs;ts=Math.max(e.t0-.08,e.t1-.32);to[1]=rr(.05,.2);to[2]=clamp(-fs*rr(.45,.8),-.8,.8);}
+  else{k='estica';s=fs;ts=tc-.24;}}
  if(!k)return;
  if(sv)SAVES.push({id:gid,t:e.t1});
  const P={estica:[1.38,.06,.3],luva:[.32,.18,.22],mancha:[0,0,.2],picada:[0,0,.25],nada:[.6,.05,.16]}[k];
@@ -344,6 +363,33 @@ pose=(prev=>function(p,t){const o=p.o;
  if(o.rel&&o.stick){const M=o.B.hand_r.matrixWorld.clone().multiply(o.rel),P=new V3(),Q=new Q4(),S=new V3();M.decompose(P,Q,S);o.stick.position.copy(P);o.stick.quaternion.copy(Q);o.stick.updateMatrixWorld(true);}
  if(o.blob)o.blob.position.set(o.grp.position.x,.004,o.grp.position.z);
 })(pose);
+// ===== V6.83 · fintas: a bola vai de um lado para o outro no stick, o corpo inclina e quem defende vai para o lado errado =====
+// M3.DRB = [{id (quem leva a bola), def (quem é enganado), tc (momento em que passa), s (lado da finta, à direita = +1), a}]
+// fintas ao guarda-redes vêm do jogo (a.fake → M3.FK, em M3.gkPlan); dribles em jogo corrido: quem leva a bola passa perto
+// de um adversário que está à frente (até 2 por condução)
+M3.dribles=()=>{const out=[],dirAt=(e,t)=>{const a=e.f(Math.max(e.t0,t-.08)),b=e.f(Math.min(e.t1,t+.08));let fx=b[0]-a[0],fz=b[1]-a[1];const L=Math.hypot(fx,fz);
+  return {fx:L?fx/L:1,fz:L?fz/L:0,sp:L/((Math.min(e.t1,t+.08)-Math.max(e.t0,t-.08))||1)};};
+ for(const d of M3.DRB){const e=EV.find(q=>q.k==='carry'&&q.id===d.id&&q.f&&d.tc>=q.t0-.05&&d.tc<=q.t1+.05);if(!e)continue;
+  const C=e.f(d.tc),D=dirAt(e,d.tc);d.s=Math.sign((d.w[0]-C[0])*-D.fz+(d.w[1]-C[1])*D.fx)||1;out.push(d);}
+ for(const e of EV){if(e.k!=='carry'||!e.f||e.t1-e.t0<.6)continue;const team=BYID[e.id].team;let n=out.filter(q=>q.id===e.id).length;
+  for(const p of [...M3.AH,...M3.AA].map(id=>BYID[id]).filter(q=>q.team!==team&&!q.gk&&!q.hid)){let best=null;
+   for(let t=e.t0+.3;t<=e.t1-.1;t+=.04){const D=dirAt(e,t);if(D.sp<2.5)continue;const ko=(KO[p.id]||[]).find(o=>t>=o.a&&t<=o.b);if(!ko)continue;
+    const C=e.f(t),Q=ko.f(t),dx=Q[0]-C[0],dz=Q[1]-C[1],dd=Math.hypot(dx,dz);
+    if(dd<1.8&&dx*D.fx+dz*D.fz>-.3&&(!best||dd<best.dd))best={t,dd,s:Math.sign(dx*-D.fz+dz*D.fx)||1};}
+   if(best&&n<2&&!out.some(q=>q.id===e.id&&Math.abs(q.tc-best.t)<.7)){out.push({id:e.id,def:p.id,tc:best.t,s:best.s,a:.3+Math.random()*.1});n++;}}}
+ M3.DRB=out;M3DRB=out.length?M3.drb:null;};
+// bola no stick: primeiro mostra-a para o lado da finta, depois puxa-a para o outro (≈0,3 s antes de passar)
+M3.drb=(id,t)=>{let v=0;for(const d of M3.DRB)if(d.id===id){const x1=(t-(d.tc-.3))/.15,x2=(t-(d.tc-.02))/.15;v+=d.a*d.s*(Math.exp(-x1*x1)-1.2*Math.exp(-x2*x2));}return v;};
+actionOf=(prev=>function(p,t){const a=prev(p,t);if(!M3.DRB||!M3.DRB.length||p.gk||p.ref)return a;
+ for(const d of M3.DRB){
+  // quem finta: o corpo vai com a bola (primeiro para o lado da finta, depois para o outro)
+  if(d.id===p.id){if(carrierAt(t)!==p.id)continue;const x1=(t-(d.tc-.3))/.17,x2=(t-(d.tc-.02))/.17;a.sl=(a.sl||0)+.22*d.s*(Math.exp(-x1*x1)-1.1*Math.exp(-x2*x2));}
+  // quem é enganado: estica o stick para o lado da finta e inclina-se, já tarde
+  else if(d.def===p.id){const x=(t-(d.tc-.2))/.22,w=Math.exp(-x*x);if(w<.02)continue;
+   const q=basePos(p,t),C=basePos(BYID[d.id],t),yaw=yawOf(p,t),sd=Math.sign((C[0]-q[0])*-Math.sin(yaw)+(C[1]-q[1])*Math.cos(yaw))||1;
+   const b=a.stick?a.stick.b:[.2,.55,.03],tp=a.stick?a.stick.t:[-.08,.18,.9];
+   a.stick=Object.assign({},a.stick||{},{b:lerp(b,[sd*.45,1.05,.03],w),t:lerp(tp,[sd*.12,.42,.72],w),bl:0});a.sl=(a.sl||0)+sd*.2*w;}}
+ return a;})(actionOf);
 M3.snap=(t,k)=>{frame(t,typeof k==='object'?k:camAt(k||'all',t));hud(t,false);return cv.toDataURL('image/jpeg',.85);};
 M3.dispose=()=>{M3.st=null;for(const [t,f,o] of M3L)removeEventListener(t,f,o);M3L.length=0;
  try{SC.traverse(o=>{if(o.geometry)o.geometry.dispose();const m=o.material;if(m)(Array.isArray(m)?m:[m]).forEach(x=>{for(const k in x){const v=x[k];if(v&&v.isTexture)v.dispose();}x.dispose();});});}catch(e){}

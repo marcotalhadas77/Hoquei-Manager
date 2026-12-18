@@ -55,6 +55,11 @@ def _base(s, pav):
     s = once(s, 's.x=clamp(s.x+s.vx*DT,-19.4,19.4);s.z=clamp(s.z+s.vz*DT,-9.45,9.45);',
              's.x=clamp(s.x+s.vx*DT,-19.4,19.4);s.z=clamp(s.z+s.vz*DT,-9.45,9.45);if(M3EX){const ox=i?p.tr[i*2-2]:s.x,oz=i?p.tr[i*2-1]:s.z,X2=M3EX(p,t,e,{x:ox,z:oz});if(X2){s.x=X2[0];s.z=X2[1];s.vx=(s.x-ox)/DT;s.vz=(s.z-oz)/DT;}}', 'condução exata')
     s = once(s, 'if(p.team===0&&!p.gk&&t>GOAL_T+.6)', 'if(WIN>=0&&p.team===1-WIN&&!p.gk&&!p.up&&t>GOAL_T+.6)', 'cabeça em baixo')
+    # V6.83 fintas: a bola vai de um lado para o outro no stick de quem a leva (M3DRB, posto pelo jogo3d.js) e o corpo inclina (act.sl)
+    s = once(s, 'WIN=1,M3EX=null;', 'WIN=1,M3EX=null,M3DRB=null;', 'M3DRB')
+    s = once(s, 'w=Math.sin(t*7.5+BYID[id].num)*.2;return [', 'w=Math.sin(t*7.5+BYID[id].num)*.2+(M3DRB?M3DRB(id,t):0);return [', 'finta: bola')
+    s = once(s, 'const dr=Math.sin(t*7.5+p.num)*.2;', 'const dr=Math.sin(t*7.5+p.num)*.2+(M3DRB?M3DRB(p.id,t):0);', 'finta: stick')
+    s = once(s, 'bend(pel,fwdAx.clone(),sway);', 'bend(pel,fwdAx.clone(),sway+(act.sl||0));', 'finta: corpo')
     s = once(s, 'const CROWDU={uTime:{value:0},uJump:{value:0}};', 'const CROWDU={uTime:{value:0},uJump:{value:0},uWS:{value:1}};', 'CROWDU')
     # o arranque não começa a animação nem tira o «a montar»: avisa o jogo (M3.ok / M3.fail)
     s = once(s, "window.READY=1;await window.MXDONE;$('load').remove();requestAnimationFrame(loop);",
