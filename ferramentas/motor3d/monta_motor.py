@@ -62,6 +62,9 @@ def _base(s, pav):
     s = once(s, "else if(recv[p.id]){const D=recv[p.id];", "else if(recv[p.id]&&M3PRI&&M3PRI(p.id,t)){T=M3PRI(p.id,t);k=4;v=8.5;}\n   else if(recv[p.id]){const D=recv[p.id];", 'primeira: receção')
     s = once(s, 'w=Math.sin(t*7.5+BYID[id].num)*.2;return [', 'w=Math.sin(t*7.5+BYID[id].num)*.2+(M3DRB?M3DRB(id,t):0);return [', 'finta: bola')
     s = once(s, 'const dr=Math.sin(t*7.5+p.num)*.2;', 'const dr=Math.sin(t*7.5+p.num)*.2+(M3DRB?M3DRB(p.id,t):0);', 'finta: stick')
+    # V6.86 picadinha: a bola sobe logo do stick, passa alta por cima do guarda-redes (pico em e.lp do caminho, altura e.arc) e cai na baliza
+    s = once(s, "else if(e.k==='shot'){ball=lerp(e.b0,e.to,u);ball[1]=l1(e.b0[1],e.to[1],u)+Math.sin(u*Math.PI)*.12;}",
+             "else if(e.k==='shot'){ball=lerp(e.b0,e.to,u);ball[1]=l1(e.b0[1],e.to[1],u)+(e.lp?(u<e.lp?1-((e.lp-u)/e.lp)**2:1-((u-e.lp)/(1-e.lp))**2)*e.arc:Math.sin(u*Math.PI)*.12);}", 'picadinha: bola')
     # V6.85: nos remates depois de conduzir a bola acompanha o stick enquanto quem remata se vira para a baliza (M3STK: [para onde, 0…1])
     s = once(s, 'const F=[Math.cos(y),Math.sin(y)],Rr=[-F[1],F[0]],w=Math.sin(t*7.5+BYID[id].num)*.2+(M3DRB?M3DRB(id,t):0);return [s.x+F[0]*.62+Rr[0]*(.12+w),.036,s.z+F[1]*.62+Rr[1]*(.12+w)];};',
              'const K3=M3STK?M3STK(id,t,y):null,y3=K3?K3[0]:y,k3=K3?K3[1]:0,F=[Math.cos(y3),Math.sin(y3)],Rr=[-F[1],F[0]],w=(Math.sin(t*7.5+BYID[id].num)*.2+(M3DRB?M3DRB(id,t):0))*(1-k3),fo=.62-.12*k3,so=.12+.08*k3;return [s.x+F[0]*fo+Rr[0]*(so+w),.036,s.z+F[1]*fo+Rr[1]*(so+w)];};', 'remate: bola no stick')
