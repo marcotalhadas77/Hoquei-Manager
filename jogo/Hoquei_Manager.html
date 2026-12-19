@@ -6210,6 +6210,7 @@ function play(home,away,label,round,knockout,fixture={}){
         returning.add(id);m54[id]=(m54[id]??0)+10;
       }
       recoverBench(called,five,opening,10);
+      if(elapsed===20)h701Rest(called,opening);
     }
     for(const id of returning){
       const player=state.players[id];
@@ -8432,7 +8433,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 7.00</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 7.01</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -46592,6 +46593,27 @@ function h99Sweep(s){
 }
 validate=(prev=>function(s,...a){const r=prev.call(this,s,...a);try{if(r){r.h99n=null;h99Sweep(r);}}catch(e){console.error(e);}return r;})(validate);
 renderView=(prev=>function(...a){try{h99Sweep();}catch(e){console.error(e);}return prev.apply(this,a);})(renderView);
+
+// ===== V7.01 · recuperação ao intervalo =====
+const H701={min:10,rate:.85};
+function h701Rest(ids,opening){
+  for(const id of ids??[]){
+    const p=state.players[id],o=opening?.[id];
+    if(!p||o==null||!(p.fitness<o))continue;
+    p.fitness=Math.min(o,p.fitness+H701.rate*H701.min);
+  }
+}
+queueMinute=(prev=>function(live){
+  const r=prev(live);
+  try{
+    if(live&&!live.ht701&&!live.et&&!live.so&&live.minute>=25&&live.minute<matchLength){
+      live.ht701=1;
+      h701Rest(live.called,live.openingEnergy);
+      h701Rest(live.opponentCalled,live.openingEnergy);
+    }
+  }catch(e){console.error(e);}
+  return r;
+})(queueMinute);
 
 // ===== V3.1 · Menu lateral, Gabinete e cor do clube =====
 const navGroups=[['Equipa',['Gabinete','Plantel','Calendário','Tática','Treino']],['Próximo jogo',['Adversário','Bilheteira e viagem']],['Competições',['Ligas','Taças','Europa-WSE','América-CPRS','World','Seleções']],['Clube',['Objetivos da direção','Imprensa e adeptos','Finanças','Mercado']],['Carreira',['Treinador','Ranking Clubes']]];
