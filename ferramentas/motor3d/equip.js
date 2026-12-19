@@ -114,7 +114,7 @@ float dLine(vec2 p,vec2 a,vec2 b){vec2 d=normalize(b-a);return abs((p.x-a.x)*d.y
     if(sl&&uSlvOn>.5)sh=uSlv;
     if(uCbN>.5&&!sl&&!(bk&&uCbF>.5)){for(int i=0;i<3;i++){if(float(i)>=uCbN)break;float y1=1.362-float(i)*uCbW,y0=y1-uCbW;if(y>y0&&y<=y1)sh=i==0?uCb0:(i==1?uCb1:uCb2);}}
     if(uLdN>.5&&!sl&&ax>.10&&y>uY.x&&y<1.29){for(int i=0;i<3;i++){if(float(i)>=uLdN)break;float off=(float(i)-(uLdN-1.)*.5)*(uLdW*2.+.009);if(abs(vB.z+.012-off)<uLdW)sh=uLdC;}}
-    if(uOmbN>.5&&uOmbM<.5&&ax>.085&&ax<uSE&&(sl||y>1.455)){float zz=vB.z+.035;if(sl){float cy=x<0.?uArmC.x:uArmC.z,cz=x<0.?uArmC.y:uArmC.w;zz=atan(vB.z-cz,y-cy)*.048+cz+.035;}for(int i=0;i<3;i++){if(float(i)>=uOmbN)break;float off=(float(i)-(uOmbN-1.)*.5)*(uOmbW*2.+.011);if(abs(zz-off)<uOmbW+.0005)sh=uOmbC;}}
+    bool fx=uOmbN<1.5&&uOmbW>.03;if(uOmbN>.5&&uOmbM<.5&&ax>.085&&ax<uSE&&(y>1.455||(sl&&fx))){float zz=vB.z+.035,ow=uOmbN>1.5?.006:uOmbW;if(sl&&fx){float cy=x<0.?uArmC.x:uArmC.z,cz=x<0.?uArmC.y:uArmC.w;zz=atan(vB.z-cz,y-cy)*.048+cz+.035;}for(int i=0;i<3;i++){if(float(i)>=uOmbN)break;float off=(float(i)-(uOmbN-1.)*.5)*.024;if(abs(zz-off)<ow+.0005)sh=uOmbC;}}
     float sE=uSE;if(sl){float cy=x<0.?uArmC.x:uArmC.z,cz=x<0.?uArmC.y:uArmC.w;float f=atan(vB.z-cz,y-cy);if(f<0.)f+=6.2831853;float ff=f/6.2831853*16.;int k0=int(floor(ff));float t=ff-float(k0);if(k0>15)k0=15;int k1=k0+1;if(k1>15)k1=0;float e0=0.,e1=0.;
      for(int i=0;i<16;i++){if(i==k0)e0=x<0.?uAL[i]:uAR[i];if(i==k1)e1=x<0.?uAL[i]:uAR[i];}sE=mix(e0,e1,t);}
     if(uBmN>.5&&sl){float e1=sE-.032,g=.008,T=uBmN*2.*uBmW+(uBmN-1.)*g,s0=uBmP<.5?e1-T:uBmP<1.5?(uSl+.01+uSE-.032-T)*.5:uSl+.012;for(int i=0;i<3;i++){if(float(i)>=uBmN)break;float c=s0+uBmW+float(i)*(uBmW*2.+g);if(abs(ax-c)<uBmW)sh=uBmC;}}

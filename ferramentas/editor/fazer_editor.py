@@ -246,7 +246,7 @@ function parts(){const c=C_(),K=kitOf(cur);
  if(tab==='gk'){const g=K.gk;return [['gkc','Cores',g.cam,'Camisola, calções, caneleiras'],['gkn','Número e nome',g.num,{sem:'Sem contorno',simples:'Contorno simples',duplo:'Contorno duplo'}[g.numS||'simples']]];}
  const k=part(K),bm=k.bm||{n:0},om=k.ombros||{n:0};
  const L=[['cam','Camisola',k.a,(DES.find(d=>d[0]===k.d)||[0,''])[1]],
-  ['man','Mangas',k.mangas||k.a,om.n&&om.w==='faixa'?(om.n===1?'Faixa ao comprido':pl(om.n,'faixa ao comprido','faixas ao comprido')):om.n?pl(om.n,'risca ao comprido','riscas ao comprido'):bm.n?pl(bm.n,'faixa à volta','faixas à volta'):'Sem riscas'],
+  ['man','Mangas',k.mangas||k.a,om.n===1&&om.w==='faixa'?'Faixa ao comprido':om.n?pl(om.n,'risca ao comprido','riscas ao comprido'):bm.n?pl(bm.n,'faixa à volta','faixas à volta'):'Sem riscas'],
   ['gol','Gola',k.gola.c||k.a,{fina:'Fina',media:'Média',larga:'Larga'}[k.gola.w||'media']],
   ['num','Número e nome',k.num,k.nf&&k.nf!=='nao'?'Nas costas e à frente':'Nas costas'],
   ['cal','Calções',k.cal.c,k.cal.risca&&k.cal.risca.n?'Com riscas':'Lisos'],
@@ -283,7 +283,7 @@ function ctl(){const c=C_(),st=stOf(cur),p=PARENT(c),P=parts();
   else if(PT==='man'){const bm=k.bm||{n:0};
    h+=G_('Cores',R_('Mangas',COL('mangas',1))+R_('Punho',COL('punho',1)));
    h+=G_('Faixas à volta da manga',R_('Quantas',SEG('bm.n',NOSI,0))+(bm.n?R_('Largura',SEG('bm.w',[['fina','Fina'],['media','Média'],['larga','Larga'],['muito','Muito larga']],'media'))+R_('Onde',SEG('bm.onde',[['punho','Junto ao punho'],['meio','A meio da manga'],['ombro','Junto ao ombro']],'punho'))+R_('Cor',COL('bm.c')):''),'Na horizontal, à volta do braço.');
-   h+=G_('Riscas e faixa ao comprido',R_('Quantas',SEG('ombros.n',NOSI))+(k.ombros.n?R_('Grossura',SEG('ombros.w',[['fina','Fina'],['media','Média'],['grossa','Grossa'],['faixa','Faixa larga']],'fina'))+R_('Cor',COL('ombros.c')):''),'Do pescoço, por cima do ombro, até ao fim da manga. «Faixa larga» com 1 = a faixa da manga do FC Porto.');}
+   h+=G_('Riscas ao comprido',R_('Quantas',SEG('ombros.n',NOSI))+(k.ombros.n===1?R_('Grossura',SEG('ombros.w',[['fina','Fina'],['media','Média'],['grossa','Grossa'],['faixa','Faixa larga']],'fina')):'')+(k.ombros.n?R_('Cor',COL('ombros.c')):''),'Do pescoço, por cima do ombro, até ao fim da manga. Com 1 risca podes escolher a grossura («Faixa larga» = a manga do FC Porto).');}
   else if(PT==='gol')h+=G_('Gola',R_('Largura',SEG('gola.w',[['fina','Fina'],['media','Média'],['larga','Larga']]))+R_('Cor',COL('gola.c',1)));
   else if(PT==='num'){
    h+=G_('Número nas costas',R_('Tamanho',SEG('numZ',[['pequeno','Pequeno'],['medio','Médio'],['grande','Grande']]))+R_('Cor',COL('num'))+R_('Contorno',SEG('numS',CONT,'simples'))+(k.numS!=='sem'?R_('Cor do contorno',COL('numC',1,'automático')):''));
