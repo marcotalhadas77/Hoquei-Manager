@@ -44,7 +44,7 @@ body{margin:0;background:#0b0f17;color:#e8ecf3;font-family:Archivo,system-ui,san
 .top .st{color:#8a93a6;font-size:.8rem;text-align:right;white-space:nowrap}.top .st b{color:#ffd56e}
 .btn{background:#1b2333;border:1px solid #ffffff26;color:#e8ecf3;border-radius:8px;padding:7px 13px;font:inherit;font-weight:700;cursor:pointer}
 .btn:hover{border-color:#ffd56e88}.btn.gold{background:#ffd56e;color:#1a1200;border-color:#ffd56e}.btn[disabled]{opacity:.4;cursor:default}
-.grid{display:grid;grid-template-columns:300px minmax(0,1fr) 450px;gap:12px;flex:1;min-height:0}
+.grid{display:grid;grid-template-columns:290px minmax(0,1fr) 540px;gap:12px;flex:1;min-height:0}
 .card{background:#121826;border:1px solid #ffffff22;border-radius:12px;overflow:hidden;display:flex;flex-direction:column;min-height:0}
 .card>header{display:flex;justify-content:space-between;align-items:center;padding:9px 14px;border-bottom:1px solid #ffffff14;gap:10px}
 .card>header b{text-transform:uppercase;letter-spacing:.05em;display:flex;gap:8px;align-items:center;font-size:.85rem}
@@ -80,11 +80,22 @@ body{margin:0;background:#0b0f17;color:#e8ecf3;font-family:Archivo,system-ui,san
 .game canvas{position:absolute;inset:0}
 .note{padding:7px 14px;color:#8a93a6;font-size:.8rem;border-top:1px solid #ffffff10}
 .note b{color:#ffd56e;font-weight:700}
-.ctl{overflow:auto;flex:1;padding:4px 0}
-.sec{padding:9px 14px;border-bottom:1px solid #ffffff0e}
-.sec h4{margin:0 0 7px;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:#aab3c5}
-.sec.info{background:#2b3a5a55;color:#cfe0ff;font-size:.85rem}.sec.info b{color:#fff}
-.row{display:grid;grid-template-columns:96px 1fr;gap:8px;align-items:center;margin:5px 0}
+.ctlw{display:grid;grid-template-columns:136px minmax(0,1fr);flex:1;min-height:0}
+.rail{display:flex;flex-direction:column;gap:3px;padding:10px 7px;border-right:1px solid #ffffff12;background:#0f1420;overflow:auto}
+.rail button{display:grid;grid-template-columns:16px 1fr;gap:9px;align-items:center;text-align:left;background:none;border:0;border-radius:9px;padding:9px 8px;color:#cfd5e1;font:inherit;font-weight:800;cursor:pointer;line-height:1.2}
+.rail button i{width:16px;height:16px;border-radius:4px;border:1px solid #ffffff66;box-shadow:0 0 0 1px #0006}
+.rail button small{display:block;font-weight:500;color:#8a93a6;font-size:.72rem;margin-top:2px}
+.rail button:hover{background:#ffffff0a}.rail button.on{background:#ffd56e1f;box-shadow:inset 3px 0 0 #ffd56e;color:#fff}.rail button.on small{color:#e8d9a8}
+.ctl{overflow:auto;flex:1;padding:2px 0 12px;min-width:0}
+.ptit{padding:12px 14px 4px}.ptit h3{margin:0;font-size:1.02rem;text-transform:uppercase;letter-spacing:.06em;display:flex;align-items:center;gap:8px}.ptit h3:before{content:"";width:9px;height:9px;border-radius:50%;background:#ffd56e}
+.ptit p{margin:3px 0 0;color:#8a93a6;font-size:.82rem}
+.grp{margin:9px 12px 0;padding:9px 12px 7px;background:#0d121d;border:1px solid #ffffff14;border-radius:10px}
+.grp h4{margin:0 0 4px;font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:#ffd56e}
+.grp .hint{color:#8a93a6;font-size:.78rem;margin:-1px 0 5px}
+.row1{margin:4px 0 8px}
+.info{margin:9px 12px 0;padding:8px 12px;border-radius:10px;background:#2b3a5a55;color:#cfe0ff;font-size:.84rem}.info b{color:#fff}
+
+.row{display:grid;grid-template-columns:110px 1fr;gap:8px;align-items:center;margin:5px 0}
 .row>span{color:#cfd5e1}
 .seg{display:flex;flex-wrap:wrap;gap:4px}
 .seg button{background:#0b0f17;border:1px solid #ffffff24;color:#cfd5e1;border-radius:7px;padding:3px 8px;font:inherit;font-size:.85rem;cursor:pointer}
@@ -95,12 +106,12 @@ body{margin:0;background:#0b0f17;color:#e8ecf3;font-family:Archivo,system-ui,san
 .sw.clip{outline:2px dashed #ffd56e;outline-offset:2px}
 .cp{width:22px;height:22px;padding:0;border-radius:5px;border:1px solid #ffffff30;background:#ffffff10;color:#e8ecf3;font-size:13px;line-height:1;cursor:pointer}
 .cp:hover{border-color:#ffd56e;color:#ffd56e}
-.clipbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.clipbar>span:first-child{font-weight:700}.clipbar button{margin-left:auto;background:none;border:0;color:#9aa3b2;cursor:pointer;font-size:14px}
+.clipbar{margin:9px 12px 0;padding:7px 12px;border-radius:10px;background:#ffd56e14;border:1px solid #ffd56e44;display:flex;align-items:center;gap:8px;flex-wrap:wrap}.clipbar>span:first-child{font-weight:700}.clipbar button{margin-left:auto;background:none;border:0;color:#9aa3b2;cursor:pointer;font-size:14px}
 .sw:hover{outline:2px solid #ffd56e}
 .off{color:#8a93a6;font-size:.8rem}
 .chk{display:flex;align-items:center;gap:6px;cursor:pointer;color:#cfd5e1}
 .foot{display:flex;gap:6px;flex-wrap:wrap;padding:10px 14px;border-top:1px solid #ffffff14;background:#0f1420}
-@media(max-width:1500px){.grid{grid-template-columns:250px minmax(0,1fr) 400px}.top .help{font-size:.76rem}.views{grid-template-columns:minmax(0,.65fr) minmax(0,1.6fr)}.hero h3{font-size:1.1rem}}
+@media(max-width:1500px){.grid{grid-template-columns:240px minmax(0,1fr) 470px}.ctlw{grid-template-columns:118px minmax(0,1fr)}#realK{display:none}.row{grid-template-columns:92px 1fr}.top .help{font-size:.76rem}.views{grid-template-columns:minmax(0,.65fr) minmax(0,1.6fr)}.hero h3{font-size:1.1rem}}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#ffd56e;color:#1a1200;font-weight:800;padding:10px 18px;border-radius:10px;box-shadow:0 8px 30px #0008;display:none;max-width:760px;text-align:center;z-index:9}
 </style></head><body><div class="wrap">
 <div class="top"><div class="logo">HOQUEI<small>MANAGER</small></div><div class="t">Editor de equipamentos</div>
@@ -119,7 +130,7 @@ body{margin:0;background:#0b0f17;color:#e8ecf3;font-family:Archivo,system-ui,san
     <div class="note">É o <b>boneco 3D do jogo</b>, pintado como fica nos lances: muda com cada escolha. Arrasta para o rodar.</div></section>
   </div>
  </section>
- <section class="card"><header><b>Escolhas</b><small id="kitTab">Principal</small></header><div class="ctl" id="ctl"></div>
+ <section class="card"><header><b>Escolhas</b><small id="kitTab">Principal</small></header><div class="ctlw"><nav class="rail" id="rail"></nav><div class="ctl" id="ctl"></div></div>
   <div class="foot"><button class="btn" id="auto">Tirar da camisola</button><button class="btn gold" id="next">Seguinte ›</button></div></section>
 </div></div><div class="toast" id="toast"></div><input type="file" id="file" accept=".json,application/json" hidden>
 <script>__LIB__</script><script>__MODS__</script>
@@ -140,7 +151,7 @@ function kitData(c){if(c.kit)return c.kit;const p=PARENT(c);if(p&&p.kit)return p
 function autoKit(c){const k=kitData(c),a=k.a,b=k.b&&k.b!==a?k.b:ink(a);
  const d=k.p==='v'?'riscas':k.p==='h'?'listas':'lisa';
  const main={d,a,b,mangas:k.s&&dist(k.s,a)>90?k.s:null,gola:{c:null,f:'redonda',w:'media'},ombros:{n:0,modo:'ombro',c:W},punho:null,faixa:{dir:'d',w:'media'},rw:'med',lg:'fina',mp:'meio',inv:0,
-  pe:{n:0,c:['#f2c200','#1b3f9c','#ffffff'],w:'media',f:'volta'},cor:null,lado:{n:0,c:'#ffffff',w:'media'},gd:{dir:'v',onde:'meio',w:'media'},nf:'nao',nomeS:'simples',nomeC:null,num:ink(a),nome:null,numC:null,costas:'igual',numS:'simples',numZ:'medio',cx:{f:'nao',r:'quadrada',c:d==='lisa'?'#ffffff':(lum(b)>lum(a)?b:a)},
+  pe:{n:0,c:['#f2c200','#1b3f9c','#ffffff'],w:'media',f:'volta'},cor:null,lado:{n:0,c:'#ffffff',w:'media'},bm:{n:0,c:'#ffffff',w:'media',onde:'punho'},gd:{dir:'v',onde:'meio',w:'media'},nf:'nao',nomeS:'simples',nomeC:null,num:ink(a),nome:null,numC:null,costas:'igual',numS:'simples',numZ:'medio',cx:{f:'nao',r:'quadrada',c:d==='lisa'?'#ffffff':(lum(b)>lum(a)?b:a)},
   cal:{c:lum(a)>.6?K:a,risca:{n:0,c:W},bainha:null,num:false,numC:null,emb:true},mei:{c:a,cano:null,riscas:{n:0,c:W}},joe:null};
  const alt=JSON.parse(JSON.stringify(main));alt.d='lisa';alt.a=lum(a)>.6?'#1b2a5a':W;alt.b=a;alt.mangas=null;alt.num=ink(alt.a);alt.cal.c=alt.a;alt.mei.c=alt.a;alt.gola.c=a;
  return {m:main,alt,gk:{cam:lum(a)>.55?'#1d6b3a':'#f2b21b',cal:K,can:lum(a)>.55?'#1d6b3a':'#f2b21b',num:K,numS:'simples',numC:null,nomeS:'simples',nomeC:null}};}
@@ -150,6 +161,8 @@ function fill(t,s){if(s==null||typeof s!=='object'||Array.isArray(s))return s===
 // ---------- gravado ----------
 let SAVED={},FIRST=false;
 try{const r=localStorage.getItem(LS);if(r)SAVED=JSON.parse(r).kits||{};else FIRST=true;}catch{FIRST=true;}
+function mig(v){if(!v||typeof v!=='object')return v;for(const t of ['m','alt']){const k=v[t],o=k&&k.ombros;if(o&&o.modo==='volta'){if(o.n&&!(k.bm&&k.bm.n))k.bm={n:o.n,c:o.c||'#ffffff',w:o.w==='grossa'?'larga':(o.w||'fina'),onde:'punho'};k.ombros={...o,n:0,modo:'ombro'};}}return v;}
+for(const k of Object.keys(SAVED))mig(SAVED[k]);
 let lastSave=null,saveT=null;
 function persist(){clearTimeout(saveT);saveT=setTimeout(()=>{try{localStorage.setItem(LS,JSON.stringify({versao:1,gravado:Date.now(),kits:SAVED}));lastSave=new Date();status();}catch(e){toast('Não foi possível gravar neste computador: usa «Exportar» para não perder o trabalho.');}},250);}
 const isB=c=>Boolean(c&&c.t==='cl'&&c.par);
@@ -197,7 +210,7 @@ function list(){const L=shown(),q=$('q').value.trim();let h='',lastG=null;
 function status(){const n=Object.keys(SAVED).filter(k=>!SAVED[k].same&&BY[k]).length,cl=CL.filter(c=>c.t==='cl').length,nt=CL.length-cl;
  $('st').innerHTML=`<b>${n}</b> acertados · ${cl} clubes e ${nt} seleções<br>${lastSave?'Gravado às '+lastSave.toLocaleTimeString('pt-PT',{hour:'2-digit',minute:'2-digit'}):'Grava sozinho'}`;}
 function hero(){const c=C_(),k=kitOf(cur),p=PARENT(c);
- $('hero').style.setProperty('--c1',(k.m.cor||(Array.isArray(c.rgb)?'#'+c.rgb.map(v=>(v|0).toString(16).padStart(2,'0')).join(''):(c.t==='nt'&&c.col&&c.col[0])||k.m.a))+'99');
+ $('hero').style.setProperty('--c1',gameColour(c,k)+'99');
  const kick=c.t==='nt'?'Seleção nacional':esc(COUNTRIES[c.co]+' · '+c.lg)+(p?' · Equipa B do '+esc(p.n):'');
  $('hero').innerHTML=`${c.crest?`<img src="${c.crest}" alt=""${c.t==='nt'?' style="width:60px;height:40px;border-radius:3px"':''}>`:badge(c)}<div><div class="k">${kick}</div><h3>${esc(c.n)}</h3><small style="color:#cfd5e1">${c.t==='nt'?'Camisola em base/camisolas/selecoes':esc(c.pv||'')}</small></div><div class="sp"></div>
  <div class="pills">${[['m','Principal'],['alt','Alternativo'],['gk','Guarda-redes']].map(([v,l])=>`<button data-tab="${v}" class="${tab===v?'on':''}">${l}</button>`).join('')}</div>`;
@@ -219,47 +232,78 @@ function get(p){return p.split('.').reduce((o,k)=>o==null?o:o[k],part(kitOf(cur)
 // mexer num automático (ou numa equipa B igual à principal) passa-o a acertado por ti, a partir do que está a ver
 function set(p,v){if(stOf(cur)!=='m')SAVED[cur]=JSON.parse(JSON.stringify(kitOf(cur)));else SAVED[cur]=kitOf(cur);
  const ks=p.split('.'),last=ks.pop();const o=ks.reduce((o,k)=>o[k]??(o[k]={}),part(SAVED[cur]));o[last]=v;persist();}
-function ctl(){let h='';const c=C_(),st=stOf(cur),p=PARENT(c);
- if(CLIP)h+=`<div class="sec clipbar"><span>Cor copiada</span><span class="sw" style="background:${CLIP};cursor:default"></span><b>${CLIP}</b><span class="off">cola-a no quadrado com contorno dourado</span><button data-clipx title="Deixar de mostrar a cor copiada">✕</button></div>`;
- if(st==='b')h+=`<div class="sec info">Esta equipa B usa o equipamento do <b>${esc(p?p.n:'clube principal')}</b> (só o emblema é o dela). Se mudares alguma coisa aqui, passa a ter equipamento próprio.</div>`;
- if(tab==='gk'){h+=`<div class="sec"><h4>Guarda-redes</h4><div class="row"><span>Camisola</span>${COL('cam')}</div><div class="row"><span>Calções</span>${COL('cal')}</div><div class="row"><span>Caneleiras</span>${COL('can')}</div><div class="row"><span>Número e nome</span>${COL('num')}</div>
-  <div class="row"><span>Contorno do número</span>${SEG('numS',[['sem','Sem'],['simples','Simples'],['duplo','Duplo']],'simples')}</div>${(get('numS')||'simples')!=='sem'?`<div class="row"><span>Cor do contorno do número</span>${COL('numC',1,'automático')}</div>`:''}
-  <div class="row"><span>Contorno do nome</span>${SEG('nomeS',[['sem','Sem'],['simples','Simples'],['duplo','Duplo']],'simples')}</div>${(get('nomeS')||'simples')!=='sem'?`<div class="row"><span>Cor do contorno do nome</span>${COL('nomeC',1,'automático')}</div>`:''}</div>
-  <div class="sec off">O guarda-redes não usa meias à vista: tem as caneleiras. As luvas são pretas. A cor tem de ser diferente das camisolas das duas equipas.</div>`;}
- else{const k=part(kitOf(cur));
- if(tab==='m')h+=`<div class="sec"><h4>${c.t==='nt'?'Cor da seleção no jogo':'Cor do clube no jogo'}</h4><div class="row"><span>Cor principal</span>${COL('cor',1,'automática')}</div><div class="off" style="margin-top:4px">É a cor da faixa de cima das páginas do jogo. Automática = a que o jogo tira da camisola ou do emblema. Vês como fica na faixa por cima do boneco.</div></div>`;
- h+=`<div class="sec"><h4>Camisola</h4><div class="row"><span>Desenho</span>${SEG('d',[['lisa','Lisa'],['riscas','Riscas verticais'],['meio','1 risca vertical'],['meio2','2 riscas verticais'],['linv','Linhas verticais'],['listas','Listas horizontais'],['linh','Linhas horizontais'],['linx','Linhas cruzadas'],['metade','Metade e metade'],['degrade','Degradê'],['faixa1','1 faixa diagonal'],['faixa2','2 faixas diagonais']])}</div>
-  <div class="row"><span>Cor principal</span>${COL('a')}</div>${k.d!=='lisa'?`<div class="row"><span>${k.d.startsWith('lin')?'Cor das linhas':(k.d==='meio'||k.d==='meio2')?(k.d==='meio2'?'Cor das riscas':'Cor da risca'):'2.ª cor'}</span>${COL('b')}</div>`:''}
-  ${k.d==='riscas'||k.d==='listas'?`<div class="row"><span>Largura</span>${SEG('rw',[['est','Estreitas'],['med','Médias'],['lar','Largas']])}</div>`:''}${k.d==='degrade'?`<div class="row"><span>Sentido</span>${SEG('gd.dir',[['v','De cima para baixo'],['h','Da esquerda para a direita']],'v')}</div>${(get('gd.dir')||'v')==='v'?`<div class="row"><span>Onde muda</span>${SEG('gd.onde',[['cima','Mais acima'],['meio','Ao meio'],['baixo','Mais abaixo']],'meio')}</div>`:''}<div class="row"><span>Passagem</span>${SEG('gd.w',[['curta','Curta'],['media','Média'],['longa','Longa']],'media')}</div>`:''}${k.d==='riscas'||k.d==='listas'||k.d==='metade'||k.d==='degrade'?`<div class="row"><span>Ordem</span>${SEG('inv',[[0,'Normal'],[1,'Invertida']])}</div>`:''}${(k.d==='meio'||k.d==='meio2')?`<div class="row"><span>Onde</span>${SEG('mp',[['meio','Ao meio'],['esq','À esquerda'],['dir','À direita'],['dois','Dos dois lados']])}</div><div class="row"><span>Largura</span>${SEG('rw',[['est','Estreita'],['med','Média'],['lar','Larga']])}</div>`:''}${k.d.startsWith('lin')?`<div class="row"><span>Espaço entre linhas</span>${SEG('rw',[['est','Juntas'],['med','Normal'],['lar','Afastadas']])}</div><div class="row"><span>Grossura</span>${SEG('lg',[['fina','Finas'],['grossa','Grossas']])}</div>`:''}
-  ${k.d==='faixa1'||k.d==='faixa2'?`<div class="row"><span>Faixa</span>${SEG('faixa.dir',[['d','Do ombro direito'],['e','Do ombro esquerdo']])}</div><div class="row"><span>Largura</span>${SEG('faixa.w',[['fina','Fina'],['media','Média'],['larga','Larga']])}</div>`:''}
-  <div class="row"><span>Mangas</span>${COL('mangas',1)}</div>
-  <div class="row"><span>Riscas de lado</span>${SEG('lado.n',[[0,'Nenhuma'],[1,'1'],[2,'2'],[3,'3']],0)}</div>${(get('lado.n')||0)>0?`<div class="row"><span>Cor das riscas de lado</span>${COL('lado.c')}</div><div class="row"><span>Largura</span>${SEG('lado.w',[['fina','Finas'],['media','Médias'],['larga','Largas']],'media')}</div>`:''}</div>
- <div class="sec"><h4>Faixas no peito</h4><div class="row"><span>Quantas</span>${SEG('pe.n',[[0,'Nenhuma'],[1,'1'],[2,'2'],[3,'3']])}</div>${[0,1,2].filter(i=>i<k.pe.n).map(i=>`<div class="row"><span>Cor da ${i+1}.ª faixa</span>${COL('pe.c.'+i)}</div>`).join('')}${k.pe.n?`<div class="row"><span>Largura</span>${SEG('pe.w',[['fina','Fina'],['media','Média'],['larga','Larga']])}</div><div class="row"><span>Onde</span>${SEG('pe.f',[['volta','À frente e atrás'],['frente','Só à frente']])}</div>`:''}</div>
- <div class="sec"><h4>Costas e número</h4><div class="row"><span>Costas</span>${k.d==='lisa'?'<span class="off">A camisola é lisa: as costas são iguais.</span>':SEG('costas',[['igual','Com o desenho'],['lisa','Lisas']])}</div>
-  <div class="row"><span>Número à frente</span>${SEG('nf',[['nao','Não'],['esq','À esquerda'],['meio','Ao meio']],'nao')}</div>
-  <div class="row"><span>Tamanho do número nas costas</span>${SEG('numZ',[['pequeno','Pequeno'],['medio','Médio'],['grande','Grande']])}</div>
-  <div class="row"><span>Cor do número</span>${COL('num')}</div>
-  <div class="row"><span>Contorno do número</span>${SEG('numS',[['sem','Sem'],['simples','Simples'],['duplo','Duplo']],'simples')}</div>${k.numS!=='sem'?`<div class="row"><span>Cor do contorno do número</span>${COL('numC',1,'automático')}</div>`:''}
-  <div class="row"><span>Cor do nome</span>${COL('nome',1,'igual ao número')}</div>
-  <div class="row"><span>Contorno do nome</span>${SEG('nomeS',[['sem','Sem'],['simples','Simples'],['duplo','Duplo']],'simples')}</div>${(k.nomeS||'simples')!=='sem'?`<div class="row"><span>Cor do contorno do nome</span>${COL('nomeC',1,'automático')}</div>`:''}
-  <div class="row"><span>Caixa</span>${SEG('cx.f',[['nao','Sem caixa'],['num','Só o número'],['tudo','Nome e número']])}</div>${k.cx.f!=='nao'?`<div class="row"><span>Forma</span>${SEG('cx.r',[['quadrada','Quadrada'],['redonda','Arredondada']])}</div><div class="row"><span>Cor da caixa</span>${COL('cx.c')}</div>`:''}</div>
- <div class="sec"><h4>Gola</h4><div class="row"><span>Largura</span>${SEG('gola.w',[['fina','Fina'],['media','Média'],['larga','Larga']])}</div><div class="row"><span>Cor</span>${COL('gola.c',1)}</div></div>
- <div class="sec"><h4>Riscas nas mangas</h4><div class="row"><span>Quantas</span>${SEG('ombros.n',[[0,'Nenhuma'],[1,'1'],[2,'2'],[3,'3']])}</div>
-  ${k.ombros.n?`<div class="row"><span>Onde</span>${SEG('ombros.modo',[['ombro','Por cima do ombro'],['volta','À volta da manga']])}</div><div class="row"><span>Grossura</span>${SEG('ombros.w',[['fina','Fina'],['media','Média'],['grossa','Grossa']],'fina')}</div><div class="row"><span>Cor</span>${COL('ombros.c')}</div>`:''}</div>
- <div class="sec"><h4>Punho</h4><div class="row"><span>Cor</span>${COL('punho',1)}</div></div>
- <div class="sec"><h4>Calções</h4><div class="row"><span>Cor</span>${COL('cal.c')}</div><div class="row"><span>Risca lateral</span>${SEG('cal.risca.n',[[0,'Nenhuma'],[1,'1'],[2,'2'],[3,'3']])}</div>
-  ${k.cal.risca.n?`<div class="row"><span>Cor da risca</span>${COL('cal.risca.c')}</div>`:''}<div class="row"><span>Bainha</span>${COL('cal.bainha',1)}</div>
-  <div class="row"><span>Número</span><label class="chk"><input type="checkbox" data-chk="cal.num" ${k.cal.num?'checked':''}> número em baixo, numa perna</label></div><div class="row"><span>Emblema</span><label class="chk"><input type="checkbox" data-chk="cal.emb" ${k.cal.emb!==false?'checked':''}> emblema em baixo, na outra perna</label></div>
-  <div class="row"><span>Lado do número</span>${SEG('cal.numL',[['e','Número à esquerda · emblema à direita'],['d','Número à direita · emblema à esquerda']],'e')}</div>${k.cal.num?`<div class="row"><span>Cor do número</span>${COL('cal.numC',1,'automático')}</div>`:''}</div>
- <div class="sec"><h4>Meias</h4><div class="row"><span>Cor</span>${COL('mei.c')}</div><div class="row"><span>Cano</span>${COL('mei.cano',1)}</div>
-  <div class="row"><span>Riscas</span>${SEG('mei.riscas.n',[[0,'Nenhuma'],[1,'1'],[2,'2'],[3,'3'],['todas','Às riscas']])}</div>${k.mei.riscas.n?`<div class="row"><span>Cor das riscas</span>${COL('mei.riscas.c')}</div>`:''}</div>
- <div class="sec"><h4>Joelheiras</h4><div class="row"><span>Cor</span>${COL('joe',1,'brancas (como vêm)')}</div></div>`;
- if(tab==='alt')h+=`<div class="sec off">O alternativo é usado quando as cores das duas equipas são parecidas.</div>`;}
+// ---------- escolhas arrumadas por partes (V6.92): coluna das partes à esquerda, só a parte escolhida à direita ----------
+let PT='cam';
+const DES=[['lisa','Lisa'],['riscas','Riscas verticais'],['meio','1 risca vertical'],['meio2','2 riscas verticais'],['linv','Linhas verticais'],['listas','Listas horizontais'],['linh','Linhas horizontais'],['linx','Linhas cruzadas'],['metade','Metade e metade'],['degrade','Degradê'],['faixa1','1 faixa diagonal'],['faixa2','2 faixas diagonais']];
+const NOSI=[[0,'Nenhuma'],[1,'1'],[2,'2'],[3,'3']];
+const CONT=[['sem','Sem'],['simples','Simples'],['duplo','Duplo']];
+const R_=(l,c)=>`<div class="row"><span>${l}</span>${c}</div>`;
+const G_=(t,b,hint)=>`<div class="grp"><h4>${t}</h4>${hint?`<div class="hint">${hint}</div>`:''}${b}</div>`;
+const pl=(n,a,b)=>n+' '+(n===1?a:b);
+function hexOfRgb(a){return '#'+a.map(v=>(v|0).toString(16).padStart(2,'0')).join('');}
+function gameColour(c,k){return k.m.cor||(Array.isArray(c.rgb)?hexOfRgb(c.rgb):(c.t==='nt'&&c.col&&c.col[0])||k.m.a);}
+function parts(){const c=C_(),K=kitOf(cur);
+ if(tab==='gk'){const g=K.gk;return [['gkc','Cores',g.cam,'Camisola, calções, caneleiras'],['gkn','Número e nome',g.num,{sem:'Sem contorno',simples:'Contorno simples',duplo:'Contorno duplo'}[g.numS||'simples']]];}
+ const k=part(K),bm=k.bm||{n:0},om=k.ombros||{n:0};
+ const L=[['cam','Camisola',k.a,(DES.find(d=>d[0]===k.d)||[0,''])[1]],
+  ['man','Mangas',k.mangas||k.a,om.n&&om.w==='faixa'?(om.n===1?'Faixa ao comprido':pl(om.n,'faixa ao comprido','faixas ao comprido')):om.n?pl(om.n,'risca ao comprido','riscas ao comprido'):bm.n?pl(bm.n,'faixa à volta','faixas à volta'):'Sem riscas'],
+  ['gol','Gola',k.gola.c||k.a,{fina:'Fina',media:'Média',larga:'Larga'}[k.gola.w||'media']],
+  ['num','Número e nome',k.num,k.nf&&k.nf!=='nao'?'Nas costas e à frente':'Nas costas'],
+  ['cal','Calções',k.cal.c,k.cal.risca&&k.cal.risca.n?'Com riscas':'Lisos'],
+  ['mei','Meias',k.mei.c,k.mei.riscas&&k.mei.riscas.n?'Com riscas':'Lisas']];
+ if(tab==='m')L.push(['cor','Cor no jogo',gameColour(c,K),K.m.cor?'Escolhida por ti':'Automática']);
+ return L;}
+function ctl(){const c=C_(),st=stOf(cur),p=PARENT(c),P=parts();
+ if(!P.some(x=>x[0]===PT))PT=P[0][0];
+ $('rail').innerHTML=P.map(([id,n,col,sub])=>`<button data-pt="${id}" class="${PT===id?'on':''}"><i style="background:${col||'#888'}"></i><span>${n}<small>${esc(sub)}</small></span></button>`).join('');
+ const cur_=P.find(x=>x[0]===PT);let h='';
+ if(CLIP)h+=`<div class="clipbar"><span>Cor copiada</span><span class="sw" style="background:${CLIP};cursor:default"></span><b>${CLIP}</b><span class="off">cola-a no quadrado com contorno dourado</span><button data-clipx title="Deixar de mostrar a cor copiada">✕</button></div>`;
+ if(st==='b')h+=`<div class="info">Esta equipa B usa o equipamento do <b>${esc(p?p.n:'clube principal')}</b> (só o emblema é o dela). Se mudares alguma coisa aqui, passa a ter equipamento próprio.</div>`;
+ if(tab==='alt')h+=`<div class="info">O alternativo é usado quando as cores das duas equipas são parecidas.</div>`;
+ const T={cam:'O desenho e as cores do corpo da camisola.',man:'Cor das mangas e do punho, faixas à volta da manga e riscas ao comprido.',gol:'A gola à volta do pescoço.',num:'Número e nome nas costas, número pequeno à frente e caixa.',cal:'Cor, riscas de lado, bainha, número e emblema.',mei:'Meias e joelheiras.',cor:'A cor que o jogo usa para este '+(c.t==='nt'?'país':'clube')+'.',gkc:'O guarda-redes tem de ter uma cor diferente das camisolas das duas equipas.',gkn:'O nome tem a mesma cor do número.'};
+ h+=`<div class="ptit"><h3>${cur_[1]}</h3><p>${T[PT]}</p></div>`;
+ if(tab==='gk'){
+  if(PT==='gkc')h+=G_('Cores do guarda-redes',R_('Camisola',COL('cam'))+R_('Calções',COL('cal'))+R_('Caneleiras',COL('can')),'O guarda-redes não usa meias à vista: tem as caneleiras. As luvas são pretas.');
+  else h+=G_('Número',R_('Cor do número e do nome',COL('num'))+R_('Contorno',SEG('numS',CONT,'simples'))+((get('numS')||'simples')!=='sem'?R_('Cor do contorno',COL('numC',1,'automático')):''))
+   +G_('Nome',R_('Contorno',SEG('nomeS',CONT,'simples'))+((get('nomeS')||'simples')!=='sem'?R_('Cor do contorno',COL('nomeC',1,'automático')):''));}
+ else{const k=part(kitOf(cur)),d=k.d;
+  if(PT==='cam'){
+   const c2=d.startsWith('lin')?'Cor das linhas':d==='meio'?'Cor da risca':d==='meio2'?'Cor das riscas':d==='degrade'?'Cor de chegada':'2.ª cor';
+   let b=`<div class="row1">${SEG('d',DES)}</div>`+R_('Cor principal',COL('a'))+(d!=='lisa'?R_(c2,COL('b')):'');
+   if(d==='riscas'||d==='listas')b+=R_('Largura',SEG('rw',[['est','Estreitas'],['med','Médias'],['lar','Largas']]));
+   if(d==='degrade'){b+=R_('Sentido',SEG('gd.dir',[['v','De cima para baixo'],['h','Da esquerda para a direita']],'v'));if((get('gd.dir')||'v')==='v')b+=R_('Onde muda',SEG('gd.onde',[['cima','Mais acima'],['meio','Ao meio'],['baixo','Mais abaixo']],'meio'));b+=R_('Passagem',SEG('gd.w',[['curta','Curta'],['media','Média'],['longa','Longa']],'media'));}
+   if(d==='riscas'||d==='listas'||d==='metade'||d==='degrade')b+=R_('Ordem',SEG('inv',[[0,'Normal'],[1,'Invertida']]));
+   if(d==='meio'||d==='meio2')b+=R_('Onde',SEG('mp',[['meio','Ao meio'],['esq','À esquerda'],['dir','À direita'],['dois','Dos dois lados']]))+R_('Largura',SEG('rw',[['est','Estreita'],['med','Média'],['lar','Larga']]));
+   if(d.startsWith('lin'))b+=R_('Espaço entre linhas',SEG('rw',[['est','Juntas'],['med','Normal'],['lar','Afastadas']]))+R_('Grossura',SEG('lg',[['fina','Finas'],['grossa','Grossas']]));
+   if(d==='faixa1'||d==='faixa2')b+=R_('Faixa',SEG('faixa.dir',[['d','Do ombro direito'],['e','Do ombro esquerdo']]))+R_('Largura',SEG('faixa.w',[['fina','Fina'],['media','Média'],['larga','Larga']]));
+   h+=G_('Desenho e cores',b);
+   h+=G_('Faixas no peito',R_('Quantas',SEG('pe.n',NOSI))+[0,1,2].filter(i=>i<k.pe.n).map(i=>R_(`Cor da ${i+1}.ª faixa`,COL('pe.c.'+i))).join('')+(k.pe.n?R_('Largura',SEG('pe.w',[['fina','Fina'],['media','Média'],['larga','Larga']]))+R_('Onde',SEG('pe.f',[['volta','À frente e atrás'],['frente','Só à frente']])):''),'Na horizontal, à volta do peito.');
+   h+=G_('Riscas de lado',R_('Quantas',SEG('lado.n',NOSI,0))+((get('lado.n')||0)>0?R_('Cor',COL('lado.c'))+R_('Largura',SEG('lado.w',[['fina','Finas'],['media','Médias'],['larga','Largas']],'media')):''),'Ao alto, de baixo da camisola até ao braço, dos dois lados.');
+   h+=G_('Costas',R_('Costas',d==='lisa'?'<span class="off">A camisola é lisa: as costas são iguais.</span>':SEG('costas',[['igual','Com o desenho'],['lisa','Lisas']])));}
+  else if(PT==='man'){const bm=k.bm||{n:0};
+   h+=G_('Cores',R_('Mangas',COL('mangas',1))+R_('Punho',COL('punho',1)));
+   h+=G_('Faixas à volta da manga',R_('Quantas',SEG('bm.n',NOSI,0))+(bm.n?R_('Largura',SEG('bm.w',[['fina','Fina'],['media','Média'],['larga','Larga'],['muito','Muito larga']],'media'))+R_('Onde',SEG('bm.onde',[['punho','Junto ao punho'],['meio','A meio da manga'],['ombro','Junto ao ombro']],'punho'))+R_('Cor',COL('bm.c')):''),'Na horizontal, à volta do braço.');
+   h+=G_('Riscas e faixa ao comprido',R_('Quantas',SEG('ombros.n',NOSI))+(k.ombros.n?R_('Grossura',SEG('ombros.w',[['fina','Fina'],['media','Média'],['grossa','Grossa'],['faixa','Faixa larga']],'fina'))+R_('Cor',COL('ombros.c')):''),'Do pescoço, por cima do ombro, até ao fim da manga. «Faixa larga» com 1 = a faixa da manga do FC Porto.');}
+  else if(PT==='gol')h+=G_('Gola',R_('Largura',SEG('gola.w',[['fina','Fina'],['media','Média'],['larga','Larga']]))+R_('Cor',COL('gola.c',1)));
+  else if(PT==='num'){
+   h+=G_('Número nas costas',R_('Tamanho',SEG('numZ',[['pequeno','Pequeno'],['medio','Médio'],['grande','Grande']]))+R_('Cor',COL('num'))+R_('Contorno',SEG('numS',CONT,'simples'))+(k.numS!=='sem'?R_('Cor do contorno',COL('numC',1,'automático')):''));
+   h+=G_('Nome nas costas',R_('Cor',COL('nome',1,'igual ao número'))+R_('Contorno',SEG('nomeS',CONT,'simples'))+((k.nomeS||'simples')!=='sem'?R_('Cor do contorno',COL('nomeC',1,'automático')):''));
+   h+=G_('Número à frente',R_('Número à frente',SEG('nf',[['nao','Não'],['esq','À esquerda'],['meio','Ao meio']],'nao')),'Pequeno, no peito. À esquerda fica do lado contrário ao emblema.');
+   h+=G_('Caixa atrás do número',R_('Caixa',SEG('cx.f',[['nao','Sem caixa'],['num','Só o número'],['tudo','Nome e número']]))+(k.cx.f!=='nao'?R_('Forma',SEG('cx.r',[['quadrada','Quadrada'],['redonda','Arredondada']]))+R_('Cor da caixa',COL('cx.c')):''));}
+  else if(PT==='cal'){
+   h+=G_('Cores',R_('Cor',COL('cal.c'))+R_('Bainha',COL('cal.bainha',1)));
+   h+=G_('Riscas de lado',R_('Quantas',SEG('cal.risca.n',NOSI))+(k.cal.risca.n?R_('Cor',COL('cal.risca.c')):''));
+   h+=G_('Número e emblema',R_('Número',`<label class="chk"><input type="checkbox" data-chk="cal.num" ${k.cal.num?'checked':''}> número em baixo, numa perna</label>`)+R_('Emblema',`<label class="chk"><input type="checkbox" data-chk="cal.emb" ${k.cal.emb!==false?'checked':''}> emblema em baixo, na outra perna</label>`)+R_('Lado',SEG('cal.numL',[['e','Número à esquerda'],['d','Número à direita']],'e'))+(k.cal.num?R_('Cor do número',COL('cal.numC',1,'automático')):''));}
+  else if(PT==='mei'){
+   h+=G_('Meias',R_('Cor',COL('mei.c'))+R_('Cano',COL('mei.cano',1))+R_('Riscas',SEG('mei.riscas.n',[[0,'Nenhuma'],[1,'1'],[2,'2'],[3,'3'],['todas','Às riscas']]))+(k.mei.riscas.n?R_('Cor das riscas',COL('mei.riscas.c')):''));
+   h+=G_('Joelheiras',R_('Cor',COL('joe',1,'brancas (como vêm)')));}
+  else if(PT==='cor')h+=G_(c.t==='nt'?'Cor da seleção no jogo':'Cor do clube no jogo',R_('Cor principal',COL('cor',1,'automática')),'É a cor da faixa de cima das páginas do jogo. Automática = a que o jogo tira da camisola ou do emblema. Vês como fica na faixa por cima do boneco.');}
  const y=$('ctl').scrollTop;$('ctl').innerHTML=h;$('ctl').scrollTop=y;}
 function all(){filters();list();hero();draw();ctl();status();}
 document.addEventListener('click',e=>{const t=e.target;
  const c=t.closest('[data-c]');if(c){cur=c.dataset.c;$('ctl').scrollTop=0;all();return;}
  const tb=t.closest('[data-tab]');if(tb){tab=tb.dataset.tab;$('ctl').scrollTop=0;all();return;}
+ const pt=t.closest('[data-pt]');if(pt){PT=pt.dataset.pt;$('ctl').scrollTop=0;ctl();return;}
  const cp=t.closest('[data-copy]');if(cp){const v=get(cp.dataset.copy);if(!v){toast('Esta linha não tem cor própria (está «igual» a outra). Escolhe primeiro uma cor.');return;}CLIP=v;localStorage.setItem('hm-editor-cor',v);try{navigator.clipboard.writeText(v);}catch(_){}ctl();toast('Cor copiada ('+v+'). Para a colar, carrega no quadrado com contorno dourado ao lado de outra cor.',5000);return;}
  if(t.closest('[data-clipx]')){CLIP=null;localStorage.removeItem('hm-editor-cor');ctl();return;}
  const st=t.closest('[data-set]');if(st){let v=st.dataset.v;if(v==='')v=null;else if(/^\d+$/.test(v))v=+v;set(st.dataset.set,v);list();hero();draw();ctl();status();return;}
@@ -290,7 +334,7 @@ async function exportar(){const txt=ficheiro(),n=Object.values(JSON.parse(txt).k
 function importar(){$('file').value='';$('file').click();}
 $('file').addEventListener('change',async()=>{const f=$('file').files[0];if(!f)return;
  try{const o=JSON.parse(await f.text()),kits=o&&o.tipo==='equipamentos'?o.kits:o&&o.kits?o.kits:null;if(!kits||typeof kits!=='object')throw new Error('x');
-  let n=0;for(const [k,v] of Object.entries(kits))if(BY[k]&&v&&typeof v==='object'){SAVED[k]=v;n++;}
+  let n=0;for(const [k,v] of Object.entries(kits))if(BY[k]&&v&&typeof v==='object'){SAVED[k]=mig(v);n++;}
   persist();all();toast((n===1?'Importado 1 equipamento':'Importados '+n+' equipamentos')+' de «'+f.name+'».');}
  catch{toast('Este ficheiro não é um ficheiro de equipamentos do Hoquei Manager.');}});
 const st0=BY[cur]?cur:K_(CL[0]);cur=st0;

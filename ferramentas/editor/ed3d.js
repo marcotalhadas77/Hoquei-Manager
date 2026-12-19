@@ -35,7 +35,7 @@ E3.crest=(src,flag)=>new Promise(res=>{if(!src)return res(E3.blank);if(E3.crestT
   res(E3.crestTex[src]=TX(c));};im.onerror=()=>res(E3.blank);im.src=src;});
 const C3=c=>new THREE.Color(c||'#000000');
 // zonas (metros, boneco de pé como no jogo): camisola desde .955, calções .62–.955, meias .27–.47; manga a partir de |x| .215 e acaba em .365
-E3.U={uA:{value:C3('#c00')},uB:{value:C3('#fff')},uSlv:{value:C3('#c00')},uSlvOn:{value:0},uMode:{value:0},uRw:{value:1},uMp:{value:0},uInv:{value:0},uLg:{value:.006},uCbN:{value:0},uOmbW:{value:.006},uMn:{value:1},uFnOn:{value:0},uFnR:{value:new THREE.Vector4(-.14,-.05,1.30,1.39)},uSNumS:{value:0},uGdH:{value:0},uGdC:{value:1.19},uGdW:{value:.22},uLdN:{value:0},uLdW:{value:.008},uLdC:{value:C3('#fff')},uCbW:{value:.04},uCbF:{value:0},uCb0:{value:C3('#f2c200')},uCb1:{value:C3('#1b3f9c')},uCb2:{value:C3('#fff')},uFx:{value:1},uFw:{value:.063},uFn:{value:1},uBackPlain:{value:0},
+E3.U={uA:{value:C3('#c00')},uB:{value:C3('#fff')},uSlv:{value:C3('#c00')},uSlvOn:{value:0},uMode:{value:0},uRw:{value:1},uMp:{value:0},uInv:{value:0},uLg:{value:.006},uCbN:{value:0},uOmbW:{value:.006},uBmN:{value:0},uBmW:{value:.012},uBmP:{value:0},uBmC:{value:C3('#fff')},uMn:{value:1},uFnOn:{value:0},uFnR:{value:new THREE.Vector4(-.14,-.05,1.30,1.39)},uSNumS:{value:0},uGdH:{value:0},uGdC:{value:1.19},uGdW:{value:.22},uLdN:{value:0},uLdW:{value:.008},uLdC:{value:C3('#fff')},uCbW:{value:.04},uCbF:{value:0},uCb0:{value:C3('#f2c200')},uCb1:{value:C3('#1b3f9c')},uCb2:{value:C3('#fff')},uFx:{value:1},uFw:{value:.063},uFn:{value:1},uBackPlain:{value:0},
  uGol:{value:C3('#fff')},uGolOn:{value:0},uGolW:{value:.028},uOmbN:{value:0},uOmbM:{value:0},uOmbC:{value:C3('#fff')},uPun:{value:C3('#fff')},uPunOn:{value:0},
  uBox:{value:0},uBoxR:{value:0},uBoxC:{value:C3('#fff')},uBoxS:{value:new THREE.Vector4(.1,1.2,.1,.01)},
  uNumR:{value:new THREE.Vector4(.12,1.10,1.33,0)},uNameR:{value:new THREE.Vector4(.15,1.345,1.41,0)},uCrestR:{value:new THREE.Vector4(.05,.14,1.30,1.39)},
@@ -48,7 +48,7 @@ E3.kitMat=map=>{const m=new THREE.MeshStandardMaterial({map,roughness:.72,metaln
   s.vertexShader=s.vertexShader.replace('#include <common>','#include <common>\nvarying vec3 vB;').replace('#include <begin_vertex>','#include <begin_vertex>\nvB=position*.01;');
   s.fragmentShader=s.fragmentShader.replace('#include <common>',`#include <common>
 varying vec3 vB;uniform sampler2D uNum,uName,uCrest,uSNum;uniform vec3 uKnee,uA,uB,uSlv,uGol,uOmbC,uPun,uBoxC,uSh,uShC,uHem,uSo,uCano,uSoC;
-uniform vec4 uFnR;uniform vec3 uCb0,uCb1,uCb2,uLdC;uniform float uOmbW,uMn,uFnOn,uLdN,uLdW,uSNumS,uGdH,uGdC,uGdW,uInv,uMp,uRw,uLg,uCbN,uCbW,uCbF,uKneeOn,uSEmbOn,uSlvOn,uMode,uFx,uFw,uFn,uBackPlain,uGolOn,uGolW,uOmbN,uOmbM,uPunOn,uBox,uBoxR,uSNumOn,uShN,uHemOn,uCanoOn,uSoN,uSl,uSE,uWr,uDbg;uniform vec3 uNeckC;uniform float uRe[24],uHe[24],uAL[16],uAR[16];uniform vec4 uArmC;
+uniform vec4 uFnR;uniform vec3 uCb0,uCb1,uCb2,uLdC,uBmC;uniform float uBmN,uBmW,uBmP,uOmbW,uMn,uFnOn,uLdN,uLdW,uSNumS,uGdH,uGdC,uGdW,uInv,uMp,uRw,uLg,uCbN,uCbW,uCbF,uKneeOn,uSEmbOn,uSlvOn,uMode,uFx,uFw,uFn,uBackPlain,uGolOn,uGolW,uOmbN,uOmbM,uPunOn,uBox,uBoxR,uSNumOn,uShN,uHemOn,uCanoOn,uSoN,uSl,uSE,uWr,uDbg;uniform vec3 uNeckC;uniform float uRe[24],uHe[24],uAL[16],uAR[16];uniform vec4 uArmC;
 uniform vec4 uY,uNumR,uNameR,uCrestR,uBoxS;
 float dLine(vec2 p,vec2 a,vec2 b){vec2 d=normalize(b-a);return abs((p.x-a.x)*d.y-(p.y-a.y)*d.x);}`)
    .replace('#include <map_fragment>',`#include <map_fragment>
@@ -75,9 +75,10 @@ float dLine(vec2 p,vec2 a,vec2 b){vec2 d=normalize(b-a);return abs((p.x-a.x)*d.y
     if(sl&&uSlvOn>.5)sh=uSlv;
     if(uCbN>.5&&!sl&&!(bk&&uCbF>.5)){for(int i=0;i<3;i++){if(float(i)>=uCbN)break;float y1=1.362-float(i)*uCbW,y0=y1-uCbW;if(y>y0&&y<=y1)sh=i==0?uCb0:(i==1?uCb1:uCb2);}}
     if(uLdN>.5&&!sl&&ax>.10&&y>uY.x&&y<1.29){for(int i=0;i<3;i++){if(float(i)>=uLdN)break;float off=(float(i)-(uLdN-1.)*.5)*(uLdW*2.+.009);if(abs(vB.z+.012-off)<uLdW)sh=uLdC;}}
-    if(uOmbN>.5&&uOmbM<.5&&ax>.085&&ax<uSE&&y>1.455){for(int i=0;i<3;i++){if(float(i)>=uOmbN)break;float off=(float(i)-(uOmbN-1.)*.5)*(uOmbW*2.+.011);if(abs(vB.z+.035-off)<uOmbW+.0005)sh=uOmbC;}}
+    if(uOmbN>.5&&uOmbM<.5&&ax>.085&&ax<uSE&&(sl||y>1.455)){float zz=vB.z+.035;if(sl){float cy=x<0.?uArmC.x:uArmC.z,cz=x<0.?uArmC.y:uArmC.w;zz=atan(vB.z-cz,y-cy)*.048+cz+.035;}for(int i=0;i<3;i++){if(float(i)>=uOmbN)break;float off=(float(i)-(uOmbN-1.)*.5)*(uOmbW*2.+.011);if(abs(zz-off)<uOmbW+.0005)sh=uOmbC;}}
     float sE=uSE;if(sl){float cy=x<0.?uArmC.x:uArmC.z,cz=x<0.?uArmC.y:uArmC.w;float f=atan(vB.z-cz,y-cy);if(f<0.)f+=6.2831853;float ff=f/6.2831853*16.;int k0=int(floor(ff));float t=ff-float(k0);if(k0>15)k0=15;int k1=k0+1;if(k1>15)k1=0;float e0=0.,e1=0.;
      for(int i=0;i<16;i++){if(i==k0)e0=x<0.?uAL[i]:uAR[i];if(i==k1)e1=x<0.?uAL[i]:uAR[i];}sE=mix(e0,e1,t);}
+    if(uBmN>.5&&sl){float e1=sE-.032,g=.008,T=uBmN*2.*uBmW+(uBmN-1.)*g,s0=uBmP<.5?e1-T:uBmP<1.5?(uSl+.01+uSE-.032-T)*.5:uSl+.012;for(int i=0;i<3;i++){if(float(i)>=uBmN)break;float c=s0+uBmW+float(i)*(uBmW*2.+g);if(abs(ax-c)<uBmW)sh=uBmC;}}
     if(uOmbN>.5&&uOmbM>.5&&sl){for(int i=0;i<3;i++){if(float(i)>=uOmbN)break;float c=sE-.039-uOmbW-float(i)*(uOmbW*2.+.008);if(abs(ax-c)<uOmbW)sh=uOmbC;}}
     if(uPunOn>.5&&sl&&ax>sE-.025)sh=uPun;
     if(uGolOn>.5&&!sl&&y>1.40){vec2 nd=vec2(x-uNeckC.x,vB.z-uNeckC.y);float rr=length(nd),th=atan(nd.x,nd.y);if(th<0.)th+=6.2831853;
@@ -196,7 +197,8 @@ E3.apply=async()=>{if(!E3.ok)return;const c=C_(),K=kitOf(cur),U=E3.U;{const gk=t
  U.uFx.value=k.faixa.dir==='d'?-1:1;U.uFw.value={fina:.036,media:.063,larga:.095}[k.faixa.w];U.uBackPlain.value=k.costas==='lisa'?1:0;
  U.uSlvOn.value=k.mangas?1:0;if(k.mangas)SC(U.uSlv,k.mangas);
  U.uGolOn.value=k.gola.c?1:0;if(k.gola.c)SC(U.uGol,k.gola.c);U.uGolW.value={fina:.018,media:.028,larga:.04}[k.gola.w||'media'];
- U.uOmbN.value=k.ombros.n;U.uOmbW.value={fina:.006,media:.012,grossa:.022}[k.ombros.w||'fina'];U.uOmbM.value=k.ombros.modo==='volta'?1:0;SC(U.uOmbC,k.ombros.c);
+ U.uOmbN.value=k.ombros.n;U.uOmbW.value={fina:.006,media:.012,grossa:.022,faixa:.042}[k.ombros.w||'fina'];U.uOmbM.value=k.ombros.modo==='volta'?1:0;SC(U.uOmbC,k.ombros.c);
+ {const bm=k.bm||{n:0};U.uBmN.value=bm.n||0;U.uBmW.value={fina:.006,media:.012,larga:.022,muito:.034}[bm.w||'media'];U.uBmP.value={punho:0,meio:1,ombro:2}[bm.onde||'punho'];SC(U.uBmC,bm.c||'#ffffff');}
  U.uPunOn.value=k.punho?1:0;if(k.punho)SC(U.uPun,k.punho);
  const z=NSZ[k.numZ||'medio'];U.uNumR.value.set(.12*z,1.215-.115*z,1.215+.115*z,0);
  E3.sw(U.uNum,TX(numTex('10',{fill:k.num,st:k.numS||'simples',oc:k.numC})));E3.sw(U.uName,TX(nameTex('NOME',k.nome||k.num,{st:k.nomeS||'simples',oc:k.nomeC})));

@@ -8415,7 +8415,7 @@ function titleScreen(){
     '<button data-act="title-import">Importar carreira<small>Abrir um ficheiro exportado</small></button></nav>'+
     
     '<div class="title-facts"><span>15 países</span><span>Clubes e plantéis reais</span><span>Taças europeias e seleções</span><span>Comentador, imprensa e adeptos</span></div>'+
-    '<p class="title-credit">By Marco Talhadas · Versão 6.91</p></section>';
+    '<p class="title-credit">By Marco Talhadas · Versão 6.92</p></section>';
 }
 
 // ===== V3.10 · Objetivos por competição, página de treino e calendário =====
@@ -58766,7 +58766,7 @@ EQ3.gkPick=(want,avoid)=>{if(!avoid.some(a=>EQ3.near(a,want)))return want;for(co
 // o que faltar no ficheiro vem do mesmo modelo automático do editor
 EQ3.def=a=>{const W='#ffffff',K='#111111',ink=EQ3.ink(a),lu=EQ3.lum(a);
  const m={d:'lisa',a,b:ink,mangas:null,gola:{c:null,f:'redonda',w:'media'},ombros:{n:0,modo:'ombro',c:W},punho:null,faixa:{dir:'d',w:'media'},rw:'med',lg:'fina',mp:'meio',inv:0,
-  pe:{n:0,c:['#f2c200','#1b3f9c','#ffffff'],w:'media',f:'volta'},lado:{n:0,c:W,w:'media'},gd:{dir:'v',onde:'meio',w:'media'},nf:'nao',nomeS:'simples',nomeC:null,num:ink,nome:null,numC:null,costas:'igual',numS:'simples',numZ:'medio',cx:{f:'nao',r:'quadrada',c:W},
+  pe:{n:0,c:['#f2c200','#1b3f9c','#ffffff'],w:'media',f:'volta'},lado:{n:0,c:W,w:'media'},bm:{n:0,c:W,w:'media',onde:'punho'},gd:{dir:'v',onde:'meio',w:'media'},nf:'nao',nomeS:'simples',nomeC:null,num:ink,nome:null,numC:null,costas:'igual',numS:'simples',numZ:'medio',cx:{f:'nao',r:'quadrada',c:W},
   cal:{c:lu>.6?K:a,risca:{n:0,c:W},bainha:null,num:false,numC:null,emb:true},mei:{c:a,cano:null,riscas:{n:0,c:W}},joe:null};
  const alt=JSON.parse(JSON.stringify(m));alt.a=lu>.6?'#1b2a5a':W;alt.b=a;alt.num=EQ3.ink(alt.a);alt.cal.c=alt.a;alt.mei.c=alt.a;alt.gola.c=a;
  return {m,alt,gk:{cam:lu>.55?'#1d6b3a':'#f2b21b',cal:K,can:lu>.55?'#1d6b3a':'#f2b21b',num:K,numS:'simples',numC:null,nomeS:'simples',nomeC:null}};};
@@ -58803,7 +58803,8 @@ EQ3.teamU=(k,t)=>{const V=v=>({value:v}),z=EQ3.NSZ[k.numZ||'medio'],bx=k.cx||{f:
   uCb0:V(EQ3.SC((pe.c||[])[0]||'#f2c200')),uCb1:V(EQ3.SC((pe.c||[])[1]||'#1b3f9c')),uCb2:V(EQ3.SC((pe.c||[])[2]||'#ffffff')),
   uFx:V(k.faixa&&k.faixa.dir==='e'?1:-1),uFw:V({fina:.036,media:.063,larga:.095}[(k.faixa&&k.faixa.w)||'media']),uFn:V(k.d==='faixa2'?2:1),uBackPlain:V(k.costas==='lisa'?1:0),
   uGol:V(EQ3.SC(k.gola&&k.gola.c||'#ffffff')),uGolOn:V(k.gola&&k.gola.c?1:0),uGolW:V({fina:.018,media:.028,larga:.04}[(k.gola&&k.gola.w)||'media']),
-  uOmbN:V(k.ombros?k.ombros.n||0:0),uOmbW:V({fina:.006,media:.012,grossa:.022}[(k.ombros&&k.ombros.w)||'fina']),uOmbM:V(k.ombros&&k.ombros.modo==='volta'?1:0),uOmbC:V(EQ3.SC(k.ombros&&k.ombros.c||'#ffffff')),
+  uOmbN:V(k.ombros?k.ombros.n||0:0),uOmbW:V({fina:.006,media:.012,grossa:.022,faixa:.042}[(k.ombros&&k.ombros.w)||'fina']),uOmbM:V(k.ombros&&k.ombros.modo==='volta'?1:0),uOmbC:V(EQ3.SC(k.ombros&&k.ombros.c||'#ffffff')),
+  uBmN:V(k.bm?k.bm.n||0:0),uBmW:V({fina:.006,media:.012,larga:.022,muito:.034}[(k.bm&&k.bm.w)||'media']),uBmP:V({punho:0,meio:1,ombro:2}[(k.bm&&k.bm.onde)||'punho']),uBmC:V(EQ3.SC(k.bm&&k.bm.c||'#ffffff')),
   uPun:V(EQ3.SC(k.punho||'#ffffff')),uPunOn:V(k.punho?1:0),
   uBox:V(bx.f==='nao'?0:1),uBoxR:V(0),uBoxC:V(EQ3.SC(bx.c||'#ffffff')),uBoxS:V(new THREE.Vector4(.1,1.2,.1,.01)),
   uNumR:V(new THREE.Vector4(.12*z,1.215-.115*z,1.215+.115*z,0)),uNameR:V(new THREE.Vector4(.15,1.345,1.41,0)),uCrestR:V(new THREE.Vector4(.05,.14,1.30,1.39)),
@@ -58837,7 +58838,7 @@ EQ3.mat=(map,p)=>{const k=TEAM[p.team].eq,TU=EQ3.tu[p.team]||(EQ3.tu[p.team]=EQ3
   s.vertexShader=s.vertexShader.replace('#include <common>','#include <common>\nvarying vec3 vB;').replace('#include <begin_vertex>','#include <begin_vertex>\nvB=position*.01;');
   s.fragmentShader=s.fragmentShader.replace('#include <common>',`#include <common>
 varying vec3 vB;uniform sampler2D uNum,uName,uCrest,uSNum;uniform vec3 uKnee,uA,uB,uSlv,uGol,uOmbC,uPun,uBoxC,uSh,uShC,uHem,uSo,uCano,uSoC;
-uniform vec4 uFnR;uniform vec3 uCb0,uCb1,uCb2,uLdC;uniform float uOmbW,uMn,uFnOn,uLdN,uLdW,uSNumS,uGdH,uGdC,uGdW,uInv,uMp,uRw,uLg,uCbN,uCbW,uCbF,uKneeOn,uSEmbOn,uSlvOn,uMode,uFx,uFw,uFn,uBackPlain,uGolOn,uGolW,uOmbN,uOmbM,uPunOn,uBox,uBoxR,uSNumOn,uShN,uHemOn,uCanoOn,uSoN,uSl,uSE,uWr,uDbg;uniform vec3 uNeckC;uniform float uRe[24],uHe[24],uAL[16],uAR[16];uniform vec4 uArmC;
+uniform vec4 uFnR;uniform vec3 uCb0,uCb1,uCb2,uLdC,uBmC;uniform float uBmN,uBmW,uBmP,uOmbW,uMn,uFnOn,uLdN,uLdW,uSNumS,uGdH,uGdC,uGdW,uInv,uMp,uRw,uLg,uCbN,uCbW,uCbF,uKneeOn,uSEmbOn,uSlvOn,uMode,uFx,uFw,uFn,uBackPlain,uGolOn,uGolW,uOmbN,uOmbM,uPunOn,uBox,uBoxR,uSNumOn,uShN,uHemOn,uCanoOn,uSoN,uSl,uSE,uWr,uDbg;uniform vec3 uNeckC;uniform float uRe[24],uHe[24],uAL[16],uAR[16];uniform vec4 uArmC;
 uniform vec4 uY,uNumR,uNameR,uCrestR,uBoxS;
 float dLine(vec2 p,vec2 a,vec2 b){vec2 d=normalize(b-a);return abs((p.x-a.x)*d.y-(p.y-a.y)*d.x);}`)
    .replace('#include <map_fragment>',`#include <map_fragment>
@@ -58864,9 +58865,10 @@ float dLine(vec2 p,vec2 a,vec2 b){vec2 d=normalize(b-a);return abs((p.x-a.x)*d.y
     if(sl&&uSlvOn>.5)sh=uSlv;
     if(uCbN>.5&&!sl&&!(bk&&uCbF>.5)){for(int i=0;i<3;i++){if(float(i)>=uCbN)break;float y1=1.362-float(i)*uCbW,y0=y1-uCbW;if(y>y0&&y<=y1)sh=i==0?uCb0:(i==1?uCb1:uCb2);}}
     if(uLdN>.5&&!sl&&ax>.10&&y>uY.x&&y<1.29){for(int i=0;i<3;i++){if(float(i)>=uLdN)break;float off=(float(i)-(uLdN-1.)*.5)*(uLdW*2.+.009);if(abs(vB.z+.012-off)<uLdW)sh=uLdC;}}
-    if(uOmbN>.5&&uOmbM<.5&&ax>.085&&ax<uSE&&y>1.455){for(int i=0;i<3;i++){if(float(i)>=uOmbN)break;float off=(float(i)-(uOmbN-1.)*.5)*(uOmbW*2.+.011);if(abs(vB.z+.035-off)<uOmbW+.0005)sh=uOmbC;}}
+    if(uOmbN>.5&&uOmbM<.5&&ax>.085&&ax<uSE&&(sl||y>1.455)){float zz=vB.z+.035;if(sl){float cy=x<0.?uArmC.x:uArmC.z,cz=x<0.?uArmC.y:uArmC.w;zz=atan(vB.z-cz,y-cy)*.048+cz+.035;}for(int i=0;i<3;i++){if(float(i)>=uOmbN)break;float off=(float(i)-(uOmbN-1.)*.5)*(uOmbW*2.+.011);if(abs(zz-off)<uOmbW+.0005)sh=uOmbC;}}
     float sE=uSE;if(sl){float cy=x<0.?uArmC.x:uArmC.z,cz=x<0.?uArmC.y:uArmC.w;float f=atan(vB.z-cz,y-cy);if(f<0.)f+=6.2831853;float ff=f/6.2831853*16.;int k0=int(floor(ff));float t=ff-float(k0);if(k0>15)k0=15;int k1=k0+1;if(k1>15)k1=0;float e0=0.,e1=0.;
      for(int i=0;i<16;i++){if(i==k0)e0=x<0.?uAL[i]:uAR[i];if(i==k1)e1=x<0.?uAL[i]:uAR[i];}sE=mix(e0,e1,t);}
+    if(uBmN>.5&&sl){float e1=sE-.032,g=.008,T=uBmN*2.*uBmW+(uBmN-1.)*g,s0=uBmP<.5?e1-T:uBmP<1.5?(uSl+.01+uSE-.032-T)*.5:uSl+.012;for(int i=0;i<3;i++){if(float(i)>=uBmN)break;float c=s0+uBmW+float(i)*(uBmW*2.+g);if(abs(ax-c)<uBmW)sh=uBmC;}}
     if(uOmbN>.5&&uOmbM>.5&&sl){for(int i=0;i<3;i++){if(float(i)>=uOmbN)break;float c=sE-.039-uOmbW-float(i)*(uOmbW*2.+.008);if(abs(ax-c)<uOmbW)sh=uOmbC;}}
     if(uPunOn>.5&&sl&&ax>sE-.025)sh=uPun;
     if(uGolOn>.5&&!sl&&y>1.40){vec2 nd=vec2(x-uNeckC.x,vB.z-uNeckC.y);float rr=length(nd),th=atan(nd.x,nd.y);if(th<0.)th+=6.2831853;
