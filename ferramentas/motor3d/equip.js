@@ -47,7 +47,7 @@ EQ3.teamU=(k,t)=>{const V=v=>({value:v}),z=EQ3.NSZ[k.numZ||'medio'],bx=k.cx||{f:
   uFnOn:V(k.nf&&k.nf!=='nao'?1:0),uFnR:V(k.nf==='meio'?new THREE.Vector4(-.045,.045,1.27,1.36):new THREE.Vector4(-.14,-.05,1.30,1.39)),
   uGdH:V(k.gd&&k.gd.dir==='h'?1:0),uGdC:V(k.gd&&k.gd.dir==='h'?0:{cima:1.30,meio:1.19,baixo:1.08}[(k.gd&&k.gd.onde)||'meio']),uGdW:V((k.gd&&k.gd.dir==='h'?{curta:.06,media:.16,longa:.3}:{curta:.08,media:.22,longa:.42})[(k.gd&&k.gd.w)||'media']),uRw:V({est:.6,med:1,lar:1.5}[k.rw||'med']),
   uMp:V({meio:0,esq:-1,dir:1,dois:2}[k.mp||'meio']),uInv:V(k.inv?1:0),uLg:V(k.lg==='grossa'?.011:.006),
-  uLdN:V((k.lado&&k.lado.n)||0),uLdW:V({fina:.005,media:.008,larga:.012}[(k.lado&&k.lado.w)||'media']),uLdC:V(EQ3.SC((k.lado&&k.lado.c)||'#ffffff')),
+  uLdN:V((k.lado&&k.lado.n)||0),uLdW:V({fina:.005,media:.008,larga:.012,muito:.024}[(k.lado&&k.lado.w)||'media']),uLdC:V(EQ3.SC((k.lado&&k.lado.c)||'#ffffff')),
   uCbN:V(pe.n||0),uCbW:V({fina:.026,media:.04,larga:.06}[pe.w||'media']),uCbF:V(pe.f==='frente'?1:0),
   uCb0:V(EQ3.SC((pe.c||[])[0]||'#f2c200')),uCb1:V(EQ3.SC((pe.c||[])[1]||'#1b3f9c')),uCb2:V(EQ3.SC((pe.c||[])[2]||'#ffffff')),
   uFx:V(k.faixa&&k.faixa.dir==='e'?1:-1),uFw:V({fina:.036,media:.063,larga:.095}[(k.faixa&&k.faixa.w)||'media']),uFn:V(k.d==='faixa2'?2:1),uBackPlain:V(k.costas==='lisa'?1:0),

@@ -278,7 +278,7 @@ function ctl(){const c=C_(),st=stOf(cur),p=PARENT(c),P=parts();
    if(d==='faixa1'||d==='faixa2')b+=R_('Faixa',SEG('faixa.dir',[['d','Do ombro direito'],['e','Do ombro esquerdo']]))+R_('Largura',SEG('faixa.w',[['fina','Fina'],['media','Média'],['larga','Larga']]));
    h+=G_('Desenho e cores',b);
    h+=G_('Faixas no peito',R_('Quantas',SEG('pe.n',NOSI))+[0,1,2].filter(i=>i<k.pe.n).map(i=>R_(`Cor da ${i+1}.ª faixa`,COL('pe.c.'+i))).join('')+(k.pe.n?R_('Largura',SEG('pe.w',[['fina','Fina'],['media','Média'],['larga','Larga']]))+R_('Onde',SEG('pe.f',[['volta','À frente e atrás'],['frente','Só à frente']])):''),'Na horizontal, à volta do peito.');
-   h+=G_('Riscas de lado',R_('Quantas',SEG('lado.n',NOSI,0))+((get('lado.n')||0)>0?R_('Cor',COL('lado.c'))+R_('Largura',SEG('lado.w',[['fina','Finas'],['media','Médias'],['larga','Largas']],'media')):''),'Ao alto, de baixo da camisola até ao braço, dos dois lados.');
+   h+=G_('Riscas de lado',R_('Quantas',SEG('lado.n',NOSI,0))+((get('lado.n')||0)>0?R_('Cor',COL('lado.c'))+R_('Largura',SEG('lado.w',[['fina','Finas'],['media','Médias'],['larga','Largas'],['muito','Muito largas']],'media')):''),'Ao alto, de baixo da camisola até ao braço, dos dois lados.');
    h+=G_('Costas',R_('Costas',d==='lisa'?'<span class="off">A camisola é lisa: as costas são iguais.</span>':SEG('costas',[['igual','Com o desenho'],['lisa','Lisas']])));}
   else if(PT==='man'){const bm=k.bm||{n:0};
    h+=G_('Cores',R_('Mangas',COL('mangas',1))+R_('Punho',COL('punho',1)));

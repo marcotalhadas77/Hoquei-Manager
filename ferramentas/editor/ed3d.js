@@ -192,7 +192,7 @@ E3.apply=async()=>{if(!E3.ok)return;const c=C_(),K=kitOf(cur),U=E3.U;{const gk=t
   E3.sw(G.uNum,TX(numTex('1',{fill:g.num,st:g.numS||'simples',oc:g.numC})));E3.sw(G.uName,TX(nameTex('SILVA',g.num,{st:g.nomeS||'simples',oc:g.nomeC})));U.uNumR.value.set(.12,1.10,1.33,0);return;}
  const k=tab==='alt'?K.alt:K.m;
  SC(U.uA,k.a);SC(U.uB,k.b||k.a);U.uMode.value={lisa:0,riscas:1,listas:2,metade:3,faixa1:4,faixa2:4,meio:5,meio2:5,linv:6,linh:8,linx:9,degrade:10}[k.d];U.uMn.value=k.d==='meio2'?2:1;{const nf=k.nf||'nao';U.uFnOn.value=nf==='nao'?0:1;if(nf==='meio')U.uFnR.value.set(-.045,.045,1.27,1.36);else U.uFnR.value.set(-.14,-.05,1.30,1.39);}{const gd=k.gd||{};U.uGdH.value=gd.dir==='h'?1:0;U.uGdC.value=gd.dir==='h'?0:{cima:1.30,meio:1.19,baixo:1.08}[gd.onde||'meio'];U.uGdW.value=(gd.dir==='h'?{curta:.06,media:.16,longa:.3}:{curta:.08,media:.22,longa:.42})[gd.w||'media'];}U.uRw.value={est:.6,med:1,lar:1.5}[k.rw||'med'];U.uMp.value={meio:0,esq:-1,dir:1,dois:2}[k.mp||'meio'];U.uInv.value=k.inv?1:0;U.uLg.value=k.lg==='grossa'?.011:.006;
- {const ld=k.lado||{n:0};U.uLdN.value=ld.n||0;U.uLdW.value={fina:.005,media:.008,larga:.012}[ld.w||'media'];SC(U.uLdC,ld.c||'#ffffff');}
+ {const ld=k.lado||{n:0};U.uLdN.value=ld.n||0;U.uLdW.value={fina:.005,media:.008,larga:.012,muito:.024}[ld.w||'media'];SC(U.uLdC,ld.c||'#ffffff');}
  {const pe=k.pe||{n:0};U.uCbN.value=pe.n||0;if(pe.n){SC(U.uCb0,pe.c[0]);SC(U.uCb1,pe.c[1]);SC(U.uCb2,pe.c[2]);}U.uCbW.value={fina:.026,media:.04,larga:.06}[pe.w||'media'];U.uCbF.value=pe.f==='frente'?1:0;}U.uFn.value=k.d==='faixa2'?2:1;
  U.uFx.value=k.faixa.dir==='d'?-1:1;U.uFw.value={fina:.036,media:.063,larga:.095}[k.faixa.w];U.uBackPlain.value=k.costas==='lisa'?1:0;
  U.uSlvOn.value=k.mangas?1:0;if(k.mangas)SC(U.uSlv,k.mangas);
