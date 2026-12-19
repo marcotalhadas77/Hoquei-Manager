@@ -19,6 +19,36 @@ LIB = open(os.path.join(RAIZ, 'ferramentas', 'motor3d', 'bibliotecas.js'), encod
 _M = json.load(open(os.path.join(RAIZ, 'base', '3d', 'modelos.json'), encoding='utf-8'))
 MODS = 'window.MXB=' + json.dumps({'jogador': _M['MXB']['jogador'], 'gk': _M['MXB']['gk']}) + ';'
 ED3D = open(os.path.join(AQUI, 'ed3d.js'), encoding='utf-8').read()
+# V6.96: patrocínio de exemplo no boneco — patro.js do motor e as empresas/logótipos do jogo construído (SP7_CO, SP7_LOGO)
+PATRO = open(os.path.join(RAIZ, 'ferramentas', 'motor3d', 'patro.js'), encoding='utf-8').read()
+
+
+def _jsconst(src, nome):
+    i = src.find('const ' + nome + '={')
+    assert i >= 0, nome
+    j = src.index('{', i)
+    d, q, k = 0, None, j
+    while True:
+        ch = src[k]
+        if q:
+            if ch == '\\':
+                k += 1
+            elif ch == q:
+                q = None
+        elif ch in '\'"`':
+            q = ch
+        elif ch == '{':
+            d += 1
+        elif ch == '}':
+            d -= 1
+            if d == 0:
+                return src[i:k + 1] + ';'
+        k += 1
+
+
+_JOGO = open(os.path.join(RAIZ, 'jogo', 'Hoquei_Manager.html'), encoding='utf-8').read()
+SP7 = _jsconst(_JOGO, 'SP7_CO') + '\n' + _jsconst(_JOGO, 'SP7_LOGO')
+del _JOGO
 D = json.load(open(os.path.join(RAIZ, 'versoes', 'editor_dados.json'), encoding='utf-8'))
 OUT = os.path.join(RAIZ, 'versoes', 'Editor_equipamentos.html')
 VERSAO = open(os.path.join(RAIZ, 'VERSAO'), encoding='utf-8').read().strip()
@@ -27,7 +57,7 @@ CL = [{'t': 'cl', 'n': c['n'], 'co': c['co'], 'g': c['g'], 'lg': c['lg'], 'dv': 
        'img': c['img'], 'kit': c['kit'], 'rgb': c['rgb'], 'pv': c['pv']} for c in D['clubs']]
 NT = [{'t': 'nt', 'n': o['n'], 'crest': o['flag'], 'img': o['img'], 'col': o['col'],
        'kit': {'p': 's', 'a': o['col'][0], 'b': o['col'][1], 's': None} if o['col'] else None} for o in D['nt']]
-for s in (LIB, ED3D):
+for s in (LIB, ED3D, PATRO, SP7):
     assert '</script' not in s
 
 HTML = r'''<!DOCTYPE html><html lang="pt"><head><meta charset="utf-8"><title>Editor de equipamentos · Hoquei Manager</title><style>
@@ -134,6 +164,8 @@ body{margin:0;background:#0b0f17;color:#e8ecf3;font-family:Archivo,system-ui,san
   <div class="foot"><button class="btn" id="auto">Tirar da camisola</button><button class="btn gold" id="next">Seguinte ›</button></div></section>
 </div></div><div class="toast" id="toast"></div><input type="file" id="file" accept=".json,application/json" hidden>
 <script>__LIB__</script><script>__MODS__</script>
+<script>__SP7__
+__PATRO__</script>
 <script>
 const CL=__DATA__,COUNTRIES=__CO__,VERSAO='__VERSAO__';
 const W='#ffffff',K='#111111',LS='hm-editor-equipamentos-v1';
@@ -152,7 +184,7 @@ function autoKit(c){const k=kitData(c),a=k.a,b=k.b&&k.b!==a?k.b:ink(a);
  const d=k.p==='v'?'riscas':k.p==='h'?'listas':'lisa';
  const main={d,a,b,mangas:k.s&&dist(k.s,a)>90?k.s:null,gola:{c:null,f:'redonda',w:'media'},ombros:{n:0,modo:'ombro',c:W},punho:null,faixa:{dir:'d',w:'media'},rw:'med',lg:'fina',mp:'meio',inv:0,
   pe:{n:0,c:['#f2c200','#1b3f9c','#ffffff'],w:'media',f:'volta'},cor:null,lado:{n:0,c:'#ffffff',w:'media'},bm:{n:0,c:'#ffffff',w:'media',onde:'punho'},gd:{dir:'v',onde:'meio',w:'media'},nf:'nao',nomeS:'simples',nomeC:null,num:ink(a),nome:null,numC:null,costas:'igual',numS:'simples',numZ:'medio',cx:{f:'nao',r:'quadrada',c:d==='lisa'?'#ffffff':(lum(b)>lum(a)?b:a)},
-  cal:{c:lum(a)>.6?K:a,risca:{n:0,c:W},bainha:null,num:false,numC:null,emb:true},mei:{c:a,cano:null,riscas:{n:0,c:W}},joe:null};
+  cal:{c:lum(a)>.6?K:a,risca:{n:0,c:W},bainha:null,num:false,numC:null,emb:true},mei:{c:a,cano:null,riscas:{n:0,c:W}},joe:null,sp:{c:'auto',cc:null,s:'auto',sc:null}};
  const alt=JSON.parse(JSON.stringify(main));alt.d='lisa';alt.a=lum(a)>.6?'#1b2a5a':W;alt.b=a;alt.mangas=null;alt.num=ink(alt.a);alt.cal.c=alt.a;alt.mei.c=alt.a;alt.gola.c=a;
  return {m:main,alt,gk:{cam:lum(a)>.55?'#1d6b3a':'#f2b21b',cal:K,can:lum(a)>.55?'#1d6b3a':'#f2b21b',num:K,numS:'simples',numC:null,nomeS:'simples',nomeC:null}};}
 const AUTO={};const autoOf=key=>AUTO[key]||(AUTO[key]=autoKit(BY[key]));
@@ -242,6 +274,13 @@ const G_=(t,b,hint)=>`<div class="grp"><h4>${t}</h4>${hint?`<div class="hint">${
 const pl=(n,a,b)=>n+' '+(n===1?a:b);
 function hexOfRgb(a){return '#'+a.map(v=>(v|0).toString(16).padStart(2,'0')).join('');}
 function gameColour(c,k){return k.m.cor||(Array.isArray(c.rgb)?hexOfRgb(c.rgb):(c.t==='nt'&&c.col&&c.col[0])||k.m.a);}
+// V6.96 · patrocínio de exemplo: empresas do país do clube (primeiro as que têm logótipo); «Trocar exemplo» passa às 2 seguintes
+const SPX={},SPM={auto:'Automática',branco:'Branco',preto:'Preto',esc:'Cor à escolha',orig:'Cores originais'};
+const spLogo=x=>SP7_LOGO[String(x).replace(/'/g,'')]||null;
+function spEx(c){const n=COUNTRIES[c.co]||'',L=SP7_CO[n]||[[],[]],all=[...new Set([...(L[0]||[]),...(L[1]||[])])];
+ const lg=all.filter(spLogo),pool=lg.length>=2?lg:all.length>=2?all:['Hoquei Manager','Roll Line'],i=(SPX[K_(c)]||0)%pool.length;
+ return [[pool[i],spLogo(pool[i])],[pool[(i+1)%pool.length],spLogo(pool[(i+1)%pool.length])]];}
+function spSw(k){const o=SP96.modes(SP96.ofEd(k),k.sp).c;return o.mode==='orig'?'#ffffff':toHex(o.mode==='box'?o.box:o.col);}
 function parts(){const c=C_(),K=kitOf(cur);
  if(tab==='gk'){const g=K.gk;return [['gkc','Cores',g.cam,'Camisola, calções, caneleiras'],['gkn','Número e nome',g.num,{sem:'Sem contorno',simples:'Contorno simples',duplo:'Contorno duplo'}[g.numS||'simples']]];}
  const k=part(K),bm=k.bm||{n:0},om=k.ombros||{n:0};
@@ -251,6 +290,7 @@ function parts(){const c=C_(),K=kitOf(cur);
   ['num','Número e nome',k.num,k.nf&&k.nf!=='nao'?'Nas costas e à frente':'Nas costas'],
   ['cal','Calções',k.cal.c,k.cal.risca&&k.cal.risca.n?'Com riscas':'Lisos'],
   ['mei','Meias',k.mei.c,k.mei.riscas&&k.mei.riscas.n?'Com riscas':'Lisas']];
+ if(c.t==='cl')L.push(['spo','Patrocínio',spSw(k),SPM[(k.sp&&k.sp.c)||'auto']||'Automática']);
  if(tab==='m')L.push(['cor','Cor no jogo',gameColour(c,K),K.m.cor?'Escolhida por ti':'Automática']);
  return L;}
 function ctl(){const c=C_(),st=stOf(cur),p=PARENT(c),P=parts();
@@ -260,7 +300,7 @@ function ctl(){const c=C_(),st=stOf(cur),p=PARENT(c),P=parts();
  if(CLIP)h+=`<div class="clipbar"><span>Cor copiada</span><span class="sw" style="background:${CLIP};cursor:default"></span><b>${CLIP}</b><span class="off">cola-a no quadrado com contorno dourado</span><button data-clipx title="Deixar de mostrar a cor copiada">✕</button></div>`;
  if(st==='b')h+=`<div class="info">Esta equipa B usa o equipamento do <b>${esc(p?p.n:'clube principal')}</b> (só o emblema é o dela). Se mudares alguma coisa aqui, passa a ter equipamento próprio.</div>`;
  if(tab==='alt')h+=`<div class="info">O alternativo é usado quando as cores das duas equipas são parecidas.</div>`;
- const T={cam:'O desenho e as cores do corpo da camisola.',man:'Cor das mangas e do punho, faixas à volta da manga e riscas ao comprido.',gol:'A gola à volta do pescoço.',num:'Número e nome nas costas, número pequeno à frente e caixa.',cal:'Cor, riscas de lado, bainha, número e emblema.',mei:'Meias e joelheiras.',cor:'A cor que o jogo usa para este '+(c.t==='nt'?'país':'clube')+'.',gkc:'O guarda-redes tem de ter uma cor diferente das camisolas das duas equipas.',gkn:'O nome tem a mesma cor do número.'};
+ const T={cam:'O desenho e as cores do corpo da camisola.',man:'Cor das mangas e do punho, faixas à volta da manga e riscas ao comprido.',gol:'A gola à volta do pescoço.',num:'Número e nome nas costas, número pequeno à frente e caixa.',cal:'Cor, riscas de lado, bainha, número e emblema.',mei:'Meias e joelheiras.',spo:'O logótipo do patrocinador no peito e atrás nos calções, e de que cor.',cor:'A cor que o jogo usa para este '+(c.t==='nt'?'país':'clube')+'.',gkc:'O guarda-redes tem de ter uma cor diferente das camisolas das duas equipas.',gkn:'O nome tem a mesma cor do número.'};
  h+=`<div class="ptit"><h3>${cur_[1]}</h3><p>${T[PT]}</p></div>`;
  if(tab==='gk'){
   if(PT==='gkc')h+=G_('Cores do guarda-redes',R_('Camisola',COL('cam'))+R_('Calções',COL('cal'))+R_('Caneleiras',COL('can')),'O guarda-redes não usa meias à vista: tem as caneleiras. As luvas são pretas.');
@@ -297,6 +337,11 @@ function ctl(){const c=C_(),st=stOf(cur),p=PARENT(c),P=parts();
   else if(PT==='mei'){
    h+=G_('Meias',R_('Cor',COL('mei.c'))+R_('Cano',COL('mei.cano',1))+R_('Riscas',SEG('mei.riscas.n',[[0,'Nenhuma'],[1,'1'],[2,'2'],[3,'3'],['todas','Às riscas']]))+(k.mei.riscas.n?R_('Cor das riscas',COL('mei.riscas.c')):''));
    h+=G_('Joelheiras',R_('Cor',COL('joe',1,'brancas (como vêm)')));}
+  else if(PT==='spo'){const ex=spEx(c),M=[['auto','Automática'],['branco','Branco'],['preto','Preto'],['esc','Cor à escolha'],['orig','Cores originais']];
+   h+=`<div class="info">O logótipo aqui é só um <b>exemplo</b>, para veres se a cor fica bem. No jogo aparece o patrocinador que assinares na carreira (os outros clubes têm os seus).</div>`;
+   h+=G_('Logótipo de exemplo',R_('Peito',`<b>${esc(ex[0][0])}</b>`)+R_('Calções',`<b>${esc(ex[1][0])}</b>`)+R_('',`<button class="btn" data-spx>Trocar exemplo</button>`),'Empresas da lista do jogo, do país do clube. O exemplo não vai no ficheiro exportado: só a cor.');
+   h+=G_('Camisola · peito',R_('Cor do logótipo',SEG('sp.c',M,'auto'))+(get('sp.c')==='esc'?R_('Cor',COL('sp.cc')):''),'Automática = o jogo escolhe uma cor do clube que se leia bem. Em camisolas às riscas ou às listas põe o logótipo numa caixa. O guarda-redes leva o mesmo patrocinador no peito, com a cor automática.');
+   h+=G_('Calções · costas',R_('Cor do logótipo',SEG('sp.s',M,'auto'))+(get('sp.s')==='esc'?R_('Cor',COL('sp.sc')):''),'«Cores originais» = o logótipo com as cores da marca, dentro de uma caixa branca.');}
   else if(PT==='cor')h+=G_(c.t==='nt'?'Cor da seleção no jogo':'Cor do clube no jogo',R_('Cor principal',COL('cor',1,'automática')),'É a cor da faixa de cima das páginas do jogo. Automática = a que o jogo tira da camisola ou do emblema. Vês como fica na faixa por cima do boneco.');}
  const y=$('ctl').scrollTop;$('ctl').innerHTML=h;$('ctl').scrollTop=y;}
 function all(){filters();list();hero();draw();ctl();status();}
@@ -304,6 +349,7 @@ document.addEventListener('click',e=>{const t=e.target;
  const c=t.closest('[data-c]');if(c){cur=c.dataset.c;$('ctl').scrollTop=0;all();return;}
  const tb=t.closest('[data-tab]');if(tb){tab=tb.dataset.tab;$('ctl').scrollTop=0;all();return;}
  const pt=t.closest('[data-pt]');if(pt){PT=pt.dataset.pt;$('ctl').scrollTop=0;ctl();return;}
+ if(t.closest('[data-spx]')){SPX[cur]=(SPX[cur]||0)+2;draw();ctl();return;}
  const cp=t.closest('[data-copy]');if(cp){const v=get(cp.dataset.copy);if(!v){toast('Esta linha não tem cor própria (está «igual» a outra). Escolhe primeiro uma cor.');return;}CLIP=v;localStorage.setItem('hm-editor-cor',v);try{navigator.clipboard.writeText(v);}catch(_){}ctl();toast('Cor copiada ('+v+'). Para a colar, carrega no quadrado com contorno dourado ao lado de outra cor.',5000);return;}
  if(t.closest('[data-clipx]')){CLIP=null;localStorage.removeItem('hm-editor-cor');ctl();return;}
  const st=t.closest('[data-set]');if(st){let v=st.dataset.v;if(v==='')v=null;else if(/^\d+$/.test(v))v=+v;set(st.dataset.set,v);list();hero();draw();ctl();status();return;}
@@ -342,7 +388,7 @@ all();E3.init();
 </script></body></html>'''
 
 H = HTML.replace('__DATA__', json.dumps(CL + NT, ensure_ascii=False)).replace('__CO__', json.dumps(D['countries'], ensure_ascii=False))
-H = H.replace('__VERSAO__', VERSAO).replace('__ED3D__', ED3D)
+H = H.replace('__VERSAO__', VERSAO).replace('__ED3D__', ED3D).replace('__PATRO__', PATRO).replace('__SP7__', SP7)
 H = H.replace('__MODS__', MODS).replace('__LIB__', LIB)
 open(OUT, 'w', encoding='utf-8').write(H)
 print('ok', OUT, round(os.path.getsize(OUT) / 1024 / 1024, 1), 'MB')

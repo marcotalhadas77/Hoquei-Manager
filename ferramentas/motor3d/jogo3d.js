@@ -575,6 +575,23 @@ M3.skinIn=(m,hair)=>{if(!m||!m.userData||m.userData.SK)return m;
 M3.look=p=>{const o=p.o;if(!o||!o.root)return;const d=!!p.lk,seen=new Set();
  o.root.traverse(m=>{if(!m.isMesh||!m.material||seen.has(m.material))return;seen.add(m.material);const S=m.material.userData&&m.material.userData.SK;
   if(S){if(d){const k=M3.skMul(m.material);S.uSkM.value.setRGB(k[0],k[1],k[2]);}else S.uSkM.value.setRGB(1,1,1);S.uHrW.value=d?1:0;}});};
+// ===== V6.96 · patrocínios: logótipo no peito e atrás nos calções (dados do jogo em PAVD.clubs[].spk, cor do editor em k.sp; patro.js) =====
+// equipa t (1 = casa, 0 = visitante): texturas c (peito), s (calções) e g (peito do guarda-redes), feitas uma vez por jogo
+M3.SPT=[null,null];
+M3.spTeam=t=>{if(M3.SPT[t])return M3.SPT[t];
+ const R={c:SP96.tex(SP96.CW),s:SP96.tex(SP96.SW),g:SP96.tex(SP96.CW),on:[0,0]};M3.SPT[t]=R;
+ try{const club=t===1?(PAV.team||PAV.club):PAV.awayClub,sp=club&&club.spk,T=TEAM[t],G=GKC[t];if(!sp||!T)return R;
+  const k=T.eq,K=k?SP96.ofEd(k):SP96.ofAuto(T),o=SP96.modes(K,k&&k.sp);
+  if(sp.c){R.on[0]=1;SP96.put(R.c,sp.c,o.c);SP96.put(R.g,sp.c,SP96.gkMode(G&&G.a||'#f2b21b',K));}
+  if(sp.s){R.on[1]=1;SP96.put(R.s,sp.s,o.s);}}catch(e){console.error(e);}
+ return R;};
+M3.spSet=(m,team,gk)=>{const U=m&&m.userData&&m.userData.SP96;if(!U||(team!==0&&team!==1))return;const R=M3.spTeam(team);
+ U.uSpC.value=gk?R.g:R.c;U.uSpCo.value=R.on[0];U.uSpS.value=R.s;U.uSpSo.value=gk?0:R.on[1];};
+{const _k=MX.kitMat,_g=MX.gkMat;
+ MX.kitMat=(a,p)=>{const m=SP96.inject(_k(a,p),SP96.U());try{M3.spSet(m,p&&p.team,0);}catch(e){console.error(e);}return m;};
+ MX.gkMat=(a,p)=>{const m=SP96.inject(_g(a,p),SP96.U());try{M3.spSet(m,p&&p.team,1);}catch(e){console.error(e);}return m;};}
+{const _l=M3.look;M3.look=p=>{_l(p);const o=p.o;if(!o||!o.root)return;const seen=new Set();
+ o.root.traverse(n=>{if(!n.isMesh||!n.material||seen.has(n.material))return;seen.add(n.material);M3.spSet(n.material,p.team,!!p.gk);});};}
 M3.snap=(t,k)=>{frame(t,typeof k==='object'?k:camAt(k||'all',t));hud(t,false);return cv.toDataURL('image/jpeg',.85);};
 M3.dispose=()=>{M3.st=null;for(const [t,f,o] of M3L)removeEventListener(t,f,o);M3L.length=0;
  try{SC.traverse(o=>{if(o.geometry)o.geometry.dispose();const m=o.material;if(m)(Array.isArray(m)?m:[m]).forEach(x=>{for(const k in x){const v=x[k];if(v&&v.isTexture)v.dispose();}x.dispose();});});}catch(e){}

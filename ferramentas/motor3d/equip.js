@@ -16,7 +16,7 @@ EQ3.gkPick=(want,avoid)=>{if(!avoid.some(a=>EQ3.near(a,want)))return want;for(co
 EQ3.def=a=>{const W='#ffffff',K='#111111',ink=EQ3.ink(a),lu=EQ3.lum(a);
  const m={d:'lisa',a,b:ink,mangas:null,gola:{c:null,f:'redonda',w:'media'},ombros:{n:0,modo:'ombro',c:W},punho:null,faixa:{dir:'d',w:'media'},rw:'med',lg:'fina',mp:'meio',inv:0,
   pe:{n:0,c:['#f2c200','#1b3f9c','#ffffff'],w:'media',f:'volta'},lado:{n:0,c:W,w:'media'},bm:{n:0,c:W,w:'media',onde:'punho'},gd:{dir:'v',onde:'meio',w:'media'},nf:'nao',nomeS:'simples',nomeC:null,num:ink,nome:null,numC:null,costas:'igual',numS:'simples',numZ:'medio',cx:{f:'nao',r:'quadrada',c:W},
-  cal:{c:lu>.6?K:a,risca:{n:0,c:W},bainha:null,num:false,numC:null,emb:true},mei:{c:a,cano:null,riscas:{n:0,c:W}},joe:null};
+  cal:{c:lu>.6?K:a,risca:{n:0,c:W},bainha:null,num:false,numC:null,emb:true},mei:{c:a,cano:null,riscas:{n:0,c:W}},joe:null,sp:{c:'auto',cc:null,s:'auto',sc:null}};
  const alt=JSON.parse(JSON.stringify(m));alt.a=lu>.6?'#1b2a5a':W;alt.b=a;alt.num=EQ3.ink(alt.a);alt.cal.c=alt.a;alt.mei.c=alt.a;alt.gola.c=a;
  return {m,alt,gk:{cam:lu>.55?'#1d6b3a':'#f2b21b',cal:K,can:lu>.55?'#1d6b3a':'#f2b21b',num:K,numS:'simples',numC:null,nomeS:'simples',nomeC:null}};};
 EQ3.fill=(t,s)=>{if(s==null||typeof s!=='object'||Array.isArray(s))return s===undefined?t:s;const o={...t};for(const k of Object.keys(s))o[k]=t&&t[k]&&typeof t[k]==='object'&&!Array.isArray(t[k])?EQ3.fill(t[k],s[k]):s[k];return o;};

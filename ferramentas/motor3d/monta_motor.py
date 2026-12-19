@@ -185,7 +185,8 @@ def montar():
     pav = '\n'.join(ler(AQUI, 'pav', n + '.js').rstrip() for n in ordem)
     base = _base(ler(AQUI, 'motor_base.js'), _pav(pav))
     # V6.90: equip.js (equipamentos do editor) depois dos bonecos e antes do jogo3d.js; EQ3.after() depois do jogo3d.js
-    corpo = base + '\n' + _bonecos(ler(AQUI, 'bonecos.js')) + '\n' + ler(AQUI, 'equip.js') + '\n' + ler(AQUI, 'jogo3d.js') + '\nEQ3.after();\n'
+    # V6.96: patro.js (patrocínios no peito e nos calções, comum ao editor) antes do equip.js
+    corpo = base + '\n' + _bonecos(ler(AQUI, 'bonecos.js')) + '\n' + ler(AQUI, 'patro.js') + '\n' + ler(AQUI, 'equip.js') + '\n' + ler(AQUI, 'jogo3d.js') + '\nEQ3.after();\n'
     corpo = _global(corpo)
     motor = ('function m3dBoot(CFG){\n'
              'const ROOT=CFG.root,W3={},M3L=[];\n'
