@@ -5,7 +5,7 @@
 // «branco», «preto», «esc» (cor à escolha) e «orig» (cores da marca dentro de uma caixa branca).
 // Empresas sem logótipo aparecem com o nome escrito.
 const SP96={CR:[-.13,.13,1.19,1.30],SR:[-.13,.13,.79,.875],CW:[520,220],SW:[520,170],IMG:new Map(),
- TWO:new Set(['riscas','listas','metade','meio','meio2','linv','linh','linx','degrade','faixa1','faixa2'])};
+ TWO:new Set(['riscas','listas','metade','meio','meio2','meio3','linv','linh','linx','degrade','faixa1','faixa2'])};
 SP96.hex=h=>{h=String(h||'#888888').replace('#','');if(h.length===3)h=h.split('').map(c=>c+c).join('');return [0,2,4].map(i=>parseInt(h.slice(i,i+2),16)||0);};
 SP96.rl=c=>{const f=v=>{v/=255;return v<=.04045?v/12.92:Math.pow((v+.055)/1.055,2.4);};return .2126*f(c[0])+.7152*f(c[1])+.0722*f(c[2]);};
 SP96.ctr=(a,b)=>{const x=SP96.rl(a),y=SP96.rl(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05);};

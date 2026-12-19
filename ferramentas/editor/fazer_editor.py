@@ -266,10 +266,13 @@ function set(p,v){if(stOf(cur)!=='m')SAVED[cur]=JSON.parse(JSON.stringify(kitOf(
  const ks=p.split('.'),last=ks.pop();const o=ks.reduce((o,k)=>o[k]??(o[k]={}),part(SAVED[cur]));o[last]=v;persist();}
 // ---------- escolhas arrumadas por partes (V6.92): coluna das partes à esquerda, só a parte escolhida à direita ----------
 let PT='cam';
-const DES=[['lisa','Lisa'],['riscas','Riscas verticais'],['meio','1 risca vertical'],['meio2','2 riscas verticais'],['linv','Linhas verticais'],['listas','Listas horizontais'],['linh','Linhas horizontais'],['linx','Linhas cruzadas'],['metade','Metade e metade'],['degrade','Degradê'],['faixa1','1 faixa diagonal'],['faixa2','2 faixas diagonais']];
+const DES=[['lisa','Lisa'],['riscas','Riscas verticais'],['meio','1 risca vertical'],['meio2','2 riscas verticais'],['meio3','3 riscas verticais'],['linv','Linhas verticais'],['listas','Listas horizontais'],['linh','Linhas horizontais'],['linx','Linhas cruzadas'],['metade','Metade e metade'],['degrade','Degradê'],['faixa1','1 faixa diagonal'],['faixa2','2 faixas diagonais']];
 const NOSI=[[0,'Nenhuma'],[1,'1'],[2,'2'],[3,'3']];
 const CONT=[['sem','Sem'],['simples','Simples'],['duplo','Duplo']];
 const R_=(l,c)=>`<div class="row"><span>${l}</span>${c}</div>`;
+// V7.00 · cor de cada risca/faixa: a 1.ª é a cor de sempre, as outras começam «igual à 1.ª»
+const ORD=['1.ª','2.ª','3.ª'];
+const CORES=(n,p1,p2,p3,nome,um)=>n<=1?R_(um||'Cor',COL(p1)):[p1,p2,p3].slice(0,n).map((q,i)=>R_(`Cor da ${ORD[i]} ${nome}`,i?COL(q,1,'igual à 1.ª'):COL(q))).join('');
 const G_=(t,b,hint)=>`<div class="grp"><h4>${t}</h4>${hint?`<div class="hint">${hint}</div>`:''}${b}</div>`;
 const pl=(n,a,b)=>n+' '+(n===1?a:b);
 function hexOfRgb(a){return '#'+a.map(v=>(v|0).toString(16).padStart(2,'0')).join('');}
@@ -308,22 +311,23 @@ function ctl(){const c=C_(),st=stOf(cur),p=PARENT(c),P=parts();
    +G_('Nome',R_('Contorno',SEG('nomeS',CONT,'simples'))+((get('nomeS')||'simples')!=='sem'?R_('Cor do contorno',COL('nomeC',1,'automático')):''));}
  else{const k=part(kitOf(cur)),d=k.d;
   if(PT==='cam'){
-   const c2=d.startsWith('lin')?'Cor das linhas':d==='meio'?'Cor da risca':d==='meio2'?'Cor das riscas':d==='degrade'?'Cor de chegada':'2.ª cor';
-   let b=`<div class="row1">${SEG('d',DES)}</div>`+R_('Cor principal',COL('a'))+(d!=='lisa'?R_(c2,COL('b')):'');
+   const c2=d.startsWith('lin')?'Cor das linhas':d==='meio'?'Cor da risca':d==='faixa1'?'Cor da faixa':d==='degrade'?'Cor de chegada':'2.ª cor';
+   const nr=d==='meio3'?3:d==='meio2'?2:d==='faixa2'?2:0;
+   let b=`<div class="row1">${SEG('d',DES)}</div>`+R_('Cor principal',COL('a'))+(d==='lisa'?'':nr?CORES(nr,'b','b2','b3',d==='faixa2'?'faixa':'risca'):R_(c2,COL('b')));
    if(d==='riscas'||d==='listas')b+=R_('Largura',SEG('rw',[['est','Estreitas'],['med','Médias'],['lar','Largas']]));
    if(d==='degrade'){b+=R_('Sentido',SEG('gd.dir',[['v','De cima para baixo'],['h','Da esquerda para a direita']],'v'));if((get('gd.dir')||'v')==='v')b+=R_('Onde muda',SEG('gd.onde',[['cima','Mais acima'],['meio','Ao meio'],['baixo','Mais abaixo']],'meio'));b+=R_('Passagem',SEG('gd.w',[['curta','Curta'],['media','Média'],['longa','Longa']],'media'));}
    if(d==='riscas'||d==='listas'||d==='metade'||d==='degrade')b+=R_('Ordem',SEG('inv',[[0,'Normal'],[1,'Invertida']]));
-   if(d==='meio'||d==='meio2')b+=R_('Onde',SEG('mp',[['meio','Ao meio'],['esq','À esquerda'],['dir','À direita'],['dois','Dos dois lados']]))+R_('Largura',SEG('rw',[['est','Estreita'],['med','Média'],['lar','Larga']]));
+   if(d==='meio'||d==='meio2'||d==='meio3')b+=R_('Onde',SEG('mp',[['meio','Ao meio'],['esq','À esquerda'],['dir','À direita'],['dois','Dos dois lados']]))+R_('Largura',SEG('rw',[['est','Estreita'],['med','Média'],['lar','Larga']]));
    if(d.startsWith('lin'))b+=R_('Espaço entre linhas',SEG('rw',[['est','Juntas'],['med','Normal'],['lar','Afastadas']]))+R_('Grossura',SEG('lg',[['fina','Finas'],['grossa','Grossas']]));
    if(d==='faixa1'||d==='faixa2')b+=R_('Faixa',SEG('faixa.dir',[['d','Do ombro direito'],['e','Do ombro esquerdo']]))+R_('Largura',SEG('faixa.w',[['fina','Fina'],['media','Média'],['larga','Larga']]));
    h+=G_('Desenho e cores',b);
    h+=G_('Faixas no peito',R_('Quantas',SEG('pe.n',NOSI))+[0,1,2].filter(i=>i<k.pe.n).map(i=>R_(`Cor da ${i+1}.ª faixa`,COL('pe.c.'+i))).join('')+(k.pe.n?R_('Largura',SEG('pe.w',[['fina','Fina'],['media','Média'],['larga','Larga']]))+R_('Onde',SEG('pe.f',[['volta','À frente e atrás'],['frente','Só à frente']])):''),'Na horizontal, à volta do peito.');
-   h+=G_('Riscas de lado',R_('Quantas',SEG('lado.n',NOSI,0))+((get('lado.n')||0)>0?R_('Cor',COL('lado.c'))+R_('Largura',SEG('lado.w',[['fina','Finas'],['media','Médias'],['larga','Largas'],['muito','Muito largas']],'media')):''),'Ao alto, de baixo da camisola até ao braço, dos dois lados.');
+   h+=G_('Riscas de lado',R_('Quantas',SEG('lado.n',NOSI,0))+((get('lado.n')||0)>0?CORES(get('lado.n'),'lado.c','lado.c2','lado.c3','risca')+R_('Largura',SEG('lado.w',[['fina','Finas'],['media','Médias'],['larga','Largas'],['muito','Muito largas']],'media')):''),'Ao alto, de baixo da camisola até ao braço, dos dois lados. A 1.ª é a que fica mais à frente.');
    h+=G_('Costas',R_('Costas',d==='lisa'?'<span class="off">A camisola é lisa: as costas são iguais.</span>':SEG('costas',[['igual','Com o desenho'],['lisa','Lisas']])));}
   else if(PT==='man'){const bm=k.bm||{n:0};
-   h+=G_('Cores',R_('Mangas',COL('mangas',1))+R_('Punho',COL('punho',1)));
-   h+=G_('Faixas à volta da manga',R_('Quantas',SEG('bm.n',NOSI,0))+(bm.n?R_('Largura',SEG('bm.w',[['fina','Fina'],['media','Média'],['larga','Larga'],['muito','Muito larga']],'media'))+R_('Onde',SEG('bm.onde',[['punho','Junto ao punho'],['meio','A meio da manga'],['ombro','Junto ao ombro']],'punho'))+R_('Cor',COL('bm.c')):''),'Na horizontal, à volta do braço.');
-   h+=G_('Riscas ao comprido',R_('Quantas',SEG('ombros.n',NOSI))+(k.ombros.n===1?R_('Grossura',SEG('ombros.w',[['fina','Fina'],['media','Média'],['grossa','Grossa'],['faixa','Faixa larga']],'fina')):'')+(k.ombros.n?R_('Cor',COL('ombros.c')):''),'Do pescoço, por cima do ombro, até ao fim da manga. Com 1 risca podes escolher a grossura («Faixa larga» = a manga do FC Porto).');}
+   h+=G_('Cores',R_('Mangas',COL('mangas',1))+R_('Punho esquerdo',COL('punho',1,'igual à manga'))+R_('Punho direito',COL('punho2',1,'igual ao esquerdo')),'Esquerdo e direito do jogador: o esquerdo é o do lado do emblema.');
+   h+=G_('Faixas à volta da manga',R_('Quantas',SEG('bm.n',NOSI,0))+(bm.n?R_('Largura',SEG('bm.w',[['fina','Fina'],['media','Média'],['larga','Larga'],['muito','Muito larga']],'media'))+R_('Onde',SEG('bm.onde',[['punho','Junto ao punho'],['meio','A meio da manga'],['ombro','Junto ao ombro']],'punho'))+CORES(bm.n,'bm.c','bm.c2','bm.c3','faixa'):''),'Na horizontal, à volta do braço. A 1.ª é a que fica mais acima.');
+   h+=G_('Riscas ao comprido',R_('Quantas',SEG('ombros.n',NOSI))+(k.ombros.n===1?R_('Grossura',SEG('ombros.w',[['fina','Fina'],['media','Média'],['grossa','Grossa'],['faixa','Faixa larga']],'fina')):'')+(k.ombros.n?CORES(k.ombros.n,'ombros.c','ombros.c2','ombros.c3','risca'):''),'Do pescoço, por cima do ombro, até ao fim da manga. A 1.ª é a que fica mais à frente. Com 1 risca podes escolher a grossura («Faixa larga» = a manga do FC Porto).');}
   else if(PT==='gol')h+=G_('Gola',R_('Largura',SEG('gola.w',[['fina','Fina'],['media','Média'],['larga','Larga']]))+R_('Cor',COL('gola.c',1)));
   else if(PT==='num'){
    h+=G_('Número nas costas',R_('Tamanho',SEG('numZ',[['pequeno','Pequeno'],['medio','Médio'],['grande','Grande']]))+R_('Cor',COL('num'))+R_('Contorno',SEG('numS',CONT,'simples'))+(k.numS!=='sem'?R_('Cor do contorno',COL('numC',1,'automático')):''));
@@ -332,10 +336,10 @@ function ctl(){const c=C_(),st=stOf(cur),p=PARENT(c),P=parts();
    h+=G_('Caixa atrás do número',R_('Caixa',SEG('cx.f',[['nao','Sem caixa'],['num','Só o número'],['tudo','Nome e número']]))+(k.cx.f!=='nao'?R_('Forma',SEG('cx.r',[['quadrada','Quadrada'],['redonda','Arredondada']]))+R_('Cor da caixa',COL('cx.c')):''));}
   else if(PT==='cal'){
    h+=G_('Cores',R_('Cor',COL('cal.c'))+R_('Bainha',COL('cal.bainha',1)));
-   h+=G_('Riscas de lado',R_('Quantas',SEG('cal.risca.n',NOSI))+(k.cal.risca.n?R_('Cor',COL('cal.risca.c')):''));
+   h+=G_('Riscas de lado',R_('Quantas',SEG('cal.risca.n',NOSI))+(k.cal.risca.n?CORES(k.cal.risca.n,'cal.risca.c','cal.risca.c2','cal.risca.c3','risca'):''));
    h+=G_('Número e emblema',R_('Número',`<label class="chk"><input type="checkbox" data-chk="cal.num" ${k.cal.num?'checked':''}> número em baixo, numa perna</label>`)+R_('Emblema',`<label class="chk"><input type="checkbox" data-chk="cal.emb" ${k.cal.emb!==false?'checked':''}> emblema em baixo, na outra perna</label>`)+R_('Lado',SEG('cal.numL',[['e','Número à esquerda'],['d','Número à direita']],'e'))+(k.cal.num?R_('Cor do número',COL('cal.numC',1,'automático')):''));}
   else if(PT==='mei'){
-   h+=G_('Meias',R_('Cor',COL('mei.c'))+R_('Cano',COL('mei.cano',1))+R_('Riscas',SEG('mei.riscas.n',[[0,'Nenhuma'],[1,'1'],[2,'2'],[3,'3'],['todas','Às riscas']]))+(k.mei.riscas.n?R_('Cor das riscas',COL('mei.riscas.c')):''));
+   h+=G_('Meias',R_('Cor',COL('mei.c'))+R_('Cano',COL('mei.cano',1))+R_('Riscas',SEG('mei.riscas.n',[[0,'Nenhuma'],[1,'1'],[2,'2'],[3,'3'],['todas','Às riscas']]))+(k.mei.riscas.n?(k.mei.riscas.n==='todas'?R_('Cor das riscas',COL('mei.riscas.c')):CORES(k.mei.riscas.n,'mei.riscas.c','mei.riscas.c2','mei.riscas.c3','risca','Cor das riscas')):''));
    h+=G_('Joelheiras',R_('Cor',COL('joe',1,'brancas (como vêm)')));}
   else if(PT==='spo'){const ex=spEx(c),M=[['auto','Automática'],['branco','Branco'],['preto','Preto'],['esc','Cor à escolha'],['orig','Cores originais']];
    h+=`<div class="info">O logótipo aqui é só um <b>exemplo</b>, para veres se a cor fica bem. No jogo aparece o patrocinador que assinares na carreira (os outros clubes têm os seus).</div>`;
