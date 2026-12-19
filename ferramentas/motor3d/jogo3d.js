@@ -177,10 +177,10 @@ M3.load=R=>{
  for(const id of [...M3.AH,...M3.AA]){const p=BYID[id],e=MAP[id];p.cel=0;p.up=0;
   if(!e){p.hid=true;p.start=[(p.team?-1:1)*19.2,(p.gk?-1:1)*9.3];continue;}
   p.hid=false;ACT[e.pid]=id;p.start=atK(e,0);
-  if(p.pid!==e.pid||p.name!==e.name||p.num!==e.num){p.pid=e.pid;p.name=e.name;p.num=e.num;p.chg=1;}}
+  if(p.pid!==e.pid||p.name!==e.name||p.num!==e.num){p.pid=e.pid;p.name=e.name;p.num=e.num;p.lk=e.lk||0;p.chg=1;}}
  for(const team of [1,0]){const ids=team?M3.AH:M3.AA,S=ids.map(id=>PAV.last(BYID[id].name||'').toUpperCase());
   ids.forEach((id,i)=>{const p=BYID[id];if(p.hid)return;const sur=S.filter(x=>x===S[i]).length>1&&String(p.name).includes(' ')?String(p.name)[0].toUpperCase()+'. '+S[i]:S[i];
-   if(p.sur!==sur){p.sur=sur;p.chg=1;}if(p.chg){p.chg=0;M3.tex(p);}});}
+   if(p.sur!==sur){p.sur=sur;p.chg=1;}if(p.chg){p.chg=0;M3.tex(p);M3.look(p);}});}
  const pOf=pid=>pid!=null&&ACT[pid]?ACT[pid]:null,eOf=pid=>R.ents.find(e=>e.pid===pid);
  // ---- acontecimentos da bola ----
  EV.length=0;SAVES.length=0;LINES.length=0;M3.FK=[];M3.DRB=[];for(const k in KO)delete KO[k];for(const k in SLOW)delete SLOW[k];
@@ -546,6 +546,35 @@ actionOf=(prev=>function(p,t){const a=prev(p,t);if(!M3.DRB||!M3.DRB.length||p.gk
    const b=a.stick?a.stick.b:[.2,.55,.03],tp=a.stick?a.stick.t:[-.08,.18,.9];
    a.stick=Object.assign({},a.stick||{},{b:lerp(b,[sd*.45,1.05,.03],w),t:lerp(tp,[sd*.12,.42,.72],w),bl:0});a.sl=(a.sl||0)+sd*.2*w;}}
  return a;})(actionOf);
+// ===== V6.95 · pele escura nos jogadores de Angola e Moçambique (e.lk = 1 vem do jogo, patch v695) =====
+// pele = tons quentes e saturados da textura do boneco (cara, orelhas, pescoço, braços; também a cara do guarda-redes atrás da grade);
+// cabelo e sobrancelhas = escuros e quentes acima de 1,67 m (só jogadores de campo). Multiplicador da pele em valores lineares:
+// cor média da pele de cada textura (jogador [.70,.27,.12]; o guarda-redes tem outra) -> castanho-escuro sRGB (92,61,46), aprovado
+// pelo utilizador («Mais escuro»); M3.SK = multiplicador do jogador, se a textura ainda não estiver pronta
+M3.SK=[.153,.171,.225];M3.SKT=[.107,.0467,.0273];M3.HR=[.01,.008,.007];M3.SKC=new Map();
+M3.skMul=m=>{const img=m.map&&m.map.image;if(!img||!img.width)return M3.SK;let r=M3.SKC.get(img);if(r)return r;
+ try{const cv=document.createElement('canvas'),w=cv.width=Math.min(512,img.width),h=cv.height=Math.round(w*img.height/img.width),cx=cv.getContext('2d');
+  cx.drawImage(img,0,0,w,h);const d=cx.getImageData(0,0,w,h).data,L=v=>{v/=255;return v<=.04045?v/12.92:Math.pow((v+.055)/1.055,2.4);},S=[0,0,0];let n=0;
+  for(let i=0;i<d.length;i+=4){const a=L(d[i]),g=L(d[i+1]),b=L(d[i+2]),mx=Math.max(a,g,b),mn=Math.min(a,g,b),l=.2126*a+.7152*g+.0722*b;
+   if((mx-mn)/Math.max(mx,.001)>.38&&b<=g&&g<=a&&l>.12){S[0]+=a;S[1]+=g;S[2]+=b;n++;}}
+  r=n>50?S.map((v,i)=>Math.min(1,M3.SKT[i]/(v/n))):M3.SK;}catch(e){r=M3.SK;}
+ M3.SKC.set(img,r);return r;};
+M3.skinIn=(m,hair)=>{if(!m||!m.userData||m.userData.SK)return m;
+ const SK=m.userData.SK={uSkM:{value:new THREE.Color(1,1,1)},uHrW:{value:0}},pv=m.onBeforeCompile,ck=m.customProgramCacheKey;
+ m.onBeforeCompile=(s,r)=>{pv.call(m,s,r);Object.assign(s.uniforms,SK);
+  s.fragmentShader=s.fragmentShader.replace('#include <common>','#include <common>\nuniform vec3 uSkM;uniform float uHrW;')
+   .replace('#include <roughnessmap_fragment>',`{vec3 q=sampledDiffuseColor.rgb;float qx=max(q.r,max(q.g,q.b)),qn=min(q.r,min(q.g,q.b));
+    float ql=dot(q,vec3(.2126,.7152,.0722)),qs=(qx-qn)/max(qx,.001);
+    float sk=smoothstep(.26,.38,qs)*step(q.b,q.g)*step(q.g,q.r)*smoothstep(.05,.12,ql)*(1.-wm*z);
+    diffuseColor.rgb*=mix(vec3(1.),uSkM,sk);`+(hair?`
+    float hr=uHrW*step(1.67,vB.y)*(1.-sk)*(1.-smoothstep(.14,.3,ql))*smoothstep(.15,.3,qs)*step(q.b*1.1,q.r);
+    diffuseColor.rgb=mix(diffuseColor.rgb,vec3(${M3.HR.join(',')})*(.35+ql*4.),hr);`:'')+`}
+    #include <roughnessmap_fragment>`);};
+ m.customProgramCacheKey=()=>(ck?ck.call(m):'')+(hair?'+sk95h':'+sk95');return m;};
+{const _k=MX.kitMat,_g=MX.gkMat;MX.kitMat=(a,b)=>M3.skinIn(_k(a,b),1);MX.gkMat=(a,b)=>M3.skinIn(_g(a,b),0);}
+M3.look=p=>{const o=p.o;if(!o||!o.root)return;const d=!!p.lk,seen=new Set();
+ o.root.traverse(m=>{if(!m.isMesh||!m.material||seen.has(m.material))return;seen.add(m.material);const S=m.material.userData&&m.material.userData.SK;
+  if(S){if(d){const k=M3.skMul(m.material);S.uSkM.value.setRGB(k[0],k[1],k[2]);}else S.uSkM.value.setRGB(1,1,1);S.uHrW.value=d?1:0;}});};
 M3.snap=(t,k)=>{frame(t,typeof k==='object'?k:camAt(k||'all',t));hud(t,false);return cv.toDataURL('image/jpeg',.85);};
 M3.dispose=()=>{M3.st=null;for(const [t,f,o] of M3L)removeEventListener(t,f,o);M3L.length=0;
  try{SC.traverse(o=>{if(o.geometry)o.geometry.dispose();const m=o.material;if(m)(Array.isArray(m)?m:[m]).forEach(x=>{for(const k in x){const v=x[k];if(v&&v.isTexture)v.dispose();}x.dispose();});});}catch(e){}
