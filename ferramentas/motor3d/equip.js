@@ -15,10 +15,10 @@ EQ3.gkPick=(want,avoid)=>{if(!avoid.some(a=>EQ3.near(a,want)))return want;for(co
 // o que faltar no ficheiro vem do mesmo modelo automático do editor
 EQ3.def=a=>{const W='#ffffff',K='#111111',ink=EQ3.ink(a),lu=EQ3.lum(a);
  const m={d:'lisa',a,b:ink,mangas:null,gola:{c:null,f:'redonda',w:'media'},ombros:{n:0,modo:'ombro',c:W},punho:null,faixa:{dir:'d',w:'media'},rw:'med',lg:'fina',mp:'meio',inv:0,
-  pe:{n:0,c:['#f2c200','#1b3f9c','#ffffff'],w:'media',f:'volta'},num:ink,nome:null,numC:null,costas:'igual',numS:'simples',numZ:'medio',cx:{f:'nao',r:'quadrada',c:W},
+  pe:{n:0,c:['#f2c200','#1b3f9c','#ffffff'],w:'media',f:'volta'},lado:{n:0,c:W,w:'media'},gd:{dir:'v',onde:'meio',w:'media'},nf:'nao',nomeS:'simples',nomeC:null,num:ink,nome:null,numC:null,costas:'igual',numS:'simples',numZ:'medio',cx:{f:'nao',r:'quadrada',c:W},
   cal:{c:lu>.6?K:a,risca:{n:0,c:W},bainha:null,num:false,numC:null,emb:true},mei:{c:a,cano:null,riscas:{n:0,c:W}},joe:null};
  const alt=JSON.parse(JSON.stringify(m));alt.a=lu>.6?'#1b2a5a':W;alt.b=a;alt.num=EQ3.ink(alt.a);alt.cal.c=alt.a;alt.mei.c=alt.a;alt.gola.c=a;
- return {m,alt,gk:{cam:lu>.55?'#1d6b3a':'#f2b21b',cal:K,can:lu>.55?'#1d6b3a':'#f2b21b',num:K}};};
+ return {m,alt,gk:{cam:lu>.55?'#1d6b3a':'#f2b21b',cal:K,can:lu>.55?'#1d6b3a':'#f2b21b',num:K,numS:'simples',numC:null,nomeS:'simples',nomeC:null}};};
 EQ3.fill=(t,s)=>{if(s==null||typeof s!=='object'||Array.isArray(s))return s===undefined?t:s;const o={...t};for(const k of Object.keys(s))o[k]=t&&t[k]&&typeof t[k]==='object'&&!Array.isArray(t[k])?EQ3.fill(t[k],s[k]):s[k];return o;};
 EQ3.full=(e,c)=>{const a=(e.m&&e.m.a)||PAV.main(c),D=EQ3.def(a);return {m:EQ3.fill(D.m,e.m||{}),alt:EQ3.fill(D.alt,e.alt||{}),gk:EQ3.fill(D.gk,e.gk||{})};};
 // número, nome e número dos calções (como no editor)
@@ -28,8 +28,12 @@ EQ3.num=(n,o)=>{const [c,g]=EQ3.cv(256,256);if(!n)return c;g.font='900 200px Arc
  if(o.st==='duplo'){g.lineWidth=34;g.strokeStyle=o.fill;g.strokeText(n,128,140);g.lineWidth=17;g.strokeStyle=oc;g.strokeText(n,128,140);}
  else if(o.st!=='sem'){g.lineWidth=14;g.strokeStyle=oc;g.strokeText(n,128,140);}
  g.fillStyle=o.fill;g.fillText(n,128,140);return c;};
-EQ3.name=(s,fill)=>{const [c,g]=EQ3.cv(512,120);if(!s)return c;g.textAlign='center';g.textBaseline='middle';let f=84;g.font=`800 ${f}px Archivo, Arial`;while(g.measureText(s).width>470&&f>10){f-=2;g.font=`800 ${f}px Archivo, Arial`;}
- g.lineWidth=6;g.lineJoin='round';g.strokeStyle=EQ3.ink(fill);g.strokeText(s,256,64);g.fillStyle=fill;g.fillText(s,256,64);return c;};
+// contorno do nome = o do número (V6.91: sem / simples / duplo, com a cor do contorno)
+EQ3.name=(s,fill,o)=>{o=o||{};const [c,g]=EQ3.cv(512,120);if(!s)return c;g.textAlign='center';g.textBaseline='middle';let f=84;g.font=`800 ${f}px Archivo, Arial`;while(g.measureText(s).width>470&&f>10){f-=2;g.font=`800 ${f}px Archivo, Arial`;}
+ g.lineJoin='round';const oc=o.oc||EQ3.ink(fill);
+ if(o.st==='duplo'){g.lineWidth=12;g.strokeStyle=fill;g.strokeText(s,256,64);g.lineWidth=6;g.strokeStyle=oc;g.strokeText(s,256,64);}
+ else if(o.st!=='sem'){g.lineWidth=6;g.strokeStyle=oc;g.strokeText(s,256,64);}
+ g.fillStyle=fill;g.fillText(s,256,64);return c;};
 EQ3.small=(n,fill)=>{const [c,g]=EQ3.cv(128,128);if(!n)return c;g.font='900 96px Archivo, "Arial Black", Arial';g.textAlign='center';g.textBaseline='middle';g.fillStyle=fill;g.fillText(n,64,70);return c;};
 EQ3.blankT=()=>EQ3.blank||(EQ3.blank=T(EQ3.cv(4,4)[0]));
 EQ3.crest=t=>t===1?CREST.fcp:t===0?CREST.scp:CREST.none;
@@ -39,17 +43,20 @@ EQ3.NSZ={pequeno:.85,medio:1,grande:1.3};
 // cores e escolhas de um equipamento (iguais para todos os jogadores da equipa)
 EQ3.teamU=(k,t)=>{const V=v=>({value:v}),z=EQ3.NSZ[k.numZ||'medio'],bx=k.cx||{f:'nao'},pe=k.pe||{n:0},nw=null;
  const U={uA:V(EQ3.SC(k.a)),uB:V(EQ3.SC(k.b||k.a)),uSlv:V(EQ3.SC(k.mangas||k.a)),uSlvOn:V(k.mangas?1:0),
-  uMode:V({lisa:0,riscas:1,listas:2,metade:3,faixa1:4,faixa2:4,meio:5,linv:6,linh:8,linx:9}[k.d]||0),uRw:V({est:.6,med:1,lar:1.5}[k.rw||'med']),
+  uMode:V({lisa:0,riscas:1,listas:2,metade:3,faixa1:4,faixa2:4,meio:5,meio2:5,linv:6,linh:8,linx:9,degrade:10}[k.d]||0),uMn:V(k.d==='meio2'?2:1),
+  uFnOn:V(k.nf&&k.nf!=='nao'?1:0),uFnR:V(k.nf==='meio'?new THREE.Vector4(-.045,.045,1.27,1.36):new THREE.Vector4(-.14,-.05,1.30,1.39)),
+  uGdH:V(k.gd&&k.gd.dir==='h'?1:0),uGdC:V(k.gd&&k.gd.dir==='h'?0:{cima:1.30,meio:1.19,baixo:1.08}[(k.gd&&k.gd.onde)||'meio']),uGdW:V((k.gd&&k.gd.dir==='h'?{curta:.06,media:.16,longa:.3}:{curta:.08,media:.22,longa:.42})[(k.gd&&k.gd.w)||'media']),uRw:V({est:.6,med:1,lar:1.5}[k.rw||'med']),
   uMp:V({meio:0,esq:-1,dir:1,dois:2}[k.mp||'meio']),uInv:V(k.inv?1:0),uLg:V(k.lg==='grossa'?.011:.006),
+  uLdN:V((k.lado&&k.lado.n)||0),uLdW:V({fina:.005,media:.008,larga:.012}[(k.lado&&k.lado.w)||'media']),uLdC:V(EQ3.SC((k.lado&&k.lado.c)||'#ffffff')),
   uCbN:V(pe.n||0),uCbW:V({fina:.026,media:.04,larga:.06}[pe.w||'media']),uCbF:V(pe.f==='frente'?1:0),
   uCb0:V(EQ3.SC((pe.c||[])[0]||'#f2c200')),uCb1:V(EQ3.SC((pe.c||[])[1]||'#1b3f9c')),uCb2:V(EQ3.SC((pe.c||[])[2]||'#ffffff')),
   uFx:V(k.faixa&&k.faixa.dir==='e'?1:-1),uFw:V({fina:.036,media:.063,larga:.095}[(k.faixa&&k.faixa.w)||'media']),uFn:V(k.d==='faixa2'?2:1),uBackPlain:V(k.costas==='lisa'?1:0),
   uGol:V(EQ3.SC(k.gola&&k.gola.c||'#ffffff')),uGolOn:V(k.gola&&k.gola.c?1:0),uGolW:V({fina:.018,media:.028,larga:.04}[(k.gola&&k.gola.w)||'media']),
-  uOmbN:V(k.ombros?k.ombros.n||0:0),uOmbM:V(k.ombros&&k.ombros.modo==='volta'?1:0),uOmbC:V(EQ3.SC(k.ombros&&k.ombros.c||'#ffffff')),
+  uOmbN:V(k.ombros?k.ombros.n||0:0),uOmbW:V({fina:.006,media:.012,grossa:.022}[(k.ombros&&k.ombros.w)||'fina']),uOmbM:V(k.ombros&&k.ombros.modo==='volta'?1:0),uOmbC:V(EQ3.SC(k.ombros&&k.ombros.c||'#ffffff')),
   uPun:V(EQ3.SC(k.punho||'#ffffff')),uPunOn:V(k.punho?1:0),
   uBox:V(bx.f==='nao'?0:1),uBoxR:V(0),uBoxC:V(EQ3.SC(bx.c||'#ffffff')),uBoxS:V(new THREE.Vector4(.1,1.2,.1,.01)),
   uNumR:V(new THREE.Vector4(.12*z,1.215-.115*z,1.215+.115*z,0)),uNameR:V(new THREE.Vector4(.15,1.345,1.41,0)),uCrestR:V(new THREE.Vector4(.05,.14,1.30,1.39)),
-  uCrest:V(EQ3.crest(t)||EQ3.blankT()),uSNumOn:V(k.cal&&k.cal.num?1:0),uSEmbOn:V(k.cal&&k.cal.emb===false?0:1),uKnee:V(EQ3.SC(k.joe||'#ffffff')),uKneeOn:V(k.joe?1:0),
+  uCrest:V(EQ3.crest(t)||EQ3.blankT()),uSNumOn:V(k.cal&&k.cal.num?1:0),uSEmbOn:V(k.cal&&k.cal.emb===false?0:1),uSNumS:V(k.cal&&k.cal.numL==='d'?1:0),uKnee:V(EQ3.SC(k.joe||'#ffffff')),uKneeOn:V(k.joe?1:0),
   uSh:V(EQ3.SC(k.cal.c)),uShN:V(k.cal.risca?k.cal.risca.n||0:0),uShC:V(EQ3.SC(k.cal.risca&&k.cal.risca.c||'#ffffff')),uHem:V(EQ3.SC(k.cal.bainha||'#ffffff')),uHemOn:V(k.cal.bainha?1:0),
   uSo:V(EQ3.SC(k.mei.c)),uCano:V(EQ3.SC(k.mei.cano||'#ffffff')),uCanoOn:V(k.mei.cano?1:0),uSoN:V(k.mei.riscas&&k.mei.riscas.n==='todas'?4:(k.mei.riscas&&k.mei.riscas.n)||0),uSoC:V(EQ3.SC(k.mei.riscas&&k.mei.riscas.c||'#ffffff')),
   uY:V(new THREE.Vector4(.955,.62,.47,.27)),uSl:V(.215),uSE:V(.365),uArmC:V(new THREE.Vector4(1.4137,-0.0459,1.4194,-0.0415)),uAL:V(EQ3.AL),uAR:V(EQ3.AR),
@@ -65,8 +72,10 @@ EQ3.gkU=(g,t)=>{const V=v=>({value:v});
 // número e nome de um jogador (quando muda quem o boneco faz, M3.tex troca-os)
 // os uniformes de textura são objetos próprios de cada material (o shader compilado lê-os por referência: muda-se o valor)
 EQ3.tex=(U,p,k,gk)=>{const old=[U.uNum&&U.uNum.value,U.uName&&U.uName.value,U.uSNum&&U.uSNum.value],n=String(p.num||''),put=(q,v)=>{if(U[q])U[q].value=v;else U[q]={value:v};};
- if(gk){put('uNum',T(EQ3.num(n,{fill:k.num,st:'simples'})));put('uName',T(EQ3.name(p.sur||'',k.num)));}
- else{put('uNum',T(EQ3.num(n,{fill:k.num,st:k.numS||'simples',oc:k.numC})));put('uName',T(EQ3.name(p.sur||'',k.nome||k.num)));
+ // contornos do número e do nome escolhidos em separado (V6.91)
+ const o={st:k.numS||'simples',oc:k.numC},on={st:k.nomeS||'simples',oc:k.nomeC};
+ if(gk){put('uNum',T(EQ3.num(n,{fill:k.num,...o})));put('uName',T(EQ3.name(p.sur||'',k.num,on)));}
+ else{put('uNum',T(EQ3.num(n,{fill:k.num,...o})));put('uName',T(EQ3.name(p.sur||'',k.nome||k.num,on)));
   put('uSNum',k.cal&&k.cal.num?T(EQ3.small(n,k.cal.numC||EQ3.ink(k.cal.c))):EQ3.blankT());}
  for(const x of old)if(x&&x!==EQ3.blank&&x.dispose)x.dispose();};
 EQ3.retex=(m,p,k,gk)=>EQ3.tex(m.userData.U,p,k,gk);
@@ -77,7 +86,7 @@ EQ3.mat=(map,p)=>{const k=TEAM[p.team].eq,TU=EQ3.tu[p.team]||(EQ3.tu[p.team]=EQ3
   s.vertexShader=s.vertexShader.replace('#include <common>','#include <common>\nvarying vec3 vB;').replace('#include <begin_vertex>','#include <begin_vertex>\nvB=position*.01;');
   s.fragmentShader=s.fragmentShader.replace('#include <common>',`#include <common>
 varying vec3 vB;uniform sampler2D uNum,uName,uCrest,uSNum;uniform vec3 uKnee,uA,uB,uSlv,uGol,uOmbC,uPun,uBoxC,uSh,uShC,uHem,uSo,uCano,uSoC;
-uniform vec3 uCb0,uCb1,uCb2;uniform float uInv,uMp,uRw,uLg,uCbN,uCbW,uCbF,uKneeOn,uSEmbOn,uSlvOn,uMode,uFx,uFw,uFn,uBackPlain,uGolOn,uGolW,uOmbN,uOmbM,uPunOn,uBox,uBoxR,uSNumOn,uShN,uHemOn,uCanoOn,uSoN,uSl,uSE,uWr,uDbg;uniform vec3 uNeckC;uniform float uRe[24],uHe[24],uAL[16],uAR[16];uniform vec4 uArmC;
+uniform vec4 uFnR;uniform vec3 uCb0,uCb1,uCb2,uLdC;uniform float uOmbW,uMn,uFnOn,uLdN,uLdW,uSNumS,uGdH,uGdC,uGdW,uInv,uMp,uRw,uLg,uCbN,uCbW,uCbF,uKneeOn,uSEmbOn,uSlvOn,uMode,uFx,uFw,uFn,uBackPlain,uGolOn,uGolW,uOmbN,uOmbM,uPunOn,uBox,uBoxR,uSNumOn,uShN,uHemOn,uCanoOn,uSoN,uSl,uSE,uWr,uDbg;uniform vec3 uNeckC;uniform float uRe[24],uHe[24],uAL[16],uAR[16];uniform vec4 uArmC;
 uniform vec4 uY,uNumR,uNameR,uCrestR,uBoxS;
 float dLine(vec2 p,vec2 a,vec2 b){vec2 d=normalize(b-a);return abs((p.x-a.x)*d.y-(p.y-a.y)*d.x);}`)
    .replace('#include <map_fragment>',`#include <map_fragment>
@@ -90,22 +99,24 @@ float dLine(vec2 p,vec2 a,vec2 b){vec2 d=normalize(b-a);return abs((p.x-a.x)*d.y
     if(!(bk&&uBackPlain>.5)){
      if(uMode>.5&&uMode<1.5){float w=uSl/3.5*uRw;pat=step(.5,fract((ax+w*.5)/(2.*w)));}
      else if(uMode>1.5&&uMode<2.5)pat=step(.5,fract(y*6.4/uRw+.25));
-     else if(uMode>4.5&&uMode<5.5){float hw=.035*uRw;pat=uMp>1.5?step(abs(ax-.075),hw):step(abs(x-uMp*.075),hw);}
+     else if(uMode>4.5&&uMode<5.5){float hw=.035*uRw;float d=uMp>1.5?ax-.075:x-uMp*.075;if(uMn>1.5){float h=hw*.55;pat=step(abs(abs(d)-h*1.6),h);}else pat=step(abs(d),hw);}
      else if(uMode>5.5&&uMode<6.5){float s=.045*uRw;pat=step(abs(fract(ax/s+.5)-.5)*s,uLg*.5);}
+     else if(uMode>9.5){if(uGdH>.5)pat=smoothstep(uGdC-uGdW*.5,uGdC+uGdW*.5,x);else if(sl)pat=smoothstep(0.,1.,(ax-uSl)/(uSE-uSl));else pat=1.-smoothstep(uGdC-uGdW*.5,uGdC+uGdW*.5,y);}
      else if(uMode>7.5){float s=.045*uRw;float pv=step(abs(fract(ax/s+.5)-.5)*s,uLg*.5),ph=step(abs(fract(y/s)-.5)*s,uLg*.5);pat=uMode>8.5?max(pv,ph):ph;}
      else if(uMode>2.5&&uMode<3.5)pat=step(0.,x);
      else if(uMode>3.5&&uMode<4.5&&!sl){vec2 a=vec2(-.2*uFx,1.50),b=vec2(.2*uFx,.98);vec2 nrm=normalize(vec2(b.y-a.y,a.x-b.x));
       for(int i=0;i<2;i++){if(float(i)>=uFn)break;float off=uFn>1.5?(float(i)*2.-1.)*uFw*.75:0.;vec2 p=vec2(x,y)-nrm*off;if(dLine(p,a,b)<uFw*.5)pat=1.;}}
     }
-    if(uInv>.5&&uMode>.5&&uMode<3.5)pat=1.-pat;
-    if(sl&&((uMode>.5&&uMode<1.5)||uMode>4.5))pat=0.;
+    if(uInv>.5&&((uMode>.5&&uMode<3.5)||uMode>9.5))pat=1.-pat;
+    if(sl&&((uMode>.5&&uMode<1.5)||(uMode>4.5&&uMode<9.5)))pat=0.;
     vec3 sh=mix(uA,uB,pat);
     if(sl&&uSlvOn>.5)sh=uSlv;
     if(uCbN>.5&&!sl&&!(bk&&uCbF>.5)){for(int i=0;i<3;i++){if(float(i)>=uCbN)break;float y1=1.362-float(i)*uCbW,y0=y1-uCbW;if(y>y0&&y<=y1)sh=i==0?uCb0:(i==1?uCb1:uCb2);}}
-    if(uOmbN>.5&&uOmbM<.5&&ax>.085&&ax<uSE&&y>1.455){for(int i=0;i<3;i++){if(float(i)>=uOmbN)break;float off=(float(i)-(uOmbN-1.)*.5)*.024;if(abs(vB.z+.035-off)<.0065)sh=uOmbC;}}
+    if(uLdN>.5&&!sl&&ax>.10&&y>uY.x&&y<1.29){for(int i=0;i<3;i++){if(float(i)>=uLdN)break;float off=(float(i)-(uLdN-1.)*.5)*(uLdW*2.+.009);if(abs(vB.z+.012-off)<uLdW)sh=uLdC;}}
+    if(uOmbN>.5&&uOmbM<.5&&ax>.085&&ax<uSE&&y>1.455){for(int i=0;i<3;i++){if(float(i)>=uOmbN)break;float off=(float(i)-(uOmbN-1.)*.5)*(uOmbW*2.+.011);if(abs(vB.z+.035-off)<uOmbW+.0005)sh=uOmbC;}}
     float sE=uSE;if(sl){float cy=x<0.?uArmC.x:uArmC.z,cz=x<0.?uArmC.y:uArmC.w;float f=atan(vB.z-cz,y-cy);if(f<0.)f+=6.2831853;float ff=f/6.2831853*16.;int k0=int(floor(ff));float t=ff-float(k0);if(k0>15)k0=15;int k1=k0+1;if(k1>15)k1=0;float e0=0.,e1=0.;
      for(int i=0;i<16;i++){if(i==k0)e0=x<0.?uAL[i]:uAR[i];if(i==k1)e1=x<0.?uAL[i]:uAR[i];}sE=mix(e0,e1,t);}
-    if(uOmbN>.5&&uOmbM>.5&&sl){for(int i=0;i<3;i++){if(float(i)>=uOmbN)break;float c=sE-.045-float(i)*.02;if(abs(ax-c)<.006)sh=uOmbC;}}
+    if(uOmbN>.5&&uOmbM>.5&&sl){for(int i=0;i<3;i++){if(float(i)>=uOmbN)break;float c=sE-.039-uOmbW-float(i)*(uOmbW*2.+.008);if(abs(ax-c)<uOmbW)sh=uOmbC;}}
     if(uPunOn>.5&&sl&&ax>sE-.025)sh=uPun;
     if(uGolOn>.5&&!sl&&y>1.40){vec2 nd=vec2(x-uNeckC.x,vB.z-uNeckC.y);float rr=length(nd),th=atan(nd.x,nd.y);if(th<0.)th+=6.2831853;
      float f=th/6.2831853*24.;int k0=int(floor(f));float t=f-float(k0);if(k0>23)k0=23;int k1=k0+1;if(k1>23)k1=0;float r0=0.,r1=0.,h0=0.,h1=0.;
@@ -115,11 +126,13 @@ float dLine(vec2 p,vec2 a,vec2 b){vec2 d=normalize(b-a);return abs((p.x-a.x)*d.y
     if(bk&&ax<uNumR.x&&y>uNumR.y&&y<uNumR.z){vec4 n=texture2D(uNum,vec2((uNumR.x-x)/(2.*uNumR.x),(y-uNumR.y)/(uNumR.z-uNumR.y)));sh=mix(sh,n.rgb,n.a);}
     if(bk&&ax<uNameR.x&&y>uNameR.y&&y<uNameR.z){vec4 n=texture2D(uName,vec2((uNameR.x-x)/(2.*uNameR.x),(y-uNameR.y)/(uNameR.z-uNameR.y)));sh=mix(sh,n.rgb,n.a);}
     if(vB.z>.04&&x>uCrestR.x&&x<uCrestR.y&&y>uCrestR.z&&y<uCrestR.w){vec4 c=texture2D(uCrest,vec2((x-uCrestR.x)/(uCrestR.y-uCrestR.x),(y-uCrestR.z)/(uCrestR.w-uCrestR.z)));sh=mix(sh,c.rgb,c.a);}
+    if(uFnOn>.5&&vB.z>.04&&x>uFnR.x&&x<uFnR.y&&y>uFnR.z&&y<uFnR.w){vec4 n=texture2D(uNum,vec2((x-uFnR.x)/(uFnR.y-uFnR.x),(y-uFnR.z)/(uFnR.w-uFnR.z)));sh=mix(sh,n.rgb,n.a);}
     vec3 pa=uSh;
     if(uShN>.5&&ax>.15){for(int i=0;i<3;i++){if(float(i)>=uShN)break;float off=(float(i)-(uShN-1.)*.5)*.02;if(abs(vB.z+.025-off)<.006)pa=uShC;}}
     if(uHemOn>.5&&y<uY.y+.028)pa=uHem;
-    if(uSNumOn>.5&&vB.z>0.&&x<-.095&&x>-.185&&y>.66&&y<.75){vec4 n=texture2D(uSNum,vec2((x+.185)/.09,(y-.66)/.09));pa=mix(pa,n.rgb,n.a);}
-    if(uSEmbOn>.5&&vB.z>0.&&x>.095&&x<.185&&y>.66&&y<.75){vec4 c=texture2D(uCrest,vec2((x-.095)/.09,(y-.66)/.09));pa=mix(pa,c.rgb,c.a);}
+    float nx0=uSNumS>.5?.095:-.185,ex0=uSNumS>.5?-.185:.095;
+    if(uSNumOn>.5&&vB.z>0.&&x>nx0&&x<nx0+.09&&y>.66&&y<.75){vec4 n=texture2D(uSNum,vec2((x-nx0)/.09,(y-.66)/.09));pa=mix(pa,n.rgb,n.a);}
+    if(uSEmbOn>.5&&vB.z>0.&&x>ex0&&x<ex0+.09&&y>.66&&y<.75){vec4 c=texture2D(uCrest,vec2((x-ex0)/.09,(y-.66)/.09));pa=mix(pa,c.rgb,c.a);}
     vec3 so=uSo;
     if(uSoN>3.5)so=mix(uSo,uSoC,step(.5,fract(y*22.)));
     else if(uSoN>.5){for(int i=0;i<3;i++){if(float(i)>=uSoN)break;float c=uY.z-.06-float(i)*.022;if(abs(y-c)<.006)so=uSoC;}}
